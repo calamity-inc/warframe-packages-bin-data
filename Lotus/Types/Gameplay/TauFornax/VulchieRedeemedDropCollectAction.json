@@ -1,0 +1,65 @@
+{
+    "parent": "/EE/Types/Engine/ContextAction",
+    "data": {
+        "Shape": "VES_CAPSULE",
+        "Radius": 2.5,
+        "Action": "HIT_SWITCH",
+        "ActionText": "/Lotus/Language/TauMafia/VulchieRedeemedDropPrompt",
+        "PlayerNpcUse": "PN_PLAYERS_ONLY",
+        "IsExclusive": 0,
+        "CylinderRadius": 3,
+        "FacingAngle": 180,
+        "CanPerformDuringCinematics": 0,
+        "MaxUsageDistance": 50,
+        "DestroyOnUse": 1,
+        "IsBlockingAirAction": 0,
+        "ClientCanExecute": 1,
+        "CompleteScript": {
+            "Script": "/Lotus/Scripts/TauFornax/TauRainCorruptedOrb.lua",
+            "Function": "Collect",
+            "_corruptionChance": 0.75,
+            "_radius": 10,
+            "_expirationTime": 3,
+            "_preTimerDelay": 0.5,
+            "_postTimerDelay": 0.25,
+            "_explosionDamage": 1000,
+            "_explosionDamageType": "DT_EXPLOSION",
+            "_explosionImpulse": 1000,
+            "_corruptionAOEProjFX": "",
+            "_projectorEffectScaleFactor": 2.5,
+            "_redemptionFadeTime": 1,
+            "_redemptionFadeColor": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_redemptionAura": "RedeemedOrbAura",
+            "_corruptedExplosionFX": "",
+            "_corruptionColorTint": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_redemptionExplosionFX": "/Lotus/Fx/Gameplay/VulchieDropRedemptionExplosionSpawner",
+            "_redemptionColorTint": [
+                0,
+                202,
+                255,
+                255
+            ],
+            "_orbFxType": "/Lotus/Fx/Gameplay/VulchieDropRedeemedOpaqueSpawnDeco",
+            "_redemptionSound": "/Lotus/Sounds/Gameplay/TauSentientCity/CorruptedOrb/TauCityRedeemedOrbBuffApplied"
+        },
+        "HudIndicatorOffset": [
+            0,
+            1.2,
+            0
+        ],
+        "HudIndicatorPivotRadius": 0.40000001,
+        "HudIndicatorBillboard": 1,
+        "UseBridgeForMinimapPaths": 0,
+        "MinimapMarkerCanStopHere": 0
+    }
+}

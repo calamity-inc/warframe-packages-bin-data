@@ -1560,7 +1560,12 @@
         ],
         "SortKey": 168,
         "SuppressAutoJukebox": 1,
-        "PrereqQuest": "/Lotus/Types/Keys/TauPrologue/TauPrologueKeyChainC",
+        "PrereqScript": {
+            "Script": "/Lotus/Scripts/Quests/TauFornax/TauQuestPrereqs.lua",
+            "Function": "CheckPrerequisites",
+            "_risingTideKeychain": "/Lotus/Types/Keys/RailJackBuildQuest/RailjackBuildQuestKeyChain",
+            "_tauPrologueKeychain": "/Lotus/Types/Keys/TauPrologue/TauPrologueKeyChainC"
+        },
         "ForceOperatorType": "OT_COMBAT"
     }
 }
