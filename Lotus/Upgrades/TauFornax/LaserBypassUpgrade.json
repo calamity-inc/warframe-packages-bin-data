@@ -1,0 +1,30 @@
+{
+    "parent": "TauFornaxBaseUpgrade",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauFornaxUpgrades/LaserBypassUpgradeName",
+        "LocalizeDescTag": "",
+        "StatusDescTag": "/Lotus/Language/TauFornaxUpgrades/LaserBypassUpgradeBuffDesc",
+        "Icon": "/Lotus/Interface/Icons/TauProgression/Casino/Pair3B.png",
+        "Script": {
+            "Script": "LaserBypass.lua",
+            "Function": "ApplyUpgrade",
+            "_bypassAmount": 2,
+            "_bypassDuration": 2
+        },
+        "UnappliedScript": {
+            "Script": "LaserBypass.lua",
+            "Function": "RemoveUpgrade",
+            "_bypassAmount": 2,
+            "_bypassDuration": 2
+        },
+        "EnhancementTag": "/Lotus/Language/TauFornaxUpgrades/LaserBypassUpgradeDesc",
+        "EnhancementTagLocScript": {
+            "Script": "LaserBypass.lua",
+            "Function": "GetDescriptionInfo",
+            "_bypassAmount": 2,
+            "_bypassDuration": 2
+        },
+        "UpgradeChance": 1,
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/TauProgressionSystem/LaserBypass.png"
+    }
+}

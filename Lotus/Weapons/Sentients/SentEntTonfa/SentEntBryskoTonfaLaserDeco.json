@@ -1,0 +1,76 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "Mesh": "/Lotus/Powersuits/Trapper/Deployables/DeploySphere.x",
+        "MeshScale": 0.30000001,
+        "OverrideMaterial": [
+            "/Lotus/Fx/PowersuitAbilities/Caliban/SentientExplosionRingMat"
+        ],
+        "CullDistance": 400,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "SentEntBryskoTonfaLaserBeam",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 1,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Sentients/Abilities/GodRaysAttach",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "SetChildrenVisibility": 1,
+        "PhysicsBehavior": "",
+        "IgnoreParentRotation": 1,
+        "ReplicationOverride": "RO_NEVER",
+        "TestRotateSpeed": [
+            30,
+            45,
+            15
+        ],
+        "ReplicaPositionNoise": [
+            0,
+            0,
+            0,
+            0.1
+        ],
+        "AcceptedDamageTypes": [
+            "DT_INVALID"
+        ],
+        "RemoveOnDestroy": 1
+    }
+}

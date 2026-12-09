@@ -1,0 +1,166 @@
+{
+    "parent": "/Lotus/Types/Enemies/Grineer/GfsSecurityCameraBaseAvatar",
+    "data": {
+        "Mesh": "/Lotus/Objects/Sentient/Gameplay/MedusaTower/SDxMedusaxTowerNew_skel.fbx",
+        "AttachBone": "GAME_C1_BOTTOM",
+        "LocalRotation": [
+            0.70710677,
+            0,
+            0,
+            0.70710677
+        ],
+        "DeadParentInheritanceRule": "NONE",
+        "ServerChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    -0.029999999,
+                    0.5
+                ],
+                "LocalRotation": [
+                    0.212631,
+                    -0.212631,
+                    0.67438,
+                    0.67438
+                ],
+                "BoneName": "GAME_C1_BOTTOM",
+                "Type": "FornaxSecurityCameraSheetDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    -0.25,
+                    0.75
+                ],
+                "LocalRotation": [
+                    0.212631,
+                    -0.212631,
+                    0.67438,
+                    0.67438
+                ],
+                "BoneName": "GAME_C1_BOTTOM",
+                "Type": "FornaxSecurityCameraFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    -0.25,
+                    0.75
+                ],
+                "LocalRotation": [
+                    0.212631,
+                    -0.212631,
+                    0.67438,
+                    0.67438
+                ],
+                "BoneName": "GAME_C1_BOTTOM",
+                "Type": "FornaxSecurityCameraLightDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    -0.25,
+                    0.75
+                ],
+                "LocalRotation": [
+                    0.212631,
+                    -0.212631,
+                    0.67438,
+                    0.67438
+                ],
+                "BoneName": "GAME_C1_BOTTOM",
+                "Type": "FornaxSecurityCameraLight",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicAvatarsWalkThrough",
+        "Tag": "FortCam",
+        "ScriptInstance": {
+            "_deathMesh": "/Lotus/Objects/Grineer/GrineerFortress/GfsLaserScannerTop_skel.fbx"
+        },
+        "EyeOffset": [
+            0,
+            3.3,
+            0
+        ],
+        "HeadBone": "GAME_C1_BOTTOM",
+        "HeadRotation": [
+            0,
+            34,
+            0
+        ],
+        "Faction": "TauSentient",
+        "LocTag": "/Lotus/Language/TauMafia/MedusalystName",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/Medusalyst.png",
+        "MaxHealth": 150,
+        "AnimControllerType": "/Lotus/Types/Enemies/Grineer/Fortress/Avatars/GrnCameraSimpleAnimController",
+        "DamageControllerType": "/Lotus/Types/Enemies/Grineer/GrineerCameraMountedDamageController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "BoneName": "GAME_C1_BASE",
+            "Type": "/Lotus/Types/Enemies/Grineer/GrineerWallCameraFullBody",
+            "RelativeToBounds": 1
+        },
+        "CollisionProxy": {
+            "LocalPosition": [
+                0,
+                2,
+                0
+            ]
+        },
+        "OnDeathScript": {
+            "Function": "OnDeathGrineerCamera",
+            "_laserScanType": "/Lotus/Types/Gameplay/TauFornax/TauTscSecurityCameraDetectionBeamDeco",
+            "_deathSmoke": "/Lotus/Fx/Enemies/Grineer/FortressCamera/GfsCameraDeath",
+            "_deathBeamSparks": "/Lotus/Fx/Enemies/Turrets/GrnFortressSecurityCameraDeathSparks",
+            "_deathMesh": "/Lotus/Objects/Grineer/GrineerFortress/GfsLaserScannerTop_skel.fbx",
+            "_deathElectric": "/Lotus/Fx/Electrical/SkeletalElectricitySpawner"
+        },
+        "AbilityResistanceData": "/Lotus/Types/Game/LotusAbilityResistanceDatas/AbilityResistanceDataImmuneAll",
+        "ScanLoopSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxSpyCameraLoop",
+        "ScanStartSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxSpyCameraStart",
+        "ScanStopSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxSpyCameraStop",
+        "ConstantSpeed": 0,
+        "BounceAtMaxAngle": 1,
+        "StartBounceTime": 0.89999998,
+        "BounceAmplitude": 0.1,
+        "BoneToRotate": "GAME_C1_BASE"
+    }
+}

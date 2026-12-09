@@ -1,0 +1,82 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "Mesh": "FNXxGrowopRowCoveringA.fbx",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "FNXxGrowopRowCoveringAFlowersADeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 0,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Ambience/TauSentientCity/Props/TauSentientCityMetalLotusFlowerLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 0,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Ambience/TauSentientCity/Props/TauSentientCityMoltenMetalSmallLoopASeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "Health": 5,
+        "DestroyedMesh": "FNXxGrowopRowCoveringADestroyedA.fbx",
+        "MasterCreateOnDestroy": {
+            "Type": "/Lotus/Objects/Fornax/Destructibles/Spawners/FNXxGrowopRowCoveringADestructibleSpawner"
+        },
+        "PlayOnDestroy": "/Lotus/Sounds/Ambience/TauSentientCity/Gameplay/TauSentientCityGrowopGlassDestroy",
+        "NavMeshInfluence": "NMI_CUT_WITH_BOUNDS"
+    }
+}

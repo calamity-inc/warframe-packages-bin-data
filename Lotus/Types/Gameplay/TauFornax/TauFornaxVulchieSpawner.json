@@ -1,0 +1,33 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "PhysicsBehavior": "",
+        "Tag": "BlackRainEnemySpawner",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/TauFornax/TauRainSpawn.lua",
+            "Function": "HandleRainSpawning",
+            "_rainAISpec": "/Lotus/Types/Game/EnemySpecs/TauFornax/EnemyRainAISpec",
+            "_rainStuckDetection": "RainMadFarFromPlayerStuckDetection",
+            "_navMeshSpawnAnim": "/Lotus/Animations/Tau/Sentients/Vulchie/SpawnFromPuddle_anim.fbx",
+            "_climbUpSpawnAnim": "/Lotus/Animations/Tau/Sentients/Vulchie/SpawnFromWall_anim.fbx",
+            "_spawnTagClimbUp": "ClimbUpSpawn",
+            "_spawnTagWall": "WallSpawn",
+            "_spawnedAvatarTag": "DynamicRainSpawn",
+            "_enemyFaction": "RainMad",
+            "_redeemedOrbType": "VulchieRedeemedDrop",
+            "_corruptedOrbType": "VulchieCorruptedDrop",
+            "_orbDropChance": 0.1,
+            "_corruptedOrbChance": 0.75,
+            "_orbDropOffset": [
+                0,
+                1.5,
+                0
+            ],
+            "_spawnIntervalStart": 0.5,
+            "_spawnIntervalEnd": 2,
+            "_minSpawnCount": 12,
+            "_maxSpawnCount": 20,
+            "_rainSoakedDropTable": "/Lotus/Types/Enemies/TauFornax/Sentients/TscVulchie/TscVulchieDropTable"
+        }
+    }
+}

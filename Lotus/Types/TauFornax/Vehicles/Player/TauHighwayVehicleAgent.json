@@ -1,0 +1,107 @@
+{
+    "parent": "/Lotus/Types/Enemies/EnemyAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "TauHighwayVehicleAvatar"
+        },
+        "NewAdditionalInventory": [
+            {
+                "item": "PowerSuit/HighwayVehiclePowerSuit",
+                "forceEquip": 1,
+                "hand": "MAIN_HAND"
+            }
+        ],
+        "NeverPauseByAiDirector": 1,
+        "SuicideOffNavAndHidden": 0,
+        "IgnoredByGroupCoordinators": 1,
+        "CountedAsKillObjective": 0,
+        "AggroController:AggroEntryVisible": {
+            "IncreaseTimeLength": 4,
+            "DecayTimeLength": 2
+        },
+        "BehaviorDatabase": [
+            "/EE/Types/Npc/PatrolBehavior",
+            "/EE/Types/Npc/WaitBehavior"
+        ],
+        "PatrolBehavior": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "DefaultReevaluationDelay": 0,
+            "StopRadius": 4,
+            "NearDistance": 8,
+            "SpeedMultiplier": 1,
+            "AlertSpeedMultiplier": 1,
+            "MovementPosture": "RUN",
+            "FailOnTargetAcquired": 0,
+            "AimWhenIdle": 0,
+            "AimWhenAlert": 0,
+            "PermanentAlert": 0,
+            "ForceIdleForSinglePointPatrols": 0,
+            "GenericAnims": [],
+            "MinPlayerDist": [
+                0,
+                0
+            ],
+            "MinPlayerFov": 60,
+            "AutoAssignClosestPatrol": 0,
+            "SameZoneOnly": 0,
+            "AutoPatrolRadius": 30,
+            "OnCompleteScript": {
+                "Script": ""
+            }
+        },
+        "WaitBehavior": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "DefaultReevaluationDelay": 0,
+            "TimeOut": 0,
+            "CoverOnly": 0,
+            "AimPosture": 0,
+            "MinimalEnemyDistance": 0,
+            "TrackTarget": 0,
+            "TrackTargetNotVisible": 0,
+            "Peek": 0,
+            "FailOnDamaged": 0,
+            "PreventShooting": 0,
+            "StopMovingOnEnter": 0
+        },
+        "CustomTravelBehavior": "/Lotus/Types/Gameplay/1999Wf/MotorcycleNpcTravelBehavior",
+        "CustomUseContextActionBehavior": "/Lotus/Types/Gameplay/1999Wf/MotorcycleNpcUseContextActionBehavior",
+        "LocomotionController:PathFinder": [
+            ""
+        ],
+        "LocomotionController:PathFollower": [
+            ""
+        ],
+        "LocomotionController:MoveModifierCollection": [
+            {
+                "moveModifiers": [
+                    ""
+                ]
+            }
+        ],
+        "LocomotionController:PathingPreferences": {
+            "avoidanceRadius": 0.1,
+            "avoidanceFactor": 0.0099999998
+        },
+        "RegisterAvoidance": 0,
+        "AccuracyModsType": "/Lotus/Types/Enemies/Grineer/Eidolon/EidolonNpcAccuracyMods",
+        "ViewIdleFov": 360,
+        "IdleVerticalFov": 90,
+        "ViewIdleDistance": 100,
+        "ViewFov": 360,
+        "ViewDistance": 240,
+        "IsCoverUseEnabled": 0,
+        "MusicWeight": 0
+    }
+}

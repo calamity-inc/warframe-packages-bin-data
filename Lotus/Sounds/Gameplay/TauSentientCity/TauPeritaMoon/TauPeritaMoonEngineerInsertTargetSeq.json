@@ -1,0 +1,68 @@
+{
+    "parent": "/EE/Types/Engine/Sequencer",
+    "data": {
+        "Tag": "TauPeritaEngineerTargetEnable",
+        "Enabled": 0,
+        "Channels": [
+            {
+                "LoopCount": 0,
+                "TimeOfDay": "",
+                "Startup": [],
+                "Events": [
+                    {
+                        "Sound": "TauPeritaMoonEngineerInsertTargetLoop",
+                        "Parameter": [
+                            0,
+                            0
+                        ],
+                        "Latency": [
+                            0,
+                            0
+                        ],
+                        "Duration": 0,
+                        "FadeTime": 0,
+                        "FadeAmount": 1
+                    }
+                ],
+                "Shutdown": [
+                    {
+                        "Sound": "TauPeritaMoonEngineerInsertTargetStop",
+                        "Parameter": [
+                            0,
+                            0
+                        ],
+                        "Latency": [
+                            0,
+                            0
+                        ],
+                        "Duration": 0,
+                        "FadeTime": 0,
+                        "FadeAmount": 1
+                    }
+                ]
+            },
+            {
+                "LoopCount": 0,
+                "TimeOfDay": "",
+                "Startup": [
+                    {
+                        "Sound": "TauPeritaMoonEngineerInsertTargetStart",
+                        "Parameter": [
+                            0,
+                            0
+                        ],
+                        "Latency": [
+                            0,
+                            0
+                        ],
+                        "Duration": 0,
+                        "FadeTime": 0,
+                        "FadeAmount": 1
+                    }
+                ],
+                "Events": [],
+                "Shutdown": []
+            }
+        ]
+    }
+}

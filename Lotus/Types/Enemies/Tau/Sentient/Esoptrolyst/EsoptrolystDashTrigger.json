@@ -1,0 +1,38 @@
+{
+    "parent": "/EE/Types/Game/DamageTrigger",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "ReplicationOverride": "RO_NEVER",
+        "Dimensions": [
+            1.5,
+            1,
+            3
+        ],
+        "Shape": "VES_SPHERE",
+        "Radius": 5,
+        "DebugColor": [
+            255,
+            0,
+            245,
+            255
+        ],
+        "RearmDelay": 0.1,
+        "AcceptType": "/Lotus/Types/Game/LotusAvatar",
+        "AllowRagdolls": 1,
+        "LiveRagdollsOnly": 1,
+        "AttackData": {
+            "Type": "DT_IMPACT",
+            "Amount": 100,
+            "ProcChance": 0,
+            "ForcedProcs": [
+                "PT_KNOCKED_DOWN"
+            ]
+        },
+        "DamageOnEnter": 1,
+        "ContinueDOTAfterDurationEnds": 0,
+        "DamageSource": "ATTACHED_PARENT",
+        "DamageAttachedParent": 0,
+        "ScaleDamageByDifficulty": 1,
+        "Faction": "TauSentient"
+    }
+}

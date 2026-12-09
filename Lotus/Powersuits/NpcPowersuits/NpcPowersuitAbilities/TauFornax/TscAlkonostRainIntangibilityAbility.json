@@ -1,0 +1,20 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "LocalizeTag": "[HC] TscAlkonostRainIntangibilityAbility",
+        "LocalizeDescTag": "[HC] Give me a description",
+        "Icon": "/Lotus/Interface/Icons/Abilities/VoltShield.png",
+        "UniquePowerIdentifier": "TSC_ALKONOST_RAIN_INTANGIBLE",
+        "Script": {
+            "Script": "TscAlkonostRainIntangibilityAbility.lua",
+            "Function": "ActivateAbility",
+            "_wpProjector": "/Lotus/Fx/Enemies/Tau/SentientCity/FornaxSolidWeakPointProj",
+            "_hitProxyType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscAlkonost/Accessories/TscAlkonostRainSelfHitProxy",
+            "_rainMadEmissiveProj": ""
+        },
+        "CooldownDuration": 3,
+        "EnergyRequiredToActivate": 0,
+        "ActivationXP": 0,
+        "EvaluateScript": 0
+    }
+}

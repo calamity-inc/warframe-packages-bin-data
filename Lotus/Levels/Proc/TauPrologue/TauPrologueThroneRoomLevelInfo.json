@@ -4,16 +4,28 @@
         "PostProcessInfo": {
             "exposureCurveBias": -0.25,
             "toneMapType": "TM_ACES_REF",
-            "toneMapLUT": "/EE/Materials/PostFX/TriuneLUTs/CloverfieldLogC.cube",
-            "toneMapLUTBlend": 0.80000001,
+            "toneMapLUT": "/EE/Materials/PostFX/FilmLooks/Davinci2383D60.cube",
+            "toneMapLUTBlend": 0.69999999,
             "colorGrading": "",
             "colorGradingData": {
                 "Global": {
-                    "Contrast": [
+                    "Saturation": [
                         1,
                         1,
                         1,
                         1.15
+                    ],
+                    "Contrast": [
+                        0.93000001,
+                        1,
+                        0.91000003,
+                        1.15
+                    ],
+                    "Gamma": [
+                        1,
+                        1,
+                        1,
+                        0.99000001
                     ]
                 },
                 "Shadows": {
@@ -25,6 +37,12 @@
                     ]
                 }
             },
+            "fogColor": [
+                113,
+                88,
+                133,
+                255
+            ],
             "fogTexture": "",
             "volumetricFog": {
                 "Enabled": 1,
@@ -76,6 +94,7 @@
             "_catbrowPuppyShipAgent": "/Lotus/Types/Friendly/Pets/CatbrowPuppyShipAgent",
             "_zanukaShipAgent": "/Lotus/Types/Friendly/Pets/ZanukaPets/ZanukaPetShipAgent",
             "_moaShipAgent": "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetShipAgent",
+            "_teleportSound": "",
             "_onlySpawnLoadOutPet": 0,
             "_geneticLabConsole": "",
             "_claimSmallPetConsole": "",
@@ -184,6 +203,7 @@
             "_thankYouFx": "/Lotus/Fx/Interface/ThankYouFx",
             "_thankYouSound": "",
             "_extraScriptTriggerTypes": []
-        }
+        },
+        "ExitConfirmLocOverride": "/Lotus/Language/TauMafia/HubNatahgasaAbortConfirm"
     }
 }

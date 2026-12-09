@@ -1,0 +1,57 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "PhysicsBehavior": "",
+        "Tag": "BlackRainDirectionalTriggerTurnOff",
+        "Dimensions": [
+            0,
+            0,
+            0
+        ],
+        "AcceptType": "",
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Scripts/Effects/LightFadeTargeted.lua",
+                    "Function": "ChangeColorFadeTagged",
+                    "_OriginalValue": 1,
+                    "_NewValue": 2,
+                    "_TimeLength": 1,
+                    "_Peak": 0.5,
+                    "_PeakValue": 1,
+                    "_ValleyValue": 0,
+                    "_TargetLights": [],
+                    "_Delay": 0,
+                    "_colour": [
+                        255,
+                        255,
+                        255,
+                        255
+                    ],
+                    "_startColor": [
+                        98,
+                        108,
+                        115,
+                        255
+                    ],
+                    "_endColor": [
+                        125,
+                        153,
+                        115,
+                        255
+                    ],
+                    "_TurnOff": 0,
+                    "_TurnOn": 0,
+                    "_StartRadius": 10,
+                    "_NewRadius": 20,
+                    "_InterruptOnCheckpoint": 0,
+                    "_colorOverrideName": "",
+                    "_tag": "TauFornaxDirectional",
+                    "_UseStoredValues": 1,
+                    "_RestoreAfterTurnOff": 1
+                }
+            }
+        ]
+    }
+}

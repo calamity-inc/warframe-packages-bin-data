@@ -1,0 +1,201 @@
+{
+    "parent": "/EE/Types/Engine/GuidedProjectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystFeatherB.fbx",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    -0.0099999998,
+                    0.1
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystFeatherProjTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystFeatherProjector",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystFeatherHit",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    -0.045000002,
+                    0.059999999
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystFeatherHitFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    -0.1
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystFeatherHitFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0.07
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystFeatherWindDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 0.40000001
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+        "ReplicationOverride": "RO_ALWAYS",
+        "ReplicateCreator": 1,
+        "AttackData": {
+            "Type": "DT_SENTIENT"
+        },
+        "DealDamageThroughImpactBehavior": 1,
+        "ExplosiveAttack": {
+            "Type": "DT_SENTIENT",
+            "Amount": 5,
+            "ProcChance": 0
+        },
+        "ExplosionIgnoreSource": 1,
+        "DamageRadius": 1,
+        "DamageMultAppliesToExplosiveRadius": 1,
+        "DieEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystFeatherHit",
+        "DieSound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystFeatherProjExplosion",
+        "DieEffectOffset": [
+            0,
+            0,
+            0
+        ],
+        "PassThroughEffect": "/Lotus/Fx/Enemies/Sentients/Aerolyst/AerolystVolleyHitPassthruNoSound",
+        "IgnoreCollisionsWithSameType": 1,
+        "BounceOnAvatars": 0,
+        "WhizzBySound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystFeatherProjBy",
+        "WhizzByRadius": 15,
+        "VerticalImpulse": 150,
+        "HorizontalImpulse": 150,
+        "Health": 1,
+        "ContactDelayTimer": 0.2,
+        "KinematicMovement": 1,
+        "KinematicMaxSpeed": 120,
+        "KinematicRestitution": 0,
+        "KinematicRestitutionParallel": 0,
+        "KinematicBulletRaycast": 0,
+        "ProjectileReplication": "REPLICATED",
+        "FaceVelocity": 1,
+        "ApplyColorCustomization": 1,
+        "ForwardVel": 30,
+        "AvatarTargetPart": "TORSO",
+        "AimRate": 180,
+        "ReducedAimRate": 180,
+        "SeekAllEntities": 1,
+        "OnSetTargetScript": {
+            "Script": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauFornax/TscAerolystSimpleFeather.lua",
+            "Function": "AdjustProjectile",
+            "_attackDecoType": "",
+            "_attackProjType": "",
+            "_attackFxType": "",
+            "_launchSound": "",
+            "_dashSound": "",
+            "_playBark": 0,
+            "_barkSoundTag": "UsingAbilityB",
+            "_numNormalProjectiles": 0,
+            "_numRainProjectiles": 3,
+            "_range": 50,
+            "_timeBetweenProj": 0.15000001,
+            "_projSleepTime": 1,
+            "_launchBone": "GAME_C1_SPINE1"
+        }
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "LocalizeTag": "[HC] TscClotholystSpinAbility",
+        "LocalizeDescTag": "[HC] Give me a description",
+        "Icon": "/Lotus/Interface/Icons/Abilities/EmberFireBall.png",
+        "Script": {
+            "Script": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/SentientClotholystSpin.lua",
+            "Function": "ActivateAbility",
+            "_duration": 5,
+            "_damage": 180,
+            "_damageRankMod": 1.4,
+            "_range": 15,
+            "_healthThreshold": 0.80000001,
+            "_tornadoTrigger": "/Lotus/Types/Enemies/Sentients/Clotholyst/ClotholystSpinTrigger",
+            "_behavior": "/Lotus/Types/Enemies/Sentients/Abilities/ClotholystSpinBehavior",
+            "_anticipationVfx": "",
+            "_tornadoStartAnim": "/Lotus/Animations/Sentient/Clotholyst/SpinAttackStart_anim.fbx",
+            "_tornadoLoopAnim": "/Lotus/Animations/Sentient/Clotholyst/SpinAttack_anim.fbx",
+            "_tornadoEndAnim": "/Lotus/Animations/Sentient/Clotholyst/SpinAttackEnd_anim.fbx",
+            "_attachEffect": "/Lotus/Fx/Enemies/Sentients/Abilities/ClotholystTornadoAttach",
+            "_knockdownCd": 5,
+            "_GroupCoolDown": 10,
+            "_hitImpactSound": "/Lotus/Sounds/Warframes/Generic/GenericAbilityImpact",
+            "_startSound": "/Lotus/Sounds/Enemies/TauCitySentients/Clotholyst/Abilities/TscClotholystSpinCast",
+            "_stopSound": "/Lotus/Sounds/Enemies/TauCitySentients/Clotholyst/Abilities/TscClotholystSpinEnd",
+            "_loopSoundSeq": "/Lotus/Sounds/Enemies/TauCitySentients/Clotholyst/Abilities/TscClotholystSpinLoopSeq"
+        },
+        "CooldownDuration": 50,
+        "EnergyRequiredToActivate": 0,
+        "ActivationXP": 0,
+        "Blocking": 0,
+        "EvaluateScript": 0
+    }
+}

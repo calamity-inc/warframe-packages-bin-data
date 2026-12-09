@@ -1,0 +1,106 @@
+{
+    "parent": "/EE/Types/Sound/SoundStateContainer",
+    "data": {
+        "States": [
+            {
+                "name": "Death",
+                "eventName": "SndEvt_Avatar_Death",
+                "actionType": "AT_UNREGISTER",
+                "onActionSound": "",
+                "actionDelay": [
+                    0,
+                    0
+                ],
+                "additiveRadius": 0,
+                "onEnterSound": "Death",
+                "onExitSound": ""
+            },
+            {
+                "name": "Combat",
+                "eventName": "SndEvt_Awareness_Combat",
+                "actionType": "AT_PLAY_SOUND",
+                "onActionSound": "Attack",
+                "actionDelay": [
+                    2,
+                    4
+                ],
+                "additiveRadius": 0,
+                "onEnterSound": "",
+                "onExitSound": ""
+            }
+        ],
+        "EventHandlers": [
+            {
+                "eventName": "StompAbilityBark",
+                "sound": "StompAbilityBark",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "DashStartBark",
+                "sound": "DashStartBark",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "DashLeapBark",
+                "sound": "DashLeapBark",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "DashEndBark",
+                "sound": "DashEndBark",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "MortarStartBark",
+                "sound": "MortarStartBark",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "MortarEndBark",
+                "sound": "MortarEndBark",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "MeleeStartBark",
+                "sound": "MeleeStartBark",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "DroneDeployBark",
+                "sound": "DroneDeployBark",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "SiphonGuardBark",
+                "sound": "SiphonGuardBark",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "SiphonGuardInterruptBark",
+                "sound": "SiphonGuardInterruptBark",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "VolleyBark",
+                "sound": "VolleyBark",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "SniperBark",
+                "sound": "SniperBark",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "ShieldBark",
+                "sound": "ShieldBark",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "MeleeCloseStartBark",
+                "sound": "MeleeCloseStartBark",
+                "additiveRadius": 0
+            }
+        ],
+        "InitialState": "Combat"
+    }
+}

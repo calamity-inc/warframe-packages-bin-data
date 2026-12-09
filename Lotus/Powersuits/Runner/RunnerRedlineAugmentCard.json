@@ -1,0 +1,54 @@
+{
+    "parent": "/Lotus/Types/Game/LotusArtifactUpgrades/BaseArtifactUpgrade",
+    "data": {
+        "Rarity": "RARE",
+        "MarketMode": "MM_HIDDEN",
+        "LocalizeTag": "/Lotus/Language/Suits/RunnerRedlineAugment1Name",
+        "Icon": "/Lotus/Interface/Cards/Images/AbilityAugments/RunnerRedlineAugmentCard.png",
+        "ExcludeFromCodex": 0,
+        "Upgrades": [
+            {
+                "UpgradeType": "AVATAR_ABILITY_AUGMENT",
+                "OperationType": "ADD",
+                "Value": 1,
+                "DamageType": "DT_ANY",
+                "AutoType": 1,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "AUGMENT_ONE",
+                "UpgradeObject": "Abilities/RunnerRedlineAbility",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Suits/RunnerRedlineAugment1Desc",
+                "LocKeyWordScript": {
+                    "Script": "Abilities/RunnerRedline.lua",
+                    "Function": "GetAugmentDescriptionInfo",
+                    "_activateAnim": "",
+                    "_projectileType": "",
+                    "_projectileAugmentType": "",
+                    "_projectileLaunchSound": "",
+                    "_colorCorrection": "",
+                    "_deactivateSound": "",
+                    "_overloadSound": "",
+                    "_augmentOneCollisionTrigger": "",
+                    "_missileBuffAbility": "",
+                    "_augmentOneLaunchSound": "",
+                    "_augmentCollisionSound": "",
+                    "_augmentChargeDecoType": ""
+                },
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ArtifactPolarity": "AP_POWER",
+        "BaseDrain": "QA_HIGH",
+        "FusionLimit": "QA_MEDIUM",
+        "ItemCompatibility": "RunnerBaseSuit",
+        "IsAbilityAugment": 1
+    }
+}

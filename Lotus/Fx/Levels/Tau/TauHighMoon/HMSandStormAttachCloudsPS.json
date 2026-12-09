@@ -1,0 +1,95 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "UseLightProbes": 1,
+        "CompositedEffect": 1,
+        "UseOcclusionQuery": 0,
+        "UseParentVisibility": 0,
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "DetailLevel": "PQ_MEDIUM",
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "SleepOffscreen": 0,
+        "Life": [
+            0.80000001,
+            1
+        ],
+        "Size": [
+            0.80000001,
+            1.25
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 1,
+                    "Value": 1.6
+                }
+            ]
+        },
+        "GrowthRate": [
+            2,
+            5
+        ],
+        "SpewCount": [
+            15,
+            20
+        ],
+        "Material": "/Lotus/Fx/Smoke/SmokeFlipSPVerySoft",
+        "AnimateTiles": 1,
+        "ColorMin": [
+            171,
+            147,
+            103,
+            155
+        ],
+        "ColorMax": [
+            166,
+            155,
+            131,
+            188
+        ],
+        "RandOrientation": 1,
+        "Spin": [
+            -0.0099999998,
+            0.0099999998
+        ],
+        "SpinNormalized": 1,
+        "FadeInOut": [
+            0.5,
+            0.80000001
+        ],
+        "EyeFadeDist": 2,
+        "Nozzle": "PLANE",
+        "NozzleDev": 0.16,
+        "NozzleBox": [
+            20,
+            4,
+            10
+        ],
+        "NozzleSize": 0.40000001,
+        "Speed": [
+            10,
+            20
+        ],
+        "Drag": 1,
+        "PushVector": [
+            0,
+            1,
+            4
+        ],
+        "PushMass": [
+            0.80000001,
+            1
+        ],
+        "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+        "FlowVelocityEndLife": [
+            5,
+            5,
+            5
+        ]
+    }
+}

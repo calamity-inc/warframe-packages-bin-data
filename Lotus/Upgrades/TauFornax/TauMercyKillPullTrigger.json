@@ -1,0 +1,78 @@
+{
+    "parent": "/EE/Types/Game/PushTrigger",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "ReplicationOverride": "RO_NEVER",
+        "Shape": "VES_SPHERE",
+        "Radius": 15,
+        "DebugColor": [
+            161,
+            9,
+            9,
+            255
+        ],
+        "AcceptType": "/Lotus/Types/Game/LotusNpcAvatar",
+        "IgnorePushImmunity": 0,
+        "PushDatas": [
+            {
+                "Direction": [
+                    0,
+                    0,
+                    -1
+                ],
+                "Acceleration": 100,
+                "Deceleration": 10,
+                "MaxVelocity": 10,
+                "InitialVelocity": 10,
+                "HorizontalVelocityMultiplier": 1,
+                "RagdollMultiplier": 1,
+                "Radial": 1,
+                "TransformDependent": 0,
+                "CanJump": 1
+            }
+        ],
+        "Effects": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/UniqueMods/PullEnemiesOnKillVortexBurst",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "OnBeginPushScript": {
+            "Script": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeArcanePull.lua",
+            "Function": "OnPullStart",
+            "_chance": [
+                0.5,
+                0.60000002,
+                0.69999999,
+                0.80000001
+            ],
+            "_ranges": [
+                8,
+                10,
+                12,
+                15
+            ],
+            "_pullTriggerType": "",
+            "_duration": 1.5,
+            "_checkIfWeaponIsMeleeing": 1
+        }
+    }
+}

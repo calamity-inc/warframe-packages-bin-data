@@ -1,0 +1,36 @@
+{
+    "parent": "/Lotus/Types/Enemies/Corpus/CorpusShipRemastered/Avatars/ShipOspreyMineAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Mafia/MafiaDrone/MafiaBloomDrone_skel.fbx",
+        "MeshScale": 1,
+        "OverrideMaterial": [],
+        "IsHighlightEnabled": 0,
+        "AutoSimChildren": [],
+        "PhysicsBehavior": "/Lotus/Types/Enemies/ManInTheWall/RepairDrone/RepairDroneHover",
+        "Faction": "TauSentient",
+        "LocTag": "/Lotus/Language/TauMafia/TscBloomDroneName",
+        "ShortDesc": "/Lotus/Language/TauMafia/TscBloomDroneDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/BloomDrone.png",
+        "MaxHealth": 1000,
+        "ForceNotTargetable": 1,
+        "DropTable": "",
+        "AnimControllerType": "TscBloomDroneAnimTreeController",
+        "DamageControllerType": "/Lotus/Types/Enemies/ManInTheWall/RepairDrone/RepairDroneScaledDamageController",
+        "RaycastProxy": {
+            "BoneName": "GAME_C1_HEAD",
+            "Type": "/Lotus/Types/Enemies/ManInTheWall/RepairDrone/RepairDroneFullBody"
+        },
+        "KillXPReward": 25,
+        "ShowMiniMapMarker": 0,
+        "UINameAttachOffset": [
+            0,
+            0.80000001,
+            0
+        ],
+        "ShowLevelInHud": 0,
+        "ShowHealthInHud": 0,
+        "ExcludedFromCodex": 1,
+        "AbilityResistanceData": "/Lotus/Types/Game/LotusAbilityResistanceDatas/AbilityResistanceDataImmuneAll",
+        "FactionResistanceKeyword": "RK_NEUTRAL"
+    }
+}

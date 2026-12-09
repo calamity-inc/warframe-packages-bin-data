@@ -1,0 +1,20 @@
+{
+    "parent": "/EE/Types/Engine/GenericChallenge",
+    "data": {
+        "HideChallenge": 1,
+        "ProgressIndicatorFreq": 0,
+        "ShowProgressOnFirstCount": 0,
+        "Recurring": 1,
+        "Script": {
+            "Script": "HasPostureWhenDamagedCondition.lua",
+            "Function": "MatchAttackEvent",
+            "_postureModifier": "PM_CLOAK"
+        },
+        "Injury": "ANY",
+        "IgnoreHitTypes": [
+            "DHT_DOT"
+        ],
+        "DamageType": "DT_ANY",
+        "OverguardDamage": "T_YES"
+    }
+}

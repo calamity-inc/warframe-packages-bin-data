@@ -1,0 +1,68 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "ReceivesLighting": 1,
+        "ReceivesShadows": 1,
+        "ShadowLightmaps": 1,
+        "ShadowDynamics": 1,
+        "UseAmbient": 1,
+        "SharpenSH": 1,
+        "Mesh": "SumpDaxHammerBruteHelmetGore.fbx",
+        "MeshScale": 1.4,
+        "OverrideMaterial": [
+            "",
+            "",
+            "/Lotus/Characters/Dax/DaxHammerBrute/SumpDaxHammerBrute/Textures/SumpDaxHammerBruteMaleHelmetMat"
+        ],
+        "MotionBlurred": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Gore/Rework/DismemberedDecoBloodProj",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/DynamicCCD",
+        "LifeSpan": 22,
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 2,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 20,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "UseDitherDissolve": 1
+    }
+}

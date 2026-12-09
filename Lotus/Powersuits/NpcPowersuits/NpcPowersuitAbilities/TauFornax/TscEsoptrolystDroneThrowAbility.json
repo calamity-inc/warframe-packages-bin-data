@@ -1,0 +1,42 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscEsoptrolystDroneThrowAbility.lua",
+            "Function": "ActivateAbility",
+            "_maxTargetDistance": 40,
+            "_throwLeftAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Drone/Upper/ThrowLeft_anim.fbx",
+            "_throwRightAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Drone/Upper/ThrowRight_anim.fbx",
+            "_throwLeftBone": "GAME_L1_HANDTOP1",
+            "_throwRightBone": "GAME_R1_HANDTOP1",
+            "_releaseAnimEvent": "ReleaseProjectile",
+            "_projectileType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/TscEsoptrolystDroneGrenadeProjectile",
+            "_castSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystDroneProjectileThrow",
+            "_turnRate": 120
+        },
+        "SecondaryScripts": [
+            {
+                "tag": "FaceTarget",
+                "executionMode": "EM_ALL",
+                "inheritPrimary": 1,
+                "functionName": "FaceTarget",
+                "scriptInstance": {
+                    "Script": "TscEsoptrolystDroneThrowAbility.lua",
+                    "Function": "FaceTarget",
+                    "_maxTargetDistance": 40,
+                    "_throwLeftAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Drone/Upper/ThrowLeft_anim.fbx",
+                    "_throwRightAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Drone/Upper/ThrowRight_anim.fbx",
+                    "_throwLeftBone": "GAME_L1_HANDTOP1",
+                    "_throwRightBone": "GAME_R1_HANDTOP1",
+                    "_releaseAnimEvent": "ReleaseProjectile",
+                    "_projectileType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/TscEsoptrolystDroneGrenadeProjectile",
+                    "_castSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystDroneProjectileThrow",
+                    "_turnRate": 120
+                }
+            }
+        ],
+        "CooldownDuration": 1.5,
+        "ActivationXP": 0,
+        "EvaluateScript": 0
+    }
+}

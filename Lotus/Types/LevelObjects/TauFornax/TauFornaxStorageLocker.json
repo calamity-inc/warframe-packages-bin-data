@@ -1,0 +1,117 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "UseLightMap": 0,
+        "LightMapSize": "LM_128x128",
+        "UseAmbient": 1,
+        "SharpenSH": 1,
+        "Mesh": "/Lotus/Objects/Fornax/Gameplay/Crates/FNXxCrateLockerA_skel.fbx",
+        "MotionBlurred": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    1.2,
+                    0.30000001
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "TauFornaxStorageLockerMainHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0.30000001
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "TauFornaxLockerNavVolume",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0.50999999,
+                    -0.1
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "TauFornaxStorageLockerBaseHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ServerChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    1.25
+                ],
+                "LocalRotation": [
+                    0,
+                    -1,
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/LevelObjects/LockerAttachments/FornaxLockerReplicatedHitSwitch",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "ReplicationOverride": "RO_ALWAYS",
+        "SoundEvents": [
+            {
+                "EventName": "LockerOpenSfx",
+                "Sound": "/Lotus/Sounds/Gameplay/TauSentientCity/LootCrates/TauSentientCityLockerOpen",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "TriggeredAnimation": "/Lotus/Objects/Fornax/Gameplay/Crates/FNXxCrateLockerAClosedToOpen_anim.fbx",
+        "MaterialForSwap": "/Lotus/Objects/Fornax/Materials/Props/FNXxCrateLargeA"
+    }
+}

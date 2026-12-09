@@ -1,0 +1,29 @@
+{
+    "parent": "TauFornaxBaseUpgrade",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauFornaxUpgrades/GroundOnMeleeComboHitUpgradeName",
+        "LocalizeDescTag": "",
+        "Icon": "/Lotus/Interface/Icons/TauProgression/Docks/Pair3A.png",
+        "ApplyUpgradesByDefault": 0,
+        "Script": {
+            "Script": "GroundOnCondition.lua",
+            "Function": "ApplyUpgrade",
+            "_groundDuration": 20,
+            "_groundIntensity": 5,
+            "_comboRequirement": 8
+        },
+        "EnhancementTag": "/Lotus/Language/TauFornaxUpgrades/GroundOnMeleeComboHitUpgradeDesc",
+        "EnhancementTagLocScript": {
+            "Script": "GroundOnCondition.lua",
+            "Function": "GetDescriptionInfo",
+            "_groundDuration": 30,
+            "_groundIntensity": 3,
+            "_comboRequirement": 8
+        },
+        "UpgradeChance": 1,
+        "ChanceScalesWithRank": 0,
+        "ConditionalUpgrades": [
+            "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OnMeleeCombo8HitCondition"
+        ]
+    }
+}

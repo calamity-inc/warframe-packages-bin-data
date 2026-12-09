@@ -181,6 +181,21 @@
                         "Value": 4
                     }
                 ]
+            },
+            {
+                "Action": "JumpBackOntoNav",
+                "SetToBegin": [
+                    {
+                        "Variable": "IV_ACTION",
+                        "Value": 5
+                    }
+                ],
+                "Query": [
+                    {
+                        "Variable": "IV_ACTION",
+                        "Value": 5
+                    }
+                ]
             }
         ],
         "ContextActions": [],
@@ -246,26 +261,6 @@
                 ],
                 "RaycasterBoneName": "GAME_R1_ARM7",
                 "HitEffect": "/Lotus/Fx/Gameplay/Horse/HorseSteps",
-                "OverridePostures": [],
-                "ExclusiveFxDuration": 0,
-                "AnimTreeVarsToSet": []
-            },
-            {
-                "AnimEventSymbols": [
-                    "FootstepFrontL"
-                ],
-                "RaycasterBoneName": "GAME_L1_ARM7",
-                "HitEffect": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/StepsSurfaceKickups/DuviriHorseSurfaceKickupsFront",
-                "OverridePostures": [],
-                "ExclusiveFxDuration": 0,
-                "AnimTreeVarsToSet": []
-            },
-            {
-                "AnimEventSymbols": [
-                    "FootstepBackL"
-                ],
-                "RaycasterBoneName": "GAME_R1_LEG6_END",
-                "HitEffect": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/StepsSurfaceKickups/DuviriHorseSurfaceKickupsBack",
                 "OverridePostures": [],
                 "ExclusiveFxDuration": 0,
                 "AnimTreeVarsToSet": []

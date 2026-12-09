@@ -1,0 +1,39 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuit",
+    "data": {
+        "LocalizeTag": "[HC] TauRacketThiefSuit",
+        "OwnerSetScript": {
+            "Script": "/Lotus/Scripts/Modes/TauRacketStealAbility.lua",
+            "Function": "ActivateAbility",
+            "_drainSpeed": 5,
+            "_stealBeam": "TauRacketStealBeamFX",
+            "_range": 15,
+            "_attachVFX": "/Lotus/Fx/Enemies/Eximus/EximusAttachFXLeechEnergy",
+            "_depositAvatarWeakRes": "RacketDepositAvatarA"
+        },
+        "OnRemovedScript": {
+            "Script": "/Lotus/Scripts/Modes/TauRacketStealAbility.lua",
+            "Function": "DeactivateAbility",
+            "_drainSpeed": 6,
+            "_stealBeam": "",
+            "_range": 15,
+            "_attachVFX": "/Lotus/Fx/Enemies/Eximus/EximusAttachFXLeechEnergy",
+            "_depositAvatarWeakRes": ""
+        },
+        "ApplyColorCustomizationTo": "ACT_NONE",
+        "DefaultEnergyColor": [
+            80,
+            255,
+            130,
+            255
+        ],
+        "DefaultEnergyColor1": [
+            38,
+            217,
+            73,
+            255
+        ],
+        "MergeExistingPowersuitAbilities": 1,
+        "ArmourRatingOverride": 0
+    }
+}

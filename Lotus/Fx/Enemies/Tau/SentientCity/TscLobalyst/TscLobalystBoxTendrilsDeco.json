@@ -1,0 +1,150 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "UseLightMap": 1,
+        "BakeShadowsOnLightMaps": 1,
+        "LightMap": [
+            "",
+            ""
+        ],
+        "LightMapCoords": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "LightMapNormalize": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "LightMapNormalize1": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "IndexedLightMaps": [],
+        "Mesh": "/Lotus/Fx/PowersuitAbilities/TurbulentMesh.fbx",
+        "OverrideMaterial": [
+            "/Lotus/Fx/Enemies/Tau/SentientCity/TscVulchie/TscVulchieAbilityScreechTendrilsMat"
+        ],
+        "DissolveOverride": "/Lotus/Fx/Common/WorleyDistortNoise_d.png",
+        "UseOcclusionQuery": 0,
+        "IgnoreParentRotation": 1,
+        "TestRotateSpeed": [
+            -100,
+            -100,
+            100
+        ],
+        "ReplicaRotationNoise": [
+            20,
+            20,
+            20,
+            0.1
+        ],
+        "RandomMeshScale": [
+            1,
+            1.5
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "Dissolve",
+                "Slot": -1,
+                "TimeLength": 1.2,
+                "Multiplier": 1,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.30000001,
+                            "Value": 1
+                        },
+                        {
+                            "Time": 0.69999999,
+                            "Value": 1
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0
+                        }
+                    ],
+                    "SplineType": "BEZIER_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "MeshScale",
+                "Slot": -1,
+                "TimeLength": 1.2,
+                "Multiplier": 1,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.2,
+                            "Value": 1
+                        },
+                        {
+                            "Time": 0.98000002,
+                            "Value": 1.2
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 15
+                        }
+                    ],
+                    "SplineType": "BEZIER_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 1,
+                "IsRepeating": 0
+            }
+        ],
+        "TriggeredMaterialFade": [
+            {
+                "Parameter": "Dissolve",
+                "Slot": -1,
+                "TimeLength": 0.5,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ]
+    }
+}

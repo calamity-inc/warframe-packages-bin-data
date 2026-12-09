@@ -1,0 +1,88 @@
+{
+    "parent": "/Lotus/Types/TauFornax/Civilians/TauCivilian",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Mafia/Bartender/Bartender_skel.fbx",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_ROOT",
+                "Type": "/Lotus/Types/Game/HubNpcs/HubNpcBlockingVolume",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_ROOT",
+                "Type": "/Lotus/Types/Game/HubNpcs/NpcPushVolumeCapsule",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "Tag": "TaulkkilystNPC",
+        "Dimensions": [
+            1,
+            3,
+            1
+        ],
+        "Shape": "VES_CAPSULE",
+        "Radius": 0.60000002,
+        "SoundEvents": [
+            {
+                "EventName": "StepL",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Vendors/TauSentientCityBartenderSteps",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "StepR",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Vendors/TauSentientCityBartenderSteps",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "InactiveAnims": [
+            "/Lotus/Animations/Sentient/Clotholyst/Idle_anim.fbx"
+        ],
+        "ActiveAnims": [
+            "/Lotus/Animations/Sentient/Clotholyst/Idle_anim.fbx"
+        ],
+        "OnSpeak": {
+            "_flickerEffects": 1,
+            "_baseEffectAtten": 3
+        }
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "Tag": "FrontBumper",
+        "Enabled": 0,
+        "Dimensions": [
+            3,
+            2,
+            1
+        ],
+        "Radius": 4.8000002,
+        "DebugColor": [
+            255,
+            0,
+            0,
+            255
+        ],
+        "AcceptType": "/Lotus/Types/Game/LotusNpcAvatar",
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Scripts/TauHighMoon/ConvoyDefense/FrontBumper.lua",
+                    "Function": "OnEnter"
+                }
+            }
+        ]
+    }
+}

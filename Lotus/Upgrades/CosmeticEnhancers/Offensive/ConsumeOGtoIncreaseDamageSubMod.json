@@ -1,0 +1,45 @@
+{
+    "parent": "/Lotus/Types/Game/LotusPistolCosmeticEnhancer",
+    "data": {
+        "LocalizeTag": "[HC] ConsumeOGtoIncreaseDamageSubMod",
+        "LocalizeDescTag": "",
+        "ExcludeFromCodex": 0,
+        "ApplyUpgradesByDefault": 0,
+        "FusionLimit": "QA_HIGH",
+        "Script": {
+            "Script": "ConsumeOGtoIncreaseDamage.lua",
+            "Function": "OnHitDecreaseOG",
+            "_overguardToConsume": [
+                3,
+                6,
+                9,
+                12,
+                15,
+                18
+            ],
+            "_conversionRate": 0.5,
+            "_upgradeType": "WEAPON_DAMAGE_AMOUNT",
+            "_operation": "ADD_BASE"
+        },
+        "EnhancementTag": "/Lotus/Language/Upgrades/ConsumeOGtoIncreaseDamageDesc",
+        "EnhancementTagLocScript": {
+            "Script": "ConsumeOGtoIncreaseDamage.lua",
+            "Function": "GetDescription",
+            "_overguardToConsume": [
+                10,
+                12,
+                14,
+                16,
+                18,
+                20
+            ],
+            "_conversionRate": 0.5,
+            "_upgradeType": "WEAPON_DAMAGE_AMOUNT",
+            "_operation": "ADD_BASE"
+        },
+        "UpgradeChance": 1,
+        "ConditionalUpgrades": [
+            "OnPistolConsumeOverguardHitCondition"
+        ]
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "parent": "/Lotus/Types/Game/Transmission",
+    "data": {
+        "Fullscreen": 1,
+        "Sound": "DTheSlums0420SentientChild2_en.wav",
+        "Sender": "/Lotus/Language/TauMafia/SentientChildName",
+        "Text": "/Lotus/Language/Subtitles/TauMafiaTCDemo/DTheSlums0420SentientChild2",
+        "TagToPlayOn": "SlumsChildC",
+        "Script": {
+            "Script": "/Lotus/Scripts/Audio/PlaySoundFromTransmission.lua",
+            "Function": "PlaySoundFromTransmission",
+            "_sound": "",
+            "_soundEmitterTag": "",
+            "_enableSequencersWithTags": [
+                "SFXBlackRainInteriorThunder"
+            ],
+            "_disableSequencersWithTags": [],
+            "_enableSoundVolumesWithTags": [
+                "SFXBlackRainInteriorVol"
+            ],
+            "_disableSoundVolumesWithTags": [],
+            "_firePortForwarderWithTags": [
+                "SFXBlackRainPortForward"
+            ],
+            "_waitForEnd": 1,
+            "_delay": 0
+        },
+        "EndInterruptTime": 1.8
+    }
+}

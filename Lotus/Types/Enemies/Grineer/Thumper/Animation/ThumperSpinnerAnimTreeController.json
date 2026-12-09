@@ -6,17 +6,6 @@
         "DefaultMovementMode": "ATMM_ANIMATION_DRIVEN",
         "DefaultMovementModeRemotePlayers": "ATMM_PHYSICS_DRIVEN",
         "SnapSpeed": 2,
-        "MaxDeviations": {
-            "Action": {
-                "Position": 5
-            },
-            "Walk": {
-                "Orientation": 180
-            },
-            "Run": {
-                "Orientation": 180
-            }
-        },
         "Actions": [],
         "InitialVariableValues": [
             {
@@ -49,6 +38,7 @@
         "ParticleEvents": [
             {
                 "EventName": "GroundPound",
+                "CancelEventName": "",
                 "ParticleSys": "/Lotus/Fx/Enemies/Grineer/Thumper/ThumperGroundPound",
                 "Attached": 0,
                 "OwnedByAvatar": 0,

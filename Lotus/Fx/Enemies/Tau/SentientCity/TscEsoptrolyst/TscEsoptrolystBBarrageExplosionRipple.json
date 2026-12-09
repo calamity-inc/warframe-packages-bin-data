@@ -1,0 +1,46 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "DepthSortBias": -5,
+        "DistortionEffect": 1,
+        "DetailLevel": "PQ_MEDIUM",
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            0.60000002,
+            0.60000002
+        ],
+        "Size": [
+            20,
+            35
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.25
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.83816499
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "InitialCount": [
+            1,
+            1
+        ],
+        "Shape": "SH_SPIN_SPRITE",
+        "Material": "/Lotus/Fx/Common/DistortionRippleMat",
+        "MeshFullRotation": 1,
+        "FadeInOut": [
+            0,
+            0.16382299
+        ]
+    }
+}

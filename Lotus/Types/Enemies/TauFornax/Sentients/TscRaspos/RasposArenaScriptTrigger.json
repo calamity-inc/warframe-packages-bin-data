@@ -1,0 +1,137 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "PhysicsBehavior": "",
+        "Tag": "RasposArenaTrigger",
+        "Dimensions": [
+            0,
+            0,
+            0
+        ],
+        "Replication": "BOTH",
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "TscRasposArena.lua",
+                    "Function": "RasposBossArena",
+                    "_rasposAgentType": "TscRasposAgent",
+                    "_rasposAvatarWeakRes": "TscRasposAvatar",
+                    "_carAgentType": "Car/TscRasposCarAgent",
+                    "_carAvatarWeakRes": "",
+                    "_dropshipAgentType": "",
+                    "_dropshipAvatarWeakRes": "",
+                    "_dropshipPassengerType": "",
+                    "_dropshipEliteTypes": [],
+                    "_dropshipPassangerBones": [
+                        "GAME_R1_PASSREARATTCH1",
+                        "GAME_R1_PASSREARATTCH2",
+                        "GAME_L1_PASSREARATTCH1",
+                        "GAME_L1_PASSREARATTCH2"
+                    ],
+                    "_dropshipEliteBones": [
+                        "GAME_L1_PASSATTCH1",
+                        "GAME_L1_PASSATTCH2",
+                        "GAME_R1_PASSATTCH1",
+                        "GAME_R1_PASSATTCH2"
+                    ],
+                    "_dropshipDriverbone": "GAME_C1_DRIVERATTCH",
+                    "_avatarIgnoreTypeList": [],
+                    "_cardDeco": "",
+                    "_bryskoCarLifeSpan": 5,
+                    "_debugDropshipAgents": []
+                }
+            },
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "Abilities/TscRasposDamageZones.lua",
+                    "Function": "DamageZoneMonitor",
+                    "_damageZoneTickRate": 0.5,
+                    "_damageZoneLifeSpan": 20,
+                    "_damageZoneTickDamage": 5,
+                    "_impactVFX": "",
+                    "_areaLingerVFX": "",
+                    "_detonateVFX": "",
+                    "_detonateDamage": 100,
+                    "_bombRadius": 30,
+                    "_bombExpandDuration": 10,
+                    "_bombLinger": 5
+                }
+            },
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "TscRasposArena.lua",
+                    "Function": "ReinforcementManager",
+                    "_rasposAgentType": "",
+                    "_rasposAvatarWeakRes": "",
+                    "_carAgentType": "",
+                    "_carAvatarWeakRes": "",
+                    "_dropshipAgentType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscDropship/SentientLimoDropshipAgent",
+                    "_dropshipAvatarWeakRes": "",
+                    "_dropshipPassengerType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscSoldato/TscSoldatoAgent",
+                    "_dropshipEliteTypes": [
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscAlkonost/TscAlkonostAgent",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscClotholyst/TscClotholystAgent"
+                    ],
+                    "_dropshipPassangerBones": [
+                        "GAME_R1_PASSREARATTCH1",
+                        "GAME_R1_PASSREARATTCH2",
+                        "GAME_L1_PASSREARATTCH1",
+                        "GAME_L1_PASSREARATTCH2"
+                    ],
+                    "_dropshipEliteBones": [
+                        "GAME_L1_PASSATTCH1",
+                        "GAME_L1_PASSATTCH2",
+                        "GAME_R1_PASSATTCH1",
+                        "GAME_R1_PASSATTCH2"
+                    ],
+                    "_dropshipDriverbone": "GAME_C1_DRIVERATTCH",
+                    "_avatarIgnoreTypeList": [],
+                    "_cardDeco": "",
+                    "_bryskoCarLifeSpan": 5,
+                    "_debugDropshipAgents": []
+                }
+            },
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "TscRasposArena.lua",
+                    "Function": "DeathQueueMonitor",
+                    "_rasposAgentType": "",
+                    "_rasposAvatarWeakRes": "",
+                    "_carAgentType": "",
+                    "_carAvatarWeakRes": "",
+                    "_dropshipAgentType": "",
+                    "_dropshipAvatarWeakRes": "",
+                    "_dropshipPassengerType": "",
+                    "_dropshipEliteTypes": [],
+                    "_dropshipPassangerBones": [
+                        "GAME_R1_PASSREARATTCH1",
+                        "GAME_R1_PASSREARATTCH2",
+                        "GAME_L1_PASSREARATTCH1",
+                        "GAME_L1_PASSREARATTCH2"
+                    ],
+                    "_dropshipEliteBones": [
+                        "GAME_L1_PASSATTCH1",
+                        "GAME_L1_PASSATTCH2",
+                        "GAME_R1_PASSATTCH1",
+                        "GAME_R1_PASSATTCH2"
+                    ],
+                    "_dropshipDriverbone": "GAME_C1_DRIVERATTCH",
+                    "_avatarIgnoreTypeList": [
+                        "/Lotus/Powersuits/Brysko/Hound/BryskoHoundAvatar",
+                        "TscRasposAvatar",
+                        "Car/TscRasposLimoAvatar",
+                        "Car/TscRasposCarTurretAvatar",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscDropship/SentientLimoDropshipAvatar"
+                    ],
+                    "_cardDeco": "",
+                    "_bryskoCarLifeSpan": 5,
+                    "_debugDropshipAgents": []
+                }
+            }
+        ]
+    }
+}

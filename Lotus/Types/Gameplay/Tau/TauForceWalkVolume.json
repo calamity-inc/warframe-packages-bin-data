@@ -1,0 +1,33 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "IsCenterBaseOriented": 1,
+        "Dimensions": [
+            7.3882141,
+            1.2597923,
+            1
+        ],
+        "LocallyControlledAvatarOnly": 1,
+        "OnlyCountPlayerControlledAvatars": 1,
+        "AllowReentrant": 0,
+        "Replication": "AUTONOMOUS",
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Scripts/Tau/TauForceWalk.lua",
+                    "Function": "ForceWalk",
+                    "_CameraViewOffset": [
+                        0.5,
+                        -0.1,
+                        -1.3
+                    ],
+                    "_FOVAttenuation": 0.75,
+                    "_weaponsEnabled": 0,
+                    "_abilitiesEnabled": 0,
+                    "_enableForceWalk": 1
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,96 @@
+{
+    "parent": "/EE/Types/Effects/GPUParticleSys",
+    "data": {
+        "DepthSortBias": 25,
+        "MaterialParams": [
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0,
+                    0.36000001,
+                    1,
+                    1
+                ]
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 3
+            }
+        ],
+        "SpawnRate": 800,
+        "useCollisions": 0,
+        "resilience": 0.2,
+        "drag": 0.5,
+        "mass": [
+            -0.12,
+            0.1
+        ],
+        "life": [
+            0.1,
+            0.5
+        ],
+        "size": [
+            0.025,
+            0.1
+        ],
+        "velocity": [
+            1,
+            35
+        ],
+        "streaksFactor": 1.7,
+        "spawnShape": "SP_CONE",
+        "useForceFieldForSpawn": 1,
+        "spawnFlowBlend": 0.83050799,
+        "spawnFlowForcePosScale": 8,
+        "flowScale": [
+            0.85000002,
+            0.85000002,
+            0.85000002
+        ],
+        "flowForce": [
+            25,
+            25,
+            25
+        ],
+        "flowForceEnd": [
+            30,
+            30,
+            30
+        ],
+        "flowScrolling": [
+            0,
+            -6,
+            0
+        ],
+        "forceField": "/Lotus/Fx/Common/PerlinVolume_v.png",
+        "drawingMaterial": "/Lotus/Fx/Common/GpuMats/FlowSparksEnergyColor",
+        "colorKeys[0]": [
+            0,
+            0,
+            0,
+            1
+        ],
+        "colorKeys[1]": [
+            0,
+            1,
+            0.85000002,
+            1
+        ],
+        "colorKeys[2]": [
+            0,
+            0.30000001,
+            1,
+            1
+        ],
+        "colorKeys[3]": [
+            0,
+            0,
+            0,
+            1
+        ]
+    }
+}

@@ -1,0 +1,285 @@
+{
+    "parent": "/Lotus/Types/Enemies/Sentients/SentientBaseAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Docks/FactoryWorker/AerolystVariantB/AerolystVariantB_skel.fbx",
+        "MeshScale": 1.4,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    1.5,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/TauFornax/Grapples/MercyGrappleAction",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Fx/SpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "TscAerolystBaseWalk",
+        "HeadBone": "GAME_C1_HEAD",
+        "Faction": "TauSentient",
+        "LocTag": "/Lotus/Language/TauMafia/TscAerolystName",
+        "ShortDesc": "/Lotus/Language/TauMafia/TscAerolystDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Sentients/Aerolyst.png",
+        "MaxHealth": 4250,
+        "VoiceBox": "",
+        "DropTable": "/Lotus/Types/DropTables/TauFornax/TauFornax/SentientDocksEnemyDropTable",
+        "AgentControllerType": "/Lotus/Types/Enemies/Sentients/Troopers/SentientTrooperAgentController",
+        "AnimControllerType": "TscAerolystAnimTreeControllerVarA",
+        "DamageControllerType": "TscAerolystDamageController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Sentients/Troopers/SentientTrooperInventoryController",
+        "MotionControllerType": "/Lotus/Types/Enemies/Sentients/Aerolyst/AerolystMotionController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                1.7,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                -0.70710677,
+                0,
+                0.70710677
+            ],
+            "BoneName": "GAME_C1_ROOT",
+            "Type": "HitPoxies/TscAerolystFullBody"
+        },
+        "OnDeathScript": {
+            "Script": "/Lotus/Scripts/Effects/AttachFX.lua",
+            "Function": "KillArrayAttachedToSelf",
+            "_typeToKill": "/Lotus/Fx/Enemies/Sentients/Aerolyst/AerolystBuffRespawnCharge",
+            "_typesToKill": [
+                "/Lotus/Fx/Enemies/Sentients/Aerolyst/AerolystBuffRespawnCharge",
+                "/Lotus/Fx/Enemies/Sentients/Aerolyst/AerolystBuff"
+            ],
+            "_typeToAttach": "",
+            "_attachToThis": "",
+            "_attachToArray": [],
+            "_isAttachedToThis": "",
+            "_isAttachedToThisArray": [],
+            "_attachPos": [
+                0,
+                0,
+                0
+            ],
+            "_attachRot": [
+                0,
+                0,
+                0
+            ],
+            "_delay": 0,
+            "_attachmentType": "",
+            "_isEnable": 1,
+            "_bone": "",
+            "_newMesh": "",
+            "_masterOnly": 1,
+            "_stopSpewing": 0,
+            "_destrySelfIfNotLocal": 0,
+            "_positionBoneOffset": 0,
+            "_positionBonelessOffset": 0,
+            "_beamAttachBones": [],
+            "_beamEndBones": []
+        },
+        "SoundEvents": [],
+        "ParticleEvents": [
+            {
+                "EventName": "VollyChargeInit",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Sentients/Aerolyst/AerolystVolleyCastInit",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "Fire",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Sentients/Aerolyst/AerolystVolleyCast",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "ClapCast",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystClapCastInit",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "StunStart",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Sentients/Aerolyst/AerolystBuffDestroyed",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "RespawnCharge",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Sentients/Aerolyst/AerolystBuffRespawnCharge",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_SPINE1SCALE",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "RespawnBurst",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Sentients/Aerolyst/AerolystBuffRespawn",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_SPINE1SCALE",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ],
+        "ScriptEvents": [
+            {
+                "EventName": "DodgeAttack",
+                "ExecuteScript": {
+                    "Script": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauFornax/TscAerolystSimpleFeather.lua",
+                    "Function": "FeatherLaunch",
+                    "_attackDecoType": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystFeatherAttackDeco",
+                    "_attackProjType": "AerolystAccessories/TscAerolystFeatherProjectile",
+                    "_attackFxType": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystFeatherHit",
+                    "_launchSound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystFeatherProjShot",
+                    "_dashSound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystFeatherDash",
+                    "_playBark": 0,
+                    "_barkSoundTag": "UsingAbilityB",
+                    "_numNormalProjectiles": 0,
+                    "_numRainProjectiles": 3,
+                    "_range": 80,
+                    "_timeBetweenProj": 0.15000001,
+                    "_projSleepTime": 1,
+                    "_launchBone": "GAME_C1_SPINE0"
+                }
+            }
+        ],
+        "GroundFireHeadingViewClamp": [
+            -60,
+            60
+        ],
+        "KillXPReward": 250,
+        "UINameAttachOffset": [
+            0,
+            1,
+            0
+        ],
+        "ExcludedFromCodex": 1,
+        "AbilityResistanceData": "/Lotus/Types/Game/LotusAbilityResistanceDatas/AbilityResistanceDataResistTime",
+        "FactionResistanceKeyword": "RK_TAU_SENTIENT_FACTION",
+        "ReactionAnims": "/Lotus/Types/Game/ReactionAnims/TscAerolystReactionAnims",
+        "SoundStateContainer": "/Lotus/Sounds/Dialog/Barks/EnemyBarkLogicCommon/EnemySoundStateContainersCommon/EnemySoundStateContainerCommon",
+        "StateSound": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscAerolyst/TscAerolystMaster"
+    }
+}

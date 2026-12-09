@@ -1,0 +1,49 @@
+{
+    "parent": "JailCellHack",
+    "data": {
+        "ReplicationOverride": "RO_ALWAYS",
+        "ActionText": "/Lotus/Language/Objectives/UseParazon",
+        "CompleteScript": {
+            "Script": "/Lotus/Scripts/TauFornax/FornaxSpy.lua",
+            "Function": "CheckHackNode",
+            "_openSound": "",
+            "_successSound": "",
+            "_loopSound": "",
+            "_buttonSound": "",
+            "_successHackSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxSpyHackSuccess",
+            "_errorSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxSpyHackFail",
+            "_panels": [],
+            "_wrongHackFxType": "/Lotus/Fx/Explosions/Generic/ExplosionFXScifiSmall",
+            "_vaultOpenAnim": "/Lotus/Objects/Fornax/Gameplay/FinalSafe/FNXxFinalSafeOpen_anim.fbx",
+            "_vaultHackEmissiveMat": "/Lotus/Objects/Fornax/Materials/FNXxFinalSafe",
+            "_hackNodeTotal": 3
+        },
+        "HudIndicatorOffset": [
+            0,
+            0,
+            0.2
+        ],
+        "Movie": "",
+        "AnimOverrides": [
+            {
+                "AnimName": "Tenno",
+                "StartAnim": "/Lotus/Animations/Tenno/Contextual/HackDeviceStart_anim.fbx",
+                "LoopAnim": "/Lotus/Animations/Tenno/Contextual/HackDeviceLoop01_anim.fbx",
+                "EndAnim": "/Lotus/Animations/Tenno/Contextual/HackDeviceStart_anim.fbx",
+                "FailAnim": "/Lotus/Animations/Tenno/Contextual/HackDeviceEndFail_anim.fbx"
+            },
+            {
+                "AnimName": "Operator",
+                "StartAnim": "/Lotus/Animations/Tenno/Contextual/HackStartWithTeleport",
+                "LoopAnim": "/Lotus/Animations/Tenno/Contextual/HackLoop_anim.fbx",
+                "EndAnim": "/Lotus/Animations/Tenno/Contextual/HackEnd_anim.fbx",
+                "FailAnim": "/Lotus/Animations/Tenno/Contextual/HackEnd_anim.fbx"
+            }
+        ],
+        "StartAnim": "",
+        "LoopAnim": "",
+        "EndAnim": "",
+        "SlideIntoLaunchPos": 0,
+        "CameraSpotType": ""
+    }
+}

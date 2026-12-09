@@ -1,0 +1,100 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "UseLightProbes": 1,
+        "MaterialParams": [
+            {
+                "name": "Hardness",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.80000001
+            },
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 1
+            }
+        ],
+        "IgnoreParentRotation": 1,
+        "DetailLevel": "PQ_MEDIUM",
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            1.8,
+            2.4000001
+        ],
+        "Size": [
+            2,
+            2.5
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.91885501
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 1.233052
+                },
+                {
+                    "Time": 1,
+                    "Value": 1.6
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "GrowthRate": [
+            1,
+            1.5
+        ],
+        "SpewCount": [
+            6,
+            6
+        ],
+        "Material": "/Lotus/Fx/Levels/Grineer/Settlement/BlowingSandGrainy",
+        "AnimateTiles": 1,
+        "AnimatePower": [
+            1,
+            2
+        ],
+        "ColorMin": [
+            235,
+            224,
+            173,
+            77
+        ],
+        "ColorMax": [
+            212,
+            200,
+            162,
+            155
+        ],
+        "RandOrientation": 1,
+        "Spin": [
+            -0.0040000002,
+            0.0040000002
+        ],
+        "FadeInOut": [
+            0.30000001,
+            0.40000001
+        ],
+        "EyeFadeDist": 0.5,
+        "NozzleDev": 1,
+        "NozzleBox": [
+            1,
+            1,
+            1
+        ],
+        "Speed": [
+            -0.60000002,
+            -0.1
+        ],
+        "Drag": 1,
+        "Mass": [
+            0.1,
+            0.2
+        ]
+    }
+}

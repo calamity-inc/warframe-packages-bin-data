@@ -1,0 +1,83 @@
+{
+    "parent": "/Lotus/Types/Player/InventoryController",
+    "data": {
+        "DefaultInv": [
+            "/Lotus/Powersuits/Ordis/ControllableOrdisSuit"
+        ],
+        "PersistentUpgrades": [
+            {
+                "UpgradeType": "GAMEPLAY_FREE_REVIVE_COUNT",
+                "OperationType": "MULTIPLY",
+                "Value": 0,
+                "ValidType": "",
+                "DamageType": "DT_ANY",
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "IsAutonomous": 0,
+                "ValidProcTypes": []
+            }
+        ],
+        "SupportedAmmoTypes": [
+            {
+                "type": "/Lotus/Weapons/Ammo/PistolAmmoEx",
+                "initial": 0,
+                "maximum": 210,
+                "pickupCount": 60,
+                "regen": 0,
+                "regenDelay": 0
+            },
+            {
+                "type": "/Lotus/Weapons/Ammo/RifleAmmoEx",
+                "initial": 540,
+                "maximum": 540,
+                "pickupCount": 80,
+                "regen": 0,
+                "regenDelay": 0
+            },
+            {
+                "type": "/Lotus/Weapons/Ammo/HeavyAmmoEx",
+                "initial": 0,
+                "maximum": 500,
+                "pickupCount": 1000,
+                "regen": 0,
+                "regenDelay": 0
+            },
+            {
+                "type": "/Lotus/Weapons/Ammo/HealthAmmoEx",
+                "initial": 0,
+                "maximum": 540,
+                "pickupCount": 0,
+                "regen": 0,
+                "regenDelay": 0
+            },
+            {
+                "type": "/Lotus/Weapons/CrewShip/MultitoolAmmo",
+                "initial": 50,
+                "maximum": 100,
+                "pickupCount": 0,
+                "regen": 0.25,
+                "regenDelay": 30
+            },
+            {
+                "type": "/Lotus/Weapons/CrewShip/Missiles/MissileAmmo",
+                "initial": 5,
+                "maximum": 10,
+                "pickupCount": 0,
+                "regen": 0.0125,
+                "regenDelay": 0
+            },
+            {
+                "type": "/Lotus/Weapons/CrewShip/Laser/MegaLaserAmmo",
+                "initial": 1,
+                "maximum": 2,
+                "pickupCount": 0,
+                "regen": 0.0024999999,
+                "regenDelay": 0
+            }
+        ],
+        "CanEarnSyndicateMissionXP": 0
+    }
+}

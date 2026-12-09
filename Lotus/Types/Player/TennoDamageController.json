@@ -555,6 +555,12 @@
         "NeedPowerSuit": 1,
         "ProcBlockEffect": {
             "Type": "/Lotus/Fx/Avatar/ProcBlocked"
+        },
+        "DamageLinkExScript": {
+            "Script": "/Lotus/Types/Enemies/BaseInjuryHandlers/DamageLinkProc.lua",
+            "Function": "OnDamageRedirect",
+            "_travelDeco": "/Lotus/Fx/Gameplay/StatusEffects/DamageLinkConnectionDeco",
+            "_pointerDeco": ""
         }
     }
 }

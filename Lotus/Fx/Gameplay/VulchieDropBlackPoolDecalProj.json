@@ -1,0 +1,51 @@
+{
+    "parent": "/Lotus/Fx/Weapons/Melee/Clean/Slams/MeleeSlamMediumDecalProj",
+    "data": {
+        "DissolveOverride": "",
+        "ProjectOnDynamicObjects": 1,
+        "Material": "VulchieDropBlackPoolDecalMat",
+        "Width": 3,
+        "Height": 3,
+        "Length": 5,
+        "ScaleDeviation": [
+            1,
+            1
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "",
+                "TimeLength": 5,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.125,
+                            "Value": 1
+                        },
+                        {
+                            "Time": 0.85000002,
+                            "Value": 1
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0
+                        }
+                    ],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 1,
+                "DestroyWhenComplete": 0
+            }
+        ]
+    }
+}

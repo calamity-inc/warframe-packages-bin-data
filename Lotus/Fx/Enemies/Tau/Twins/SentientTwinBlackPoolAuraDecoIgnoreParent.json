@@ -1,0 +1,68 @@
+{
+    "parent": "DrugBoxCrateDestroyedAuraDeco",
+    "data": {
+        "Mesh": "SentientTwinPoolAuraMesh.fbx",
+        "OverrideMaterial": [
+            "SentientTwinBlackPoolAuraMat"
+        ],
+        "IgnoreParentRotation": 1,
+        "IgnoreParentScale": 1,
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 40,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.125,
+                            "Value": 5
+                        },
+                        {
+                            "Time": 0.875,
+                            "Value": 5
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0
+                        }
+                    ],
+                    "SplineType": "CARDINAL_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "RandomMaterialParameters": [
+            {
+                "Parameter": "CustomTime",
+                "RandomLow": [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "RandomHigh": [
+                    10,
+                    10,
+                    10,
+                    10
+                ]
+            }
+        ],
+        "ApplyColorCustomization": 0
+    }
+}

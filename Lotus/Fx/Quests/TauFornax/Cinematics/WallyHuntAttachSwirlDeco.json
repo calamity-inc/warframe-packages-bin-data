@@ -1,0 +1,121 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "ReceivesShadows": 1,
+        "UseAmbient": 1,
+        "Mesh": "/Lotus/Fx/Common/SwirlDiscA.fbx",
+        "MeshScale": 2,
+        "OverrideMaterial": [
+            "WallyHuntAttachSwirlSandMat"
+        ],
+        "DepthSortBias": -20,
+        "TestRotate": 1,
+        "TestRotateMode": "TRM_AUTONOMOUS",
+        "TestRotateSpeed": [
+            -60,
+            0,
+            0
+        ],
+        "RandomMeshScale": [
+            0.80000001,
+            1
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "Dissolve",
+                "Slot": -1,
+                "TimeLength": 3,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0.1,
+                    0.69999999
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "Size",
+                "Slot": -1,
+                "TimeLength": 3,
+                "Multiplier": 0.40000001,
+                "FadeRange": [
+                    0.60000002,
+                    0.80000001
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.5,
+                            "Value": 0.77634299
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 1
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0.2,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 1,
+                "IsRepeating": 0
+            }
+        ],
+        "UseDitherDissolve": 1,
+        "RandomMaterialParameters": [
+            {
+                "Parameter": "CustomTime",
+                "RandomLow": [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "RandomHigh": [
+                    20,
+                    0,
+                    0,
+                    0
+                ]
+            }
+        ],
+        "Movement": 1,
+        "MovementVector": [
+            0,
+            -1.2,
+            0
+        ],
+        "MovementTimeLength": 4,
+        "MovementCurve": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0
+                },
+                {
+                    "Time": 0.49583301,
+                    "Value": 0.22011501
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        }
+    }
+}

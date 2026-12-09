@@ -1,0 +1,125 @@
+{
+    "parent": "/EE/Types/Effects/GPUParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.88999999,
+                    0.023,
+                    0.0017,
+                    1
+                ]
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 6
+            }
+        ],
+        "BoundsExpansionOverride": 3,
+        "ApplyColorCustomization": 1,
+        "EnergyTintMethod": "ETM_LIFE",
+        "VortexCurve": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0
+                },
+                {
+                    "Time": 0.050000001,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.1,
+                    "Value": 0.1
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ]
+        },
+        "affectedByWind": 1,
+        "resilience": 0.050000001,
+        "drag": 2,
+        "mass": [
+            0.1,
+            0.30000001
+        ],
+        "life": [
+            0.5,
+            2
+        ],
+        "size": [
+            0.0049999999,
+            0.02
+        ],
+        "velocity": [
+            0.2,
+            1
+        ],
+        "windAttenuation": [
+            0.1,
+            0.60000002
+        ],
+        "streaksFactor": 4,
+        "collisionDelay": 0.1,
+        "useForceFieldForSpawn": 1,
+        "spawnScale": [
+            0.1,
+            0.1,
+            0.30000001
+        ],
+        "spawnFlowBlend": 0.80000001,
+        "flowScale": [
+            0.40000001,
+            0.40000001,
+            0.40000001
+        ],
+        "flowForce": [
+            6,
+            6,
+            6
+        ],
+        "flowForceEnd": [
+            12,
+            12,
+            12
+        ],
+        "flowScrolling": [
+            0,
+            -1,
+            0
+        ],
+        "forceField": "/Lotus/Fx/Common/PerlinVolume_v.png",
+        "drawingMaterial": "/Lotus/Fx/Common/GpuMats/FlowSpotFadeMidAlpha",
+        "colorKeys[0]": [
+            0.88999999,
+            0.023,
+            0.0017,
+            1
+        ],
+        "colorKeys[1]": [
+            0.88999999,
+            0.023,
+            0.0017,
+            1
+        ],
+        "colorKeys[2]": [
+            0.88999999,
+            0.023,
+            0.0017,
+            1
+        ],
+        "numColors": 3,
+        "simVortex": 1,
+        "vortexSpeed": 5,
+        "vortexDecay": 1,
+        "vortexRadialForce": 0.30000001,
+        "splineStrength": 0
+    }
+}

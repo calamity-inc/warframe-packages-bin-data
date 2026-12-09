@@ -1,0 +1,34 @@
+{
+    "parent": "TscClotholystSpinRainAbility",
+    "data": {
+        "Script": {
+            "_damage": 20
+        },
+        "SecondaryScripts": [
+            {
+                "tag": "LaunchMines",
+                "executionMode": "EM_ALL",
+                "inheritPrimary": 1,
+                "functionName": "LaunchMines",
+                "scriptInstance": {
+                    "Script": "TscClotholystSpinRain.lua",
+                    "Function": "ActivateAbility",
+                    "_range": 5,
+                    "_damage": 20,
+                    "_damageTick": 0.2,
+                    "_anticipationVfx": "/Lotus/Fx/Enemies/Tau/SentientCity/TscClotholyst/TscClotholystTornadoAnticipation",
+                    "_constPullTrigger": "/Lotus/Types/Enemies/TauFornax/Sentients/TscClotholyst/Accessories/TscClotholystPullTrigger",
+                    "_pullVFX": "/Lotus/Fx/Enemies/Tau/SentientCity/TscClotholyst/TscClotholystTornadoPull",
+                    "_hitVFX": "/Lotus/Fx/Corpus/Arachnoids/ExploiterThermiaHitEffect",
+                    "_startAnim": "/Lotus/Animations/Sentient/Clotholyst/AttractingSpinStart_anim.fbx",
+                    "_loopAnim": "/Lotus/Animations/Sentient/Clotholyst/AttractingSpinLoop_anim.fbx",
+                    "_endAnim": "/Lotus/Animations/Sentient/Clotholyst/AttractingSpinEnd_anim.fbx",
+                    "_spinLength": 4,
+                    "_startSound": "/Lotus/Sounds/Enemies/TauCitySentients/Clotholyst/Abilities/TscClotholystRainSpinCast",
+                    "_stopSound": "/Lotus/Sounds/Enemies/TauCitySentients/Clotholyst/Abilities/TscClotholystRainSpinEnd",
+                    "_loopSoundSeq": "/Lotus/Sounds/Enemies/TauCitySentients/Clotholyst/Abilities/TscClotholystRainSpinLoopSeq"
+                }
+            }
+        ]
+    }
+}

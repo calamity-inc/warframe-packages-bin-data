@@ -1,0 +1,78 @@
+{
+    "parent": "/Lotus/Types/Game/LotusAuraUpgrade",
+    "data": {
+        "Rarity": "UNCOMMON",
+        "LocalizeTag": "[HC] HMMobDefDroneShieldAuraMod",
+        "LocalizeDescTag": "[HC] Give me a description",
+        "Icon": "/Lotus/Interface/Cards/Images/MissionBuffs/EnemyShieldReductionBuff.png",
+        "TradeCapability": "RO_ALWAYS",
+        "Upgrades": [
+            {
+                "UpgradeType": "AVATAR_SHIELD_MAX",
+                "OperationType": "STACKING_MULTIPLY",
+                "Value": 0.34999999,
+                "DamageType": "DT_ANY",
+                "AutoType": 1,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            },
+            {
+                "UpgradeType": "AVATAR_SHIELD_RECHARGE_RATE",
+                "OperationType": "ADD",
+                "Value": 40,
+                "DamageType": "DT_ANY",
+                "AutoType": 1,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ArtifactPolarity": "AP_TACTIC",
+        "ItemCompatibility": "/Lotus/Types/Game/PowerSuits/PlayerPowerSuit",
+        "TargetType": "/Lotus/Types/Friendly/TauHighMoon/Engineer/HMEngineerAvatar",
+        "ApplyToOwner": 0,
+        "Range": 10,
+        "EvaluationDelay": 0,
+        "ActiveBuffsAttachment": {
+            "LocalPosition": [
+                0,
+                10,
+                0
+            ]
+        },
+        "BuffEffect": "HMMobDefDroneShieldBeam",
+        "BuffEffectAttachPart": "HEAD",
+        "BeamAttachPart": "HEAD",
+        "StackableEffects": 1,
+        "StackableEffectsOfSameType": 1,
+        "OnEnterAuraScript": {
+            "Script": "/Lotus/Scripts/ShieldAura.lua",
+            "Function": "OnAuraEntered"
+        },
+        "OnExitAuraScript": {
+            "Script": "/Lotus/Scripts/ShieldAura.lua",
+            "Function": "OnAuraExited"
+        }
+    }
+}

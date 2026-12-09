@@ -1,0 +1,216 @@
+{
+    "parent": "/Lotus/Types/Game/LotusNpcAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Docks/TauBrachiolyst/TauBrachiolystBody_skel.fbx",
+        "AnimationName": "Guild",
+        "AnimRetarget": "/Lotus/Types/Enemies/Corpus/Spaceman/Avatars/TennoToCorpus",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Fx/SpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/Lotus/Types/Enemies/Sentients/Brachiolyst/SentientBrachiolystFlightPhysicsBehavior",
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/Enemies/TauSentientCityEnemiesUtil.lua",
+            "Function": "RainCheckBrachiolyst",
+            "_rainCheckDelay": 1,
+            "_rainNetVarName": "IsRaining",
+            "_netVarValue": 1,
+            "_rainEnemyEnhacement": "/Lotus/Types/Enemies/TauFornax/Sentients/SentientFornaxRainEnhancement",
+            "_zoneAttribsRainCovered": "/Lotus/Levels/TauFornax/Templates/TauFornaxInteriorZoneAttribs",
+            "_normalSoundState": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscBrachiolyst/TscBrachiolystMaster",
+            "_isRainingSoundState": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscBrachiolyst/TscBrachiolystRainMaster",
+            "_rainEnrageSound": "/Lotus/Sounds/Enemies/TauCitySentients/Common/BlackRain/TscSntBlackRainTransform",
+            "_rainHeatMeleeWeapon": "/Lotus/Weapons/TauFornax/Sentients/TscBrachiolystHeatMeleeWeapon",
+            "_decoAgentType": "",
+            "_rainEnrageAnimation": "/Lotus/Animations/Sentient/Brachiolyst/RainEnragedTransition_anim.fbx",
+            "_rainEnrageVFX": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientEnemyRainStartFX",
+            "_enrageAnimEventToWaitFor": "",
+            "_rainEnrageDowntime": 3,
+            "_needTriggeredAnimation": 1,
+            "_rainActiveDelay": [
+                0,
+                4
+            ],
+            "_recastRainCheck": 1,
+            "_decoSleepAnim": "",
+            "_decoSpawnAnim": "",
+            "_animEventToWaitFor": "",
+            "_spawnOffset": [
+                0,
+                0.050000001,
+                0
+            ],
+            "_needTrigger": 1,
+            "_triggerSearchRange": 10,
+            "_rainFaction": "RainMad",
+            "_abilityType": "",
+            "_abilityCooldownDelay": 0,
+            "_summulystRainRightWeapon": "",
+            "_summulystRainLeftWeapon": "",
+            "_esoptrolystSpawnAnim": "",
+            "_esoptrolystSpawnSound": "",
+            "_esoptrolystCrashTrailType": "",
+            "_esoptrolystCrashFxType": "",
+            "_esoptrolystCrashAnimEvent": "",
+            "_esoptrolystHealLoopSeq": "",
+            "_useBossBar": 0
+        },
+        "EyeOffset": [
+            0,
+            1.2,
+            0
+        ],
+        "HeadBone": "GAME_C1_HEAD",
+        "WeaponBone": "GAME_C1_BODYTOP1",
+        "CrouchOffset": [
+            0,
+            1.1,
+            0
+        ],
+        "Faction": "TauSentient",
+        "LocTag": "/Lotus/Language/TauMafia/TscBrachiolystName",
+        "ShortDesc": "/Lotus/Language/TauMafia/TscBrachiolystDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/Brachiolyst.png",
+        "MaxHealth": 200,
+        "DropTable": "/Lotus/Types/DropTables/TauFornax/TauFornax/SentientGeneralEnemyDropTable",
+        "AgentControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerAgentController",
+        "AnimControllerType": "TscBrachiolystAnimTreeController",
+        "CameraControllerType": "/EE/Types/DefaultAvatar/DefaultCamera",
+        "WallSlideControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerWallSlideController",
+        "DamageControllerType": "TscBrachiolystDamageController",
+        "InputControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerInputController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Sentients/Brachiolyst/SentientBrachiolystInventoryControl",
+        "MotionControllerType": "/Lotus/Types/Enemies/Sentients/Brachiolyst/SentientBrachiolystMotionController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_BODYLO2",
+            "Type": "HitProxies/TscBrachiolystFullBody"
+        },
+        "CollisionProxy": {
+            "BoneName": "GAME_C1_BODYTOP1"
+        },
+        "OnPreDeathScript": {
+            "Script": "/Lotus/Scripts/Sentient/SentientCommon.lua",
+            "Function": "OnPreDeath",
+            "_attachmentsOnPreDeath": [],
+            "_attachmentsBones": [],
+            "_attachmentsOffset": [],
+            "_attachmantDestroyedOnPredeath": "/Lotus/Fx/Enemies/Sentients/SentientSparkDeco",
+            "_materialApplied": []
+        },
+        "OnDeathScript": {
+            "Script": "/Lotus/Scripts/Effects/AttachFX.lua",
+            "Function": "KillThisAttachedToParent",
+            "_typeToKill": "/Lotus/Fx/Enemies/Corpus/SpaceJetpack/VenusThrusterJetsSpawner",
+            "_typesToKill": [],
+            "_typeToAttach": "",
+            "_attachToThis": "",
+            "_attachToArray": [],
+            "_isAttachedToThis": "",
+            "_isAttachedToThisArray": [],
+            "_attachPos": [
+                0,
+                0,
+                0
+            ],
+            "_attachRot": [
+                0,
+                0,
+                0
+            ],
+            "_delay": 0,
+            "_attachmentType": "",
+            "_isEnable": 1,
+            "_bone": "",
+            "_newMesh": "",
+            "_masterOnly": 1,
+            "_stopSpewing": 0,
+            "_destrySelfIfNotLocal": 0,
+            "_positionBoneOffset": 0,
+            "_positionBonelessOffset": 0,
+            "_beamAttachBones": [],
+            "_beamEndBones": []
+        },
+        "FacialMorphScript": {
+            "Script": "/Lotus/Scripts/NPC/FacialMorph.lua",
+            "Function": "OnMorphChangeRequested",
+            "_autoRemovePainMorph": 1
+        },
+        "FacialMorphHeadAttachmentType": "/Lotus/Characters/Grineer/Marine/GrineerHeadMorphsDeco",
+        "MorphName:ALERT": "Morphs.Alert",
+        "MorphName:RAGE": "Morphs.Rage",
+        "MorphName:FEAR": "Morphs.Fear",
+        "MorphName:DEAD": "Morphs.Dead",
+        "MorphName:SMUG": "Morphs.Smug",
+        "MorphName:PAIN": "Morphs.Pain",
+        "SoundEvents": [
+            {
+                "EventName": "SFXBracFire",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Brachiolyst/Abilities/TscBrachiolystProjFire",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "ParticleEvents": [
+            {
+                "EventName": "DivebombHit",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Explosions/Generic/ExplosionFXAlienSmall",
+                "Attached": 0,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ],
+        "AiDirEncounterScore": 100,
+        "UINameAttachOffset": [
+            0,
+            0.85000002,
+            0
+        ],
+        "FactionResistanceKeyword": "RK_TAU_SENTIENT_FACTION",
+        "DisarmAction": "DA_DAMAGE_ONLY",
+        "ReactionAnims": "/Lotus/Types/Game/ReactionAnims/TscBrachiolystReactionAnims",
+        "DisarmWeapon": "/Lotus/Weapons/TauFornax/Sentients/TscBrachiolystMeleeWeapon",
+        "SoundStateContainer": "/Lotus/Sounds/Dialog/Barks/EnemyBarkLogicCommon/EnemySoundStateContainersCommon/EnemySoundStateContainerCommon",
+        "StateSound": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscBrachiolyst/TscBrachiolystMaster"
+    }
+}

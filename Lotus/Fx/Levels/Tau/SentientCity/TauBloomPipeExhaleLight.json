@@ -1,0 +1,44 @@
+{
+    "parent": "/EE/Types/FX/Explosions/Grenade/GrenadeLight",
+    "data": {
+        "Color": [
+            0,
+            255,
+            189,
+            255
+        ],
+        "Brightness": 0.625,
+        "Lumens": 1000,
+        "Radius": 0.5,
+        "ShapeRadius": 1,
+        "CullShadows": 1,
+        "BakeParams": {
+            "useFalloff": 0
+        },
+        "VolumetricLight": "VLM_ADDITIVE",
+        "LightEffect": "FLICKER_PERLIN",
+        "EffectRate": 3,
+        "HasLifeSpan": 1,
+        "BrightnessCurve": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0
+                },
+                {
+                    "Time": 0.10537,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.54036701,
+                    "Value": 0.349989
+                },
+                {
+                    "Time": 0.99225998,
+                    "Value": 0.00305405
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        }
+    }
+}

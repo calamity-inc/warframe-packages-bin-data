@@ -1,0 +1,137 @@
+{
+    "parent": "/Lotus/Weapons/Tenno/Grenades/PlasmaGrenadeProjectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinProjMeshRed.fbx",
+        "MeshScale": 2,
+        "MaterialParams": [
+            {
+                "name": "EmissiveMapAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0
+            }
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinProjectileEmbersRed",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 0,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinProjEnergySpewRedPS",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 0,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinProjTrialRed",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainRoarProjLaunchSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ReplicationOverride": "RO_ALWAYS",
+        "ReplicateCreator": 1,
+        "AttackData": {
+            "Type": "DT_PHYSICAL",
+            "DT_IMPACT": 0.33333334,
+            "DT_PUNCTURE": 0.33333334,
+            "DT_SLASH": 0.33333331,
+            "Amount": 0,
+            "ProcChance": 0
+        },
+        "ExplosiveAttack": {
+            "Type": "DT_PHYSICAL",
+            "DT_IMPACT": 0.5,
+            "DT_PUNCTURE": 0.5,
+            "DT_SLASH": 0,
+            "Amount": 30
+        },
+        "ExplosionIgnoreSource": 1,
+        "DamageRadius": 4,
+        "HitEffect": "",
+        "DieEffect": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainRoarSpawnVocalSoundSpawner",
+        "DieSound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainRoarSpawn",
+        "WhizzByRadius": 7,
+        "Embed": 0,
+        "KinematicInitialSpeed": 18,
+        "KinematicAngleSpeed": [
+            0,
+            0
+        ],
+        "OnProjectileStoppedScript": {
+            "Script": ""
+        }
+    }
+}

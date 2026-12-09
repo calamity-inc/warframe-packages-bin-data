@@ -1,0 +1,78 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.93000001,
+                    0.56,
+                    0.27000001,
+                    0
+                ]
+            },
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.34999999
+            }
+        ],
+        "DistortionEffect": 1,
+        "DrawInTransparentPass": 1,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "LifeSpan": 0,
+        "Life": [
+            0.15000001,
+            0.2
+        ],
+        "Size": [
+            15,
+            20
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.1
+                },
+                {
+                    "Time": 0.35834199,
+                    "Value": 0.229323
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ]
+        },
+        "InitialCount": [
+            2,
+            2
+        ],
+        "Material": "/Lotus/Fx/Common/SmoothRingEnergyColor",
+        "ColorKeys": [
+            [
+                248,
+                173,
+                94,
+                255
+            ],
+            [
+                248,
+                173,
+                94,
+                255
+            ]
+        ],
+        "RandOrientation": 1,
+        "FadeInOut": [
+            0,
+            0.5
+        ],
+        "DrawRelative": 1
+    }
+}

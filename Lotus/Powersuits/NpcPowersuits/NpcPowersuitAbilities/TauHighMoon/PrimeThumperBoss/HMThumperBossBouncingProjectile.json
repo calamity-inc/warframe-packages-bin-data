@@ -1,0 +1,149 @@
+{
+    "parent": "/EE/Types/Engine/GuidedProjectile",
+    "data": {
+        "Mesh": "/Lotus/Objects/Tau/SentientMoon/Grineer/Gameplay/STMxGrnHiddenSabotageTargetMoverAMover.fbx",
+        "MeshScale": 0.60000002,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/PowersuitAbilities/Ember/FireballTrailSpawn",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0.44999999,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Levels/Tau/TauHighMoon/AssassinationBounceBombFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    -0.94999999,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Levels/Tau/TauHighMoon/AssassinationBounceBombFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ReplicationOverride": "RO_NEVER",
+        "AttackData": {
+            "Amount": 0,
+            "ProcChance": 0
+        },
+        "DamageRadius": 10,
+        "HitEffect": "/Lotus/Fx/Weapons/Grineer/Venkra/VenkraRocketExplosionHitEffect",
+        "HitEffectThrottleRange": [
+            0,
+            0
+        ],
+        "IgnoreTypes": [
+            "/Lotus/Types/Weapon/LotusHitProxyShield"
+        ],
+        "Toughness": 1000,
+        "MaxLife": 20,
+        "BounceOnAvatars": 0,
+        "BounceOnRagdolls": 0,
+        "WhizzBySound": "/Lotus/Sounds/Warframes/Nokko/LaunchMushroom/NokkoLaunchShroomProjWhizBy",
+        "WhizzByRadius": 50,
+        "WhizzByLocal": 1,
+        "IgnoreFriendlyAvatars": 1,
+        "StopOnAvatars": 0,
+        "CanBeAttracted": 0,
+        "SpikeRadius": 5,
+        "KinematicMovement": 1,
+        "KinematicInitialSpeed": 35,
+        "KinematicMaxSpeed": 100,
+        "KinematicGravity": 1,
+        "KinematicGravityMultiplier": 2,
+        "KinematicRestitution": 0.80000001,
+        "KinematicRestitutionParallel": 0.61255699,
+        "KinematicBulletRaycast": 0,
+        "KinematicSpinRate": [
+            0,
+            0,
+            60
+        ],
+        "FaceVelocity": 1,
+        "OnProjectileContactScript": {
+            "Script": "ThumperBossBouncingBombs.lua",
+            "Function": "ProjectileContact",
+            "_activateAnim": "",
+            "_damageHitEffect": "/Lotus/Fx/Weapons/Grineer/Venkra/VenkraRocketExplosionHitEffect",
+            "_explosionEffect": "/Lotus/Fx/Levels/Tau/TauHighMoon/AssassinationBounceExplosion",
+            "_projectileType": "",
+            "_bounceSound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaThumperBoss/Abilities/TauPeritaThumperMineBounce",
+            "_baseRange": 5,
+            "_baseDamage": 175,
+            "_minThrowingSpeed": 5,
+            "_maxThrowingSpeed": 20,
+            "_MAX_PROJECTILES": 16,
+            "_MAX_BOUNCES": 3,
+            "_DAMAGE_ONLY_ON_FINAL_BOUNCE": 0,
+            "_BOUNCE_DAMAGE_MULT": 1.5,
+            "_BOUNCE_CRIT_MULT": 0.25,
+            "_BOUNCE_INITIAL_VELOCITY_MULT": 0.5,
+            "_CRIT_MULT": 2,
+            "_BASE_CRIT_CHANCE": 0.75,
+            "_THROW_TARGETING_RANGE": 30,
+            "_AIM_AT_TARGET": 0,
+            "_TARGET_BOUNCE_VELOCITY_MULTI": 1,
+            "_MaxRange": 30,
+            "_sLaunchBone": "GAME_C1_HATCH_FX",
+            "_isMountedUnit": 0
+        },
+        "MaxHomingSpeed": 70,
+        "HomingAccel": 0,
+        "AvatarTargetPart": "HEAD",
+        "SmoothUnguidedFlightTime": 0.1,
+        "AimRate": 10000,
+        "ReducedAimRate": 10000,
+        "TurningSpeed": 1,
+        "CanTurnAround": 1
+    }
+}

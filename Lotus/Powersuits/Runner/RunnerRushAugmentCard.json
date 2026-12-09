@@ -15,6 +15,7 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 1,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "AUGMENT_ONE",
                 "UpgradeObject": "Abilities/RunnerRushAbility",
                 "ValidPostures": [],
@@ -27,17 +28,18 @@
                     "Script": "Abilities/RunnerRush.lua",
                     "Function": "GetAugmentDescriptionInfo",
                     "_windDecoType": "",
-                    "_attachEffect": "",
                     "_impactBurstType": "",
                     "_impactDeco": "",
                     "_tailDecoType": "",
                     "_hitSound": "",
                     "_augmentVortexType": "",
-                    "_augmentVortexEffect": ""
+                    "_augmentVortexEffect": "",
+                    "_missileBuffAbility": ""
                 },
                 "SmallerIsBetter": 0,
                 "RoundTo": 0.1,
-                "RoundingMode": "RM_ROUND"
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
             }
         ],
         "ArtifactPolarity": "AP_POWER",

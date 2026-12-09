@@ -1,0 +1,72 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 4
+            }
+        ],
+        "DrawInTransparentPass": 1,
+        "DetailLevel": "PQ_HIGH",
+        "ApplyColorCustomization": 1,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "AlwaysRespectParentVisibility": 1,
+        "Life": [
+            1,
+            1
+        ],
+        "Size": [
+            0.1,
+            0.30000001
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.25
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.89999998
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "SpewCount": [
+            3,
+            3
+        ],
+        "Material": "/Lotus/Fx/Common/RadialBlurCleanMat",
+        "ColorMin": [
+            114,
+            176,
+            240,
+            255
+        ],
+        "ColorMax": [
+            52,
+            149,
+            243,
+            255
+        ],
+        "RandOrientation": 1,
+        "MeshFullRotation": 1,
+        "FadeInOut": [
+            0.2,
+            0.2
+        ],
+        "FadeByLife": {
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "EyeFadeDist": 0.2,
+        "DrawRelative": 1
+    }
+}

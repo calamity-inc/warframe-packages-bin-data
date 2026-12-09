@@ -1,0 +1,60 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "Mesh": "TauRouletteDealer_skel.fbx",
+        "Tag": "TauRouletteDecoDealer",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/TauFornax/SentRouletteTable.lua",
+            "Function": "PassiveRoulette",
+            "_initialWait": [
+                2,
+                4
+            ],
+            "_timeForGame": [
+                6,
+                9
+            ],
+            "_timeBetweenGames": [
+                2,
+                4
+            ],
+            "_timeVarianceForTriggeredAnim": [
+                1,
+                1.75
+            ],
+            "_tableSpinStartAnim": "/Lotus/Animations/Tau/Sentients/RouletteTable/SpinStart_anim.fbx",
+            "_tableSpinStopAnim": "/Lotus/Animations/Tau/Sentients/RouletteTable/SpinEnd01_anim.fbx",
+            "_dealerSpinLoopAnim": "/Lotus/Animations/Tau/Sentients/RouletteTable/DealerSpinLoop",
+            "_ballSpinLoopAnim": "/Lotus/Animations/Tau/Sentients/RouletteTable/BallSpinLoop_anim.fbx",
+            "_ballSpinEndFullCircleAnim": "/Lotus/Animations/Tau/Sentients/RouletteTable/BallSpinEndFullCircle",
+            "_ballSpinStartAnim": "/Lotus/Animations/Tau/Sentients/RouletteTable/BallSpinStart",
+            "_rouletteWheelLoop": "/Lotus/Sounds/Ambience/TauSentientCity/Props/TauSentientCityCasinoRouletteWheelLoop"
+        },
+        "SoundEvents": [
+            {
+                "EventName": "SentRouletteWheelVocalSfx",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Props/TauSentientCityRouletteWheelVocal",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SentRouletteWheelSpinStartSFX",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Props/TauSentientCityCasinoRouletteWheelStart",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SentRouletteWheelSpinEndSfx",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Props/TauSentientCityCasinoRouletteWheelEnd",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
+    }
+}

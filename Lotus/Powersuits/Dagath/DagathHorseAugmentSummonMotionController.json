@@ -1,0 +1,80 @@
+{
+    "parent": "/Lotus/Types/NeutralCreatures/ErsatzHorse/ErsatzHorseSummonMotionController",
+    "data": {
+        "Movements": [
+            {
+                "Type": "/Lotus/Types/NeutralCreatures/ErsatzHorse/PegasusPlayerFlyingMotionType",
+                "AllowMovement": 0,
+                "DefaultPhysicsBehavior": "",
+                "AlwaysFaceCamera": 0,
+                "CameraControlledPitch": 1,
+                "MaxAccel": 30,
+                "GroundPhysicsBehavior": "/Lotus/Types/NeutralCreatures/ErsatzHorse/ErsatzHorseWalk",
+                "AirPhysicsBehavior": "/Lotus/Types/NeutralCreatures/ErsatzHorse/ErsatzHorseGlide",
+                "FlyingLoop": "",
+                "MoveStartSound": "/Lotus/Sounds/Ambience/GrineerShipyards/ShipyardsExitOne/GrnShipyardsFlagFlaps",
+                "MoveStartSoundCooldown": 0,
+                "StartGlidingAction": "StartGlide",
+                "StopGlidingAction": "StopGlide",
+                "MaxTurnRate": 360,
+                "TurnAcceleration": 210,
+                "TurningDampenZone": 20,
+                "FaceDodgingDirectionTime": 0.80000001,
+                "MaxAccelMultiplierDuringDodge": 3,
+                "DesiredTurnForMaxBank": 72,
+                "BankAcceleration": 8,
+                "Gravity": [
+                    0,
+                    -1.5,
+                    0
+                ],
+                "StartGravityMultiplier": 0.25,
+                "StartLowGravityDuration": 0,
+                "DiveAngleDownward": 80,
+                "ClimbAngleUpward": -75,
+                "JumpToggleTimerThreshold": 0.40000001,
+                "DivingRotationSpeed": 120,
+                "DivingSpeedGainMax": 50,
+                "MaxControlledPitch": [
+                    -50,
+                    50
+                ],
+                "OnlyFreePitchWhileSprinting": 0,
+                "SpeedGainAccel": 3,
+                "SpeedGainDecel": 1,
+                "SpeedGainDivingModeAccel": 7,
+                "InitialGainSpeed": 0,
+                "PreventDivingDuration": 0.5,
+                "GainHeightMultiplier": 0.80000001,
+                "MinExcessSpeedFoHeightGain": 1,
+                "ClimbWithoutExcessSpeed": 1,
+                "AnimationPitchRange": 90,
+                "EnableBounce": 1,
+                "FloorCollisionThreshold": 0.75,
+                "EnableCollisionRestitution": 0,
+                "CollisionBounceRestitution": 0.5,
+                "CollisionBounceRestitutionParallel": 1,
+                "CollisionBounceVelocityThreshold": 2.5,
+                "CollisionBigStaggerVelocityThreshold": 5,
+                "CollisionKnockdownVelocityThreshold": 10,
+                "CollisionDamageRange": [
+                    0,
+                    50
+                ],
+                "MidAirStaggerAnim": "",
+                "StaggerAnimRateOverride": 0.40000001,
+                "StaggerThrustPauseDuration": 0,
+                "StaggerCooldownDuration": 0,
+                "StaggerMoveSpeed": 0.5,
+                "ChangeFacingAfterBounce": 0,
+                "ResetGainedSpeedPostStagger": 1,
+                "CollisionNoDamageHitEffect": "",
+                "CollisionHitEffect": "",
+                "CollisionBounceHeadingTransitionTime": 0.5
+            },
+            {
+                "Type": ""
+            }
+        ]
+    }
+}

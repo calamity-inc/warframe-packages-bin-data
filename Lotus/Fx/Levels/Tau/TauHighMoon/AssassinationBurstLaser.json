@@ -1,0 +1,56 @@
+{
+    "parent": "/Lotus/Types/Game/LotusBeam",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 300
+            }
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "AssassinationBurstLaserFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ReplicaRunScriptInstance": 1,
+        "Material": "/Lotus/Fx/Enemies/Sentients/Ropalolyst/LaserBeamMat",
+        "Tint": [
+            233,
+            28,
+            52,
+            255
+        ],
+        "TexturePanRateV": -8,
+        "TextureScaleV": 0.1,
+        "NumPlanes": 1,
+        "RadiusTaper": 0,
+        "MaxSections": 250,
+        "MaxLength": 1000,
+        "GrowthRate": 1000,
+        "FollowPlayerAutoChild": {
+            "Type": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaThumperBoss/Abilities/TauPeritaThumperLaserLoopSeq"
+        },
+        "ApplyColorCustomization": 1
+    }
+}

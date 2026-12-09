@@ -1,0 +1,92 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "Script": {
+            "Script": "SentientTwinTrafficJam.lua",
+            "Function": "NpcEvaluateAbility",
+            "_activateAnim": "/Lotus/Animations/Tau/Twins/Combined/BlackRainTrafficJamStart_anim.fbx",
+            "_loopAnim": "/Lotus/Animations/Tau/Twins/Combined/BlackRainTrafficJamLoop_anim.fbx",
+            "_endAnim": "/Lotus/Animations/Tau/Twins/Combined/BlackRainTrafficJamEnd_anim.fbx",
+            "_animEventToWaitFor": "StartPull",
+            "_tentacleBeam": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinGooAbilityPullBeam",
+            "_carProjectileTypeA": "SentientTwinCarProjectile",
+            "_carProjectileTypeB": "SentientTwinCarProjectileB",
+            "_carProjectileTypeC": "SentientTwinCarProjectileC",
+            "_carProjectileTypeTruck": "SentientTwinCarProjectileTruck",
+            "_carDecoTypeA": "SentientTwinCarDeco",
+            "_carDecoTypeB": "SentientTwinCarDecoB",
+            "_carDecoTypeC": "SentientTwinCarDecoC",
+            "_carDecoTypeTruck": "SentientTwinCarDecoTruck",
+            "_carDecoExpType": "",
+            "_beamTravelDuration": 0.5,
+            "_targetPredictionTime": 1,
+            "_healthThresholdCheck": 0.80000001
+        },
+        "CooldownDuration": 16,
+        "NpcCooldownDuration": 16,
+        "EnergyRequiredToActivate": 0,
+        "IsBlockable": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXTwinsTrafficJamPull",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainTrafficJamVehiclePull",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTwinsTrafficJamThrow",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainTrafficJamVehicleThrow",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "ParticleEvents": [
+            {
+                "EventName": "FXTwinsTrafficJamPull",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinGooAbilityCoreSpawner",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_R1_ARM5",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "FXTwinsTrafficJamPull",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinGooAbilityCoreSpawner",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_R1_ARM6",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ]
+    }
+}

@@ -1,0 +1,97 @@
+{
+    "parent": "/Lotus/Types/Enemies/TauFornax/Sentients/TscLobalyst/TscLobalystAvatar",
+    "data": {
+        "IsHighlightEnabled": 0,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Fx/SpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_BODY2",
+                "Type": "/Lotus/Characters/Sentient/Tau/Docks/TauWorkerThrower/Cloth/TauWorkerThrowerTendrilsSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    1.3,
+                    0.1,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_R1_TOPARM4",
+                "Type": "FNXxVeinFetusMediumADocksDynamicDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ScriptInstance": {
+            "_rainEnrageAnimation": ""
+        },
+        "Faction": "NEUTRAL",
+        "AgentControllerType": "/EE/Types/Npc/AgentControllerNoDefaultFinishers",
+        "AnimControllerType": "LobalystPatrollerAnimTreeController",
+        "DamageControllerType": "/Lotus/Types/Game/LotusDamageController",
+        "InventoryControllerType": "/Lotus/Types/Game/LotusInventoryController",
+        "RaycastProxy": {
+            "LocalRotation": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "BoneName": "",
+            "Type": ""
+        },
+        "ShowMiniMapMarker": 0,
+        "MiniMapEnemyMarker": "MMMT_ALLY",
+        "ShowHealthInHud": 0,
+        "FactionResistanceKeyword": "RK_NEUTRAL",
+        "StateSound": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscBoxThrower/TscBoxThrowerAmbientMaster"
+    }
+}

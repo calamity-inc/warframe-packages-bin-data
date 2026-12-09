@@ -1,0 +1,78 @@
+{
+    "parent": "/Lotus/Powersuits/PowersuitAbilities/PlayerPowerSuitAbility",
+    "data": {
+        "LocalizeTag": "[HC] TscLobalystBoxThrowingAbility",
+        "LocalizeDescTag": "[HC] Give me a description",
+        "Icon": "/Lotus/Interface/Icons/Abilities/PriestCondemn.png",
+        "Script": {
+            "Script": "TscLobalystBoxThrowing.lua",
+            "Function": "ActivateAbility",
+            "_minThrowDistance": 6,
+            "_maxThrowDistance": 32,
+            "_projectileList": [
+                "/Lotus/Types/Enemies/TauFornax/Sentients/TscLobalyst/LobalystAccessories/LobalystProjAProjectile"
+            ],
+            "_projectileImpostorList": [
+                "/Lotus/Types/Enemies/TauFornax/Sentients/TscLobalyst/LobalystAccessories/LobalystProjAImpostorDeco"
+            ],
+            "_rareProjectilePct": 0,
+            "_rareProjectileList": [],
+            "_rareProjectileImpostorList": [],
+            "_rareImpostorExplosionFX": [],
+            "_throwAnim": "/Lotus/Animations/Tau/Sentients/Lobalyst/Throw_anim.fbx",
+            "_anticipationEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscLobalyst/TscLobalystBoxAnticipationFX",
+            "_handEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscLobalyst/TscLobalystBoxClapStartFlare",
+            "_handContactEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscLobalyst/TscLobalystBoxSplashPS",
+            "_castEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscLobalyst/TscLobalystCastPuddleFX",
+            "_interruptAnim": "/Lotus/Animations/Tau/Sentients/Lobalyst/StaggerBack_anim.fbx",
+            "_teamCooldown": 0
+        },
+        "CooldownDuration": 6,
+        "EnergyRequiredToActivate": 0,
+        "TurnToTarget": 1,
+        "CastSound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerBoxCast",
+        "EvaluateScript": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXBoxThrowerSpawn",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerBoxSpawn",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBoxThrowerRiser",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerBoxRiser",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBoxThrowerFoley",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerBoxFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBoxThrowerThrow",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerBoxThrow",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBoxThrowerLand",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerBoxLand",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
+    }
+}

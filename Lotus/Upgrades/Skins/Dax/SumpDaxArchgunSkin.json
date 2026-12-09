@@ -1,0 +1,1204 @@
+{
+    "parent": "/Lotus/Types/Game/LotusWeaponCustomization",
+    "data": {
+        "THIRD_PERSON_ATTACHMENT": {
+            "MAIN_HAND": {
+                "LocalPosition": [
+                    0,
+                    -0.028999999,
+                    0
+                ]
+            }
+        },
+        "PickUpText": "",
+        "Equipable": 0,
+        "PremiumPrice": 105,
+        "LocalizeTag": "/Lotus/Language/TauHighMoon/SumpDaxArchgunName",
+        "LocalizeDescTag": "/Lotus/Language/TauHighMoon/SumpDaxArchgunDesc",
+        "Icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/HeavyWeapons/Skins/SumpDaxArchgunSkin.png",
+        "ExcludeFromCodex": 0,
+        "AvailableOnPvp": 1,
+        "Weapon": "/Lotus/Weapons/Tenno/Archwing/Primary/RepurposedGrineerAntiAircraftGun/ArchGRNAAGun",
+        "THIRD_PERSON_Attachment": {
+            "IsDeluxeSkin": 1,
+            "UseGripOffset": 1,
+            "GripPositionOffset": [
+                0,
+                -0.02,
+                0.16
+            ],
+            "GripRotationOffset": [
+                -0.057912,
+                -0.68333799,
+                0.72549403,
+                0.057912
+            ],
+            "ClearAttachmentAnimations": 1,
+            "ForceRemoveAutoChildren": 1,
+            "AppliesToWeaponAttachment": 1,
+            "UpgradeAutoChildren": [
+                {
+                    "LocalPosition": [
+                        0.175,
+                        -0.050000001,
+                        1.4
+                    ],
+                    "LocalRotation": [
+                        -0.86602497,
+                        -0.5,
+                        0,
+                        0
+                    ],
+                    "BoneName": "",
+                    "Type": "/Lotus/Fx/Weapons/Basic/Ballistic/Muzzle/BallisticMuzzleFlashALargeNoTracer",
+                    "Chance": 255,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0,
+                    "Scale": 1
+                }
+            ],
+            "OnEnterOverrides": [
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "/Lotus/Animations/FlightSuit/ArchGrnAAGun/ArchGrnAAGunEquipWEP_anim.fbx",
+                        "state": "WS_EQUIP",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "/Lotus/Animations/FlightSuit/ArchGrnAAGun/ArchGrnAAGunIdleOpenedWEP_anim.fbx",
+                        "state": "WS_READY",
+                        "matchTransitionState": 1,
+                        "transitionState": "WS_DORMANT",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "",
+                        "state": "WS_FIRE",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": "/Lotus/Scripts/WeaponAttachments/ArchGrnAAGun.lua",
+                            "Function": "Fire",
+                            "_barrelAnimation": "/Lotus/Animations/FlightSuit/ArchGrnAAGun/ArchGrnAAGunBarrelRecoilWEP_anim.fbx",
+                            "_flapAnimation": "/Lotus/Animations/FlightSuit/ArchGrnAAGun/ArchGrnAAGunFlapsRecoilWEP_anim.fbx"
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "/Lotus/Animations/FlightSuit/ArchGrnAAGun/ArchGrnAAGunIdleOpenedWEP_anim.fbx",
+                        "state": "WS_READY",
+                        "matchTransitionState": 1,
+                        "transitionState": "WS_UNEQUIP",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "/Lotus/Animations/FlightSuit/ArchGrnAAGun/ArchGrnAAGunEquipWEP_anim.fbx",
+                        "state": "WS_EQUIP",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_REFIRE_WAIT",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "/Lotus/Animations/FlightSuit/ArchGrnAAGun/ArchGrnAAGunIdleOpenedWEP_anim.fbx",
+                        "state": "WS_READY",
+                        "matchTransitionState": 1,
+                        "transitionState": "WS_REFIRE_WAIT",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "/Lotus/Animations/FlightSuit/ArchGrnAAGun/ArchGrnAAGunUnEquipWEP_anim.fbx",
+                        "state": "WS_UNEQUIP",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "/Lotus/Animations/FlightSuit/ArchGrnAAGun/ArchGrnAAGunIdleClosedWEP_anim.fbx",
+                        "state": "WS_DORMANT",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "",
+                        "state": "WS_READY",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 1,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": "/Lotus/Scripts/WeaponAttachments/WeaponSpin.lua",
+                            "Function": "Update",
+                            "_spinBone": "GAME_C1_FCRANKSHAFT",
+                            "_spinAxis": "bank",
+                            "_spinIdleSpeed": 0.33000001,
+                            "_spinSpeed": 2,
+                            "_spinDownSmooth": 7,
+                            "_spinReverse": 0,
+                            "_spinWhileHolstered": 0
+                        }
+                    }
+                }
+            ],
+            "OnAnimEventOverrides": [
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "/Lotus/Sounds/Weapons/Archwing/Primary/ArchWingMachGun/ArchwingMachGunEquipShort",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "SFXArchCannonEquip",
+                        "matchParam": 0,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 1,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "/Lotus/Sounds/Weapons/Archwing/Primary/ArchCannon/HeavyWeaponSummonArchCannon3D",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "SFXHeavyWeaponSummon",
+                        "matchParam": 0,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 1,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "/Lotus/Sounds/Weapons/HeavyWeapons/Reload/HeavyWeaponCClipIn",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "HeavyWeaponClipIn",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "/Lotus/Sounds/Weapons/HeavyWeapons/Reload/HeavyWeaponCClipOut",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "HeavyWeaponClipOut",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "/Lotus/Sounds/Weapons/HeavyWeapons/Reload/HeavyWeaponCChamb",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "HeavyWeaponChamber",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "/Lotus/Sounds/Weapons/Archwing/Primary/ArchAntiAircraftGun/ArchAntiAircraftGunEquip",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "SFXArchAntiAirAfterMeleeEquip",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "/Lotus/Sounds/Weapons/Archwing/Primary/ArchAntiAircraftGun/ArchAntiAircraftGunEquip",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "SFXEquipArchAntiAirGun",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "/Lotus/Sounds/Weapons/Archwing/Primary/ArchAntiAircraftGun/ArchAntiAircraftGunUnEquip",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "SFXUnEquipArchAntiAirGun",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "/Lotus/Sounds/Weapons/Archwing/Primary/ArchAntiAircraftGun/ArchAntiAircraftGunCharging3D",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [
+                            "WeaponBatteryFullyCharged"
+                        ],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "WeaponBatteryChargeStart",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "/Lotus/Sounds/Weapons/Archwing/Primary/ArchAntiAircraftGun/ArchAntiAircraftGunCharged3D",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "WeaponBatteryFullyCharged",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                }
+            ],
+            "ClearWeaponStateAnimations": 1,
+            "UpdateWeaponAttachment": 1,
+            "AttachmentPosition": [
+                -0.0049999999,
+                -0.035,
+                -0.059999999
+            ],
+            "AttachmentRotation": [
+                0,
+                0,
+                0,
+                1
+            ]
+        },
+        "THIRD_PERSON_MeshOverride": "/Lotus/Weapons/Tenno/Archwing/Primary/RepurposedGrineerAntiAircraftGun/SumpDaxGrattlerSkin/SumpDaxGrattler_skel.fbx",
+        "OverrideMeshScale": 1,
+        "UpgradeSkinOverride": "SumpDaxArchgunWeaponSkin",
+        "FiringPositionOverrides": [
+            {
+                "UseMultipleFirePositions": 0,
+                "FirePosition": {
+                    "LocalPosition": [
+                        -0.075000003,
+                        -0.125,
+                        0
+                    ],
+                    "LocalRotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "BoneName": "GAME_R1_UBARRELFX",
+                    "Type": "",
+                    "Chance": 255,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0,
+                    "Scale": 1
+                },
+                "MoveEffectAttachmentsToFirePosition": 0,
+                "CreateFiringAutoChild": 0
+            }
+        ],
+        "OverrideFiringPositions": 1,
+        "ApplyEnergyColor": 1,
+        "OverrideAttachedFx": 1,
+        "AttachedFxOverrides": [],
+        "DefaultEnergyColor": [
+            207,
+            91,
+            14,
+            255
+        ],
+        "DefaultEnergyColor1": [
+            216,
+            88,
+            19,
+            255
+        ]
+    }
+}

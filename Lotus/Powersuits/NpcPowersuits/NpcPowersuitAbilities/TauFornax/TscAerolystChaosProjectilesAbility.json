@@ -1,0 +1,45 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscAerolystChaosProjectiles.lua",
+            "Function": "ActivateAbility",
+            "_activateAnim": "/Lotus/Animations/Sentient/Aerolyst/RestorationCastStart_anim.fbx",
+            "_loopAnim": "/Lotus/Animations/Sentient/Aerolyst/RestorationCastLoop_anim.fbx",
+            "_endAnim": "/Lotus/Animations/Sentient/Aerolyst/RestorationCastEnd_anim.fbx",
+            "_chargeSound": "",
+            "_castSound": "",
+            "_chargeDuration": 2,
+            "_chargeDecoAttachDist": 0.5,
+            "_headBone": "GAME_C1_SPINE1",
+            "_range": 50,
+            "_projectileCount": 50,
+            "_projSleepTime": 1.2,
+            "_projectileType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscAerolyst/AerolystAccessories/TscAerolystVolleyProjectile",
+            "_muzzleFX": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystChaosOrbMuzzleFlash",
+            "_orbDeco": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystChaosProjOrbDeco"
+        },
+        "CooldownDuration": 6,
+        "ActivationXP": 0,
+        "TurnToTarget": 1,
+        "EvaluateScript": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXSentAerolystChaosCast",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystChaosCast",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXSentAerolystChaosCharge",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystChaosCharge",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXSentAerolystChaosCastEnd"
+            }
+        ]
+    }
+}

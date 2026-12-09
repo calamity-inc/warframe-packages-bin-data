@@ -1,0 +1,42 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/Enemies/Mitw/OctoHorrorHands_skel.fbx",
+        "MeshScale": 16,
+        "OverrideMaterial": [
+            "EntratiGuideHorrorHandMat",
+            "EntratiGuideHorrorHandMat"
+        ],
+        "TriggeredAnimationRate": 0.1,
+        "TriggeredAnimation": "/Lotus/Fx/Enemies/Mitw/OctoHorrorHandsA_anim.fbx",
+        "PlayTriggeredAnimOnStart": 1,
+        "StaticDecoOverride": "RO_NEVER",
+        "RandomMeshScale": [
+            0.89999998,
+            1
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "",
+                "Slot": -1,
+                "TimeLength": 6,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0.1,
+                    0.94999999
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "UseDitherDissolve": 1
+    }
+}

@@ -1,0 +1,93 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "DepthSortBias": 5,
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 50
+            }
+        ],
+        "UseParentDissolve": 0,
+        "UseParentVisibility": 0,
+        "DetailLevel": "PQ_MEDIUM",
+        "ApplyColorCustomization": 1,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            0.15000001,
+            1.15
+        ],
+        "Size": [
+            0.5,
+            1.5
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.25
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.89999998
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "GrowthRate": [
+            0.1,
+            0.1
+        ],
+        "EmissionTime": [
+            0.2,
+            0.2
+        ],
+        "SpewCount": [
+            500,
+            500
+        ],
+        "Material": "TscRaknolystChargeSlamLightningMat",
+        "RandomStartFrame": 1,
+        "ColorMin": [
+            255,
+            70,
+            32,
+            255
+        ],
+        "ColorMax": [
+            255,
+            29,
+            29,
+            255
+        ],
+        "RandOrientation": 1,
+        "MeshFullRotation": 1,
+        "Spin": [
+            -0.001,
+            0.001
+        ],
+        "SpinWithDirection": 1,
+        "FadeInOut": [
+            0.1,
+            0.69999999
+        ],
+        "FadeByLife": {
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "Nozzle": "DISC",
+        "NozzleDev": 1,
+        "NozzleSize": 0.1,
+        "Speed": [
+            1,
+            10
+        ],
+        "Drag": 2
+    }
+}

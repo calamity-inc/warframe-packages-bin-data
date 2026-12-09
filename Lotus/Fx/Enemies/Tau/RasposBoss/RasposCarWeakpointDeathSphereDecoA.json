@@ -1,0 +1,77 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/Sphere10.fbx",
+        "MeshScale": 0.02,
+        "OverrideMaterial": [
+            "/Lotus/Fx/PowersuitAbilities/Trapper/OrbitalStrikeActiveEnergyDecoMat"
+        ],
+        "DistortionEffect": 1,
+        "DrawInTransparentPass": 1,
+        "DeadParentInheritanceRule": "NONE",
+        "MaterialFade": [
+            {
+                "Parameter": "Scale",
+                "Slot": -1,
+                "TimeLength": 0.30000001,
+                "Multiplier": 0.34999999,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0.057692301
+                        },
+                        {
+                            "Time": 0.25,
+                            "Value": 0.57217002
+                        },
+                        {
+                            "Time": 0.5,
+                            "Value": 0.97304899
+                        },
+                        {
+                            "Time": 0.75,
+                            "Value": 0.983401
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0.76072901
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0.02,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 1,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 0.30000001,
+                "Multiplier": 6,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "UseTeamEffectsSetting": 1
+    }
+}

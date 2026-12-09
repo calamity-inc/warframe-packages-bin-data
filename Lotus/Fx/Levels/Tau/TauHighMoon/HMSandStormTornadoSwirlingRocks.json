@@ -1,0 +1,74 @@
+{
+    "parent": "/Lotus/Fx/PowersuitAbilities/Alchemist/TransmuteDeviceDecoFireRing",
+    "data": {
+        "UseLightProbes": 1,
+        "UseAmbient": 1,
+        "Mesh": "/Lotus/Fx/Explosions/GroundRockChunksMeshSparse.fbx",
+        "MeshScale": 0.30000001,
+        "OverrideMaterial": [
+            "HMSandStormTornadoSwirlingRocksMat"
+        ],
+        "MaterialParams": [
+            {
+                "name": "SegmentTimer",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.5
+            }
+        ],
+        "TestRotateSpeed": [
+            -370,
+            0,
+            0
+        ],
+        "BoundsExpansion": [
+            5,
+            15,
+            5
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 1,
+                "Multiplier": 1,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "TriggeredMaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 0.25,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ]
+    }
+}

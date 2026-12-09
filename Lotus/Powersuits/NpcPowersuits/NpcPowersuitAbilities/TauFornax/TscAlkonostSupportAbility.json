@@ -1,0 +1,28 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "LocalizeTag": "[HC] TscAlkonostSupportAbility",
+        "LocalizeDescTag": "[HC] Give me a description",
+        "Icon": "/Lotus/Interface/Icons/Abilities/VoltShield.png",
+        "UniquePowerIdentifier": "TSC_ALKONOST_SUPPORT",
+        "Script": {
+            "Script": "TscAlkonostSupportAbility.lua",
+            "Function": "ActivateAbility",
+            "_targetShieldVFX": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAlkonost/TscAlkonostBuffProtectionFX",
+            "_protectedVFX": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAlkonost/TscAlkonostBuffProtectionDeco",
+            "_beamVFX": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientLinkBeam",
+            "_beamConnectSound": "/Lotus/Sounds/Enemies/TauCitySentients/Alkonost/Abilities/TscAlkonostSupportBeamStart",
+            "_beamDisconnectSound": "/Lotus/Sounds/Enemies/TauCitySentients/Alkonost/Abilities/TscAlkonostSupportBeamStop",
+            "_projectionRange": 15,
+            "_breakProjectionRange": 20,
+            "_ignoredAvatarTypes": [
+                "/Lotus/Types/Enemies/TauRainHazardAvatar"
+            ],
+            "_helperType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscAlkonost/Accessories/TscAlkonostSupportHelperHitProxy",
+            "_maxProtections": 4
+        },
+        "EnergyRequiredToActivate": 0,
+        "ActivationXP": 0,
+        "IsPassive": 1
+    }
+}

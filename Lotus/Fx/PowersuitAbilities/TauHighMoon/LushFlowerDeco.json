@@ -1,0 +1,75 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Objects/Tau/SentientMoon/TauHighMoon/Terrain/Foliage/HMxPlantPatchB.fbx",
+        "MeshScale": 2,
+        "OverrideMaterial": [
+            "LushFoliagePlantsA"
+        ],
+        "AcceptsDynamicProjectors": 0,
+        "DeadParentInheritanceRule": "NONE",
+        "IgnoreParentRotation": 1,
+        "Tag": "EffectsDeco",
+        "ScriptInstance": {
+            "Script": "LushEphemera.lua",
+            "Function": "SetScaleByDistanceWithColor",
+            "_Radius": 1,
+            "_RadiusOffset": 0.1,
+            "_MinScale": 0.89999998,
+            "_MaxScale": 0.60000002,
+            "_TintColor0": "TintColor0",
+            "_TintColor1": "TintColor1",
+            "_TintColor2": "",
+            "_TintColor3": ""
+        },
+        "ReplicaRunScriptInstance": 1,
+        "RandomMeshScale": [
+            0.30000001,
+            0.30000001
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 2,
+                "Multiplier": 3,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 1,
+                "IsRepeating": 0
+            }
+        ],
+        "TriggeredMaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 1,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ]
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "parent": "/EE/Types/Game/DamageTrigger",
+    "data": {
+        "DeadParentInheritanceRule": "NONE",
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "Dimensions": [
+            41,
+            1,
+            1
+        ],
+        "Shape": "VES_SPHERE",
+        "Radius": 2.2,
+        "DebugColor": [
+            255,
+            1,
+            1,
+            255
+        ],
+        "TouchSound": "/Lotus/Sounds/Enemies/TauCitySentients/Brachiolyst/Abilities/TscBrachiolystFireHazardDamage",
+        "LocallyControlledAvatarOnly": 1,
+        "IgnoredTypes": [
+            "TscBrachiolystAvatar"
+        ],
+        "RiftStatus": "RS_OUT_RIFT",
+        "AttackData": {
+            "Type": "DT_SENTIENT",
+            "Amount": 10,
+            "ProcChance": 1
+        },
+        "DamageOnEnter": 1,
+        "AvatarOnEnterEffectAttachment": {
+            "Type": "/Lotus/Sounds/Enemies/TauCitySentients/Brachiolyst/Abilities/TscBrachiolystFireHazardDamageSeq"
+        },
+        "DamageOverTimeInterval": 1,
+        "DamageSource": "ATTACHED_PARENT",
+        "DamageAttachedParent": 0,
+        "ScaleDamageByDifficulty": 1,
+        "Faction": "TauSentient"
+    }
+}

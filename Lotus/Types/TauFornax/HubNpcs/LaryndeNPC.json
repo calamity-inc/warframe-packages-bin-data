@@ -1,0 +1,222 @@
+{
+    "parent": "/Lotus/Scripts/TennoCon2026/LotusNpc",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Casino/BellaChrome/BellaChromeHead_skel.fbx",
+        "MeshScale": 1.2,
+        "MirrorDraw": "MF_CULL_FROM_MIRRORS",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_ROOT",
+                "Type": "/Lotus/Types/Game/HubNpcs/HubNpcBlockingVolume",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_ROOT",
+                "Type": "/Lotus/Types/Game/HubNpcs/NpcPushVolumeCapsule",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Sentient/Tau/Casino/BellaChrome/BellaChromeBodyDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HEAD1",
+                "Type": "/Lotus/Characters/Sentient/Tau/Casino/BellaChrome/Cloth/BellaChromeHelmetHangerClothSkeletalCloth",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HEAD1",
+                "Type": "/Lotus/Characters/Sentient/Tau/Casino/BellaChrome/Cloth/BellaChromeHelmetClothSkeletalCloth",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "LaryndeSpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "Tag": "LaryndeNPC",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/TauFornax/LaryndeNpc.lua",
+            "Function": "Update",
+            "_sequencerTags": [
+                "CasinoLaryndeMusicCueLoop",
+                "CasinoLaryndeMusicCueLoopB"
+            ],
+            "_microphoneTag": "BellaMicrophone",
+            "_laryndeSpeakerTag": "/Lotus/Language/TauMafia/BellaChromeName"
+        },
+        "Shape": "VES_SPHERE",
+        "Radius": 3,
+        "SoundEvents": [
+            {
+                "EventName": "SFXLaryndeIdleA",
+                "Sound": "/Lotus/Sounds/Quests/TauSentientCity/Stage05Casino/TauSentientCityLaryndeIdleA",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXLaryndeIdleB",
+                "Sound": "/Lotus/Sounds/Quests/TauSentientCity/Stage05Casino/TauSentientCityLaryndeIdleB",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXLaryndeIdleC",
+                "Sound": "/Lotus/Sounds/Quests/TauSentientCity/Stage05Casino/TauSentientCityLaryndeIdleC",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXLaryndeIdleD",
+                "Sound": "/Lotus/Sounds/Quests/TauSentientCity/Stage05Casino/TauSentientCityLaryndeIdleD",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXLaryndeIdleE",
+                "Sound": "/Lotus/Sounds/Quests/TauSentientCity/Stage05Casino/TauSentientCityLaryndeIdleE",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXLaryndeBeckon",
+                "Sound": "/Lotus/Sounds/Quests/TauSentientCity/Stage05Casino/TauSentientCityLaryndeBeckon",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "InactiveAnimSpeech": [],
+        "ActiveAnimSpeech": [],
+        "InactiveAnims": [
+            "/Lotus/Animations/Tau/BellaChrome/Idle01_anim.fbx",
+            "/Lotus/Animations/Tau/BellaChrome/Idle02_anim.fbx",
+            "/Lotus/Animations/Tau/BellaChrome/Idle03_anim.fbx",
+            "/Lotus/Animations/Tau/BellaChrome/Idle04_anim.fbx"
+        ],
+        "TriggeredAnims": [
+            {
+                "Tag": "Beckon",
+                "AnimList": [
+                    "/Lotus/Animations/Tau/Contextual/LaryndeBeckon_anim.fbx"
+                ]
+            }
+        ],
+        "EnableEyeDarting": 0
+    }
+}

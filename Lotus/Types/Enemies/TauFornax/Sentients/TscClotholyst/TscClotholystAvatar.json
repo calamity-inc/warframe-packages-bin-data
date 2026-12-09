@@ -1,0 +1,334 @@
+{
+    "parent": "/Lotus/Types/Enemies/Infested/InfestedAvatars/ZombieAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Mafia/Bodyguard/Bodyguard_skel.fbx",
+        "MeshScale": 0.5,
+        "OverrideMaterial": [
+            ""
+        ],
+        "AnimateMaster": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Fx/SpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_COG",
+                "Type": "/Lotus/Characters/Sentient/Tau/Mafia/Bodyguard/Cloth/BodyguardCapeSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0.33380699,
+                    0,
+                    0,
+                    0.94264102
+                ],
+                "BoneName": "GAME_L1_LEGPIV",
+                "Type": "/Lotus/Characters/Sentient/Tau/Mafia/Bodyguard/Cloth/BodyguardSkirtLSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0.33380699,
+                    0,
+                    0,
+                    0.94264102
+                ],
+                "BoneName": "GAME_R1_LEGPIV",
+                "Type": "/Lotus/Characters/Sentient/Tau/Mafia/Bodyguard/Cloth/BodyguardSkirtRSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/Lotus/Types/Enemies/Sentients/Clotholyst/ClotholystWalk",
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/Enemies/TauSentientCityEnemiesUtil.lua",
+            "Function": "RainCheck",
+            "_rainCheckDelay": 1,
+            "_rainNetVarName": "IsRaining",
+            "_netVarValue": 1,
+            "_rainEnemyEnhacement": "/Lotus/Types/Enemies/TauFornax/Sentients/SentientFornaxRainEnhancement",
+            "_zoneAttribsRainCovered": "/Lotus/Levels/TauFornax/Templates/TauFornaxInteriorZoneAttribs",
+            "_normalSoundState": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscClotholyst/TscClotholystMaster",
+            "_isRainingSoundState": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscClotholyst/TscClotholystRainMaster",
+            "_rainEnrageSound": "/Lotus/Sounds/Enemies/TauCitySentients/Common/BlackRain/TscSntBlackRainTransform",
+            "_rainHeatMeleeWeapon": "",
+            "_decoAgentType": "",
+            "_rainEnrageAnimation": "/Lotus/Animations/Sentient/Clotholyst/RainEnragedTransition_anim.fbx",
+            "_rainEnrageVFX": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientEnemyRainStartFX",
+            "_enrageAnimEventToWaitFor": "",
+            "_rainEnrageDowntime": 3,
+            "_needTriggeredAnimation": 1,
+            "_rainActiveDelay": [
+                0,
+                4
+            ],
+            "_recastRainCheck": 1,
+            "_decoSleepAnim": "",
+            "_decoSpawnAnim": "",
+            "_animEventToWaitFor": "",
+            "_spawnOffset": [
+                0,
+                0.050000001,
+                0
+            ],
+            "_needTrigger": 1,
+            "_triggerSearchRange": 10,
+            "_rainFaction": "RainMad",
+            "_abilityType": "",
+            "_abilityCooldownDelay": 0,
+            "_summulystRainRightWeapon": "",
+            "_summulystRainLeftWeapon": "",
+            "_esoptrolystSpawnAnim": "",
+            "_esoptrolystSpawnSound": "",
+            "_useBossBar": 0
+        },
+        "HeadBone": "GAME_C1_COG",
+        "UseHeadBoneForEyePosition": 1,
+        "Faction": "TauSentient",
+        "LocTag": "/Lotus/Language/TauMafia/TscClotholystName",
+        "ShortDesc": "/Lotus/Language/TauMafia/TscClotholystDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/Clotholyst.png",
+        "MaxHealth": 375,
+        "VoiceBox": "",
+        "DropTable": "/Lotus/Types/DropTables/TauFornax/TauFornax/SentientCasinoEnemyDropTable",
+        "AgentControllerType": "/Lotus/Types/Enemies/Sentients/Troopers/SentientTrooperAgentController",
+        "AnimControllerType": "TscClotholystAnimTreeController",
+        "DamageControllerType": "TscClotholystDamageController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Sentients/SentientBaseInventory",
+        "MotionControllerType": "/Lotus/Types/Enemies/Sentients/Clotholyst/SentientClotholysttMotionController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                4,
+                0
+            ],
+            "BoneName": "",
+            "Type": "TscClotholystFullBody"
+        },
+        "SoundEvents": [
+            {
+                "EventName": "SFXSntClotholystDiveBombFallWhoosh",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Clotholyst/Abilities/TscClotholystDiveBombFallWhoosh",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SentientClotholystVocalCharge",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Clotholyst/Abilities/TscClotholystShieldCastPre",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTscClotholystClap",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Clotholyst/Abilities/TscClotholystShieldCast",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "ParticleEvents": [
+            {
+                "EventName": "SmashAntiFX",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Sentients/Clotholyst/HammerSlamAnti",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "",
+                "LocalPosition": [
+                    0,
+                    0,
+                    6
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "SmashFX",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Sentients/Clotholyst/HammerClap",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "ATTCH_L1_ARMGEAR",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "HammerGroundFx",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Sentients/Clotholyst/HammerSlam",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "ATTCH_L1_ARMGEAR",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "HammerGroundRFx",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Sentients/Clotholyst/HammerSlam",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "ATTCH_R1_ARMGEAR",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "DropStart",
+                "CancelEventName": "DropEnd",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientDropTrail",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_COG",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "DropEnd",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientDropImpact",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_ROOT",
+                "LocalPosition": [
+                    0,
+                    -1,
+                    0
+                ],
+                "LocalRotation": [
+                    0.5,
+                    0.5,
+                    0.5,
+                    0.5
+                ],
+                "Context": "PEC_ALL"
+            }
+        ],
+        "KillXPReward": 250,
+        "AiDirEncounterScore": 150,
+        "UINameAttachOffset": [
+            0,
+            1.65,
+            0
+        ],
+        "PartialFrozenWarmUpRate": 0.60000002,
+        "FactionResistanceKeyword": "RK_TAU_SENTIENT_FACTION",
+        "DisarmAction": "DA_DAMAGE_ONLY",
+        "ReactionAnims": "/Lotus/Types/Game/ReactionAnims/TscClotholystReactionAnims",
+        "SoundStateContainer": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscClotholyst/TscClotholystSoundStateContainerCommon",
+        "StateSound": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscClotholyst/TscClotholystMaster"
+    }
+}

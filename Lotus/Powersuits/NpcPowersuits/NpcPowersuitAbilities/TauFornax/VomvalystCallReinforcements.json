@@ -1,0 +1,102 @@
+{
+    "parent": "/Lotus/Powersuits/PowersuitAbilities/PlayerPowerSuitAbility",
+    "data": {
+        "LocalizeTag": "[HC] VomvalystCallReinforcements",
+        "LocalizeDescTag": "[HC] Give me a description",
+        "Icon": "/Lotus/Interface/Icons/Abilities/PriestCondemn.png",
+        "Script": {
+            "Script": "VomvalystCallReinforcements.lua",
+            "Function": "ActivateAbility",
+            "_dropshipAgentType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscDropship/SentientLimoDropshipAgent",
+            "_dropshipPassengerType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscSoldato/TscSoldatoAgent",
+            "_reinforcementStartSound": "/Lotus/Sounds/Enemies/TauCitySentients/Vomalyst/TscVomalystReinforcementsStarted",
+            "_spawnDropshipSound": "/Lotus/Sounds/Enemies/TauCitySentients/Vomalyst/TscVomalystReinforcementsCalled",
+            "_telegraphLoopSeq": "/Lotus/Sounds/Enemies/TauCitySentients/Vomalyst/TscVomalystActiveLoopSeq",
+            "_reinforcementMarkerType": "/Lotus/Types/Game/MarkerInfos/1999PlaneConsoleMarkerInfo",
+            "_pulseEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscVomalyst/TscVomalystReinforcementsBeacon",
+            "_passengerBones": [
+                "GAME_R1_PASSREARATTCH2",
+                "GAME_L1_PASSREARATTCH1",
+                "GAME_L1_PASSREARATTCH2",
+                "GAME_R1_PASSREARATTCH1"
+            ],
+            "_driverBones": [
+                "GAME_C1_DRIVERATTCH"
+            ],
+            "_eximusBones": [
+                "GAME_L1_PASSATTCH1",
+                "GAME_R1_PASSATTCH1",
+                "GAME_L1_PASSATTCH2",
+                "GAME_R1_PASSATTCH2"
+            ],
+            "_maxReinforcementCallRadius": 150,
+            "_numberOfEximusToSpawn": 4,
+            "_numberOfPassengerToSpawn": 0,
+            "_minCooldownPeriod": 120,
+            "_maxCooldownPeriod": 180,
+            "_interruptionCooldown": 60,
+            "_abilityCooldown": 180,
+            "_extractionBlockRadius": 20,
+            "_maxApproachTime": 100,
+            "_maxDropOffDistanceFromTarget": 150,
+            "_arrivalDistance": 2,
+            "_callDuration": 15,
+            "_debugMode": 0,
+            "_scriptMoveBlackboardBool": "SCRIPT_MOVE"
+        },
+        "SecondaryScripts": [
+            {
+                "tag": "MonitorReinforcementCall",
+                "executionMode": "EM_ALL",
+                "inheritPrimary": 0,
+                "functionName": "",
+                "scriptInstance": {
+                    "Script": "VomvalystCallReinforcements.lua",
+                    "Function": "MonitorReinforcementCall",
+                    "_dropshipAgentType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscDropship/SentientLimoDropshipAgent",
+                    "_dropshipPassengerType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscSoldato/TscSoldatoAgent",
+                    "_reinforcementStartSound": "/Lotus/Sounds/Enemies/TauCitySentients/Vomalyst/TscVomalystReinforcementsStarted",
+                    "_spawnDropshipSound": "/Lotus/Sounds/Enemies/TauCitySentients/Vomalyst/TscVomalystReinforcementsCalled",
+                    "_telegraphLoopSeq": "/Lotus/Sounds/Enemies/TauCitySentients/Vomalyst/TscVomalystActiveLoopSeq",
+                    "_reinforcementMarkerType": "/Lotus/Types/Game/MarkerInfos/1999PlaneConsoleMarkerInfo",
+                    "_pulseEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscVomalyst/TscVomalystReinforcementsBeacon",
+                    "_passengerBones": [
+                        "GAME_R1_PASSREARATTCH2",
+                        "GAME_L1_PASSREARATTCH1",
+                        "GAME_L1_PASSREARATTCH2",
+                        "GAME_R1_PASSREARATTCH1"
+                    ],
+                    "_driverBones": [
+                        "GAME_C1_DRIVERATTCH"
+                    ],
+                    "_eximusBones": [
+                        "GAME_L1_PASSATTCH1",
+                        "GAME_R1_PASSATTCH1",
+                        "GAME_L1_PASSATTCH2",
+                        "GAME_R1_PASSATTCH2"
+                    ],
+                    "_maxReinforcementCallRadius": 150,
+                    "_numberOfEximusToSpawn": 4,
+                    "_numberOfPassengerToSpawn": 0,
+                    "_minCooldownPeriod": 120,
+                    "_maxCooldownPeriod": 180,
+                    "_interruptionCooldown": 60,
+                    "_abilityCooldown": 180,
+                    "_extractionBlockRadius": 20,
+                    "_maxApproachTime": 100,
+                    "_maxDropOffDistanceFromTarget": 150,
+                    "_arrivalDistance": 2,
+                    "_callDuration": 15,
+                    "_debugMode": 0,
+                    "_scriptMoveBlackboardBool": "SCRIPT_MOVE"
+                }
+            }
+        ],
+        "CooldownDuration": 180,
+        "EnergyRequiredToActivate": 0,
+        "ActivationXP": 25,
+        "IsBlockable": 0,
+        "TurnToTarget": 1,
+        "HideMeleeWeapon": 0
+    }
+}

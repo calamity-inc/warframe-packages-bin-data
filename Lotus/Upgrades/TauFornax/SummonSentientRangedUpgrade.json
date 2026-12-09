@@ -1,0 +1,30 @@
+{
+    "parent": "TauFornaxBaseUpgrade",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauFornaxUpgrades/SummonSentientRangedUpgradeName",
+        "LocalizeDescTag": "",
+        "Icon": "/Lotus/Interface/Icons/TauProgression/Docks/Pair5B.png",
+        "Script": {
+            "Script": "SummonSentientAllies.lua",
+            "Function": "AddSentientSummonToGearwheel",
+            "_summonGearType": [
+                "/Lotus/Types/Restoratives/Consumable/SentientRangedABall",
+                "/Lotus/Types/Restoratives/Consumable/SentientRangedBBall"
+            ],
+            "__summonAgentTypes": [
+                "/Lotus/Types/Enemies/TauFornax/Sentients/TscAerolyst/Ally/TscAerolystAllyAAgent",
+                "/Lotus/Types/Enemies/TauFornax/Sentients/TscAerolyst/Ally/TscAerolystAllyBAgent",
+                "/Lotus/Types/Enemies/TauFornax/Sentients/TscSoldato/Ally/TscSoldatoAllyAgent"
+            ],
+            "_numSoldiers": 2
+        },
+        "EnhancementTag": "/Lotus/Language/TauFornaxUpgrades/SummonSentientRangedUpgradeDesc",
+        "EnhancementTagLocScript": {
+            "Script": "SummonSentientAllies.lua",
+            "Function": "GetDescriptionInfo",
+            "_summonGearType": [],
+            "__summonAgentTypes": [],
+            "_numSoldiers": 4
+        }
+    }
+}

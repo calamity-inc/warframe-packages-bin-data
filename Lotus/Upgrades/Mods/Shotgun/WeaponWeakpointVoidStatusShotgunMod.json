@@ -1,0 +1,53 @@
+{
+    "parent": "/Lotus/Types/Game/LotusArtifactUpgrades/BaseArtifactUpgrade",
+    "data": {
+        "Rarity": "RARE",
+        "MarketMode": "MM_HIDDEN",
+        "LocalizeTag": "/Lotus/Language/Mods/WeaponShotgunWeakpointVoidStatusMod",
+        "Icon": "/Lotus/Interface/Cards/Images/Shotgun/WeaponWeakpointVoidStatusShotgunMod.png",
+        "ExcludeFromCodex": 0,
+        "Upgrades": [
+            {
+                "UpgradeType": "WEAPON_PROC_TIME",
+                "OperationType": "ADD_BASE",
+                "Value": 0,
+                "DamageType": "DT_ANY",
+                "AutoType": 1,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [
+                    "PT_RADIANT"
+                ],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Upgrades/WeaponShotgunWeakpointVoidStatusDesc",
+                "LocKeyWordScript": {
+                    "Script": "/Lotus/Scripts/Mods/WeaponWeakpointVoidStatus.lua",
+                    "Function": "GetAugmentDescriptionInfo"
+                },
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ApplyUpgradesByDefault": 0,
+        "ArtifactPolarity": "AP_TACTIC",
+        "BaseDrain": "QA_HIGH",
+        "FusionLimit": "QA_MEDIUM",
+        "FusionPowerStep": 0.5,
+        "ItemCompatibility": "/Lotus/Weapons/Tenno/Shotgun/LotusShotgun",
+        "Script": {
+            "Script": "/Lotus/Scripts/Mods/WeaponWeakpointVoidStatus.lua",
+            "Function": "WeakpointOnHit"
+        },
+        "UpgradeChance": 1,
+        "ConditionalUpgrades": [
+            "/Lotus/Upgrades/CosmeticEnhancers/Events/OnWeakPointHitShotgunCondition"
+        ]
+    }
+}

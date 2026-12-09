@@ -52,6 +52,58 @@
                 }
             }
         ],
+        "InputEvents": [
+            {
+                "tag": "NotifyAltFire",
+                "inputCode": "SECONDARY_FIRE",
+                "onDown": 1,
+                "scriptInstance": {
+                    "Script": "RangerQuiver.lua",
+                    "Function": "QuiverAltFire",
+                    "_activateAnim": "/Lotus/Animations/Tenno/Movement/Bow/AimReload_anim.fbx",
+                    "_bowAnim": "/Lotus/Weapons/Bow/BowCharge_anim.fbx",
+                    "_chargeAnim": "/Lotus/Animations/Tenno/Movement/Bow/AimChargedLoop_anim.fbx",
+                    "_projectileTypes": [
+                        "/Lotus/Powersuits/Ranger/Projectiles/QuiverDomeArrow",
+                        "/Lotus/Powersuits/Ranger/Projectiles/QuiverZipLineArrow",
+                        "/Lotus/Powersuits/Ranger/Projectiles/QuiverNoiseArrow",
+                        "/Lotus/Powersuits/Ranger/Projectiles/QuiverSleepArrow",
+                        "/Lotus/Powersuits/Ranger/Projectiles/PvPQuiverDomeArrow",
+                        "/Lotus/Powersuits/Ranger/Projectiles/PvPQuiverEMPArrow",
+                        "/Lotus/Powersuits/Ranger/Projectiles/QuiverCrippleArrow",
+                        "/Lotus/Powersuits/Ranger/Projectiles/QuiverCrippleArrow"
+                    ],
+                    "_burstEffects": [],
+                    "_bowDecoType": "/Lotus/Fx/PowersuitAbilities/Ranger/ExhaltedBowDeco",
+                    "_bowDecoNoFadeType": "/Lotus/Fx/PowersuitAbilities/Ranger/ExhaltedBowNoFadeDeco",
+                    "_bowDecoPrimeType": "/Lotus/Fx/PowersuitAbilities/Ranger/ExhaltedBowPrimeDeco",
+                    "_bowDecoNoFadePrimeType": "/Lotus/Fx/PowersuitAbilities/Ranger/ExhaltedBowNoFadePrimeDeco",
+                    "_arrowDecoType": "/Lotus/Fx/PowersuitAbilities/Ranger/ExhaltedArrowDeco",
+                    "_arrowDecoTypeDelayed": "/Lotus/Fx/PowersuitAbilities/Ranger/ExhaltedArrowDecoOnReload",
+                    "_cycleSound": "",
+                    "_domeType": "",
+                    "_cableType": "",
+                    "_cableActionType": "",
+                    "_sleepAttach": "",
+                    "_empFXType": "",
+                    "_crippleFXAttach": "",
+                    "_ignoredCloakingTargets": [],
+                    "_exitDomeEffect": "",
+                    "_exitDomeSound": "",
+                    "_enterDomeEffect": "",
+                    "_enterDomeSound": "",
+                    "_bowDespawnEffect": "",
+                    "_crippleAbilityType": "",
+                    "_empAbilityType": "",
+                    "_domeAbilityType": "",
+                    "_burstEffect": "",
+                    "_projectileIndex": 0,
+                    "_cableAnchorType": "",
+                    "_creatureSleepCaptureAction": "",
+                    "_creatureMaxDistressDistance": 3
+                }
+            }
+        ],
         "NpcCooldownDuration": 50,
         "EnergyRequiredToActivate": 50,
         "AllowToggle": 1,

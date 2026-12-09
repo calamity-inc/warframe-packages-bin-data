@@ -1,0 +1,96 @@
+{
+    "parent": "/EE/Types/Effects/Spawner",
+    "data": {
+        "ReplicationOverride": "RO_ALWAYS",
+        "ReplicateCreator": 1,
+        "Active": 0,
+        "CreatedTypes": [
+            {
+                "Type": "HMSandStormLightningStrikeBurst",
+                "Sound": "",
+                "AttachSound": 1,
+                "Attach": "SELF",
+                "InheritAttachBone": 0,
+                "InheritAttachPosRot": 0,
+                "AttachBone": "",
+                "WorldRotation": 0,
+                "Delay": [
+                    0,
+                    0
+                ],
+                "AutoDestroy": 1,
+                "LifeSpan": [
+                    30,
+                    60
+                ],
+                "Chance": 255,
+                "Force": [
+                    0,
+                    0
+                ],
+                "Torque": [
+                    0,
+                    0
+                ],
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "UseFullRandomRotation": 0,
+                "InheritVelocity": 0,
+                "InheritCreator": 0
+            }
+        ],
+        "IsAutoFire": 1,
+        "OwnChildren": 1,
+        "Mode": "MULTI_SHOT",
+        "AutoDelayRange": [
+            4,
+            9
+        ],
+        "PositionDeviation": [
+            0,
+            8
+        ],
+        "DeviationAxisScale": [
+            1,
+            0,
+            1
+        ],
+        "ApplyColorCustomization": 1,
+        "EffectsColor": [
+            36,
+            103,
+            225,
+            255
+        ],
+        "EffectsSecondaryColor": [
+            32,
+            24,
+            169,
+            255
+        ],
+        "CameraShake": [
+            30,
+            90
+        ],
+        "CameraShakeType": "ST_IMPACT",
+        "CameraShakeRadius": 10,
+        "SurfaceSpawnHitEffect": "/Lotus/Fx/Explosions/Generic/SurfaceHitEffects/ExplosionHitEffectSmallWeak"
+    }
+}

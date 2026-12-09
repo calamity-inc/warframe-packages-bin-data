@@ -1,0 +1,63 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/Sphere10Truncated.fbx",
+        "MeshScale": 3.5,
+        "OverrideMaterial": [
+            "TauWombSwirlDecoMat"
+        ],
+        "DistortionEffect": 1,
+        "DrawInTransparentPass": 1,
+        "VisibleDistortion": 1,
+        "Tag": "TwinSwirlDeco",
+        "TestRotate": 1,
+        "TestRotateSpeed": [
+            -10,
+            0,
+            0
+        ],
+        "RandomMeshScale": [
+            0.69999999,
+            1
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 8,
+                "Multiplier": 5,
+                "FadeRange": [
+                    0.30000001,
+                    0.60000002
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "RandomMaterialParameters": [
+            {
+                "Parameter": "CustomTime",
+                "RandomLow": [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "RandomHigh": [
+                    10,
+                    0,
+                    0,
+                    0
+                ]
+            }
+        ]
+    }
+}

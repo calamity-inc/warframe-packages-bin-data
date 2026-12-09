@@ -1,0 +1,40 @@
+{
+    "parent": "/EE/Types/Engine/SoundSysVolume",
+    "data": {
+        "Enabled": 0,
+        "Shape": "VES_SPHERE",
+        "Radius": 12,
+        "SoundData": {
+            "mixEffectSetup": "MES_MERGE",
+            "mixEffects": [
+                {
+                    "mixEffect": "SnapshotAlbrechtConversation",
+                    "overrideDuckingEnvelope": 0,
+                    "duckingEnvelope": {
+                        "StartDelayTime": 0,
+                        "AttackTime": 0,
+                        "SustainTime": 0,
+                        "DecayTime": 0,
+                        "EarlyDecayTime": 0,
+                        "AttackCurve": {
+                            "Type": "FC_LINEAR",
+                            "K": -1.5
+                        },
+                        "ReleaseCurve": {
+                            "Type": "FC_LINEAR",
+                            "K": -1.5
+                        },
+                        "UseAmplitudeEnvelope": 0,
+                        "AmplitudeMultiplier": 1,
+                        "AmplitudeOffset": 0
+                    }
+                }
+            ],
+            "blendDistance": [
+                7,
+                7,
+                7
+            ]
+        }
+    }
+}

@@ -1,0 +1,114 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscEsoptrolystSiphonGuardAbility.lua",
+            "Function": "ActivateAbility",
+            "_startAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Sword/SwordHealAbilityStart_anim.fbx",
+            "_endAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Sword/SwordHealAbilityEnd_anim.fbx",
+            "_healRecoveryRatio": 0.0089999996,
+            "_healFrequency": 0.5,
+            "_attackRangeMax": 100,
+            "_attackRangeMin": 10,
+            "_shouldDebugDrawRange": 0,
+            "_weakPointType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/SiphonGuardWeakPoint",
+            "_weakPointOffset": [
+                0,
+                0,
+                0
+            ],
+            "_reflectiveHitTopRightDeco": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/ReflectiveTopRightSwordDeco",
+            "_reflectiveHitTopLeftDeco": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/ReflectiveTopLeftSwordDeco",
+            "_reflectiveHitBottomRightDeco": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/ReflectiveBottomRightSwordDeco",
+            "_reflectiveHitBottomLeftDeco": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/ReflectiveBottomLeftSwordDeco",
+            "_weakPointBone": "GAME_C1_HEADEXT2",
+            "_coreShatterAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/CharHitReacts/StaggerFront_anim.fbx",
+            "_guardDuration": 5,
+            "_shatterCoreSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystSiphonGuardCoreShatter",
+            "_castSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystSiphonGuardCast",
+            "_deactivateSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystSiphonGuardEnd",
+            "_healLoopSeq": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystSiphonGuardHealLoopSeq",
+            "_barkSoundTag": "SiphonGuardBark",
+            "_barkInterruptSoundTag": "SiphonGuardInterruptBark",
+            "_startGuardAction": "GuardStart",
+            "_stopGuardAction": "GuardEnd"
+        },
+        "SecondaryScripts": [
+            {
+                "tag": "MaintainGuard",
+                "executionMode": "EM_ALL",
+                "inheritPrimary": 0,
+                "functionName": "",
+                "scriptInstance": {
+                    "Script": "TscEsoptrolystSiphonGuardAbility.lua",
+                    "Function": "MaintainGuard",
+                    "_startAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Sword/SwordHealAbilityStart_anim.fbx",
+                    "_endAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Sword/SwordHealAbilityEnd_anim.fbx",
+                    "_healRecoveryRatio": 0.0099999998,
+                    "_healFrequency": 0.5,
+                    "_attackRangeMax": 100,
+                    "_attackRangeMin": 6,
+                    "_shouldDebugDrawRange": 0,
+                    "_weakPointType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/SiphonGuardWeakPoint",
+                    "_weakPointOffset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "_reflectiveHitTopRightDeco": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/ReflectiveTopRightSwordDeco",
+                    "_reflectiveHitTopLeftDeco": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/ReflectiveTopLeftSwordDeco",
+                    "_reflectiveHitBottomRightDeco": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/ReflectiveBottomRightSwordDeco",
+                    "_reflectiveHitBottomLeftDeco": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/ReflectiveBottomLeftSwordDeco",
+                    "_weakPointBone": "GAME_C1_HEADEXT2",
+                    "_coreShatterAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/CharHitReacts/StaggerFront_anim.fbx",
+                    "_guardDuration": 5,
+                    "_shatterCoreSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystSiphonGuardCoreShatter",
+                    "_castSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystSiphonGuardCast",
+                    "_deactivateSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystSiphonGuardEnd",
+                    "_healLoopSeq": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystSiphonGuardHealLoopSeq",
+                    "_barkSoundTag": "SiphonGuardBark",
+                    "_barkInterruptSoundTag": "SiphonGuardInterruptBark",
+                    "_startGuardAction": "GuardStart",
+                    "_stopGuardAction": "GuardEnd"
+                }
+            }
+        ],
+        "CooldownDuration": 25,
+        "NpcCooldownDuration": 25,
+        "ActivationXP": 0,
+        "EvaluateScript": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXJuggernautSiphonGuardWhoosh",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystSiphonGuardWhoosh",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "ParticleEvents": [
+            {
+                "EventName": "VFXDeflectOn",
+                "CancelEventName": "VFXDeflectOff",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/TscEsoptrolystCDeflectFX",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ]
+    }
+}

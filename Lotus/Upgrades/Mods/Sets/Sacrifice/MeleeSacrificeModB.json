@@ -14,6 +14,7 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 1,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
@@ -30,7 +31,8 @@
                 "ReverseValueSymbol": 0,
                 "SmallerIsBetter": 0,
                 "RoundTo": 0.1,
-                "RoundingMode": "RM_ROUND"
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
             },
             {
                 "UpgradeType": "WEAPON_CRIT_CHANCE",
@@ -39,6 +41,7 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 1,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
@@ -57,7 +60,8 @@
                 "ReverseValueSymbol": 0,
                 "SmallerIsBetter": 0,
                 "RoundTo": 0.1,
-                "RoundingMode": "RM_ROUND"
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
             },
             {
                 "UpgradeType": "GAMEPLAY_FACTION_DAMAGE",
@@ -66,6 +70,7 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 1,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "Sentient",
                 "UpgradeObject": "",
                 "ValidPostures": [],
@@ -82,7 +87,62 @@
                 "ReverseValueSymbol": 0,
                 "SmallerIsBetter": 0,
                 "RoundTo": 0.0099999998,
-                "RoundingMode": "RM_ROUND"
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            },
+            {
+                "UpgradeType": "GAMEPLAY_FACTION_DAMAGE",
+                "OperationType": "STACKING_MULTIPLY",
+                "Value": 0.029999999,
+                "DamageType": "DT_ANY",
+                "AutoType": 1,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "TauSentient",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 1,
+                "DisplayAsPercent": 0,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.0099999998,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            },
+            {
+                "UpgradeType": "GAMEPLAY_FACTION_DAMAGE",
+                "OperationType": "STACKING_MULTIPLY",
+                "Value": 0.029999999,
+                "DamageType": "DT_ANY",
+                "AutoType": 1,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "RainMad",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 1,
+                "DisplayAsPercent": 0,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.0099999998,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
             }
         ],
         "ArtifactPolarity": "AP_UMBRA",

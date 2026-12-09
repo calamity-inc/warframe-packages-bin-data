@@ -1,0 +1,55 @@
+{
+    "parent": "/Lotus/Types/Game/LotusDynamicProjector",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "TintColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0,
+                    0.0077,
+                    1,
+                    1
+                ]
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 3000
+            },
+            {
+                "name": "Expand",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.0080000004
+            }
+        ],
+        "UseParentDissolve": 0,
+        "DeadParentInheritanceRule": "INHERIT",
+        "Material": "/Lotus/Fx/Quests/TauPrequel/12MinuteWar/ConvoyHealingMat",
+        "UseAttachRoot": 0,
+        "TriggeredFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "TimeLength": 1,
+                "Multiplier": 3000,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 0,
+                "IsWorldPosUpdate": 0,
+                "IsRepeating": 0
+            }
+        ]
+    }
+}

@@ -1,0 +1,131 @@
+{
+    "parent": "TscEsoptrolystAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Mafia/Juggernaut/JuggernautE/JuggernautE_skel.fbx",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Fx/SpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE1",
+                "Type": "TscEsoptrolystEnemyMarkerInfo",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ScriptInstance": {
+            "_normalSoundState": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscEsoptrolyst/TscEsoptrolystEMaster",
+            "_isRainingSoundState": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscEsoptrolyst/TscEsoptrolystRainMaster",
+            "_rainEnrageVFX": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientEnemyRainStartFX"
+        },
+        "LocTag": "/Lotus/Language/TauMafia/TscEsoptrolystMageName",
+        "ShortDesc": "/Lotus/Language/TauMafia/TscEsoptrolystMageDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/EsoptrolystE.png",
+        "AnimControllerType": "TscEsoptrolystAnimTreeControllerE",
+        "DamageControllerType": "TscEsoptrolystEDamageController",
+        "ParticleEvents": [
+            {
+                "EventName": "VFXSpawnSphereA",
+                "CancelEventName": "VFXKillSphere",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/TscEsoptrolystEBloomEnergyProjectileSpawnFX",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_R1_WEAPON1",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "VFXSpawnSphereB",
+                "CancelEventName": "VFXKillSphere",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/TscEsoptrolystEBloomEnergyProjectileSpawnFX",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_L1_WEAPON1",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "VFXSpawnSphereC",
+                "CancelEventName": "VFXKillSphere",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/TscEsoptrolystEBloomEnergyProjectileSpawnFX",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_HEAD1",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ],
+        "CodexSecret": 0,
+        "ExcludedFromCodex": 0,
+        "ExcludedFromSimulacrum": 1,
+        "StateSound": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscEsoptrolyst/TscEsoptrolystEMaster"
+    }
+}

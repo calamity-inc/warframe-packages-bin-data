@@ -1,0 +1,103 @@
+{
+    "parent": "/Lotus/Types/Gameplay/Tau/GrappleActionBase",
+    "data": {
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "FornaxGrappleLookTrigger",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "",
+        "CompleteScript": {
+            "Script": "LaunchActionClone.lua",
+            "Function": "GrappleLaunch",
+            "_beamType": "/Lotus/Fx/Enemies/Tau/VesselGiant/VesselGiantGrappleBeam",
+            "_grappleTargetWaypoint": "",
+            "_beamAttachBone": "GAME_R1_WEAPON1",
+            "_throwAnimEvent": "StartGrapple",
+            "_weaponAnim": "/Lotus/Animations/Tenno/Melee/DataFinisher/ParazonGrappleStartWEP_anim.fbx",
+            "_grappleStartAnim": "/Lotus/Animations/Tenno/Melee/DataFinisher/ParazonGrappleStartShort",
+            "_grappleLoopAnim": "/Lotus/Animations/Tenno/Melee/DataFinisher/ParazonGrappleLoop_anim.fbx",
+            "_grappleEndAnim": "/Lotus/Animations/Tenno/Melee/DataFinisher/ParazonGrappleEnd",
+            "_grappleClimbControllerType": "/Lotus/Types/Gameplay/Tau/GrappleActionClimbController",
+            "_leapAnim": "/Lotus/Animations/Tenno/Melee/DataFinisher/ParazonGrappleKickOff_anim.fbx",
+            "_leapEvent": "StompContact",
+            "_cameraShakeEvent": "CameraShakeEndPoint",
+            "_forceAccel": 0,
+            "_forceImpulse": 40,
+            "_decelFactor": 100,
+            "_maxSpeed": 100,
+            "_jumpAngle": 0,
+            "_grappleStartFov": 65,
+            "_leapViewOffset": [
+                0,
+                0,
+                -3.5
+            ],
+            "_leapFovAtten": 1.125,
+            "_parazonImpactFx": "/Lotus/Types/Gameplay/Tau/GrappleImpactBurst",
+            "_parazonImpactAttachBone": "",
+            "_pullInAttachFx": "/Lotus/Fx/Enemies/Tau/VesselGiant/VesselTennoGrappleSpawner",
+            "_leapAttachFx": "/Lotus/Fx/Enemies/Tau/VesselGiant/VesselTennoGrappleSpawnerB",
+            "_cameraColorCorrection": "/Lotus/Fx/ColorGradingData/ChannelingCoolColorGrading",
+            "_killAttachRootAvatar": 0,
+            "_inputFilter": "/Lotus/Types/Gameplay/Tau/GrappleActionInputFilter",
+            "_killDropshipsCloseBySafety": 1,
+            "_killDropshipSafetyRange": 10,
+            "_killInHardMode": 0,
+            "_leapForward": 0,
+            "_teleportInstigatorAvatarToGrapplePosition": 1,
+            "_overridePushVelocity": 0,
+            "_overridePushVelocityAttenuator": [
+                1,
+                1,
+                1
+            ],
+            "_minimumPushVelocity2D": 10,
+            "_overridePushVelocityDecelerationScaler": 1.4,
+            "_targetDisplacementWeight": 0.40000001,
+            "_maxTargetDisplacement": 6,
+            "_boostUpImpulse": 10,
+            "_boostUpAngle": 30,
+            "_earlyStartEndAnimDist": 0,
+            "_isMercy": 0,
+            "_mercyFinisherType": "",
+            "_doThrow": 0,
+            "_throwProjectileType": "",
+            "_throwBone": "",
+            "_throwDeco": "",
+            "_throwDecoOffset": [
+                0,
+                0,
+                0
+            ],
+            "_throwAvatarType": "",
+            "_elementalAmmoUpgradeType": "/Lotus/Powersuits/Frumentarius/BaseElementalAmmoUpgrade",
+            "_startSound": "/Lotus/Sounds/Gameplay/TauSentientCity/ParazonGrapple/TauCityParazonGrappleStart",
+            "_leapSound": "/Lotus/Sounds/Gameplay/TauSentientCity/ParazonGrapple/TauCityParazonGrappleLeap",
+            "_frameImpactSound": "/Lotus/Sounds/Gameplay/TauSentientCity/ParazonGrapple/TauCityParazonGrappleImpact",
+            "_jumpSound": "/Lotus/Sounds/Gameplay/TauSentientCity/ParazonGrapple/TauCityParazonGrappleJump",
+            "_bonusAmmoTime": 0,
+            "_hardModeUpgradeLevelValue": 3
+        },
+        "IsBlockingAction": 0
+    }
+}

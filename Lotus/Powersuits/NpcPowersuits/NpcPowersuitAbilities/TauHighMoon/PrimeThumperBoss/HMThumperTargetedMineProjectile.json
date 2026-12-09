@@ -1,0 +1,123 @@
+{
+    "parent": "/EE/Types/Engine/Projectile",
+    "data": {
+        "Mesh": "/Lotus/Objects/Tau/SentientMoon/Orokin/Gameplay/STMxOroDeathOrbA_skel.fbx",
+        "MeshScale": 0.5,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/Tenno/Archwing/Primary/NokkoArchGun/NokkoArchGunRocketProjTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 7
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/JadeShadowsPart2Mission/Enemies/Ground/Garuda/JS2MGarudaGroundBaseSupport/JS2MGarudaSupportCastTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/DynamicAvatarsPushThrough",
+        "ExplicitMass": 10,
+        "ReplicationOverride": "RO_ALWAYS",
+        "HitEffectThrottleRange": [
+            0,
+            0
+        ],
+        "IgnoreCollisionsWithSameType": 1,
+        "IgnoreTypes": [
+            "/Lotus/Fx/Levels/Tau/TauHighMoon/THMThumperBossShieldDeco",
+            "/Lotus/Types/Enemies/TauHighMoon/PrimeThumperBoss/HMPrimeThumperBossAvatar",
+            "/Lotus/Types/Enemies/TauHighMoon/PrimeThumperBoss/PrimeThumperHeadCapDeco"
+        ],
+        "RayMoveTestRadius": 0.1,
+        "CanBeReflected": 0,
+        "CanBeAttracted": 0,
+        "KinematicMovement": 1,
+        "KinematicInitialSpeed": 0,
+        "KinematicGravity": 1,
+        "SweepRadius": 0.1,
+        "ProjectileReplication": "REPLICATED",
+        "BaseRotation": [
+            -0.70710677,
+            0,
+            0,
+            0.70710677
+        ],
+        "KinematicIgnoredTypes": [
+            "/Lotus/Types/Game/LotusAvatar",
+            "/EE/Types/Engine/HitProxy",
+            "/Lotus/Types/Game/PickUps/LotusPickUp",
+            "/Lotus/Fx/Levels/Tau/TauHighMoon/THMThumperBossShieldDeco",
+            "/Lotus/Types/Enemies/TauHighMoon/PrimeThumperBoss/HMPrimeThumperBossAvatar",
+            "/Lotus/Types/Enemies/TauHighMoon/PrimeThumperBoss/PrimeThumperHeadCapDeco"
+        ],
+        "OnProjectileStartScript": {
+            "Script": "/Lotus/Scripts/WeaponStuff.lua",
+            "Function": "grenadeSound",
+            "_grenadeLaunch": "/Lotus/Sounds/Ambience/OrokinMoon/Gameplay/OrokinEyeGrenadeLaunch"
+        },
+        "OnProjectileContactScript": {
+            "Script": "ThumperBossTargetedMineProjectile.lua",
+            "Function": "ProjectileContact",
+            "_explosionDelay": 4,
+            "_lifeTimeMin": 8,
+            "_lifeTimeMax": 12,
+            "_capExtendTime": 0.25,
+            "_capExtendDistance": 0.5,
+            "_ejectTime": 0.5,
+            "_applyRotationOffsetDuringEject": 0,
+            "_smokeVFX": "",
+            "_destroyVFX": "",
+            "_launchEffect": "",
+            "_launchFinishedEffect": "",
+            "_capOpenSound": "",
+            "_launchSound": "",
+            "_capCloseSound": "",
+            "_loopingSound": "",
+            "_mineHitSound": "",
+            "_capType": "",
+            "_activateTriggerType": "",
+            "_targettingTriggerType": "",
+            "_flashingLightVFXType": "",
+            "_splineType": "",
+            "_mineType": "HMThumperTargetedProximityMine",
+            "_thumperBossAvatarType": "/Lotus/Types/Enemies/TauHighMoon/PrimeThumperBoss/HMPrimeThumperBossAvatar",
+            "_projectileType": "",
+            "_debugDraw": 0
+        },
+        "IgnoreInstigatorUntilBounced": 1
+    }
+}

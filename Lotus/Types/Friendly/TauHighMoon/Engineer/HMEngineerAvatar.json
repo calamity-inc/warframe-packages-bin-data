@@ -1,0 +1,183 @@
+{
+    "parent": "/Lotus/Types/Game/LotusNpcAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Dax/DaxMageMale/DaxMageFace_skel.fbx",
+        "OverrideMaterial": [
+            "/Lotus/Characters/Dax/DaxMageMale/Texture/DaxMageHead"
+        ],
+        "AnimationName": "Guild",
+        "LocalRotation": [
+            0,
+            0.70710677,
+            0,
+            0.70710677
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Dax/DaxMageMale/CGlavineDaxMageMaleSkin/CGlaiveDaxMageMaleBodyDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Dax/DaxMageMale/CGlavineDaxMageMaleSkin/CGlaiveDaxMageMaleHelmetDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ServerChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "HMEngineerMoveAction",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerWalk",
+        "Tag": "HMEngineer",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/GenericSpawnSentinel.lua",
+            "Function": "SpawnSentinel",
+            "_sentinelAgentTypes": [
+                "/Lotus/Types/Friendly/TauHighMoon/Drones/MobDef/HMMobDefDroneAgent"
+            ],
+            "_respawnDelay": 45,
+            "_doChampionSetup": 0,
+            "_champNewEnergyColor": [
+                221,
+                87,
+                35,
+                255
+            ],
+            "_champApplyToWeaponsToo": 1,
+            "_champNightmareDropTable": "/Lotus/Types/DropTables/CorpusChampionTeamADropTable"
+        },
+        "HeadBone": "GAME_C1_HEAD1",
+        "HeadRotation": [
+            270,
+            0,
+            0
+        ],
+        "UseHeadBoneForEyePosition": 1,
+        "CrouchOffset": [
+            0,
+            1.1,
+            0
+        ],
+        "Faction": "Corpus",
+        "LocTag": "/Lotus/Language/TauHighMoon/EngineerNPCName",
+        "ShortDesc": "/Lotus/Language/InfestedMicroplanet/DeployableSpacemanResearcherDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/CrewmanTech.png",
+        "MaxHealth": 60,
+        "VoiceBox": "/Lotus/Sounds/Dialog/Barks/Battle/CorpusCrewmen/CorpusResearcherVoicebox",
+        "DropTable": "/Lotus/Types/DropTables/CorpusDeployableSpacemanAgentDropTable",
+        "AgentControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerAgentController",
+        "AnimControllerType": "HMEngineerAnimTreeController",
+        "WallSlideControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerWallSlideController",
+        "DamageControllerType": "HMRevivableEngineerDamageController",
+        "InputControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerInputController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerInventory",
+        "MotionControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerMotionController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_HIP1",
+            "Type": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/HitProxies/GrineerFullBody"
+        },
+        "FacialMorphScript": {
+            "Script": "/Lotus/Scripts/NPC/FacialMorph.lua",
+            "Function": "OnMorphChangeRequested",
+            "_autoRemovePainMorph": 1
+        },
+        "FacialMorphHeadAttachmentType": "/Lotus/Characters/Grineer/Marine/GrineerHeadMorphsDeco",
+        "MorphName:ALERT": "Morphs.Alert",
+        "MorphName:RAGE": "Morphs.Rage",
+        "MorphName:FEAR": "Morphs.Fear",
+        "MorphName:DEAD": "Morphs.Dead",
+        "MorphName:SMUG": "Morphs.Smug",
+        "MorphName:PAIN": "Morphs.Pain",
+        "KillXPReward": 500,
+        "AiDirEncounterScore": 150,
+        "ExcludedFromSimulacrum": 1,
+        "PartialFrozenWarmUpRate": 0.60000002,
+        "ShouldDieBeforeSelfRevive": 0,
+        "ReactionAnims": "HMDaxEngineerReactionAnims",
+        "DisarmWeapon": "/Lotus/Types/Enemies/Corpus/Spaceman/AIWeek/SpacemanMeleeWeapon",
+        "CanSelfRespawn": 1,
+        "BaseSelfRespawnTime": 30
+    }
+}

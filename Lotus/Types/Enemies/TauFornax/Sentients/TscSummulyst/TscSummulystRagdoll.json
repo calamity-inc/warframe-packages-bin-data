@@ -1,0 +1,35 @@
+{
+    "parent": "/EE/Characters/BoxMan/BoxmanRagdoll",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Dolicholyst/SentientDolicholyst_skel.fbx",
+        "ReplicaRunScriptInstance": 1,
+        "Level": "/Lotus/Characters/Sentient/Dolicholyst/SentientDolicholystROM_physics.fbx",
+        "ContactEffects": [
+            {
+                "HitEffect": "",
+                "VelocityThreshold": 3.5
+            }
+        ],
+        "ContactDamageMultiplier": 7,
+        "RecoverAnims": [
+            "/Lotus/Animations/Sentient/Dolicholyst/GateOpenToIdle_anim.fbx"
+        ],
+        "RecoveryHeight": 1,
+        "DeathEffect": {
+            "Type": "/Lotus/Fx/Enemies/Sentients/SentientDestroyFX",
+            "FadeOutOnDestruction": 1
+        },
+        "BoneHead": "GAME_C1_HEAD1",
+        "BoneNeck": "GAME_C1_NECK2",
+        "BoneSpine": "GAME_C1_COG",
+        "BonePelvis": "GAME_C1_COG",
+        "BoneArmL": "GAME_L1_ARM1",
+        "BoneWristL": "GAME_L1_ARM3",
+        "BoneThighL": "GAME_L1_LEG1",
+        "BoneShinL": "GAME_L1_LEG2",
+        "BoneArmR": "GAME_R1_ARM1",
+        "BoneWristR": "GAME_R1_ARM3",
+        "BoneThighR": "GAME_R1_LEG1",
+        "BoneShinR": "GAME_R1_LEG2"
+    }
+}

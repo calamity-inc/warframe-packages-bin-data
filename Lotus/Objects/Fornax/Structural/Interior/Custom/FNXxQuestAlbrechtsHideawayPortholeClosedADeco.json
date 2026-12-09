@@ -1,0 +1,65 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "Mesh": "FNXxQuestAlbrechtsHideawayPortholeClosedA_skel.fbx",
+        "MotionBlurred": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Levels/Tau/SentientCity/PortholeDroolDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Levels/Tau/SentientCity/PortholeAttach",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/PortholeDeco.lua",
+            "Function": "PortholeUpdate",
+            "_closedIdleAnim": "/Lotus/Animations/Entrati/Porthole/FNXxAptRoomPortholeClosedIdle_anim.fbx",
+            "_openIdleAnim": "/Lotus/Animations/Entrati/Porthole/FNXxAptRoomPortholeOpenIdle_anim.fbx",
+            "_closedToOpenAnim": "/Lotus/Animations/Entrati/Porthole/FNXxAptRoomPortholeClosedToOpen_anim.fbx",
+            "_openToClosedAnim": "/Lotus/Animations/Entrati/Porthole/FNXxAptRoomPortholeOpenToClosed_anim.fbx",
+            "_openDistance": 12
+        },
+        "ReplicaRunScriptInstance": 1,
+        "InitAmbientAnimationAtStart": 1,
+        "SleepOffscreen": 0
+    }
+}

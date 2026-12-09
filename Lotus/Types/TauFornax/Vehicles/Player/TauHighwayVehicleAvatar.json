@@ -1,0 +1,336 @@
+{
+    "parent": "/Lotus/Types/Game/HighwayVehicleAvatar",
+    "data": {
+        "Mesh": "/Lotus/Objects/Sentient/Ships/SentMafiaCar/SentMafiaCar_skel.fbx",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0.25,
+                    3.5
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "HighwayVehicleHeadLight",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ServerChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    -3.8
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "UseHighwayVehicle",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    -3.8
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "UseHighwayVehicleAlt",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Vehicles/TauHighwayVehicle/AstroSeqMaster",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Vehicles/TauHighwayVehicle/TauCarIdleLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    -3.8
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "AutoMountVehicleTrigger",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "TauHighwayVehiclePhysics",
+        "Tag": "PlayerHighwayVehicle",
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/Vehicles/Highway/HighwayVehicle.lua",
+            "Function": "HighwayVehicle",
+            "_focusEntity": "",
+            "_slideFocusEndEntity": "",
+            "_slideStartTime": 0,
+            "_slideEndTime": 1,
+            "_focusDuration": 3,
+            "_cameraRotationSpeedMult": 0.1,
+            "_focusViewOffset": 8,
+            "_viewOffsetTime": 1,
+            "_easeInTime": 1,
+            "_easeOutTime": 1,
+            "_activeEffect": "",
+            "_collisionEffect": "/Lotus/Fx/Levels/Tau/SentientCity/Quest/TauHighwayCollisionEffect",
+            "_collisionFlashProj": "/Lotus/Fx/Levels/Tau/SentientCity/Quest/TauHighwayVehicleCollisionProj",
+            "_vacuumUpgradeSym": "HighwayVacuumUpgrade",
+            "_vaccumRange": 1.5,
+            "_abilityCooldownReductionPerKill": 3
+        },
+        "ReplicationOverride": "RO_ALWAYS",
+        "AllowDynamicThrottling": 0,
+        "EyeOffset": [
+            0,
+            2,
+            0
+        ],
+        "InputFilter": "HighwayVehicleInputFilter",
+        "Faction": "TENNO",
+        "AllowCustomFov": 0,
+        "AnimControllerType": "TauHighwayVehicleAnimController",
+        "CameraControllerType": "HighwayVehicleCameraController",
+        "DamageControllerType": "HighwayPlayerDamageController",
+        "InputControllerType": "HighwayVehicleInputController",
+        "InventoryControllerType": "TauHighwayVehicleInventory",
+        "MotionControllerType": "FlyingHighwayVehicleMotionController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                0,
+                1
+            ],
+            "LocalRotation": [
+                0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "Type": "PlayerHighwayVehicleHitProxy"
+        },
+        "CollisionProxy": {
+            "LocalPosition": [
+                0,
+                0,
+                1
+            ],
+            "LocalRotation": [
+                0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "Type": "PlayerHighwayVehicleHitProxy"
+        },
+        "RecreateCameraControllerOnPlayerChanged": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXTauCarEngineStart",
+                "Sound": "/Lotus/Sounds/Vehicles/TauHighwayVehicle/TauCarEngineStart",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTauCarExitFoley",
+                "Sound": "/Lotus/Sounds/Vehicles/TauHighwayVehicle/TauCarDismountFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "ShowMiniMapMarker": 0,
+        "ShowLevelInHud": 0,
+        "ShowHealthInHud": 0,
+        "FactionResistanceKeyword": "RK_DISABLE_FACTION",
+        "TravelChallengeTag": "HIGHWAY_VEHICLE_TRAVEL_DISTANCE",
+        "FlyingTravelChallengeTag": "HIGHWAY_VEHICLE_TRAVEL_DISTANCE",
+        "RequireSpawnAgent": 0,
+        "MountActionType": "UseHighwayVehicle",
+        "OnSkiffTennoAnimController": "/Lotus/Types/TauFornax/Vehicles/TennoOnHighwayVehicleAnimController",
+        "GetOffAnimation": "/Lotus/Animations/Tau/Contextual/SentientMafiaCarExit_anim.fbx",
+        "PlayerMountVehicleAnim": "/Lotus/Animations/Tau/Contextual/SentientMafiaCarEntry_anim.fbx",
+        "TeleportAtEndOfMount": 1,
+        "MountAnimationEndEventSymbol": "VehicleMountEnd",
+        "DismountAnimationEndEventSymbol": "VehicleDismountEnd",
+        "HijackingAnimationEndEventSymbol": "HijackingCompleted",
+        "ActionFinishedSymbol": "IDLE",
+        "PlaySyncedBlockingDismount": 1,
+        "QuickMountCameraTransitionTime": 2,
+        "AttachOffsetFromAnimTransform": 1,
+        "KeepMomentumOnDismount": 0,
+        "ActiveRider": 1,
+        "ActiveRiderForceWeapon": "ARW_NONE",
+        "ActiveRiderCamera": "",
+        "IncludeUpgradesFromRider": 0,
+        "EquipWeaponOnMount": 0,
+        "AllowRiderWeaponSwitching": 0,
+        "MaintainRiderWeaponSwitching": 0,
+        "DontSwitchValidWeapon": 0,
+        "AllowedWeaponTypes": [],
+        "MountScript": {
+            "Script": "/Lotus/Types/Vehicles/Highway/HighwayVehicle.lua",
+            "Function": "OnMount",
+            "_focusEntity": "",
+            "_slideFocusEndEntity": "",
+            "_slideStartTime": 0,
+            "_slideEndTime": 1,
+            "_focusDuration": 3,
+            "_cameraRotationSpeedMult": 0.1,
+            "_focusViewOffset": 8,
+            "_viewOffsetTime": 1,
+            "_easeInTime": 1,
+            "_easeOutTime": 1,
+            "_activeEffect": "",
+            "_collisionEffect": "",
+            "_collisionFlashProj": "",
+            "_vacuumUpgradeSym": "HighwayVacuumUpgrade",
+            "_vaccumRange": 1.5,
+            "_abilityCooldownReductionPerKill": 3
+        },
+        "DismountScript": {
+            "Script": "/Lotus/Types/Vehicles/Highway/HighwayVehicle.lua",
+            "Function": "OnDismount",
+            "_focusEntity": "",
+            "_slideFocusEndEntity": "",
+            "_slideStartTime": 0,
+            "_slideEndTime": 1,
+            "_focusDuration": 3,
+            "_cameraRotationSpeedMult": 0.1,
+            "_focusViewOffset": 8,
+            "_viewOffsetTime": 1,
+            "_easeInTime": 1,
+            "_easeOutTime": 1,
+            "_activeEffect": "",
+            "_collisionEffect": "",
+            "_collisionFlashProj": "",
+            "_vacuumUpgradeSym": "HighwayVacuumUpgrade",
+            "_vaccumRange": 1.5,
+            "_abilityCooldownReductionPerKill": 3
+        },
+        "SetupMountAnimScript": {
+            "Script": "/Lotus/Types/Vehicles/Highway/HighwayVehicle.lua",
+            "Function": "SetupMountAnim",
+            "_focusEntity": "",
+            "_slideFocusEndEntity": "",
+            "_slideStartTime": 0,
+            "_slideEndTime": 1,
+            "_focusDuration": 3,
+            "_cameraRotationSpeedMult": 0.1,
+            "_focusViewOffset": 8,
+            "_viewOffsetTime": 1,
+            "_easeInTime": 1,
+            "_easeOutTime": 1,
+            "_activeEffect": "",
+            "_collisionEffect": "",
+            "_collisionFlashProj": "",
+            "_vacuumUpgradeSym": "HighwayVacuumUpgrade",
+            "_vaccumRange": 1.5,
+            "_abilityCooldownReductionPerKill": 3
+        },
+        "SetupDismountAnimScript": {
+            "Script": "/Lotus/Types/Vehicles/Highway/HighwayVehicle.lua",
+            "Function": "SetupDismountAnim",
+            "_focusEntity": "",
+            "_slideFocusEndEntity": "",
+            "_slideStartTime": 0,
+            "_slideEndTime": 1,
+            "_focusDuration": 3,
+            "_cameraRotationSpeedMult": 0.1,
+            "_focusViewOffset": 8,
+            "_viewOffsetTime": 1,
+            "_easeInTime": 1,
+            "_easeOutTime": 1,
+            "_activeEffect": "",
+            "_collisionEffect": "",
+            "_collisionFlashProj": "",
+            "_vacuumUpgradeSym": "HighwayVacuumUpgrade",
+            "_vaccumRange": 1.5,
+            "_abilityCooldownReductionPerKill": 3
+        }
+    }
+}

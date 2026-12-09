@@ -1,0 +1,329 @@
+{
+    "parent": "/Lotus/Types/NeutralCreatures/ErsatzHorse/ErsatzHorseGearSummonAvatar",
+    "data": {
+        "InputControllerType": "DagathHorseAugmentSummonInputController",
+        "MotionControllerType": "DagathHorseAugmentSummonMotionController",
+        "SoundEvents": [
+            {
+                "EventName": "ErsatzHorseGallopStart",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/FoleyActions/DuviriHorseGallopStartWhip",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "ErsatzHorseIdleEnd",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/FoleyActions/DuviriHorseTrotStartWhip",
+                "Chance": 1,
+                "Period": 2,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "ErsatzHorseGallopEnd",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/FoleyActions/DuviriHorseGallopBrakes",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "ErsatzHorseTrotEnd",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/FoleyActions/DuviriHorseBrakesTrot",
+                "Chance": 0.60000002,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTrotLand",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/FoleyActions/DuviriHorseJumpLandTrot",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXGallopLand",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/FoleyActions/DuviriHorseJumpLandGallop",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXWingsFlapBoost",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Glide/DuviriHorseGlideWingFlapFlightBoost",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriHorseSummonMount",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/FoleyActions/DuviriHorseFoleyMount",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriHorseMountNeigh",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Vocals/DuviriHorseVocalMountNeigh",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriHorseSummonStinger",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/FoleyActions/DuviriHorseSummon",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXWingFlyForwardOne",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Glide/DuviriHorseGlideWingFlyForwardOne",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXWingFlyForwardOneStop"
+            },
+            {
+                "EventName": "SFXWingsRetract",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Glide/DuviriHorseGlideWingsRetract",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXGlideStartJump",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/FoleyActions/DuviriHorseJumpHeavyDouble",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXGlideStartJumpScream",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Vocals/DuviriHorseVocalScreechJump",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXFlyForwardGrunt",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Vocals/DuviriHorseVocalScreech",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXWingsExpand",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Glide/DuviriHorseGlideStart",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "ErsatzHorseGallopStart",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Vocals/DuviriHorseVocalScreech",
+                "Chance": 0.5,
+                "Period": 3,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXIdleJumpScreech",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Vocals/DuviriHorseVocalIdleScreechJump",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXIdleScreech",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Vocals/DuviriHorseVocalIdleScreech",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXIdleScreechSettle",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Vocals/DuviriHorseVocalIdleScreechSettle",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXIdleTwo",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Idles/DuviriHorseIdleTwo",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXIdleCancel"
+            },
+            {
+                "EventName": "SFXIdleThree",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Idles/DuviriHorseIdleThree",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXIdleCancel"
+            },
+            {
+                "EventName": "SFXIdleFiveWings",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Idles/DuviriHorseIdleFiveWings",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXIdleCancel"
+            },
+            {
+                "EventName": "SFXIdleSix",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Idles/DuviriHorseIdleSix",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXIdleCancel"
+            },
+            {
+                "EventName": "SFXIdleSeven",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Idles/DuviriHorseIdleSeven",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXIdleCancel"
+            },
+            {
+                "EventName": "SFXIdleGrazing",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Idles/DuviriHorseIdleGrazing",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXIdleCancel"
+            },
+            {
+                "EventName": "SFXIdleRodeo",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Idles/DuviriHorseIdleRodeo",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXIdleCancel"
+            },
+            {
+                "EventName": "SFXIdleRodeoShort",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Idles/DuviriHorseIdleRodeoShort",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXIdleCancel"
+            },
+            {
+                "EventName": "SFXDeathFront",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Idles/DuviriHorseDeathFront",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXJumpHeavyLand",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/FoleyActions/DuviriHorseJumpLandHeavy",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXJumpHeavyLandAccent",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/FoleyActions/DuviriHorseJumpLandHeavyAccent",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBarrelRollLaunch",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/FoleyActions/DuviriHorseJumpBarrelRoll",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "DodgeRollFinished"
+            },
+            {
+                "EventName": "SFXBulletJump",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Glide/DuviriHorseGlideStart",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXHorseWingsDeploy",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Glide/DuviriHorseGlideStart",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBulletJumpVocal",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Vocals/DuviriHorseGlideStartScreech",
+                "Chance": 0.5,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXHorseWingsDeployVocal",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Vocals/DuviriHorseGlideStartScreech",
+                "Chance": 0.5,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXHorseWingFlap",
+                "Sound": "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Glide/DuviriHorseGlideWingFlapAmbient",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDagathHorseHoovesLand",
+                "Sound": "/Lotus/Sounds/Warframes/Dagath/DagathUnyieldingGallopHoovesLandAugment",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDagathHorseHoovesStomp",
+                "Sound": "/Lotus/Sounds/Warframes/Dagath/DagathUnyieldingGallopHoovesStomp",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "ForwardDamageToRider": 1,
+        "BelongToExclusivePlayer": 1,
+        "GetOffMidairAnimation": "/Lotus/Animations/Creatures/ErstazHorse/DismountForward02_anim.fbx",
+        "MaintainRiderWeaponSwitching": 0,
+        "DismountScript": {
+            "_dismountAbilityType": "DagathHorseAugmentSummonDismountAbility"
+        },
+        "AllowCompanions": 1
+    }
+}

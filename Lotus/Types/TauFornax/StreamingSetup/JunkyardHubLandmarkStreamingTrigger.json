@@ -1,0 +1,46 @@
+{
+    "parent": "/Lotus/Levels/Proc/CivilianHubs/LandscapeToTownTrigger",
+    "data": {
+        "Tag": "StreamTownJunkyard",
+        "Dimensions": [
+            28.25,
+            16,
+            17.75
+        ],
+        "OnFirstTouchedScript": {
+            "_eidolonExtractionTeleportOffset": [
+                0.4,
+                -6.5,
+                2.6
+            ],
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingLandmarkJunkyard/Scope",
+            "_hubNodeTag": "FornaxJunkyardHub2",
+            "_tagPostFix": "Junkyard",
+            "_requireCompletionToExtract": 1
+        },
+        "OnEmptiedScript": {
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingLandmarkJunkyard/Scope",
+            "_hubNodeTag": "FornaxJunkyardHub2",
+            "_tagPostFix": "Junkyard"
+        },
+        "OnFullScript": {
+            "_levelToStream": "/Lotus/Levels/Proc/TauFornax/JunkyardHub",
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingLandmarkJunkyard/Scope",
+            "_hubNodeTag": "FornaxJunkyardHub2",
+            "_tagPostFix": "Junkyard"
+        },
+        "ReplicatedScript": {
+            "_levelToStream": "/Lotus/Levels/Proc/TauFornax/JunkyardHub",
+            "_streamingOffset": [
+                0,
+                1,
+                0
+            ],
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingLandmarkJunkyard/Scope",
+            "_hubNodeTag": "FornaxJunkyardHub2",
+            "_doorCloseTime": 2.5999999,
+            "_tagPostFix": "Junkyard",
+            "_requireCompletionToExtract": 1
+        }
+    }
+}

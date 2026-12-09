@@ -1,0 +1,594 @@
+{
+    "parent": "/Lotus/Types/Game/LotusWeaponCustomization",
+    "data": {
+        "PickUpText": "",
+        "Equipable": 0,
+        "MarketMode": "MM_VISIBLE",
+        "PremiumPrice": 45,
+        "LocalizeTag": "/Lotus/Language/Deluxe/KoumeiDeluxeNaginataName",
+        "LocalizeDescTag": "/Lotus/Language/Deluxe/KoumeiDeluxeNaginataDesc",
+        "Icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/KoumeiDeluxeNaginataSkin.png",
+        "ExcludeFromCodex": 0,
+        "OverrideDateAddedToManifest": 1796821200,
+        "AvailableOnPvp": 1,
+        "Weapon": "/Lotus/Weapons/Tenno/Melee/LotusPolearm",
+        "THIRD_PERSON_Attachment": {
+            "ForceRemoveAutoChildren": 1,
+            "AppliesToWeaponAttachment": 1,
+            "UpgradeAutoChildren": [
+                {
+                    "LocalPosition": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "LocalRotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "BoneName": "NaginataDangle",
+                    "Type": "/Lotus/Weapons/Tenno/Melee/Polearms/KoumeiDeluxeNaginata/Cloth/KoumeiDeluxeNaginataClothSkeletalClothEx",
+                    "Chance": 255,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0,
+                    "Scale": 1
+                },
+                {
+                    "LocalPosition": [
+                        0.2,
+                        0,
+                        0
+                    ],
+                    "LocalRotation": [
+                        0,
+                        0,
+                        0.70710677,
+                        0.70710677
+                    ],
+                    "BoneName": "GAME_C1_UPPOLE2",
+                    "Type": "/Lotus/Fx/Weapons/Melee/Clean/Trails/Uniques/KoumeiDeluxeNaginata/TrailBladeNaginata",
+                    "Chance": 255,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0,
+                    "Scale": 1
+                },
+                {
+                    "LocalPosition": [
+                        -0.075000003,
+                        0,
+                        0
+                    ],
+                    "LocalRotation": [
+                        0,
+                        0,
+                        0.70710677,
+                        0.70710677
+                    ],
+                    "BoneName": "GAME_C1_UPPOLE2",
+                    "Type": "/Lotus/Fx/Weapons/Melee/Clean/Trails/TrailBlade035Distortion",
+                    "Chance": 255,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0,
+                    "Scale": 1
+                }
+            ],
+            "InitialAnimationOverride": "/Lotus/Weapons/Tenno/Melee/Polearms/KoumeiDeluxeNaginata/KoumeiNaginataIdle_anim.fbx",
+            "OnEnterOverrides": [
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "/Lotus/Weapons/Tenno/Melee/Polearms/KoumeiDeluxeNaginata/KoumeiNaginataClosed_anim.fbx",
+                        "state": "WS_READY",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "EXTRA2",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "/Lotus/Weapons/Tenno/Melee/Polearms/KoumeiDeluxeNaginata/KoumeiNaginataClosed_anim.fbx",
+                        "state": "WS_DORMANT",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "/Lotus/Weapons/Tenno/Melee/Polearms/KoumeiDeluxeNaginata/KoumeiNaginataIdle_anim.fbx",
+                        "state": "WS_FIRE",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                }
+            ],
+            "OnAnimEventOverrides": [
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "/Lotus/Weapons/Tenno/Melee/Polearms/KoumeiDeluxeNaginata/KoumeiNaginataOpenToCollapse_anim.fbx",
+                        "name": "PolearmOpenToClose",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "/Lotus/Weapons/Tenno/Melee/Polearms/KoumeiDeluxeNaginata/KoumeiNaginataCollapseToOpen_anim.fbx",
+                        "name": "PolearmCloseToOpen",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "/Lotus/Weapons/Tenno/Melee/Polearms/KoumeiDeluxeNaginata/KoumeiNaginataClosed_anim.fbx",
+                        "name": "WeaponForceClosed",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "/Lotus/Weapons/Tenno/Melee/Polearms/KoumeiDeluxeNaginata/KoumeiNaginataIdle_anim.fbx",
+                        "name": "WeaponForceOpen",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                }
+            ]
+        },
+        "THIRD_PERSON_MeshOverride": "/Lotus/Weapons/Tenno/Melee/Polearms/KoumeiDeluxeNaginata/KoumeiDeluxeNaginata_skel.fbx",
+        "OverrideMeshScale": 1,
+        "MeshScale": 0.85000002,
+        "UpgradeSkinOverride": "KoumeiDeluxeNaginataWeaponSkin",
+        "ElementalAttachments": [
+            {
+                "AttachBone": "GAME_C1_ROOT",
+                "EmitterMesh": "/Lotus/Weapons/Tenno/Melee/Staff/MonkSpade/NovaDeluxeStaffSkin/Fx/NovaDeluxeStaffParticleEmit.fbx",
+                "PointsMap": "/Lotus/Weapons/Tenno/Melee/Staff/MonkSpade/NovaDeluxeStaffSkin/Fx/NovaDeluxeStaffParticleEmit_p.png",
+                "EmissionScale": 1
+            }
+        ],
+        "ApplyEnergyColor": 1,
+        "DefaultEnergyColor": [
+            67,
+            183,
+            222,
+            255
+        ],
+        "DefaultEnergyColor1": [
+            0,
+            0,
+            0,
+            255
+        ],
+        "DefaultCustomizationOverrides": {
+            "Neckwear": {
+                "MAIN_HAND": [
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0,
+                            0,
+                            -0.70710677,
+                            0.70710677
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 0,
+                        "Scale": 1
+                    },
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            0,
+                            -0.1,
+                            0
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0,
+                            0,
+                            -0.70710677,
+                            0.70710677
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 0,
+                        "Scale": 1
+                    },
+                    {
+                        "BoneOverride": "INVALID",
+                        "PosOffset": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 0,
+                        "Scale": 1
+                    }
+                ]
+            }
+        }
+    }
+}

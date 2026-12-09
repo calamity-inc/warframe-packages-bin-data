@@ -1,0 +1,88 @@
+{
+    "parent": "/EE/Types/Engine/DeferredDecalProjector",
+    "data": {
+        "CullDissolveRatio": 0,
+        "MaterialParams": [
+            {
+                "name": "RingThickness",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.1
+            }
+        ],
+        "UseHZBOcclusionCulling": 0,
+        "IsStatic": 0,
+        "Material": "HMAssassinationTelegraphDecalMat",
+        "Width": 160,
+        "Height": 160,
+        "Length": 50,
+        "DiscardAngle": 180,
+        "IsEffectsMaterial": 1,
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "TimeLength": 1.2,
+                "Multiplier": 2000,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0.00054171198,
+                            "Value": 1.002924
+                        },
+                        {
+                            "Time": 0.238895,
+                            "Value": 0.75
+                        },
+                        {
+                            "Time": 0.34832099,
+                            "Value": 0.277778
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0
+                        }
+                    ],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 1
+            },
+            {
+                "Parameter": "RingParams",
+                "TimeLength": 1.2,
+                "Multiplier": 0.80000001,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.5,
+                            "Value": 0.66959101
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0.98830402
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 0
+            }
+        ]
+    }
+}

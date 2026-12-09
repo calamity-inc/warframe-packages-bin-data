@@ -1,0 +1,194 @@
+{
+    "parent": "LotusHubNpcEntity",
+    "data": {
+        "Mesh": "/Lotus/Characters/Dax/Naressh/NaresshHead_skel.fbx",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Dax/Naressh/NaresshBodyDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Dax/Naressh/NaresshHelmetDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    1,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_ROOT",
+                "Type": "/Lotus/Types/Game/HubNpcs/HubNpcBlockingVolume",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0.5,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_ROOT",
+                "Type": "/Lotus/Types/Game/HubNpcs/NpcPushVolumeCapsule",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HEAD1",
+                "Type": "/Lotus/Characters/Dax/Naressh/NaresshHairDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "Tag": "NaresshNPC",
+        "Shape": "VES_SPHERE",
+        "Radius": 6,
+        "OnlyCountPlayerControlledAvatars": 1,
+        "SoundEvents": [
+            {
+                "EventName": "SFXPeritaHubNpcFootStepA",
+                "Sound": "/Lotus/Sounds/Ambience/TauPeritaMoon/TauPeritaMoonHubNpcMetalStep",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXPeritaHubNpcFootStepB",
+                "Sound": "/Lotus/Sounds/Ambience/TauPeritaMoon/TauPeritaMoonHubNpcMetalStep",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXPeritaHubNpcFootStepC",
+                "Sound": "/Lotus/Sounds/Ambience/TauPeritaMoon/TauPeritaMoonHubNpcMetalStep",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "ActivateAnimSpeech": [
+            {
+                "AnimList": [
+                    "/Lotus/Animations/TauHighMoon/Hub/Naressh/NaresshInactiveToActive_anim.fbx"
+                ],
+                "SpeechList": []
+            }
+        ],
+        "DeactivateAnimSpeech": [
+            {
+                "AnimList": [
+                    "/Lotus/Animations/TauHighMoon/Hub/Naressh/NaresshActiveToInactive_anim.fbx"
+                ],
+                "SpeechList": []
+            }
+        ],
+        "InactiveAnims": [
+            "/Lotus/Animations/TauHighMoon/Hub/Naressh/NaresshInactiveIdle_anim.fbx"
+        ],
+        "ActiveAnims": [
+            "/Lotus/Animations/TauHighMoon/Hub/Naressh/NaresshActiveIdle_anim.fbx"
+        ],
+        "SpeechCooldown": [
+            15,
+            20
+        ],
+        "EnableSpeechNearbyOnly": 1,
+        "SpeechReactivateCooldown": [
+            5,
+            5
+        ],
+        "maxTrackingAngle": 74.999977,
+        "HeadClampMin": [
+            -65,
+            -30,
+            0
+        ],
+        "HeadClampMax": [
+            65,
+            30,
+            0
+        ],
+        "HeadTrackBlendWeight": 0.69999999,
+        "HeadTrackHeadBoneWeight": 0.60000002,
+        "EnableEyeDarting": 0
+    }
+}

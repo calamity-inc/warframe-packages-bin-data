@@ -1,0 +1,76 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "ReceivesShadows": 1,
+        "ShadowLightmaps": 1,
+        "ShadowDynamics": 1,
+        "UseAmbient": 1,
+        "SharpenSH": 1,
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Addicts/Vulchie/Vulchie_skel.fbx",
+        "MotionBlurred": 1,
+        "AnimationName": "Vulchie",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HIP1",
+                "Type": "/Lotus/Characters/Sentient/Tau/Addicts/Vulchie/VulchieFxSkirtSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ParticleEvents": [
+            {
+                "EventName": "SecondSentDeath",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Sentients/SentientDeathFX",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_SPINE5",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ],
+        "ScriptEvents": [
+            {
+                "EventName": "",
+                "ExecuteScript": {
+                    "Script": ""
+                }
+            }
+        ],
+        "AmbientAnimation": "/Lotus/Animations/Tenno/Emotes/LegendaryBrysko/WarframeSkinSwapBrysko_anim.fbx",
+        "InitAmbientAnimationAtStart": 1,
+        "BoundsExpansion": [
+            2,
+            2,
+            2
+        ],
+        "InheritCreatorColors": 1
+    }
+}

@@ -1,0 +1,95 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/Sphere10.fbx",
+        "MeshScale": 2,
+        "OverrideMaterial": [
+            "FNXxBountyPortalGlowMat"
+        ],
+        "MaterialParams": [
+            {
+                "name": "TintColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.64999998,
+                    0.46000001,
+                    0.33000001,
+                    1
+                ]
+            }
+        ],
+        "UseParentVisibility": 0,
+        "IgnoreParentRotation": 1,
+        "TestRotateMode": "TRM_AUTONOMOUS",
+        "TestRotateSpeed": [
+            5,
+            25,
+            0
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 3,
+                "Multiplier": 4,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0.5
+                        },
+                        {
+                            "Time": 0.25,
+                            "Value": 0.67411399
+                        },
+                        {
+                            "Time": 0.5,
+                            "Value": 0.97900701
+                        },
+                        {
+                            "Time": 0.75,
+                            "Value": 0.60813701
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0.5
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 3,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 1,
+                "IsRepeating": 1
+            },
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 3,
+                "Multiplier": 2,
+                "FadeRange": [
+                    0.2,
+                    0.40000001
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0.5,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 1
+            }
+        ],
+        "UseFirstFadeCurveAsMaster": 1
+    }
+}

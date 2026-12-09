@@ -1,0 +1,193 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "ReceivesShadows": 1,
+        "ShadowLightmaps": 1,
+        "ShadowDynamics": 1,
+        "UseAmbient": 1,
+        "SharpenSH": 1,
+        "Mesh": "/Lotus/Characters/Tenno/Brysko/Props/BryskoCigar_skel.fbx",
+        "MotionBlurred": 1,
+        "AnimationName": "BryskoCigar",
+        "ScriptInstance": {
+            "Script": "/Lotus/Powersuits/Brysko/BryskoPassive.lua",
+            "Function": "TintCigar",
+            "_houndAgentType": "",
+            "_houndSpawnAnim": "",
+            "_houndReviveAnim": "",
+            "_houndSuitType": "",
+            "_controllableHoundAvatarType": "",
+            "_controllableHoundSuitType": "",
+            "_customDC": "",
+            "_predeathExitSubTree": "",
+            "_revivePickupType": "",
+            "_revivePickupDecoType": "",
+            "_revivePickupMarkerInfo": "",
+            "_corelessMeshRes": "",
+            "_guideAgentType": "",
+            "_guideAgentDecoType": "",
+            "_colorCorrection": "",
+            "_reviveCoreFx": "",
+            "_reviveHoundFx": "",
+            "_reviveEndFx": "",
+            "_reviveFlyerFx": "",
+            "_deathEffect": "",
+            "_reviveFailedSound": "",
+            "_reviveSuccessSound": "",
+            "_reviveSuccessRemoteSound": "",
+            "_reviveStartSound": "",
+            "_reviveHowlSound": "",
+            "_reviveInitiateSound": "",
+            "_reviveRiserSound": "",
+            "_houndRespawnSound": "",
+            "_houndRespawnBarkSound": "",
+            "_houndRespawnWhistleSound": "",
+            "_houndSpawnBarkSound": "",
+            "_allyVisionProjType": "",
+            "_endingSeqType": "",
+            "_movementSeqType": "",
+            "_runeLoopSeqType": ""
+        },
+        "ParticleEvents": [
+            {
+                "EventName": "RevolverDraw",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoCigarSmokeTrail",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_CIG",
+                "LocalPosition": [
+                    0,
+                    0.0099999998,
+                    0.079999998
+                ],
+                "LocalRotation": [
+                    0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "RevolverDraw",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoCigarSmokeA",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_CIG",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0.02
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "RevolverDraw",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoCigarSmokePuffs",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_CIG",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0.02
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "CigarExhale",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoCigarExhaleFX",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_JAW2",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    -0.92387998,
+                    0,
+                    0.38268301
+                ],
+                "Context": "PEC_ALL"
+            }
+        ],
+        "ScriptEvents": [
+            {
+                "EventName": "",
+                "ExecuteScript": {
+                    "Script": ""
+                }
+            }
+        ],
+        "AmbientAnimation": "/Lotus/Animations/Tenno/Emotes/LegendaryBrysko/WarframeSkinSwapBrysko_anim.fbx",
+        "InitAmbientAnimationAtStart": 1,
+        "BoundsExpansion": [
+            2,
+            2,
+            2
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 7,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.1,
+                            "Value": 1
+                        },
+                        {
+                            "Time": 0.89999998,
+                            "Value": 1
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0
+                        }
+                    ],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "InheritCreatorColors": 1
+    }
+}

@@ -1,0 +1,75 @@
+{
+    "parent": "/Lotus/Types/Game/InjuryHandlers/DamageProc",
+    "data": {
+        "EvaluatorTypes": [
+            "DefaultSentientSlashEvaluator"
+        ],
+        "CanBlockInjury": 1,
+        "ProcEffects": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/Procs/TauSlashBurst",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1,
+                "AttachEffectAtHitPoint": 1,
+                "AttachToHeadBone": 0,
+                "ApplyRangeAsMeshScale": 0
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/Procs/TauSlashActive",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1,
+                "AttachEffectAtHitPoint": 0,
+                "AttachToHeadBone": 1,
+                "ApplyRangeAsMeshScale": 0
+            }
+        ],
+        "StackStyle": "OneInstancePerHit",
+        "MaxStacks": 10,
+        "Duration": 8,
+        "OnDeathScript": {
+            "Script": "PowerupProc.lua",
+            "Function": "SentientSlashOnDeath",
+            "_healthOrbType": "/Lotus/Types/PickUps/HealthIncrease",
+            "_healthOrbChance": 0.2,
+            "_healthDropEffect": "/Lotus/Fx/Gameplay/Pickups/HealthOrbPickup",
+            "_energyOrbType": "/Lotus/Types/PickUps/EnergyIncreaseSmall",
+            "_energyOrbChance": 0.050000001,
+            "_energyDropEffect": "/Lotus/Fx/Gameplay/Pickups/EnergyOrbPickupAppear",
+            "_combinedEffect": "/Lotus/Fx/Weapons/Procs/TauSlashBurst"
+        }
+    }
+}

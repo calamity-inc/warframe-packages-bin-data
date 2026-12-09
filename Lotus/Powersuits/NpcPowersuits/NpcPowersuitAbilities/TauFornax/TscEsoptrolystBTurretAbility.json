@@ -1,0 +1,50 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscEsoptrolystBTurretAbility.lua",
+            "Function": "ActivateAbility",
+            "_startAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Turret/IdleToMortarIdle_anim.fbx",
+            "_fireAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Turret/MortarIdle_anim.fbx",
+            "_fireAnimEvent": "TurretFire",
+            "_endAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Turret/MortarIdleToIdle_anim.fbx",
+            "_minTargetDistance": 10,
+            "_maxTargetDistance": 50,
+            "_numMines": 100,
+            "_projectileType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/TscEsoptrolystTurretMineProjectile",
+            "_mineDamage": 15,
+            "_fireBone": "GAME_C1_HEADEXT1",
+            "_startSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystMortarCast",
+            "_loopSoundSeq": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystMortarFireLoopSeq",
+            "_endSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystMortarEnd",
+            "_barkStartSoundTag": "MortarStartBark",
+            "_barkEndSoundTag": "MortarEndBark",
+            "_attackFov": 80
+        },
+        "ActivationXP": 0,
+        "EvaluateScript": 0,
+        "ParticleEvents": [
+            {
+                "EventName": "VFXFireStart",
+                "CancelEventName": "VFXFireEnd",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/TscEsoptrolystBTurretHeadEnergyFX",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_HEADEXT1",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ]
+    }
+}

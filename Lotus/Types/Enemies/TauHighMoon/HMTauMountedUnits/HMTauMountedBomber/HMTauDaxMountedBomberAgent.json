@@ -1,0 +1,30 @@
+{
+    "parent": "/Lotus/Types/Enemies/Duviri/Dax/DuviriAshigaruAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "HMTauDaxMountedBomberAvatar"
+        },
+        "NewAdditionalInventory": [
+            {
+                "item": "/Lotus/Weapons/TauHighMoon/Dax/HMTauDaxNinjaKunai",
+                "forceEquip": 1,
+                "hand": "MAIN_HAND"
+            },
+            {
+                "item": "HMTauDaxMountedBomberHorseSuit",
+                "forceEquip": 0,
+                "hand": "MAIN_HAND"
+            }
+        ],
+        "LogicGraphAction": {
+            "GraphRes": "/Lotus/Types/Enemies/TauHighMoon/HMTauMountedUnits/DaxMountedRangedLogicGraph"
+        },
+        "ShootingController:DefaultFiringPrefs": {
+            "continuousAim": 1
+        },
+        "AccuracyModsType": "",
+        "UseEnhancedViewCone": 0,
+        "PerceiverType": "/Lotus/Types/Enemies/Grineer/GrineerPerceiver",
+        "TargetEvaluatorType": "/Lotus/Types/Enemies/RangedTargetEvaluator"
+    }
+}

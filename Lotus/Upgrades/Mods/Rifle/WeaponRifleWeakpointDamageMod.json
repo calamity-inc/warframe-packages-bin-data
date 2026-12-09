@@ -1,0 +1,74 @@
+{
+    "parent": "/Lotus/Types/Game/LotusArtifactUpgrades/BaseArtifactUpgrade",
+    "data": {
+        "Rarity": "RARE",
+        "MarketMode": "MM_HIDDEN",
+        "LocalizeTag": "/Lotus/Language/Mods/WeaponRifleWeakpointDamageMod",
+        "Icon": "/Lotus/Interface/Cards/Images/Rifle/WeaponRifleWeakpointDamageMod.png",
+        "ExcludeFromCodex": 0,
+        "SearchTags": [
+            "/Lotus/Language/Game/DT_RADIATION_NoIcon",
+            "/Lotus/Language/Game/DT_MAGNETIC_NoIcon",
+            "/Lotus/Language/Game/DT_CORROSIVE_NoIcon"
+        ],
+        "Upgrades": [
+            {
+                "UpgradeType": "WEAPON_DAMAGE_WEAKPOINT",
+                "OperationType": "ADD",
+                "Value": 0.30000001,
+                "DamageType": "DT_ANY",
+                "AutoType": 1,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Upgrades/WeaponWeakpointDamage",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 1,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            },
+            {
+                "UpgradeType": "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
+                "OperationType": "ADD",
+                "Value": 0.1,
+                "DamageType": "DT_ELECTRICITY",
+                "AutoType": 1,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Upgrades/WeaponElectricityDamage",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 1,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ArtifactPolarity": "AP_TACTIC",
+        "BaseDrain": "QA_HIGH",
+        "ItemCompatibility": "/Lotus/Weapons/Tenno/Rifle/LotusRifle"
+    }
+}

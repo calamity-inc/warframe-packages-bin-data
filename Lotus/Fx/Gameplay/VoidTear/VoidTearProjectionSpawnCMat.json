@@ -3,7 +3,7 @@
     "data": {
         "MAPPING": "CM_USING_TINT_COLOR",
         "FRESNEL_MASK": 1,
-        "INVERT_FRESNEL": 1,
+        "FRESNEL_GRADIENT_MAPPING": 1,
         "RIPPLE": 1,
         "VS:Pan": [
             0,
@@ -22,6 +22,9 @@
             1
         ],
         "PS:FresnelPower": 1,
+        "PS:FresnelGradientScale": 1,
+        "PS:FresnelGradientPan": 0,
+        "PS:FresnelGradientBaseStrength": 0,
         "PS:RipplePan": [
             0,
             0.1,
@@ -32,8 +35,15 @@
             0.1,
             0.1
         ],
-        "TX:DiffuseMap": "/Lotus/Fx/Levels/Grineer/Lava/LavaTile_d.png",
+        "PS:CompressionSwitch": [
+            1,
+            0,
+            0,
+            0
+        ],
+        "TX:DiffuseMap": "/Lotus/Fx/Common/SmoothBillowD_d.png",
         "TX:SecondaryMap": "/Lotus/Fx/Common/ReflectedVertGrad_d.png",
+        "TX:FresnelColorMap": "/Lotus/Fx/Common/FresnelGradientG_d.png",
         "TX:NormalMap": "/EE/Materials/Defaults/Textures/WaterWrap_n.png",
         "PS:TintColor": [
             1,

@@ -1,0 +1,112 @@
+{
+    "parent": "/Lotus/Powersuits/PowersuitAbilities/PlayerPowerSuitAbility",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauMafia/BryskoGritAbilityName",
+        "LocalizeDescTag": "/Lotus/Language/TauMafia/BryskoGritAbilityDesc",
+        "StatusDescTag": "/Lotus/Language/Buffs/BryskoGritMultishotBuffDesc",
+        "Icon": "/Lotus/Interface/Icons/Abilities/BryskoBloodGambit.png",
+        "UniquePowerIdentifier": "BRYSKO_GRIT",
+        "AdditionalPowerIdentifiers": [
+            "EFFECT_DAMAGE"
+        ],
+        "Script": {
+            "Script": "BryskoGrit.lua",
+            "Function": "ActivateAbility",
+            "_activateAnim": "/Lotus/Animations/Tenno/Powers/Brysko/Ability3_anim.fbx",
+            "_castFX": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoGritCast",
+            "_cleanseFX": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoGritCleanseFX",
+            "_lifestealFlyerType": "",
+            "_removeProcSound": "",
+            "_projectorType": "/Lotus/Fx/PowersuitAbilities/Brysko/GritSlashProjector"
+        },
+        "AbilityEvents": [
+            {
+                "tag": "OnKill",
+                "eventType": "ET_ON_KILL_OR_ASSIST",
+                "scriptInstance": {
+                    "Script": "BryskoGrit.lua",
+                    "Function": "OnKill",
+                    "_activateAnim": "",
+                    "_castFX": "",
+                    "_cleanseFX": "",
+                    "_lifestealFlyerType": "",
+                    "_removeProcSound": "/Lotus/Sounds/Warframes/Brysko/Grit/BryskoGritProcCleanse",
+                    "_projectorType": ""
+                }
+            },
+            {
+                "tag": "OnHit",
+                "eventType": "ET_ON_HIT",
+                "scriptInstance": {
+                    "Script": "BryskoGrit.lua",
+                    "Function": "OnHit",
+                    "_activateAnim": "",
+                    "_castFX": "",
+                    "_cleanseFX": "",
+                    "_lifestealFlyerType": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoReviveFlyer",
+                    "_removeProcSound": "",
+                    "_projectorType": ""
+                }
+            }
+        ],
+        "NpcCooldownDuration": 12,
+        "EnergyRequiredToActivate": 50,
+        "PvpEnergyRequiredToActivate": 50,
+        "AllowReactivate": 1,
+        "AllowOnZipLines": 1,
+        "ActivationXP": 25,
+        "CastSound": "/Lotus/Sounds/Warframes/Brysko/Grit/BryskoGritCast",
+        "VideoTexture": "/Lotus/Interface/AbilityVideos/BryskoPower3_s.bk2",
+        "SoundEvents": [
+            {
+                "EventName": "SFXBryskoGritCigarIn",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Grit/BryskoGritCastCigarIn",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBryskoGritCigarSmoke",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Grit/BryskoGritCastCigarSmoke",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBryskoGritCigarOut",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Grit/BryskoGritCastCigarOut",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBryskoGritExhale",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Grit/BryskoGritCastExhale",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBryskoGritThrow",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Grit/BryskoGritCastCigarThrow",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBryskoGritThrowAccent",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Grit/BryskoGritCastCigarThrowAccent",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "PvpDescription": "/Lotus/Language/Suits/GlaiveAbilityPvPDesc"
+    }
+}

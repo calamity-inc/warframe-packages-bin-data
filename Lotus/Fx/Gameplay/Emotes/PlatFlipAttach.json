@@ -1,0 +1,101 @@
+{
+    "parent": "/EE/Types/Effects/Spawner",
+    "data": {
+        "DeadParentInheritanceRule": "NONE",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/EmoteEffects.lua",
+            "Function": "DestroySelfAtEndOfAnimation",
+            "_legendaryEmoteSound": "",
+            "_emoteSoundResTypeOverride": "",
+            "_clanEmoteSound": "",
+            "_effectType": "",
+            "_animEvent": "",
+            "_backupEventTime": 1,
+            "_swapSkinSuitType": "",
+            "_arcaneHelmetTypes": [],
+            "_statlessHelmetTypes": [],
+            "_onStartEffect": "",
+            "_onStartEffectLocal": "",
+            "_destroyStartEffectAtEnd": 0,
+            "_startEffectIsAttached": 1,
+            "_destroyStartEffectAtMainEvent": 0,
+            "_leadUpAnimEvent": "",
+            "_leadUpEffect": "",
+            "_leadUpLocalEffect": "",
+            "_leadUpEventTime": 1,
+            "_leadUpEffectAttachBone": "",
+            "_destroyLeadUpAtMainEvent": 0,
+            "_destroyLeadUpAtEnd": 0,
+            "_hideWeapons": 0,
+            "_adjustCameraAtEnd": 0,
+            "_cameraOutTransitionTime": 0.30000001,
+            "_normalSound": "",
+            "_datingSound": "",
+            "_dialogueType": "",
+            "_datingSymbol": "",
+            "_previewIdleDelay": 5,
+            "_idleAnim": "/Lotus/Animations/Tenno/Emotes/Generic/PlatToss_anim.fbx",
+            "_faceAnim": "",
+            "_emoteAnim": "",
+            "_overrideNearPlaneDistance": -1,
+            "_overrideMotionBlurStrength": -1,
+            "_clothToDisableFloorCollision": []
+        },
+        "ReplicaRunScriptInstance": 1,
+        "ReplicationOverride": "RO_NEVER",
+        "CreatedTypes": [
+            {
+                "Type": "PlatFlipCoinDeco",
+                "Sound": "",
+                "AttachSound": 1,
+                "Attach": "SELF",
+                "InheritAttachBone": 0,
+                "InheritAttachPosRot": 0,
+                "AttachBone": "GAME_R1_WEAPON1",
+                "WorldRotation": 0,
+                "Delay": [
+                    0,
+                    0
+                ],
+                "AutoDestroy": 0,
+                "LifeSpan": [
+                    30,
+                    60
+                ],
+                "Chance": 255,
+                "Force": [
+                    0,
+                    0
+                ],
+                "Torque": [
+                    0,
+                    0
+                ],
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "UseFullRandomRotation": 0,
+                "InheritVelocity": 0,
+                "InheritCreator": 0
+            }
+        ],
+        "OwnChildren": 1,
+        "OverrideLifeSpan": 60
+    }
+}

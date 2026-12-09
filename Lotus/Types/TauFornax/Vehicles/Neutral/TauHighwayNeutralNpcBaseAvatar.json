@@ -1,0 +1,91 @@
+{
+    "parent": "/Lotus/Types/Game/HighwayNpcAvatar",
+    "data": {
+        "Mesh": "/Lotus/Objects/Sentient/Ships/MafiaLimo/SentMafiaLimo_skel.fbx",
+        "UseParentVisibility": 0,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "HonkTrigger",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Gameplay/TauSentientCity/Highways/NeutralNpcs/TscNeutralNpcFlyingVehicleLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/Lotus/Types/TauFornax/Vehicles/Enemies/TauHighwayNpcVehiclePhysics",
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/Vehicles/Highway/HighwayNpc.lua",
+            "Function": "CivilianHighwayNpc",
+            "_shouldMatchSpeed": 1,
+            "_aheadOffset": 0,
+            "_speedMatchAcceleration": 8,
+            "_speedMatchMinSpeed": 30,
+            "_matchErrorAhead": 5,
+            "_matchErrorBehind": 2,
+            "_initialSpeed": 40,
+            "_collisionHardSFX": "",
+            "_deathAttachType": "",
+            "_rewardPickup": "",
+            "_rewardPickupAmountOverride": 500
+        },
+        "Faction": "TauSentient",
+        "CameraControllerType": "/Lotus/Types/TauFornax/Vehicles/Player/HighwayVehicleCameraController",
+        "InputControllerType": "/Lotus/Types/Vehicles/Motorcycle/MotorcycleInputController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Sentients/SentientBaseInventory",
+        "MotionControllerType": "FlyingHighwayNeutralNpcMotionController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                0,
+                -1
+            ],
+            "LocalRotation": [
+                0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "Type": "NeutralHighwayNpcHitProxy"
+        },
+        "ShowHealthInHud": 0,
+        "FactionResistanceKeyword": "RK_SENTIENT_FACTION",
+        "CanShowMainTargetStatus": 0
+    }
+}

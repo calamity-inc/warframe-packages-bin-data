@@ -1,0 +1,108 @@
+{
+    "parent": "/Lotus/Types/Enemies/EnemyAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "TauHighwayNpcAvatar"
+        },
+        "NewAdditionalInventory": [
+            {
+                "item": "TauMafiaTommyGunRifle",
+                "forceEquip": 0,
+                "hand": "MAIN_HAND"
+            },
+            {
+                "item": "TauHighwayNpcPowersuit",
+                "forceEquip": 0,
+                "hand": "EXTRA1"
+            }
+        ],
+        "DefaultSlot": "SLOT_2",
+        "BehaviorDatabase": [
+            "/EE/Types/Npc/Logic/LogicGraphAction"
+        ],
+        "LogicGraphAction": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "GraphRes": "TauHighwayNpcLogicGraph"
+        },
+        "LocomotionController:PathFinder": [
+            "/Lotus/Types/Game/DynamicPathFinderFlight"
+        ],
+        "LocomotionController:DynamicPathFinderFlight": {
+            "FlightPathParams": {
+                "Gfactor": 1,
+                "Hfactor": 1.5,
+                "UseManhatten": 1,
+                "HeightCostBias": 0,
+                "UseFace": 1,
+                "UnitCost": 0,
+                "UseEndNodePos": 0,
+                "NodeSizeCompensate": 1,
+                "NodeSizeCompensateEstimateAmount": 0.5,
+                "NodeSizeCompensateCostAmount": 0.80000001
+            },
+            "Async": 1,
+            "MaxDestinationHeightCorrectionDistance": 0
+        },
+        "LocomotionController:PathFollower": [
+            "/Lotus/Types/Game/DynamicPathFollowerFlight"
+        ],
+        "LocomotionController:DynamicPathFollowerFlight": {
+            "AllowLookAhead": 1,
+            "UpdateNextFrameView": 0,
+            "LookAheadPathClearance": -1,
+            "StuckDetectionTime": [
+                3,
+                6
+            ],
+            "AllowRecovery": 1,
+            "MaxRecoveryAttemptTime": 0.25,
+            "MinRecoveryAttemptTime": 0,
+            "MoveSuccessRadius": 1,
+            "DesiredVelocityAsMultiplierOfBaseSpeed": 1,
+            "StopWhenMovementInactive": 1,
+            "IdlingSpeedMultiplier": 0.44999999,
+            "ForceFaceForwardWhenInactive": 1,
+            "PreferedDistAboveNav": [
+                8,
+                12
+            ],
+            "MoveHeightOffset": 0,
+            "DistanceToDisregardTurning": 1,
+            "DistanceToSlow": 12,
+            "MinimumSlowedSpeed": 8,
+            "MinimumSpeed": 0,
+            "RecoverySpeedPct": 0.60000002,
+            "CorrectHeightOnIdle": 0,
+            "AirplaneControls": 0,
+            "DesiredAngleRangeForBank": [
+                0,
+                0
+            ],
+            "BackUpForRecovery": 0,
+            "CanMoveWithoutPath": 1
+        },
+        "ViewIdleFov": 360,
+        "IdleVerticalFov": 180,
+        "ViewIdleDistance": 100,
+        "ViewIdleFovSphereRadius": 50,
+        "ViewFov": 360,
+        "VerticalFov": 180,
+        "DarkVisionSensitivity": [
+            1,
+            1
+        ],
+        "hearingSensitivity": 100,
+        "ReportTargetRadius": 100,
+        "ReportAwareness": 1,
+        "alertRadiusBounds": [
+            1,
+            200
+        ]
+    }
+}

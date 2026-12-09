@@ -1,0 +1,926 @@
+{
+    "parent": "/EE/Types/Engine/MusicSequencer",
+    "data": {
+        "Tag": "TauStageElevenMusicSeq",
+        "MusicQueries": [
+            {
+                "PresetName": "OpeningCinematic",
+                "SingleTrack": "",
+                "MultiTrackMusic": "TauCityPeritaChoiceMultiTrackMusic",
+                "MixEffect": "",
+                "FaderPickMethod": "FPM_PRESETS",
+                "InitialFaderPresets": [],
+                "FaderPresets": [
+                    0
+                ],
+                "RandomizedFaderPreset": 0,
+                "RandomizeFaderTime": [
+                    0,
+                    0
+                ],
+                "TransitionMethod": "TM_FROM_TEMPLATE",
+                "Transition": {
+                    "FromState": 0,
+                    "ToState": 0,
+                    "TransitionSound": "",
+                    "CrossFadeInDelay": 0,
+                    "CrossFadeInTime": -1,
+                    "CrossFadeInType": "CFT_LINEAR",
+                    "CrossFadeOutDelay": 0,
+                    "CrossFadeOutTime": -1,
+                    "CrossFadeOutType": "CFT_LINEAR",
+                    "CrossFadeOutCascadeDelay": 0,
+                    "CrossFadeOutTrackOrder": []
+                },
+                "Intensity": [
+                    0,
+                    100
+                ],
+                "AlertedAgents": [
+                    0,
+                    100
+                ],
+                "LocallyTargetingAgents": [
+                    0,
+                    100
+                ],
+                "TotalTargetingAgents": [
+                    0,
+                    100
+                ],
+                "PerformDistanceChecks": 0,
+                "NearbyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyAgentState": "AS_ANY",
+                "NearbyAllyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyEnemyPlayers": [
+                    0,
+                    100
+                ],
+                "NearbyAllyPlayers": [
+                    0,
+                    100
+                ],
+                "NearnessThreshold": [
+                    0,
+                    100
+                ],
+                "DistanceToObjective": [
+                    0,
+                    0
+                ],
+                "ValidTimeInState": [
+                    0,
+                    0
+                ],
+                "MinReevalDelay": 0,
+                "MinTimePostStateFail": 0,
+                "ChanceToPlay": 1,
+                "ValidPreviousStates": [],
+                "VariableLinks": [],
+                "GameConditions": [
+                    {
+                        "Condition:Type": "/EE/Types/Sound/SCndSoundValueCompare",
+                        "Condition:SCndSoundValueCompare": {
+                            "Value:Type": "/EE/Types/Engine/SValBlackboard",
+                            "Value:SValBlackboard": {
+                                "AvatarSource": "SNDAS_LOCAL_PLAYER_AVATAR",
+                                "VariableName": "sValStageElevenMusicState",
+                                "DefaultValue": 0
+                            },
+                            "Compare": "CT_EQUAL",
+                            "Value": 0,
+                            "Range": [
+                                0,
+                                0
+                            ],
+                            "DefaultValue": 0
+                        }
+                    }
+                ],
+                "GameValueBindings": []
+            },
+            {
+                "PresetName": "WalkA",
+                "SingleTrack": "",
+                "MultiTrackMusic": "TauCityPeritaChoiceMultiTrackMusic",
+                "MixEffect": "",
+                "FaderPickMethod": "FPM_PRESETS",
+                "InitialFaderPresets": [],
+                "FaderPresets": [
+                    1
+                ],
+                "RandomizedFaderPreset": 0,
+                "RandomizeFaderTime": [
+                    0,
+                    0
+                ],
+                "TransitionMethod": "TM_FROM_TEMPLATE",
+                "Transition": {
+                    "FromState": 0,
+                    "ToState": 0,
+                    "TransitionSound": "",
+                    "CrossFadeInDelay": 0,
+                    "CrossFadeInTime": -1,
+                    "CrossFadeInType": "CFT_LINEAR",
+                    "CrossFadeOutDelay": 0,
+                    "CrossFadeOutTime": -1,
+                    "CrossFadeOutType": "CFT_LINEAR",
+                    "CrossFadeOutCascadeDelay": 0,
+                    "CrossFadeOutTrackOrder": []
+                },
+                "Intensity": [
+                    0,
+                    100
+                ],
+                "AlertedAgents": [
+                    0,
+                    100
+                ],
+                "LocallyTargetingAgents": [
+                    0,
+                    100
+                ],
+                "TotalTargetingAgents": [
+                    0,
+                    100
+                ],
+                "PerformDistanceChecks": 0,
+                "NearbyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyAgentState": "AS_ANY",
+                "NearbyAllyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyEnemyPlayers": [
+                    0,
+                    100
+                ],
+                "NearbyAllyPlayers": [
+                    0,
+                    100
+                ],
+                "NearnessThreshold": [
+                    0,
+                    100
+                ],
+                "DistanceToObjective": [
+                    0,
+                    0
+                ],
+                "ValidTimeInState": [
+                    0,
+                    0
+                ],
+                "MinReevalDelay": 0,
+                "MinTimePostStateFail": 0,
+                "ChanceToPlay": 1,
+                "ValidPreviousStates": [],
+                "VariableLinks": [],
+                "GameConditions": [
+                    {
+                        "Condition:Type": "/EE/Types/Sound/SCndSoundValueCompare",
+                        "Condition:SCndSoundValueCompare": {
+                            "Value:Type": "/EE/Types/Engine/SValBlackboard",
+                            "Value:SValBlackboard": {
+                                "AvatarSource": "SNDAS_LOCAL_PLAYER_AVATAR",
+                                "VariableName": "sValStageElevenMusicState",
+                                "DefaultValue": 0
+                            },
+                            "Compare": "CT_EQUAL",
+                            "Value": 1,
+                            "Range": [
+                                0,
+                                0
+                            ],
+                            "DefaultValue": 0
+                        }
+                    }
+                ],
+                "GameValueBindings": []
+            },
+            {
+                "PresetName": "WalkB",
+                "SingleTrack": "",
+                "MultiTrackMusic": "TauCityPeritaChoiceMultiTrackMusic",
+                "MixEffect": "",
+                "FaderPickMethod": "FPM_PRESETS",
+                "InitialFaderPresets": [],
+                "FaderPresets": [
+                    2
+                ],
+                "RandomizedFaderPreset": 0,
+                "RandomizeFaderTime": [
+                    0,
+                    0
+                ],
+                "TransitionMethod": "TM_FROM_TEMPLATE",
+                "Transition": {
+                    "FromState": 0,
+                    "ToState": 0,
+                    "TransitionSound": "",
+                    "CrossFadeInDelay": 0,
+                    "CrossFadeInTime": -1,
+                    "CrossFadeInType": "CFT_LINEAR",
+                    "CrossFadeOutDelay": 0,
+                    "CrossFadeOutTime": -1,
+                    "CrossFadeOutType": "CFT_LINEAR",
+                    "CrossFadeOutCascadeDelay": 0,
+                    "CrossFadeOutTrackOrder": []
+                },
+                "Intensity": [
+                    0,
+                    100
+                ],
+                "AlertedAgents": [
+                    0,
+                    100
+                ],
+                "LocallyTargetingAgents": [
+                    0,
+                    100
+                ],
+                "TotalTargetingAgents": [
+                    0,
+                    100
+                ],
+                "PerformDistanceChecks": 0,
+                "NearbyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyAgentState": "AS_ANY",
+                "NearbyAllyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyEnemyPlayers": [
+                    0,
+                    100
+                ],
+                "NearbyAllyPlayers": [
+                    0,
+                    100
+                ],
+                "NearnessThreshold": [
+                    0,
+                    100
+                ],
+                "DistanceToObjective": [
+                    0,
+                    0
+                ],
+                "ValidTimeInState": [
+                    0,
+                    0
+                ],
+                "MinReevalDelay": 0,
+                "MinTimePostStateFail": 0,
+                "ChanceToPlay": 1,
+                "ValidPreviousStates": [],
+                "VariableLinks": [],
+                "GameConditions": [
+                    {
+                        "Condition:Type": "/EE/Types/Sound/SCndSoundValueCompare",
+                        "Condition:SCndSoundValueCompare": {
+                            "Value:Type": "/EE/Types/Engine/SValBlackboard",
+                            "Value:SValBlackboard": {
+                                "AvatarSource": "SNDAS_LOCAL_PLAYER_AVATAR",
+                                "VariableName": "sValStageElevenMusicState",
+                                "DefaultValue": 0
+                            },
+                            "Compare": "CT_EQUAL",
+                            "Value": 2,
+                            "Range": [
+                                0,
+                                0
+                            ],
+                            "DefaultValue": 0
+                        }
+                    }
+                ],
+                "GameValueBindings": []
+            },
+            {
+                "PresetName": "WalkC",
+                "SingleTrack": "",
+                "MultiTrackMusic": "TauCityPeritaChoiceMultiTrackMusic",
+                "MixEffect": "",
+                "FaderPickMethod": "FPM_PRESETS",
+                "InitialFaderPresets": [],
+                "FaderPresets": [
+                    3
+                ],
+                "RandomizedFaderPreset": 0,
+                "RandomizeFaderTime": [
+                    0,
+                    0
+                ],
+                "TransitionMethod": "TM_FROM_TEMPLATE",
+                "Transition": {
+                    "FromState": 0,
+                    "ToState": 0,
+                    "TransitionSound": "",
+                    "CrossFadeInDelay": 0,
+                    "CrossFadeInTime": -1,
+                    "CrossFadeInType": "CFT_LINEAR",
+                    "CrossFadeOutDelay": 0,
+                    "CrossFadeOutTime": -1,
+                    "CrossFadeOutType": "CFT_LINEAR",
+                    "CrossFadeOutCascadeDelay": 0,
+                    "CrossFadeOutTrackOrder": []
+                },
+                "Intensity": [
+                    0,
+                    100
+                ],
+                "AlertedAgents": [
+                    0,
+                    100
+                ],
+                "LocallyTargetingAgents": [
+                    0,
+                    100
+                ],
+                "TotalTargetingAgents": [
+                    0,
+                    100
+                ],
+                "PerformDistanceChecks": 0,
+                "NearbyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyAgentState": "AS_ANY",
+                "NearbyAllyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyEnemyPlayers": [
+                    0,
+                    100
+                ],
+                "NearbyAllyPlayers": [
+                    0,
+                    100
+                ],
+                "NearnessThreshold": [
+                    0,
+                    100
+                ],
+                "DistanceToObjective": [
+                    0,
+                    0
+                ],
+                "ValidTimeInState": [
+                    0,
+                    0
+                ],
+                "MinReevalDelay": 0,
+                "MinTimePostStateFail": 0,
+                "ChanceToPlay": 1,
+                "ValidPreviousStates": [],
+                "VariableLinks": [],
+                "GameConditions": [
+                    {
+                        "Condition:Type": "/EE/Types/Sound/SCndSoundValueCompare",
+                        "Condition:SCndSoundValueCompare": {
+                            "Value:Type": "/EE/Types/Engine/SValBlackboard",
+                            "Value:SValBlackboard": {
+                                "AvatarSource": "SNDAS_LOCAL_PLAYER_AVATAR",
+                                "VariableName": "sValStageElevenMusicState",
+                                "DefaultValue": 0
+                            },
+                            "Compare": "CT_EQUAL",
+                            "Value": 3,
+                            "Range": [
+                                0,
+                                0
+                            ],
+                            "DefaultValue": 0
+                        }
+                    }
+                ],
+                "GameValueBindings": []
+            },
+            {
+                "PresetName": "WalkCave",
+                "SingleTrack": "",
+                "MultiTrackMusic": "TauCityPeritaChoiceMultiTrackMusic",
+                "MixEffect": "",
+                "FaderPickMethod": "FPM_PRESETS",
+                "InitialFaderPresets": [],
+                "FaderPresets": [
+                    4
+                ],
+                "RandomizedFaderPreset": 0,
+                "RandomizeFaderTime": [
+                    0,
+                    0
+                ],
+                "TransitionMethod": "TM_FROM_TEMPLATE",
+                "Transition": {
+                    "FromState": 0,
+                    "ToState": 0,
+                    "TransitionSound": "",
+                    "CrossFadeInDelay": 0,
+                    "CrossFadeInTime": -1,
+                    "CrossFadeInType": "CFT_LINEAR",
+                    "CrossFadeOutDelay": 0,
+                    "CrossFadeOutTime": -1,
+                    "CrossFadeOutType": "CFT_LINEAR",
+                    "CrossFadeOutCascadeDelay": 0,
+                    "CrossFadeOutTrackOrder": []
+                },
+                "Intensity": [
+                    0,
+                    100
+                ],
+                "AlertedAgents": [
+                    0,
+                    100
+                ],
+                "LocallyTargetingAgents": [
+                    0,
+                    100
+                ],
+                "TotalTargetingAgents": [
+                    0,
+                    100
+                ],
+                "PerformDistanceChecks": 0,
+                "NearbyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyAgentState": "AS_ANY",
+                "NearbyAllyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyEnemyPlayers": [
+                    0,
+                    100
+                ],
+                "NearbyAllyPlayers": [
+                    0,
+                    100
+                ],
+                "NearnessThreshold": [
+                    0,
+                    100
+                ],
+                "DistanceToObjective": [
+                    0,
+                    0
+                ],
+                "ValidTimeInState": [
+                    0,
+                    0
+                ],
+                "MinReevalDelay": 0,
+                "MinTimePostStateFail": 0,
+                "ChanceToPlay": 1,
+                "ValidPreviousStates": [],
+                "VariableLinks": [],
+                "GameConditions": [
+                    {
+                        "Condition:Type": "/EE/Types/Sound/SCndSoundValueCompare",
+                        "Condition:SCndSoundValueCompare": {
+                            "Value:Type": "/EE/Types/Engine/SValBlackboard",
+                            "Value:SValBlackboard": {
+                                "AvatarSource": "SNDAS_LOCAL_PLAYER_AVATAR",
+                                "VariableName": "sValStageElevenMusicState",
+                                "DefaultValue": 0
+                            },
+                            "Compare": "CT_EQUAL",
+                            "Value": 4,
+                            "Range": [
+                                0,
+                                0
+                            ],
+                            "DefaultValue": 0
+                        }
+                    }
+                ],
+                "GameValueBindings": []
+            },
+            {
+                "PresetName": "ReturnFromCraterA",
+                "SingleTrack": "",
+                "MultiTrackMusic": "TauCityPeritaChoiceMultiTrackMusic",
+                "MixEffect": "",
+                "FaderPickMethod": "FPM_PRESETS",
+                "InitialFaderPresets": [],
+                "FaderPresets": [
+                    5
+                ],
+                "RandomizedFaderPreset": 0,
+                "RandomizeFaderTime": [
+                    0,
+                    0
+                ],
+                "TransitionMethod": "TM_FROM_TEMPLATE",
+                "Transition": {
+                    "FromState": 0,
+                    "ToState": 0,
+                    "TransitionSound": "",
+                    "CrossFadeInDelay": 0,
+                    "CrossFadeInTime": -1,
+                    "CrossFadeInType": "CFT_LINEAR",
+                    "CrossFadeOutDelay": 0,
+                    "CrossFadeOutTime": -1,
+                    "CrossFadeOutType": "CFT_LINEAR",
+                    "CrossFadeOutCascadeDelay": 0,
+                    "CrossFadeOutTrackOrder": []
+                },
+                "Intensity": [
+                    0,
+                    100
+                ],
+                "AlertedAgents": [
+                    0,
+                    100
+                ],
+                "LocallyTargetingAgents": [
+                    0,
+                    100
+                ],
+                "TotalTargetingAgents": [
+                    0,
+                    100
+                ],
+                "PerformDistanceChecks": 0,
+                "NearbyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyAgentState": "AS_ANY",
+                "NearbyAllyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyEnemyPlayers": [
+                    0,
+                    100
+                ],
+                "NearbyAllyPlayers": [
+                    0,
+                    100
+                ],
+                "NearnessThreshold": [
+                    0,
+                    100
+                ],
+                "DistanceToObjective": [
+                    0,
+                    0
+                ],
+                "ValidTimeInState": [
+                    0,
+                    0
+                ],
+                "MinReevalDelay": 0,
+                "MinTimePostStateFail": 0,
+                "ChanceToPlay": 1,
+                "ValidPreviousStates": [],
+                "VariableLinks": [],
+                "GameConditions": [
+                    {
+                        "Condition:Type": "/EE/Types/Sound/SCndSoundValueCompare",
+                        "Condition:SCndSoundValueCompare": {
+                            "Value:Type": "/EE/Types/Engine/SValBlackboard",
+                            "Value:SValBlackboard": {
+                                "AvatarSource": "SNDAS_LOCAL_PLAYER_AVATAR",
+                                "VariableName": "sValStageElevenMusicState",
+                                "DefaultValue": 0
+                            },
+                            "Compare": "CT_EQUAL",
+                            "Value": 5,
+                            "Range": [
+                                0,
+                                0
+                            ],
+                            "DefaultValue": 0
+                        }
+                    }
+                ],
+                "GameValueBindings": []
+            },
+            {
+                "PresetName": "ReturnFromCraterB",
+                "SingleTrack": "",
+                "MultiTrackMusic": "TauCityPeritaChoiceMultiTrackMusic",
+                "MixEffect": "",
+                "FaderPickMethod": "FPM_PRESETS",
+                "InitialFaderPresets": [],
+                "FaderPresets": [
+                    6
+                ],
+                "RandomizedFaderPreset": 0,
+                "RandomizeFaderTime": [
+                    0,
+                    0
+                ],
+                "TransitionMethod": "TM_FROM_TEMPLATE",
+                "Transition": {
+                    "FromState": 0,
+                    "ToState": 0,
+                    "TransitionSound": "",
+                    "CrossFadeInDelay": 0,
+                    "CrossFadeInTime": -1,
+                    "CrossFadeInType": "CFT_LINEAR",
+                    "CrossFadeOutDelay": 0,
+                    "CrossFadeOutTime": -1,
+                    "CrossFadeOutType": "CFT_LINEAR",
+                    "CrossFadeOutCascadeDelay": 0,
+                    "CrossFadeOutTrackOrder": []
+                },
+                "Intensity": [
+                    0,
+                    100
+                ],
+                "AlertedAgents": [
+                    0,
+                    100
+                ],
+                "LocallyTargetingAgents": [
+                    0,
+                    100
+                ],
+                "TotalTargetingAgents": [
+                    0,
+                    100
+                ],
+                "PerformDistanceChecks": 0,
+                "NearbyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyAgentState": "AS_ANY",
+                "NearbyAllyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyEnemyPlayers": [
+                    0,
+                    100
+                ],
+                "NearbyAllyPlayers": [
+                    0,
+                    100
+                ],
+                "NearnessThreshold": [
+                    0,
+                    100
+                ],
+                "DistanceToObjective": [
+                    0,
+                    0
+                ],
+                "ValidTimeInState": [
+                    0,
+                    0
+                ],
+                "MinReevalDelay": 0,
+                "MinTimePostStateFail": 0,
+                "ChanceToPlay": 1,
+                "ValidPreviousStates": [],
+                "VariableLinks": [],
+                "GameConditions": [
+                    {
+                        "Condition:Type": "/EE/Types/Sound/SCndSoundValueCompare",
+                        "Condition:SCndSoundValueCompare": {
+                            "Value:Type": "/EE/Types/Engine/SValBlackboard",
+                            "Value:SValBlackboard": {
+                                "AvatarSource": "SNDAS_LOCAL_PLAYER_AVATAR",
+                                "VariableName": "sValStageElevenMusicState",
+                                "DefaultValue": 0
+                            },
+                            "Compare": "CT_EQUAL",
+                            "Value": 6,
+                            "Range": [
+                                0,
+                                0
+                            ],
+                            "DefaultValue": 0
+                        }
+                    }
+                ],
+                "GameValueBindings": []
+            },
+            {
+                "PresetName": "Mute",
+                "SingleTrack": "",
+                "MultiTrackMusic": "TauCityPeritaChoiceMultiTrackMusic",
+                "MixEffect": "",
+                "FaderPickMethod": "FPM_PRESETS",
+                "InitialFaderPresets": [],
+                "FaderPresets": [
+                    7
+                ],
+                "RandomizedFaderPreset": 0,
+                "RandomizeFaderTime": [
+                    0,
+                    0
+                ],
+                "TransitionMethod": "TM_FROM_TEMPLATE",
+                "Transition": {
+                    "FromState": 0,
+                    "ToState": 0,
+                    "TransitionSound": "",
+                    "CrossFadeInDelay": 0,
+                    "CrossFadeInTime": -1,
+                    "CrossFadeInType": "CFT_LINEAR",
+                    "CrossFadeOutDelay": 0,
+                    "CrossFadeOutTime": -1,
+                    "CrossFadeOutType": "CFT_LINEAR",
+                    "CrossFadeOutCascadeDelay": 0,
+                    "CrossFadeOutTrackOrder": []
+                },
+                "Intensity": [
+                    0,
+                    100
+                ],
+                "AlertedAgents": [
+                    0,
+                    100
+                ],
+                "LocallyTargetingAgents": [
+                    0,
+                    100
+                ],
+                "TotalTargetingAgents": [
+                    0,
+                    100
+                ],
+                "PerformDistanceChecks": 0,
+                "NearbyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyAgentState": "AS_ANY",
+                "NearbyAllyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyEnemyPlayers": [
+                    0,
+                    100
+                ],
+                "NearbyAllyPlayers": [
+                    0,
+                    100
+                ],
+                "NearnessThreshold": [
+                    0,
+                    100
+                ],
+                "DistanceToObjective": [
+                    0,
+                    0
+                ],
+                "ValidTimeInState": [
+                    0,
+                    0
+                ],
+                "MinReevalDelay": 0,
+                "MinTimePostStateFail": 0,
+                "ChanceToPlay": 1,
+                "ValidPreviousStates": [],
+                "VariableLinks": [],
+                "GameConditions": [
+                    {
+                        "Condition:Type": "/EE/Types/Sound/SCndSoundValueCompare",
+                        "Condition:SCndSoundValueCompare": {
+                            "Value:Type": "/EE/Types/Engine/SValBlackboard",
+                            "Value:SValBlackboard": {
+                                "AvatarSource": "SNDAS_LOCAL_PLAYER_AVATAR",
+                                "VariableName": "sValStageElevenMusicState",
+                                "DefaultValue": 0
+                            },
+                            "Compare": "CT_EQUAL",
+                            "Value": 7,
+                            "Range": [
+                                0,
+                                0
+                            ],
+                            "DefaultValue": 0
+                        }
+                    }
+                ],
+                "GameValueBindings": []
+            },
+            {
+                "PresetName": "MuteLongFade",
+                "SingleTrack": "",
+                "MultiTrackMusic": "TauCityPeritaChoiceMultiTrackMusic",
+                "MixEffect": "",
+                "FaderPickMethod": "FPM_PRESETS",
+                "InitialFaderPresets": [],
+                "FaderPresets": [
+                    8
+                ],
+                "RandomizedFaderPreset": 0,
+                "RandomizeFaderTime": [
+                    0,
+                    0
+                ],
+                "TransitionMethod": "TM_FROM_TEMPLATE",
+                "Transition": {
+                    "FromState": 0,
+                    "ToState": 0,
+                    "TransitionSound": "",
+                    "CrossFadeInDelay": 0,
+                    "CrossFadeInTime": -1,
+                    "CrossFadeInType": "CFT_LINEAR",
+                    "CrossFadeOutDelay": 0,
+                    "CrossFadeOutTime": -1,
+                    "CrossFadeOutType": "CFT_LINEAR",
+                    "CrossFadeOutCascadeDelay": 0,
+                    "CrossFadeOutTrackOrder": []
+                },
+                "Intensity": [
+                    0,
+                    100
+                ],
+                "AlertedAgents": [
+                    0,
+                    100
+                ],
+                "LocallyTargetingAgents": [
+                    0,
+                    100
+                ],
+                "TotalTargetingAgents": [
+                    0,
+                    100
+                ],
+                "PerformDistanceChecks": 0,
+                "NearbyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyAgentState": "AS_ANY",
+                "NearbyAllyAgents": [
+                    0,
+                    100
+                ],
+                "NearbyEnemyPlayers": [
+                    0,
+                    100
+                ],
+                "NearbyAllyPlayers": [
+                    0,
+                    100
+                ],
+                "NearnessThreshold": [
+                    0,
+                    100
+                ],
+                "DistanceToObjective": [
+                    0,
+                    0
+                ],
+                "ValidTimeInState": [
+                    0,
+                    0
+                ],
+                "MinReevalDelay": 0,
+                "MinTimePostStateFail": 0,
+                "ChanceToPlay": 1,
+                "ValidPreviousStates": [],
+                "VariableLinks": [],
+                "GameConditions": [
+                    {
+                        "Condition:Type": "/EE/Types/Sound/SCndSoundValueCompare",
+                        "Condition:SCndSoundValueCompare": {
+                            "Value:Type": "/EE/Types/Engine/SValBlackboard",
+                            "Value:SValBlackboard": {
+                                "AvatarSource": "SNDAS_LOCAL_PLAYER_AVATAR",
+                                "VariableName": "sValStageElevenMusicState",
+                                "DefaultValue": 0
+                            },
+                            "Compare": "CT_EQUAL",
+                            "Value": 8,
+                            "Range": [
+                                0,
+                                0
+                            ],
+                            "DefaultValue": 0
+                        }
+                    }
+                ],
+                "GameValueBindings": []
+            }
+        ]
+    }
+}

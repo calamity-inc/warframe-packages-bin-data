@@ -1,0 +1,168 @@
+{
+    "parent": "/Lotus/Fx/Explosions/Generic/ExplosionOrganicFumes",
+    "data": {
+        "CullDistance": 20,
+        "MaterialParams": [
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.050000001
+            },
+            {
+                "name": "LightingAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.80000001
+            },
+            {
+                "name": "TemperatureAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 32
+            },
+            {
+                "name": "SmokeColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.62,
+                    0.078000002,
+                    0.0055,
+                    1
+                ]
+            },
+            {
+                "name": "BaseTile",
+                "type": "Float",
+                "slot": -1,
+                "value": 12
+            },
+            {
+                "name": "SmokeEnergyMix",
+                "type": "Float",
+                "slot": -1,
+                "value": 1
+            },
+            {
+                "name": "",
+                "type": "Float",
+                "slot": -1,
+                "value": 0
+            }
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    7.5
+                ],
+                "LocalRotation": [
+                    0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "BoneName": "",
+                "Type": "TauBloomSmokeLargeDoorCurtainFloor",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "AutoKill": 0,
+        "PreheatTime": 10,
+        "FadeOutTime": 1,
+        "Life": [
+            25,
+            30
+        ],
+        "Size": [
+            6,
+            8
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.60000002
+                },
+                {
+                    "Time": 0.61331302,
+                    "Value": 0.74000001
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ]
+        },
+        "InitialCount": [
+            0,
+            0
+        ],
+        "SpewCount": [
+            15,
+            15
+        ],
+        "Material": "TauBloomSmokeAmbientPMat",
+        "RandomStartFrame": 1,
+        "AnimatePower": [
+            1,
+            1
+        ],
+        "ColorMin": [
+            255,
+            255,
+            255,
+            255
+        ],
+        "ColorMax": [
+            176,
+            235,
+            255,
+            255
+        ],
+        "Spin": [
+            -0.001,
+            0.001
+        ],
+        "SpinByLife": {
+            "Values": []
+        },
+        "EyeFadeDist": 1.5,
+        "Nozzle": "PLANE",
+        "NozzleMesh": "/Lotus/Fx/Common/EmitterThinRingOutward.fbx",
+        "NozzleBox": [
+            8,
+            1,
+            15
+        ],
+        "NozzleSize": 7,
+        "Speed": [
+            2,
+            5
+        ],
+        "Drag": 0.60000002,
+        "Mass": [
+            0,
+            0
+        ],
+        "FlowVolume": "/EE/Types/GraphicsRes/CurlNoiseFlowVolume",
+        "FlowVelocity": [
+            0.1,
+            0.0099999998,
+            0.1
+        ],
+        "FlowOffsetRate": [
+            0,
+            0.0099999998,
+            0
+        ]
+    }
+}

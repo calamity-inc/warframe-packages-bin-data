@@ -1,0 +1,63 @@
+{
+    "parent": "/Lotus/Types/Game/DojoPlaceableDecorations/VendorPlaceableDecoration",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Mafia/MafiaDrone/MafiaBloomDrone_skel.fbx",
+        "MeshScale": 0.60000002,
+        "Tag": "HiddenShipDeco",
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/Friendly/Pets/LisetPropCleaningDroneSpawner.lua",
+            "Function": "SpawnCleanerDrone",
+            "_agentType": "/Lotus/Types/Friendly/Pets/LisetPropDroneAgentMafiaBloom",
+            "_projAttachmentType": "/Lotus/Fx/Levels/Hub/CleaningDroneProj",
+            "_showProjAttachInDiorama": 0
+        },
+        "ReplicaRunScriptInstance": 1,
+        "LocTag": "/Lotus/Language/ShipDecorations/LisetPropMafiaBloomDroneName",
+        "LongDesc": "/Lotus/Language/ShipDecorations/LisetPropMafiaBloomDroneDesc",
+        "InitAmbientAnimationAtStart": 1,
+        "DisablePhysicsWhenInvisible": 0,
+        "HitProxies": [
+            {
+                "LocalPosition": [
+                    0,
+                    1,
+                    0.80000001
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "LisetPropMafiaBloomDroneDecoHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "MaterialOverridePolicy": "MOP_IGNORE",
+        "NonDojoPlaceableDecorationChildRenderPolicy": "MOP_APPLY_MAT_OVERRIDE",
+        "KinematicPhysics": "/EE/Types/Physics/KinematicAvatarsWalkThroughIgnoreCamera",
+        "OverridePreviewCamera": 1,
+        "PreviewCameraPositionOffset": [
+            0,
+            0,
+            -1.5
+        ],
+        "PreviewCameraTargetOffset": [
+            0.5,
+            0.60000002,
+            0
+        ],
+        "PreviewRotationOverride": [
+            0,
+            -5,
+            0.000013
+        ]
+    }
+}

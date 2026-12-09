@@ -1,0 +1,99 @@
+{
+    "parent": "/EE/Types/Sound/SoundStateContainer",
+    "data": {
+        "States": [
+            {
+                "name": "Death",
+                "eventName": "SndEvt_Avatar_Death",
+                "actionType": "AT_UNREGISTER",
+                "onActionSound": "",
+                "actionDelay": [
+                    0,
+                    0
+                ],
+                "additiveRadius": 0,
+                "onEnterSound": "",
+                "onExitSound": ""
+            },
+            {
+                "name": "Combat",
+                "eventName": "SndEvt_Awareness_Combat",
+                "actionType": "AT_PLAY_SOUND",
+                "onActionSound": "Attack",
+                "actionDelay": [
+                    12,
+                    18
+                ],
+                "additiveRadius": 0,
+                "onEnterSound": "Attack",
+                "onExitSound": ""
+            },
+            {
+                "name": "Idle",
+                "eventName": "SndEvt_Awareness_Idle",
+                "actionType": "AT_PLAY_SOUND",
+                "onActionSound": "EnemySpotted",
+                "actionDelay": [
+                    2,
+                    12
+                ],
+                "additiveRadius": 0,
+                "onEnterSound": "",
+                "onExitSound": ""
+            }
+        ],
+        "EventHandlers": [
+            {
+                "eventName": "SndEvt_Avatar_Pain",
+                "sound": "Pain",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "Stagger",
+                "sound": "Stagger",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "UsingAbilityA",
+                "sound": "UsingAbilityA",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "UsingAbilityB",
+                "sound": "UsingAbilityB",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "UsingAbilityC",
+                "sound": "UsingAbilityC",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "UsingAbilityD",
+                "sound": "UsingAbilityD",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "UsingAbilityE",
+                "sound": "UsingAbilityE",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "UsingAbilityF",
+                "sound": "UsingAbilityF",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "UsingAbilityG",
+                "sound": "UsingAbilityG",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "ChemistryStun",
+                "sound": "ChemistryStun",
+                "additiveRadius": 0
+            }
+        ],
+        "InitialState": "Idle"
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "UniquePowerIdentifier": "RASPOS_GRENADE_THROW",
+        "Script": {
+            "Script": "TscRasposGrenadeThrowAbility.lua",
+            "Function": "ActivateAbility",
+            "_grenadeType": "TscRasposGrenadeProjectile",
+            "_numToThrow": 4,
+            "_additiveSpread": 7.5,
+            "_throwRange": 40,
+            "_animRate": 1.15,
+            "_animEventToWaitFor": "ThrowGrenade",
+            "_activateAnim": "/Lotus/Animations/Tau/Raspos/GrenadeFire_anim.fbx",
+            "_launchBone": "GAME_R1_ARM2END",
+            "_launchSound": "/Lotus/Sounds/Enemies/TauCitySentients/Raspos/Abilities/TscRasposGrenadeLaunch",
+            "_closePhaseMinZoneCount": 5
+        },
+        "CooldownDuration": 8,
+        "EnergyRequiredToActivate": 0,
+        "ActivationXP": 0,
+        "CastSound": "/Lotus/Sounds/Enemies/TauCitySentients/Raspos/Abilities/TscRasposGrenadeCast",
+        "EvaluateScript": 0
+    }
+}

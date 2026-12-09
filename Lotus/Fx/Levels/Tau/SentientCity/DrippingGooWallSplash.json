@@ -1,0 +1,75 @@
+{
+    "parent": "/Lotus/Fx/Levels/Settlement/FallingWaterSplashesPS",
+    "data": {
+        "BakeShadowsOnLightMaps": 0,
+        "UseLightProbes": 1,
+        "CullDistance": 80,
+        "MaterialParams": [
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 2
+            }
+        ],
+        "Life": [
+            0.25,
+            0.34999999
+        ],
+        "Size": [
+            1,
+            2
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "BEZIER_SPLINE"
+        },
+        "SpewCount": [
+            800,
+            800
+        ],
+        "Material": "/Lotus/Fx/Gameplay/Muse/InkSplashWaterPMat",
+        "ColorMin": [
+            0,
+            0,
+            0,
+            255
+        ],
+        "ColorMax": [
+            28,
+            25,
+            33,
+            255
+        ],
+        "Spin": [
+            -0.0049999999,
+            0.0049999999
+        ],
+        "GoboFOV": -10,
+        "Nozzle": "RING",
+        "NozzleBox": [
+            40,
+            0,
+            0
+        ],
+        "NozzleSize": 25,
+        "Speed": [
+            0.5,
+            1
+        ],
+        "Drag": 2,
+        "Mass": [
+            0,
+            0
+        ]
+    }
+}

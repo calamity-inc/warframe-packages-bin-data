@@ -2,6 +2,9 @@
     "parent": "/Lotus/Types/Game/LotusEffectDecoration",
     "data": {
         "Mesh": "RiftLedge.fbx",
+        "OverrideMaterial": [
+            "TauRiftLedgeMat"
+        ],
         "DepthSortBias": 10,
         "DrawInTransparentPass": 1,
         "AutoSimChildren": [
@@ -18,7 +21,7 @@
                     1
                 ],
                 "BoneName": "",
-                "Type": "RiftAmbientSpawner",
+                "Type": "TauRiftAmbientSpawner",
                 "Chance": 255,
                 "RelativeToBounds": 0,
                 "Attach": 1,

@@ -1,0 +1,242 @@
+{
+    "parent": "/Lotus/Types/Enemies/Sentients/SentientBaseAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Mafia/TauSummulyst/SentientTauSummulyst_skel.fbx",
+        "MeshScale": 1.25,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_L1_ARM2",
+                "Type": "/Lotus/Characters/Sentient/Tau/Mafia/TauSummulyst/Cloth/SentientTauSummulystLArmSkeletalCloth",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_R1_ARM2",
+                "Type": "/Lotus/Characters/Sentient/Tau/Mafia/TauSummulyst/Cloth/SentientTauSummulystRArmSkeletalCloth",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Fx/SpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HIP",
+                "Type": "/Lotus/Characters/Sentient/Tau/Mafia/TauSummulyst/Cloth/SentientSummulystFXClothSkeletalCloth",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/Lotus/Types/Enemies/Sentients/Dolicholyst/SentientDolicholystBaseWalk",
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/Enemies/TauSentientCityEnemiesUtil.lua",
+            "Function": "RainCheckSummulyst",
+            "_rainCheckDelay": 1,
+            "_rainNetVarName": "IsRaining",
+            "_netVarValue": 1,
+            "_rainEnemyEnhacement": "/Lotus/Types/Enemies/TauFornax/Sentients/SentientFornaxRainEnhancement",
+            "_zoneAttribsRainCovered": "/Lotus/Levels/TauFornax/Templates/TauFornaxInteriorZoneAttribs",
+            "_normalSoundState": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscSummulyst/TscSummulystMaster",
+            "_isRainingSoundState": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscSummulyst/TscSummulystRainMaster",
+            "_rainEnrageSound": "",
+            "_rainHeatMeleeWeapon": "",
+            "_decoAgentType": "",
+            "_rainEnrageAnimation": "/Lotus/Animations/Tau/Sentients/Summulyst/RainEnragedTransition_anim.fbx",
+            "_rainEnrageVFX": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientEnemyRainStartFX",
+            "_enrageAnimEventToWaitFor": "",
+            "_rainEnrageDowntime": 3,
+            "_needTriggeredAnimation": 1,
+            "_rainActiveDelay": [
+                0,
+                4
+            ],
+            "_recastRainCheck": 1,
+            "_decoSleepAnim": "",
+            "_decoSpawnAnim": "",
+            "_animEventToWaitFor": "",
+            "_spawnOffset": [
+                0,
+                0.050000001,
+                0
+            ],
+            "_needTrigger": 1,
+            "_triggerSearchRange": 10,
+            "_rainFaction": "RainMad",
+            "_abilityType": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauFornax/TscSummulystPortalAbility",
+            "_abilityCooldownDelay": 0,
+            "_summulystRainRightWeapon": "/Lotus/Weapons/TauFornax/Sentients/TscSummulystRainSmallGunRight",
+            "_summulystRainLeftWeapon": "/Lotus/Weapons/TauFornax/Sentients/TscSummulystRainSmallGunLeft",
+            "_esoptrolystSpawnAnim": "",
+            "_esoptrolystSpawnSound": "",
+            "_useBossBar": 0
+        },
+        "EyeOffset": [
+            0,
+            2.5,
+            0
+        ],
+        "HeadBone": "",
+        "HeadRotation": [
+            0,
+            0,
+            0
+        ],
+        "UseHeadBoneForEyePosition": 0,
+        "Faction": "TauSentient",
+        "LocTag": "/Lotus/Language/TauMafia/TscSummulystName",
+        "ShortDesc": "/Lotus/Language/TauMafia/TscSummulystDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/Summalyst.png",
+        "MaxHealth": 325,
+        "VoiceBox": "",
+        "DropTable": "/Lotus/Types/DropTables/TauFornax/TauFornaxCommonLootCrateDropTable",
+        "AgentControllerType": "/Lotus/Types/Enemies/Sentients/Troopers/SentientTrooperAgentController",
+        "AnimControllerType": "TscSummulystAnimTreeController",
+        "DamageControllerType": "TscSummulystDamageController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Sentients/Dolicholyst/SentientDolicholystInventoryController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                1.7,
+                0
+            ],
+            "BoneName": "GAME_C1_ROOT",
+            "Type": "HitProxies/TscSummulystFullBody"
+        },
+        "CollisionProxy": {
+            "LocalPosition": [
+                0,
+                1.7,
+                0
+            ]
+        },
+        "OnPreDeathScript": {
+            "_attachmantDestroyedOnPredeath": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientSparkDeco"
+        },
+        "SoundEvents": [
+            {
+                "EventName": "SFXSntReanimate",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Common/Foley/TauCitySentientReanimate",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "ParticleEvents": [
+            {
+                "EventName": "DropStart",
+                "CancelEventName": "DropEnd",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientDropTrail",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_ROOT",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "DropEnd",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientDropImpact",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_ROOT",
+                "LocalPosition": [
+                    0,
+                    -1,
+                    0
+                ],
+                "LocalRotation": [
+                    0.5,
+                    0.5,
+                    0.5,
+                    0.5
+                ],
+                "Context": "PEC_ALL"
+            }
+        ],
+        "KillXPReward": 250,
+        "AiDirEncounterScore": 300,
+        "FactionResistanceKeyword": "RK_TAU_SENTIENT_FACTION",
+        "ReactionAnims": "/Lotus/Types/Enemies/Sentients/Dolicholyst/DolicholystReactionAnims",
+        "SoundStateContainer": "/Lotus/Sounds/Dialog/Barks/EnemyBarkLogicCommon/EnemySoundStateContainersCommon/EnemySoundStateContainerCommon",
+        "StateSound": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscSummulyst/TscSummulystMaster"
+    }
+}

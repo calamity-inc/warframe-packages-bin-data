@@ -1,0 +1,50 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "Script": {
+            "Script": "SentientTwinWildFlail.lua",
+            "Function": "ActivateAbility",
+            "_wildFlailAnim": "/Lotus/Animations/Tau/Twins/Combined/BlackRainWildFlail_anim.fbx",
+            "_radialDamage": 75,
+            "_redialRange": 4,
+            "_radialImpulse": 5,
+            "_damageBone": "GAME_C1_HEAD1",
+            "_slamVFX": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinFlailSlamExplosion",
+            "_slamHelper": "SentientTwinWildFlailHelper",
+            "_waveDelay": 0.2,
+            "_waveRadius": 4,
+            "_waveRange": 20,
+            "_geyserFx": "",
+            "_healthThresholdCheck": 0.69999999,
+            "_impulseAnimEvent": [
+                "impulseSlam1",
+                "impulseSlam2",
+                "impulseSlam3",
+                "impulseSlam4",
+                "impulseSlam5"
+            ]
+        },
+        "CooldownDuration": 35,
+        "NpcCooldownDuration": 35,
+        "EnergyRequiredToActivate": 0,
+        "IsBlockable": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXTwinsFlailCast",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainFlailCast",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTwinsFlailImpact",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainFlailImpact",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "LocalizeTag": "[HC] HMTauDaxMountedRainOfArrowsAbility",
+        "LocalizeDescTag": "[HC] Give me a description",
+        "Icon": "/Lotus/Interface/Icons/Abilities/RhinoDash.png",
+        "Script": {
+            "Script": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauHighMoon/MountedUnits/TauHMMountedRangedRainOfArrowsAbility.lua",
+            "Function": "ActivateAbility",
+            "_fireMountedAnimation": "/Lotus/Animations/Dax/Bow/Horseback/RainOfArrows_anim.fbx",
+            "_fireDismountedAnimation": "/Lotus/Animations/Dax/Bow/RainOfArrows_anim.fbx",
+            "_weaponAnimation": "/Lotus/Animations/Dax/Bow/Horseback/RainOfArrowsWEP_anim.fbx",
+            "_damageTriggerTypes": [
+                "HMTauMountedRanged/TauHMRainOfArrowsDamageTrigger",
+                "HMTauMountedRanged/TauHMRainOfArrowsDamageTrigger",
+                "HMTauMountedRanged/TauHMRainOfArrowsDamageTrigger",
+                "HMTauMountedRanged/TauHMRainOfArrowsDamageTrigger",
+                "HMTauMountedRanged/TauHMRainOfArrowsDamageTrigger",
+                "HMTauMountedRanged/TauHMRainOfArrowsDamageTrigger"
+            ],
+            "_chargeFxTypes": [
+                "/Lotus/Fx/Enemies/Duviri/HMTauRangedDaxRoABuildup"
+            ],
+            "_fireFxTypes": [
+                "/Lotus/Fx/Enemies/Duviri/RangedDaxRoAFire"
+            ],
+            "_launchSound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxArcher/Abilities/TauPeritaDaxArcherRainOfArrowsFire",
+            "_jumpSound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxArcher/Abilities/TauPeritaDaxArcherRainOfArrowsJump",
+            "_targetingType": "/Lotus/Fx/Enemies/Duviri/RangedDaxRoATarget",
+            "_targetingBnWType": "/Lotus/Fx/Enemies/Duviri/RangedDaxRoATargetBnW",
+            "_progressRingFxType": "/Lotus/Fx/Enemies/Duviri/HMTauRangedDaxRoAExpanding",
+            "_progressRingBnWFxType": "/Lotus/Fx/Enemies/Duviri/HMTauRangedDaxRoAExpandingBnW",
+            "_minRange": 7,
+            "_maxRange": 50,
+            "_arrowRainDelay": 2,
+            "_aimingSpeed": 40,
+            "_triggerDuration": 6,
+            "_arrowEffectType": "",
+            "_arrowTravelTime": 0.25,
+            "_arrowImpactType": "",
+            "_teamCooldown": 25,
+            "_happyLeechFxType": "",
+            "_happyLeechHealthAmount": 0.25,
+            "_happyLeechTime": 1.5,
+            "_shouldHappyLeech": 0
+        },
+        "CooldownDuration": 15,
+        "EnergyRequiredToActivate": 10,
+        "ActivationXP": 0,
+        "TurnToTarget": 1
+    }
+}

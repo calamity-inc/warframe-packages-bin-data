@@ -1,0 +1,34 @@
+{
+    "parent": "FornaxGrappleLookTrigger",
+    "data": {
+        "Distance": 55,
+        "MinDistance": 1,
+        "UsableHeightRange": [
+            -55,
+            20
+        ],
+        "HorizontalAngleDelta": 75,
+        "ConditionalScript": {
+            "Script": "LookTriggerConditions.lua",
+            "Function": "LookTriggerConditions",
+            "_aerialMaxDistance": 55,
+            "_aerialMinDistance": 1,
+            "_groundedMaxDistance": 55,
+            "_groundedMinDistance": 3,
+            "_aerialHeightRange": [
+                -55,
+                20
+            ],
+            "_groundedHeightRange": [
+                -55,
+                0
+            ],
+            "_aerialHorizontalAngleDelta": 75,
+            "_groundedHorizontalAngleDelta": 60,
+            "_performRaycastToTargetWaypoint": 1,
+            "_grappleTargetWaypointTag": "TauGrappleActionWaypoint",
+            "_targetDisplacementWeight": 0.69999999,
+            "_maxTargetDisplacement": 5.5
+        }
+    }
+}

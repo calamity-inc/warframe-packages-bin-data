@@ -1,0 +1,82 @@
+{
+    "parent": "/Lotus/Types/Game/LotusParticleSys",
+    "data": {
+        "UseLightProbes": 1,
+        "OverrideMaterial": [
+            ""
+        ],
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 1
+            }
+        ],
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            2,
+            4
+        ],
+        "Size": [
+            4,
+            6
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.2
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.60000002
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "InitialCount": [
+            6,
+            8
+        ],
+        "Material": "/Lotus/Fx/Smoke/SmokeFlipSPSoft",
+        "AnimateTiles": 1,
+        "ColorMin": [
+            48,
+            64,
+            32,
+            200
+        ],
+        "ColorMax": [
+            69,
+            77,
+            44,
+            255
+        ],
+        "RandOrientation": 1,
+        "Spin": [
+            -0.0099999998,
+            0.0099999998
+        ],
+        "FadeInOut": [
+            0.051470999,
+            0.151471
+        ],
+        "Nozzle": "DISC",
+        "NozzleDev": 0.60000002,
+        "Speed": [
+            1,
+            8
+        ],
+        "Drag": 2,
+        "Mass": [
+            -0.1,
+            -0.025
+        ]
+    }
+}

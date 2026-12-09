@@ -1,0 +1,187 @@
+{
+    "parent": "/Lotus/Types/Game/SwarmProjectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Enemies/Sentients/Aerolyst/ProjectileWind.fbx",
+        "OverrideMaterial": [
+            "/Lotus/Fx/Enemies/Sentients/Brachiolyst/BrachMissileCMat"
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Sentients/Brachiolyst/BrachiolystSwarmProjTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 0,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Sentients/BoardingConduitProjFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Sentients/Brachiolyst/BrachiolystSwarmProjTrailElectric",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 0,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Sentients/Brachiolyst/BrachiolystSwarmProjTrailElectricity",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Sentients/Brachiolyst/BrachiolystSwarmProjGlow",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Sentients/SentientProjectileEmbersB",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+        "AttackData": {
+            "Type": "DT_SENTIENT",
+            "Amount": 5,
+            "ProcChance": 0
+        },
+        "DealDamageThroughImpactBehavior": 1,
+        "CriticalMultiplier": 2,
+        "ExplosiveAttack": {
+            "Type": "DT_SENTIENT",
+            "Amount": 2,
+            "ProcChance": 0
+        },
+        "ExplosionIgnoreCover": 0,
+        "DamageRadius": 3,
+        "DieEffect": "/Lotus/Fx/Explosions/Generic/ExplosionFXAlienSmall",
+        "DieSound": "/Lotus/Sounds/Enemies/TauCitySentients/Brachiolyst/Abilities/TscBrachiolystProjExplosion",
+        "IgnoreCollisionsWithSameType": 1,
+        "IgnoreTypes": [
+            "/Lotus/Types/Game/LotusSentinelAvatar"
+        ],
+        "WhizzBySound": "/Lotus/Sounds/Enemies/TauCitySentients/Brachiolyst/Abilities/TscBrachiolystProjBy",
+        "WhizzByRadius": 6,
+        "VerticalImpulse": 150,
+        "HorizontalImpulse": 150,
+        "Health": 1,
+        "KinematicMovement": 1,
+        "StopOnCollision": 0,
+        "KinematicAccel": 10,
+        "KinematicInitialSpeed": 5,
+        "KinematicMaxSpeed": 15,
+        "KinematicNoise": 50,
+        "KinematicNoiseRate": 0.60000002,
+        "KinematicRestitution": 0,
+        "KinematicRestitutionParallel": 0,
+        "KinematicBulletRaycast": 0,
+        "ProjectileReplication": "REPLICATED",
+        "FaceVelocity": 1,
+        "ForwardVel": 10,
+        "AvatarTargetPart": "TORSO",
+        "AimRate": 70,
+        "SeekAllEntities": 1,
+        "CanTurnAround": 1,
+        "AlignmentStrength": 0.2
+    }
+}

@@ -1,12 +1,9 @@
 {
     "parent": "OnHeadshotPistolCondition",
     "data": {
-        "Script": {
-            "Script": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/IsWeakpoint.lua",
-            "Function": "MatchAttackEvent",
-            "_weakness": 0.5
-        },
         "Part": "ANY_PART",
+        "IsWeakpoint": 1,
+        "WeakpointWeaknessValue": 0.5,
         "DisableForAbilityWeapons": 1
     }
 }

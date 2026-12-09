@@ -1,0 +1,42 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "SentientTwinTeleportAmbushMain.lua",
+            "Function": "ActivateAbility",
+            "_splitHalfTopType": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinTopAvatar",
+            "_splitHalfBottomType": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinBottomAvatar",
+            "_dashAnimationUpper": "/Lotus/Animations/Tau/Twins/Upper/UpperDash_anim.fbx",
+            "_dashAnimationLower": "/Lotus/Animations/Tau/Twins/Lower/LowerIDash_anim.fbx",
+            "_attackAnimationUpper": "/Lotus/Animations/Tau/Twins/Upper/UpperFloatingDashMelee_anim.fbx",
+            "_attackAnimationLower": "/Lotus/Animations/Tau/Twins/Lower/LowerFloatingDashMeleeKick_anim.fbx",
+            "_fleeAnimationUpper": "/Lotus/Animations/Tau/Twins/Upper/Escape_anim.fbx",
+            "_fleeAnimationLower": "/Lotus/Animations/Tau/Twins/Lower/Escape_anim.fbx",
+            "_transmissionSet": "/Lotus/Types/Enemies/Tau/Twin/TwinTransmissionSet",
+            "_teleportFxUpper": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinTeleportBlueSpanwer",
+            "_teleportFxLower": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinTeleportPinkSpanwer",
+            "_meleeAddType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscClotholyst/TscClotholystAgent",
+            "_meleeAddAvatarType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscClotholyst/TscClotholystAvatar",
+            "_rangedAddType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscLobalyst/TscLobalystAgent",
+            "_attackDelay": [
+                0,
+                1
+            ],
+            "_maxAttackCount": 4,
+            "_teleportRange": [
+                14,
+                16
+            ],
+            "_swingDamage": 20,
+            "_swingRadius": 5,
+            "_targetPredictionTime": 1,
+            "_targetOffsetDist": 5,
+            "_abilityTimeout": 20,
+            "_invincibilityCounterTimeout": 8,
+            "_addSpawnHeight": 20,
+            "_addDropTable": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinAddDropTable"
+        },
+        "ActivationXP": 0,
+        "EvaluateScript": 0
+    }
+}

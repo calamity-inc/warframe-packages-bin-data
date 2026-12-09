@@ -41,6 +41,7 @@
                             "onlyFireAboveMinRangeMultiplier": 0,
                             "aimAtPart": "TORSO",
                             "aimAtClosestPart": 0,
+                            "lockAimOnFullCharge": 0,
                             "firingPreferences": {
                                 "firingType": "FT_NORMAL",
                                 "burstTime": [
@@ -57,10 +58,6 @@
                                 ]
                             }
                         },
-                        "aimError": [
-                            4,
-                            10
-                        ],
                         "aimGraph": "/EE/Types/Npc/WeaponAimGraphs/StandardAimGraph",
                         "desiredAttackState": "AS_SHORT_RANGE",
                         "attackWeight": 1,
@@ -71,6 +68,7 @@
                         "hitSpreadMultiplier": 0
                     },
                     "IgnoreFireIterations": 0,
+                    "IgnoreOwner": 1,
                     "IsSilenced": 0,
                     "ReportAttack": 1,
                     "UseExplicitNpcPerceptionSoundProperties": 0,
@@ -100,7 +98,9 @@
                         "LockOnPart": "ANY_PART",
                         "LockOnDistanceWeighting": 0.1,
                         "LockOnAngleWeighting": 1,
-                        "LockOnIgnoreEndPointTarget": 0
+                        "LockOnIgnoreEndPointTarget": 0,
+                        "LockOnIgnoreInvisible": 0,
+                        "LockOnIgnoreTags": []
                     },
                     "HIP_FIRE_ACCURACY": "/Lotus/Types/Game/WeaponProperties/Accuracy/DefaultAccuracyInfo",
                     "AIMED_ACCURACY": "/Lotus/Types/Game/WeaponProperties/Accuracy/DefaultAccuracyInfo",
@@ -124,6 +124,8 @@
                         ],
                         "CameraRecoilCurve": "ET_LINEAR"
                     },
+                    "AimController:Type": "/EE/Types/Game/AimController",
+                    "AimController:AimController": [],
                     "AutoTargetChance": 0
                 },
                 "impact:Type": "/EE/Types/Game/WeaponImpactBehavior",
@@ -138,6 +140,7 @@
                         "ProcChance": 0.1,
                         "ForcedProcs": [],
                         "ForcedDeathProcs": [],
+                        "ForcedProcCount": 1,
                         "HitType": "DHT_NONE",
                         "ProcExtraTime": 0
                     },
@@ -146,6 +149,7 @@
                     "DamageUpgradeTypes": [
                         "WEAPON_DAMAGE_AMOUNT"
                     ],
+                    "PlayHitEffectsOnFriendlyAvatars": 0,
                     "damageFallOff": [
                         0,
                         0
@@ -183,6 +187,7 @@
                         1
                     ],
                     "AltEffectHands": [],
+                    "DeathEffect": "",
                     "ragdollChance": 0,
                     "criticalHitChance": 0,
                     "criticalHitDamageMultiplier": 2,
@@ -198,7 +203,8 @@
                     },
                     "UseNextShotDamageBonus": 1,
                     "IgnoreHeadshotBonus": 0,
-                    "IgnoreHeadshotBonusPvp": 0
+                    "IgnoreHeadshotBonusPvp": 0,
+                    "AlwaysOverrideFiringAvatar": 0
                 },
                 "state:Type": "/EE/Types/Game/WeaponStateBehavior",
                 "state:WeaponStateBehavior": {
@@ -213,9 +219,12 @@
                     "ModeSwitchTime": 0,
                     "FullClipModeSwitchTime": 0,
                     "IsToggleBehavior": 0,
+                    "ForceReturnToPreviousBehavior": 0,
                     "autoReloadEmptyTime": 0,
                     "AmmoTakenPerReload": -1,
                     "DoPreFire": 0,
+                    "PrefireTime": 0,
+                    "ShareFireRateWithPrefire": 0,
                     "ShouldAutoPreFireToFire": 0,
                     "SkipRefireOnEmpty": 0,
                     "QueueReloadOnEmptyClip": 0,
@@ -233,6 +242,8 @@
                     "PreventRunDuringModeSwitch": 1,
                     "UseReloadTimeBetweenShots": 0,
                     "OnlyGiveAmmoOnReloadCompleteEvent": 0,
+                    "CanInterruptModeSwitch": 0,
+                    "NeedsLockOnTargets": 0,
                     "IsAlternateFire": 0,
                     "LocTag": "",
                     "BehaviorTag": "",
@@ -259,25 +270,41 @@
             "Script": "SandmanPassive.lua",
             "Function": "AddUpgrades",
             "_customDC": "SandmanDamageController",
-            "_customMC": "SandmanMotionController",
-            "_customHud": "",
-            "_predeathDevourEnemyAttach": "/Lotus/Fx/PowersuitAbilities/Sandman/PreDeathDevourAttach",
-            "_predeathDevourSandmanAttach": "/Lotus/Fx/PowersuitAbilities/Sandman/PreDeathDevourSandmanAttach",
+            "_predeathAttach": "",
+            "_predeathSpawnBurst": "",
             "_predeathExitSubTree": "PreDeathSubTree.animtree",
-            "_devourBeamType": "/Lotus/Fx/PowersuitAbilities/Sandman/PreDeathDevourPullBeam",
-            "_stareSequencerType": "/Lotus/Sounds/Warframes/Mummy/MummySarcophagusLeechLoopSeq"
+            "_sandCloneIdleSubTree": "",
+            "_predeathChargeIncreased": "",
+            "_avatarType": "",
+            "_sandCloneAvatarType": "",
+            "_sandCloneAttach": "",
+            "_sandCloneLocalAttach": "",
+            "_sandCloneStartAnim": "",
+            "_sandCloneFistType": "",
+            "_customHud": "",
+            "_seqType": "",
+            "_healthDrainAbility": "",
+            "_meleeBuffAbility": ""
         },
         "OnRemovedScript": {
             "Script": "SandmanPassive.lua",
             "Function": "RemoveUpgrades",
             "_customDC": "",
-            "_customMC": "",
-            "_customHud": "",
-            "_predeathDevourEnemyAttach": "/Lotus/Fx/PowersuitAbilities/Sandman/PreDeathDevourAttach",
-            "_predeathDevourSandmanAttach": "/Lotus/Fx/PowersuitAbilities/Sandman/PreDeathDevourSandmanAttach",
+            "_predeathAttach": "",
+            "_predeathSpawnBurst": "",
             "_predeathExitSubTree": "",
-            "_devourBeamType": "",
-            "_stareSequencerType": "/Lotus/Sounds/Warframes/Mummy/MummySarcophagusLeechLoopSeq"
+            "_sandCloneIdleSubTree": "",
+            "_predeathChargeIncreased": "",
+            "_avatarType": "",
+            "_sandCloneAvatarType": "",
+            "_sandCloneAttach": "",
+            "_sandCloneLocalAttach": "",
+            "_sandCloneStartAnim": "",
+            "_sandCloneFistType": "",
+            "_customHud": "",
+            "_seqType": "",
+            "_healthDrainAbility": "",
+            "_meleeBuffAbility": ""
         },
         "LevelUpgrades": [
             {
@@ -287,10 +314,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -300,10 +329,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -313,10 +344,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -326,10 +359,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -339,10 +374,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -352,10 +389,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -365,10 +404,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -378,10 +419,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -391,10 +434,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -404,10 +449,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -417,10 +464,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -430,10 +479,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -443,10 +494,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -456,10 +509,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -469,10 +524,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -482,10 +539,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -495,10 +554,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -508,10 +569,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -521,10 +584,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -534,10 +599,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -547,10 +614,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -560,10 +629,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -573,10 +644,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -586,10 +659,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -599,10 +674,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -612,10 +689,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -625,10 +704,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -638,10 +719,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -651,10 +734,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -664,10 +749,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             },
             {
@@ -677,10 +764,12 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
                 "ValidModifiers": [],
+                "InvalidModifiers": [],
                 "ValidProcTypes": []
             }
         ],

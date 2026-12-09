@@ -6,11 +6,14 @@
         "LocalizeTag": "/Lotus/Language/Items/EventImpactDamageRifleMod",
         "Icon": "/Lotus/Interface/Cards/Images/Rifle/EventImpactDamageRifleMod.png",
         "ExcludeFromCodex": 0,
+        "SearchTags": [
+            "/Lotus/Language/Game/DT_SENTIENT_IMPACT_NoIcon"
+        ],
         "Upgrades": [
             {
                 "UpgradeType": "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
                 "OperationType": "STACKING_MULTIPLY",
-                "Value": 0.2,
+                "Value": 0.30000001,
                 "DamageType": "DT_IMPACT",
                 "AutoType": 1,
                 "ValidType": "",
@@ -23,6 +26,33 @@
                 "ValidProcTypes": [],
                 "OverrideLocalization": 1,
                 "LocTag": "/Lotus/Language/Upgrades/WeaponImpactDamage",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 1,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            },
+            {
+                "UpgradeType": "WEAPON_DAMAGE_AMOUNT",
+                "OperationType": "STACKING_MULTIPLY",
+                "Value": 0.1,
+                "DamageType": "DT_ANY",
+                "AutoType": 1,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Upgrades/WeaponDamageModDesc",
                 "LocKeyWordScript": {
                     "Script": ""
                 },

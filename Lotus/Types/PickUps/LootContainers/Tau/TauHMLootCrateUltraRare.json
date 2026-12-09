@@ -1,0 +1,32 @@
+{
+    "parent": "/Lotus/Types/PickUps/BaseMediumLootCrate",
+    "data": {
+        "Mesh": "/Lotus/Objects/Tau/SentientMoon/Grineer/Gameplay/STMxGrnLootCrateA.fbx",
+        "OverrideMaterial": [
+            "/Lotus/Objects/Tau/SentientMoon/Materials/Grineer/Props/HMxGrnLootCrateUltraRareA"
+        ],
+        "SurvivesMigration": 1,
+        "LocTag": "/Lotus/Language/TauPrequel/TauPrequelFinal/TNWLootCrateUltraRare",
+        "Icon": "/Lotus/Interface/Icons/Objects/Tau/TMWLootCrateUltraRare.png",
+        "AllowMantle": 0,
+        "AllowWallRun": 0,
+        "RemoveOnDestroy": 0,
+        "DestroyOwnedOnDestroy": 1,
+        "DestroyedMesh": "/Lotus/Objects/Tau/SentientMoon/Grineer/Gameplay/STMxGrnLootCrateADestroyed.fbx",
+        "CreateOnDestroy": {
+            "Type": "/Lotus/Fx/Quests/TauPrequel/HMTauLootCrateUltraRareDestructionFx"
+        },
+        "PlayOnDestroy": "/Lotus/Sounds/Gameplay/TauSentientCity/LootCrates/TauSentientCityLootCrateGenericOpen",
+        "StateChangeScript": {
+            "Function": "DropTableSingle",
+            "_dropTable": "/Lotus/Types/DropTables/ResourceContainerDropTables/TauPeritaResourceRareContainerDropTable",
+            "_nightmareModeDropTable": "/Lotus/Types/DropTables/ContainerDropTables/TauTMWLootCrateDropTableUltraRare",
+            "_survivalDropTable": "/Lotus/Types/DropTables/ContainerDropTables/TauTMWLootCrateDropTableUltraRare",
+            "_evacDropTable": "/Lotus/Types/DropTables/ContainerDropTables/TauTMWLootCrateDropTableUltraRare",
+            "_basicDropTable": "/Lotus/Types/DropTables/ContainerDropTables/TauTMWLootCrateDropTableUltraRare"
+        },
+        "MaterialForSwap": "/Lotus/Objects/Tau/SentientMoon/Materials/Grineer/Props/HMxGrnLootCrateAUltraRareDestroyedA",
+        "MaterialSwapOnDestroy": 1,
+        "DisplayStatusOnHud": 0
+    }
+}

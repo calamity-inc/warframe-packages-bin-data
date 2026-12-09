@@ -1,0 +1,57 @@
+{
+    "parent": "/Lotus/Types/Game/LotusPistolCosmeticEnhancer",
+    "data": {
+        "Rarity": "RARE",
+        "MarketMode": "MM_HIDDEN",
+        "LocalizeTag": "/Lotus/Language/Arcanes/ShieldBreakWeakpointKillsName",
+        "LocalizeDescTag": "",
+        "StatusDescTag": "/Lotus/Language/Buffs/WeakpointKillsRestorePercentShieldBuffDesc",
+        "Icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauB.png",
+        "Upgrades": [
+            {
+                "UpgradeType": "WEAPON_SHIELD_PERCENT_ON_WEAKPOINT_KILL",
+                "OperationType": "ADD",
+                "Value": 0.079999998,
+                "DamageType": "DT_ANY",
+                "AutoType": 0,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Upgrades/WeakpointKillsRestorePercentShieldDesc",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 1,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ApplyUpgradesByDefault": 0,
+        "FusionLimit": "QA_HIGH",
+        "ItemCompatibility": "/Lotus/Weapons/Tenno/Pistol/LotusPistol",
+        "IncompatibilityTags": [],
+        "EnhancementTag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionSimple",
+        "EnhancementTagLocScript": {
+            "Script": ""
+        },
+        "UpgradeChance": 1,
+        "UpgradeDuration": 3,
+        "DurationScalesWithRank": 0,
+        "ConditionalUpgrades": [
+            "/Lotus/Weapons/Grineer/Melee/GrineerTylAxeAndBoar/AckAndBruntIncarnonEvolutions/OnShieldBreak"
+        ],
+        "ConditionTag": "/Lotus/Language/Upgrades/OnShieldBreakCondition",
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/ArcaneBuffs/ArcaneTauBBuff.png",
+        "BaseDistillPointValue": 20
+    }
+}

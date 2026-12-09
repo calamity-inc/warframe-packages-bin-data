@@ -1,0 +1,70 @@
+{
+    "parent": "/Lotus/Types/PickUps/WeaponPickUp",
+    "data": {
+        "Mesh": "/Lotus/Weapons/Sentients/SentBryskoShotgun/BryskoShotgun.fbx",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/EE/Types/Pickups/PickupGlow",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0.5,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Game/MarkerInfos/SlotMachineWeaponMarkerInfo",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/DynamicAvatarsWalkThroughIgnoreCamera",
+        "Tag": "DroppedSlotMachineWeapon",
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/TauFornax/SlotMachine/SlotWeapon.lua",
+            "Function": "DroppedWeaponPickupCreated",
+            "_pickupItemType": ""
+        },
+        "ReplicaRunScriptInstance": 1,
+        "SurvivesMigration": 1,
+        "AutoKill": 0,
+        "CanBeSuckedUp": 0,
+        "PickUpScript": {
+            "Script": "/Lotus/Types/TauFornax/SlotMachine/SlotWeapon.lua",
+            "Function": "PickUpDroppedWeapon",
+            "_pickupItemType": ""
+        },
+        "PickUpActionType": "/Lotus/Types/Game/PickUpActions/TauSlotMachineDroppedWeaponPickupAction",
+        "IsExcludedFromGlobalDropChance": 1
+    }
+}

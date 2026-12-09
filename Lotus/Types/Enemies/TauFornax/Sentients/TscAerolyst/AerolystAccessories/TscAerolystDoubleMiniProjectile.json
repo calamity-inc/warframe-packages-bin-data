@@ -1,0 +1,87 @@
+{
+    "parent": "/EE/Types/Engine/Projectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Weapons/Corpus/CrpAirPistol/AirPistolProjMesh.fbx",
+        "OverrideMaterial": [
+            "/EE/Materials/Hidden"
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystVolleyDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystVolleyTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+        "ReplicationOverride": "RO_ALWAYS",
+        "AttackData": {
+            "Type": "DT_SENTIENT"
+        },
+        "ExplosiveAttack": {
+            "Type": "DT_SENTIENT",
+            "Amount": 5
+        },
+        "ExplosionIgnoreSource": 1,
+        "DamageRadius": 3,
+        "HitEffect": "/Lotus/Fx/PowersuitAbilities/Necro/AcolyteSoulPunchProjectileHitEffectNoSound",
+        "DieSound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystFountainProjDeath",
+        "IgnoreTypes": [
+            "TscAerolystDoubleMiniProjectile",
+            "/Lotus/Types/Enemies/TauFornax/Sentients/TscAerolyst/TscAerolystAvatar"
+        ],
+        "MaxLife": 8,
+        "WhizzBySound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystFountainWhizBy",
+        "WhizzByRadius": 20,
+        "IgnoreFriendlyAvatars": 1,
+        "SendEvents": 0,
+        "BasePunctureDepth": 1,
+        "StopOnAvatars": 0,
+        "DamageMultPerHit": 2,
+        "KinematicMovement": 1,
+        "KinematicInitialSpeed": 0,
+        "KinematicMaxSpeed": 12,
+        "KinematicRestitution": 0,
+        "KinematicRestitutionParallel": 0,
+        "KinematicBulletRaycast": 0,
+        "ProjectileReplication": "REPLICATED"
+    }
+}

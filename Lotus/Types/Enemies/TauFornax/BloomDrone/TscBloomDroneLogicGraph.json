@@ -1,0 +1,890 @@
+{
+    "parent": "/EE/Types/Npc/Logic/LogicGraph",
+    "data": {
+        "nodes": [
+            {
+                "key": 0,
+                "value": {
+                    "type": "Selector",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 0,
+                    "posY": 54
+                }
+            },
+            {
+                "key": 1,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 96,
+                    "posY": -129
+                }
+            },
+            {
+                "key": 3,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 160,
+                    "posY": 354
+                }
+            },
+            {
+                "key": 5,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 112,
+                    "posY": 26
+                }
+            },
+            {
+                "key": 6,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 156,
+                    "posY": 85
+                }
+            },
+            {
+                "key": 7,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 121,
+                    "posY": 143
+                }
+            },
+            {
+                "key": 8,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 391,
+                    "posY": 123
+                }
+            },
+            {
+                "key": 9,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 433,
+                    "posY": 182
+                }
+            },
+            {
+                "key": 10,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 121,
+                    "posY": 239
+                }
+            },
+            {
+                "key": 11,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 433,
+                    "posY": 241
+                }
+            },
+            {
+                "key": 12,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 376,
+                    "posY": 299
+                }
+            },
+            {
+                "key": 13,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 417,
+                    "posY": 358
+                }
+            },
+            {
+                "key": 14,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 127,
+                    "posY": -70
+                }
+            },
+            {
+                "key": 15,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 392,
+                    "posY": -10
+                }
+            },
+            {
+                "key": 16,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 374,
+                    "posY": -69
+                }
+            }
+        ],
+        "NodeProperties": {
+            "0": {
+                "links": []
+            },
+            "1": {
+                "Type": "/EE/Types/Npc/WaitForSpawnAnimationBehavior",
+                "WaitForSpawnAnimationBehavior": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 1,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 0,
+                            "prop": 2
+                        }
+                    }
+                ]
+            },
+            "3": {
+                "Type": "/EE/Types/Npc/WaitBehavior",
+                "WaitBehavior": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0,
+                    "TimeOut": 0,
+                    "CoverOnly": 0,
+                    "AimPosture": 0,
+                    "MinimalEnemyDistance": 0,
+                    "TrackTarget": 0,
+                    "TrackTargetNotVisible": 0,
+                    "Peek": 0,
+                    "FailOnDamaged": 0,
+                    "PreventShooting": 0,
+                    "StopMovingOnEnter": 0
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 3,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 0,
+                            "prop": 8
+                        }
+                    }
+                ]
+            },
+            "5": {
+                "Type": "/Lotus/Types/Behaviors/StoreSpawnPositionBehavior",
+                "StoreSpawnPositionBehavior": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 5,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 0,
+                            "prop": 4
+                        }
+                    }
+                ]
+            },
+            "6": {
+                "Type": "/EE/Types/Npc/PatrolBehavior",
+                "PatrolBehavior": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0,
+                    "StopRadius": 1,
+                    "NearDistance": 2,
+                    "SpeedMultiplier": 1,
+                    "AlertSpeedMultiplier": 1,
+                    "MovementPosture": "WALK",
+                    "FailOnTargetAcquired": 1,
+                    "AimWhenIdle": 0,
+                    "AimWhenAlert": 1,
+                    "PermanentAlert": 0,
+                    "ForceIdleForSinglePointPatrols": 1,
+                    "GenericAnims": [],
+                    "MinPlayerDist": [
+                        0,
+                        0
+                    ],
+                    "MinPlayerFov": 60,
+                    "AutoAssignClosestPatrol": 0,
+                    "SameZoneOnly": 1,
+                    "AutoPatrolRadius": 30,
+                    "OnCompleteScript": {
+                        "Script": ""
+                    }
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 6,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 0,
+                            "prop": 5
+                        }
+                    }
+                ]
+            },
+            "7": {
+                "Type": "/EE/Types/Npc/GenericBehaviorSequence",
+                "GenericBehaviorSequence": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0,
+                    "TimeoutBetweenActions": 0.5,
+                    "FailOnChildFailure": 0,
+                    "Logging": 0,
+                    "Behaviors": [
+                        "/EE/Types/Npc/UseContextActionBehavior",
+                        "/EE/Types/Npc/WaitBehavior"
+                    ],
+                    "UseContextActionBehavior": {
+                        "Enabled": 1,
+                        "OnStartScript": {
+                            "Script": ""
+                        },
+                        "OnDamagedScript": {
+                            "Script": ""
+                        },
+                        "DefaultReevaluationDelay": 0,
+                        "StopOnDamage": 0,
+                        "SkipMoveActionIfInRange": 0,
+                        "DamageThresholdToStop": 0.25,
+                        "SearchRadius": 50,
+                        "CombatOnly": 0,
+                        "ShouldRun": 1,
+                        "StopRadius": 1,
+                        "FindAnimations": 1,
+                        "ActionInterval": 0,
+                        "GlobalActionCooldown": 1,
+                        "ValidActionTags": [],
+                        "ValidActionTypes": [
+                            "TauFornaxRepairDecoContextAction"
+                        ],
+                        "KeepTrying": 1,
+                        "DrawDest": 0,
+                        "ClearTarget": 0,
+                        "MoveAction:Type": "/EE/Types/Npc/LocomotionFollowPath",
+                        "MoveAction:Enabled": 1,
+                        "MoveAction:OnStartScript": {
+                            "Script": ""
+                        },
+                        "MoveAction:OnDamagedScript": {
+                            "Script": ""
+                        },
+                        "MoveAction:TrackEntity": 0,
+                        "MoveAction:TrackingRate": 0.5,
+                        "MoveAction:FaceTarget": 0,
+                        "MoveAction:SucceedEarly": 0,
+                        "MoveAction:SuccessRadius": 1.5,
+                        "MoveAction:SucceedImmediately": 0,
+                        "MoveAction:SucceedOnAbort": 0,
+                        "AlignToAction:Type": "/EE/Types/Npc/AlignToAction",
+                        "AlignToAction:Enabled": 1,
+                        "AlignToAction:OnStartScript": {
+                            "Script": ""
+                        },
+                        "AlignToAction:OnDamagedScript": {
+                            "Script": ""
+                        },
+                        "AlignToAction:AlignAngleThreshold": 10,
+                        "MinDistFromEnemy": 0,
+                        "EvaluationDelayOnEnemyToClose": 5,
+                        "MatchActionAttachOwnerFaction": 0,
+                        "AttackTargetsOnRoute": 0,
+                        "StopWhenNoLongerTouching": 1
+                    },
+                    "WaitBehavior": {
+                        "Enabled": 1,
+                        "OnStartScript": {
+                            "Script": ""
+                        },
+                        "OnDamagedScript": {
+                            "Script": ""
+                        },
+                        "DefaultReevaluationDelay": 0,
+                        "TimeOut": 7.5,
+                        "CoverOnly": 0,
+                        "AimPosture": 0,
+                        "MinimalEnemyDistance": 0,
+                        "TrackTarget": 0,
+                        "TrackTargetNotVisible": 0,
+                        "Peek": 0,
+                        "FailOnDamaged": 0,
+                        "PreventShooting": 0,
+                        "StopMovingOnEnter": 0
+                    }
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 7,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 0,
+                            "prop": 6
+                        }
+                    }
+                ]
+            },
+            "8": {
+                "Type": "/EE/Types/Npc/UseContextActionBehavior",
+                "UseContextActionBehavior": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0,
+                    "StopOnDamage": 0,
+                    "SkipMoveActionIfInRange": 0,
+                    "DamageThresholdToStop": 0.25,
+                    "SearchRadius": 50,
+                    "CombatOnly": 0,
+                    "ShouldRun": 1,
+                    "StopRadius": 1,
+                    "FindAnimations": 1,
+                    "ActionInterval": 0,
+                    "GlobalActionCooldown": 1,
+                    "ValidActionTags": [],
+                    "ValidActionTypes": [
+                        "TauFornaxRepairDecoContextAction"
+                    ],
+                    "KeepTrying": 1,
+                    "DrawDest": 0,
+                    "ClearTarget": 0,
+                    "MoveAction:Type": "/EE/Types/Npc/LocomotionFollowPath",
+                    "MoveAction:Enabled": 1,
+                    "MoveAction:OnStartScript": {
+                        "Script": ""
+                    },
+                    "MoveAction:OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "MoveAction:TrackEntity": 0,
+                    "MoveAction:TrackingRate": 0.5,
+                    "MoveAction:FaceTarget": 0,
+                    "MoveAction:SucceedEarly": 0,
+                    "MoveAction:SuccessRadius": 1.5,
+                    "MoveAction:SucceedImmediately": 0,
+                    "MoveAction:SucceedOnAbort": 0,
+                    "AlignToAction:Type": "/EE/Types/Npc/AlignToAction",
+                    "AlignToAction:Enabled": 1,
+                    "AlignToAction:OnStartScript": {
+                        "Script": ""
+                    },
+                    "AlignToAction:OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "AlignToAction:AlignAngleThreshold": 10,
+                    "MinDistFromEnemy": 0,
+                    "EvaluationDelayOnEnemyToClose": 5,
+                    "MatchActionAttachOwnerFaction": 0,
+                    "AttackTargetsOnRoute": 0,
+                    "StopWhenNoLongerTouching": 1
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 8,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 7,
+                            "prop": 2
+                        }
+                    }
+                ]
+            },
+            "9": {
+                "Type": "/EE/Types/Npc/WaitBehavior",
+                "WaitBehavior": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0,
+                    "TimeOut": 7.5,
+                    "CoverOnly": 0,
+                    "AimPosture": 0,
+                    "MinimalEnemyDistance": 0,
+                    "TrackTarget": 0,
+                    "TrackTargetNotVisible": 0,
+                    "Peek": 0,
+                    "FailOnDamaged": 0,
+                    "PreventShooting": 0,
+                    "StopMovingOnEnter": 0
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 9,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 7,
+                            "prop": 3
+                        }
+                    }
+                ]
+            },
+            "10": {
+                "Type": "/EE/Types/Npc/GenericBehaviorSequence",
+                "GenericBehaviorSequence": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0,
+                    "TimeoutBetweenActions": 0.5,
+                    "FailOnChildFailure": 1,
+                    "Logging": 0,
+                    "Behaviors": [
+                        "/EE/Types/Npc/WaitBehavior",
+                        "/Lotus/Types/Behaviors/MoveToSpawnPositionBehavior",
+                        "/Lotus/Types/Behaviors/RunScriptBehavior"
+                    ],
+                    "WaitBehavior": {
+                        "Enabled": 1,
+                        "OnStartScript": {
+                            "Script": ""
+                        },
+                        "OnDamagedScript": {
+                            "Script": ""
+                        },
+                        "DefaultReevaluationDelay": 0,
+                        "TimeOut": 1,
+                        "CoverOnly": 0,
+                        "AimPosture": 0,
+                        "MinimalEnemyDistance": 0,
+                        "TrackTarget": 0,
+                        "TrackTargetNotVisible": 0,
+                        "Peek": 0,
+                        "FailOnDamaged": 0,
+                        "PreventShooting": 0,
+                        "StopMovingOnEnter": 0
+                    },
+                    "MoveToSpawnPositionBehavior": {
+                        "Enabled": 1,
+                        "OnStartScript": {
+                            "Script": ""
+                        },
+                        "OnDamagedScript": {
+                            "Script": ""
+                        },
+                        "DefaultReevaluationDelay": 0,
+                        "SpeedMultiplier": 1,
+                        "StopRadius": 4,
+                        "NearDistance": 4,
+                        "MinDistanceFromSpawn": 0,
+                        "SucceedWhenNearPosition": 0,
+                        "MovePosture": "RUN",
+                        "FacingControl": "MFC_FACE_MOVEDIR",
+                        "ClearDesiredPosOnSuccess": 0,
+                        "StopMovingOnComplete": 1,
+                        "TryRecover": 0,
+                        "MaxFailures": 10,
+                        "SetAwarenessOnEnd": 0,
+                        "NewAlertness": "AW_SLEEPING"
+                    },
+                    "RunScriptBehavior": {
+                        "Enabled": 1,
+                        "OnStartScript": {
+                            "Script": ""
+                        },
+                        "OnDamagedScript": {
+                            "Script": ""
+                        },
+                        "DefaultReevaluationDelay": 0,
+                        "Script": {
+                            "Script": "BloomDroneUtil.lua",
+                            "Function": "DespawnDrone",
+                            "_SpawnControlTag": "SpecialSpawnControl",
+                            "_SpawnDecoTag": "EntratiDroneIris",
+                            "_spawnerAttachBone": "",
+                            "_spawnerOpenAnim": "",
+                            "_spawnerCloseAnim": "",
+                            "_spawnerOpenSound": "",
+                            "_spawnerCloseSound": "",
+                            "_droneRepairAnim": "/Lotus/Animations/Tau/Sentients/BloomDrone/FloatInteractA_anim.fbx",
+                            "_droneIdleAnim": "/Lotus/Animations/Tau/Sentients/BloomDrone/FloatIdle_anim.fbx",
+                            "_despawnTurnTime": 1,
+                            "_spawnDelayTime": 4,
+                            "_repairDecoActionType": "",
+                            "_droneType": "",
+                            "_projectorEffect": "",
+                            "_projectorFlareEffect": "",
+                            "_projectorWaitEffect": "",
+                            "_waitEffectDeco": "",
+                            "_boundsTrigger": "",
+                            "_prepareTime": 5,
+                            "_repairTime": 5,
+                            "_missingDistance": 3
+                        }
+                    }
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 10,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 0,
+                            "prop": 7
+                        }
+                    }
+                ]
+            },
+            "11": {
+                "Type": "/EE/Types/Npc/WaitBehavior",
+                "WaitBehavior": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0,
+                    "TimeOut": 1,
+                    "CoverOnly": 0,
+                    "AimPosture": 0,
+                    "MinimalEnemyDistance": 0,
+                    "TrackTarget": 0,
+                    "TrackTargetNotVisible": 0,
+                    "Peek": 0,
+                    "FailOnDamaged": 0,
+                    "PreventShooting": 0,
+                    "StopMovingOnEnter": 0
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 11,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 10,
+                            "prop": 2
+                        }
+                    }
+                ]
+            },
+            "12": {
+                "Type": "/Lotus/Types/Behaviors/MoveToSpawnPositionBehavior",
+                "MoveToSpawnPositionBehavior": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0,
+                    "SpeedMultiplier": 1,
+                    "StopRadius": 4,
+                    "NearDistance": 4,
+                    "MinDistanceFromSpawn": 0,
+                    "SucceedWhenNearPosition": 0,
+                    "MovePosture": "RUN",
+                    "FacingControl": "MFC_FACE_MOVEDIR",
+                    "ClearDesiredPosOnSuccess": 0,
+                    "StopMovingOnComplete": 1,
+                    "TryRecover": 0,
+                    "MaxFailures": 10,
+                    "SetAwarenessOnEnd": 0,
+                    "NewAlertness": "AW_SLEEPING"
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 12,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 10,
+                            "prop": 3
+                        }
+                    }
+                ]
+            },
+            "13": {
+                "Type": "/Lotus/Types/Behaviors/RunScriptBehavior",
+                "RunScriptBehavior": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0,
+                    "Script": {
+                        "Script": "BloomDroneUtil.lua",
+                        "Function": "DespawnDrone",
+                        "_SpawnControlTag": "SpecialSpawnControl",
+                        "_SpawnDecoTag": "EntratiDroneIris",
+                        "_spawnerAttachBone": "",
+                        "_spawnerOpenAnim": "",
+                        "_spawnerCloseAnim": "",
+                        "_spawnerOpenSound": "",
+                        "_spawnerCloseSound": "",
+                        "_droneRepairAnim": "/Lotus/Animations/Tau/Sentients/BloomDrone/FloatInteractA_anim.fbx",
+                        "_droneIdleAnim": "/Lotus/Animations/Tau/Sentients/BloomDrone/FloatIdle_anim.fbx",
+                        "_despawnTurnTime": 1,
+                        "_spawnDelayTime": 4,
+                        "_repairDecoActionType": "",
+                        "_droneType": "",
+                        "_projectorEffect": "",
+                        "_projectorFlareEffect": "",
+                        "_projectorWaitEffect": "",
+                        "_waitEffectDeco": "",
+                        "_boundsTrigger": "",
+                        "_prepareTime": 5,
+                        "_repairTime": 5,
+                        "_missingDistance": 3
+                    }
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 13,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 10,
+                            "prop": 4
+                        }
+                    }
+                ]
+            },
+            "14": {
+                "Type": "/EE/Types/Npc/DroneRecoveryBehavior",
+                "DroneRecoveryBehavior": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0,
+                    "TimeOffNav": 2,
+                    "ToleranceDistance": 1,
+                    "DisableWhenFlying": 0,
+                    "RerunDelay": 5,
+                    "OffNavBehaviors": [
+                        "/EE/Types/Npc/DodgeJumpBackToNavBehavior",
+                        "/EE/Types/Npc/FlyDescendToNavBehavior"
+                    ],
+                    "DodgeJumpBackToNavBehavior": {
+                        "Enabled": 1,
+                        "OnStartScript": {
+                            "Script": ""
+                        },
+                        "OnDamagedScript": {
+                            "Script": ""
+                        },
+                        "DefaultReevaluationDelay": 0,
+                        "Action": "DodgeJump",
+                        "SweepForValidPos": 1,
+                        "OnlyIfRecentlyDamaged": 0,
+                        "RequestDelay": 0,
+                        "FaceDirectionOfPathFollowerTarget": 0,
+                        "JumpToClosestNavPoint": 0
+                    },
+                    "FlyDescendToNavBehavior": {
+                        "Enabled": 1,
+                        "OnStartScript": {
+                            "Script": ""
+                        },
+                        "OnDamagedScript": {
+                            "Script": ""
+                        },
+                        "DefaultReevaluationDelay": 0,
+                        "DelayEvaluationOnNavFindFailure": 12,
+                        "DownwardRaycastLength": 50,
+                        "RaycastIgnoreTypes": [
+                            "/EE/Types/Engine/BaseAvatar",
+                            "/EE/Types/Engine/HitProxy",
+                            "/EE/Types/Engine/Decoration",
+                            "/EE/Types/Physics/Ragdoll"
+                        ],
+                        "UseLastGoodPosition": 0
+                    }
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 14,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 0,
+                            "prop": 3
+                        }
+                    }
+                ]
+            },
+            "15": {
+                "Type": "/EE/Types/Npc/FlyDescendToNavBehavior",
+                "FlyDescendToNavBehavior": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0,
+                    "DelayEvaluationOnNavFindFailure": 12,
+                    "DownwardRaycastLength": 50,
+                    "RaycastIgnoreTypes": [
+                        "/EE/Types/Engine/BaseAvatar",
+                        "/EE/Types/Engine/HitProxy",
+                        "/EE/Types/Engine/Decoration",
+                        "/EE/Types/Physics/Ragdoll"
+                    ],
+                    "UseLastGoodPosition": 0
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 15,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 14,
+                            "prop": 3
+                        }
+                    }
+                ]
+            },
+            "16": {
+                "Type": "/EE/Types/Npc/DodgeJumpBackToNavBehavior",
+                "DodgeJumpBackToNavBehavior": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0,
+                    "Action": "",
+                    "SweepForValidPos": 1,
+                    "OnlyIfRecentlyDamaged": 0,
+                    "RequestDelay": 0,
+                    "FaceDirectionOfPathFollowerTarget": 0,
+                    "JumpToClosestNavPoint": 0
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 16,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 14,
+                            "prop": 2
+                        }
+                    }
+                ]
+            }
+        },
+        "RootId": 0
+    }
+}

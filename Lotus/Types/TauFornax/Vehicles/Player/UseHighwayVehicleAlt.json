@@ -1,0 +1,60 @@
+{
+    "parent": "/EE/Types/Engine/ContextAction",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "Tag": "UseHighwayVehicleAlt",
+        "IsCenterBaseOriented": 1,
+        "Dimensions": [
+            1,
+            2,
+            4.5
+        ],
+        "Radius": 25.099329,
+        "IgnoredTypes": [
+            "/Lotus/Types/Player/LotusOperatorAvatar"
+        ],
+        "Action": "VAULT_PREPARE",
+        "TriggerOnlyOnce": 1,
+        "ActionText": "RIDE ALT",
+        "AltActionText": "/Lotus/Language/Actions/ActionsHijack",
+        "IsExclusive": 0,
+        "RequiredActiveActionTag": "UseHighwayVehicle",
+        "CanPerformDuringCinematics": 0,
+        "MoveToLaunchPosition": 1,
+        "MaxUsageDistance": 5,
+        "CompleteScript": {
+            "Script": "/Lotus/Types/TauFornax/StreamingSetup/FornaxHighwayStream.lua",
+            "Function": "MountVehicle",
+            "_postStreamDelay": 1,
+            "_preStreamed": 0,
+            "_brakeDuration": 2,
+            "_playingParkAnimation": 1,
+            "_veerStateBrakeTo": 40,
+            "_parkingSpotEnt": "",
+            "_testTrigger": 0,
+            "_spawnPointEntity": "",
+            "_vehicleAgentType": "",
+            "_vehicleSkin": "",
+            "_targetRoadNetwork": "",
+            "_maxDistFromCenterPct": [
+                1,
+                1,
+                1
+            ],
+            "_shouldPushBlockInputFilter": 1,
+            "_allowPause": 1
+        },
+        "RunCompleteScriptForLocalExecuterOnly": 1,
+        "HudIndicatorOffset": [
+            0,
+            1.15,
+            2.75
+        ],
+        "HudIndicatorScale": [
+            1.5,
+            1.5,
+            1.5
+        ],
+        "HudIndicatorBillboard": 1
+    }
+}

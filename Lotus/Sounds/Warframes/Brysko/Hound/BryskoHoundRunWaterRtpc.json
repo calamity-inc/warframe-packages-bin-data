@@ -1,0 +1,177 @@
+{
+    "parent": "/EE/Types/Sound/InstanceRtpc",
+    "data": {
+        "Points": [
+            {
+                "coord": [
+                    0,
+                    -48
+                ],
+                "curve": "CT_LINEAR"
+            },
+            {
+                "coord": [
+                    0.021959299,
+                    -32.408653
+                ],
+                "curve": "CT_LINEAR"
+            },
+            {
+                "coord": [
+                    0.038904101,
+                    -6
+                ],
+                "curve": "CT_LINEAR"
+            },
+            {
+                "coord": [
+                    0.144088,
+                    -5
+                ],
+                "curve": "CT_LINEAR"
+            },
+            {
+                "coord": [
+                    0.621436,
+                    -5
+                ],
+                "curve": "CT_LINEAR"
+            },
+            {
+                "coord": [
+                    6,
+                    -5
+                ],
+                "curve": "CT_LINEAR"
+            },
+            {
+                "coord": [
+                    8,
+                    0
+                ],
+                "curve": "CT_LINEAR"
+            }
+        ],
+        "Graphs": [
+            {
+                "Conditions": [
+                    {
+                        "Condition:Type": "/EE/Types/Engine/SCndAvatarPostureModifer",
+                        "Condition:SCndAvatarPostureModifer": {
+                            "AvatarSource": "SNDAS_INSTIGATOR_AVATAR",
+                            "Modifiers": [
+                                "PM_IN_AIR",
+                                "PM_BULLETJUMP",
+                                "PM_DODGE"
+                            ],
+                            "ModifierCheck": "MC_CONTAINS_ANY",
+                            "DefaultValue": 0
+                        }
+                    }
+                ],
+                "GraphType": "GT_FLAT",
+                "XAxisRange": [
+                    0,
+                    1
+                ],
+                "YAxisRange": [
+                    0,
+                    1
+                ],
+                "Frequency": 1,
+                "Offset": 0,
+                "Points": [
+                    {
+                        "coord": [
+                            0,
+                            -48
+                        ],
+                        "curve": "CT_LINEAR"
+                    }
+                ]
+            },
+            {
+                "Conditions": [
+                    {
+                        "Condition:Type": "/EE/Types/Engine/SCndAvatarPosture",
+                        "Condition:SCndAvatarPosture": {
+                            "AvatarSource": "SNDAS_INSTIGATOR_AVATAR",
+                            "Postures": [
+                                "WALK",
+                                "JOG",
+                                "RUN",
+                                "CROUCH"
+                            ],
+                            "PostureCheck": "PC_IS_NONE",
+                            "DefaultValue": 0
+                        }
+                    }
+                ],
+                "GraphType": "GT_FLAT",
+                "XAxisRange": [
+                    0,
+                    1
+                ],
+                "YAxisRange": [
+                    0,
+                    1
+                ],
+                "Frequency": 1,
+                "Offset": 0,
+                "Points": [
+                    {
+                        "coord": [
+                            0,
+                            -48
+                        ],
+                        "curve": "CT_LINEAR"
+                    }
+                ]
+            },
+            {
+                "Conditions": [
+                    {
+                        "Condition:Type": "/EE/Types/Engine/SCndAvatarFootstepSurface",
+                        "Condition:SCndAvatarFootstepSurface": {
+                            "AvatarSource": "SNDAS_INSTIGATOR_AVATAR",
+                            "Surfaces": [
+                                "ST_FLUID",
+                                "ST_DEEP_WATER",
+                                "ST_SLUDGE",
+                                "ST_WATER_STREAM",
+                                "ST_COOLANT",
+                                "ST_INFESTED_LIQUID",
+                                "ST_FERRO_FLUID"
+                            ],
+                            "SurfaceCheck": "SCSC_IS_NONE",
+                            "DefaultValue": 0
+                        }
+                    }
+                ],
+                "GraphType": "GT_FLAT",
+                "XAxisRange": [
+                    0,
+                    1
+                ],
+                "YAxisRange": [
+                    0,
+                    1
+                ],
+                "Frequency": 1,
+                "Offset": 0,
+                "Points": [
+                    {
+                        "coord": [
+                            0,
+                            -48
+                        ],
+                        "curve": "CT_LINEAR"
+                    }
+                ]
+            }
+        ],
+        "SmoothTime": 0.1,
+        "SmoothMode": "SM_OUTPUT",
+        "GameParam": "Speed"
+    }
+}

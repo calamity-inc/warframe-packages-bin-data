@@ -1,0 +1,1035 @@
+{
+    "parent": "/Lotus/Types/Enemies/Tau/Dax/TauDaxNinja/TauDaxNinjaAnimController",
+    "data": {
+        "SoundEvents": [
+            {
+                "EventName": "TennoLandStep",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Footsteps/Land/TennoLandDefault",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "QuickFoley",
+                "Sound": "/Lotus/Sounds/Characters/GenericFoley/GenericJump",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "RemoveFromBack",
+                "Sound": "/Lotus/Sounds/Characters/TennoAlt/Foley/TennoAltRemoveFromBack",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "MiscFoleyA",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Foley/TennoMiscFoleyA",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "MiscFoleyB",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Foley/TennoMiscFoleyB",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "MiscFoleyC",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Foley/TennoMiscFoleyC",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "QuickFoleyLouder",
+                "Sound": "/Lotus/Sounds/Characters/GenericFoley/GenericJump",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "VaultFoley",
+                "Sound": "/Lotus/Sounds/Characters/GenericFoley/GenericQuickFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "ArmSwing",
+                "Sound": "/Lotus/Sounds/Characters/Brawling/BrawlWhoosh",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "MiscFoley",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Foley/TennoMiscFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "HolsterItem",
+                "Sound": "/Lotus/Sounds/Characters/TennoAlt/Foley/TennoAltHolsterWeapon",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "GroundStab",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/MeleeGroundSlam",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "ArmRaise",
+                "Sound": "/Lotus/Sounds/Characters/GenericFoley/AkimboReloadArmRaise",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "Assassination01Sound",
+                "Sound": "/Lotus/Sounds/Finishers/Assassination01A",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_LOCAL_ONLY",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "Assassination01Sound3D",
+                "Sound": "/Lotus/Sounds/Finishers/Assassination01A3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_REMOTE_ONLY",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "AssassinationBoStaffSound",
+                "Sound": "/Lotus/Sounds/Finishers/AssassinationBoStaff01A",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_LOCAL_ONLY",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "AssassinationBoStaffSound3D",
+                "Sound": "/Lotus/Sounds/Finishers/AssassinationBoStaff01A3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_REMOTE_ONLY",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "AssassinationDualSkanaSound",
+                "Sound": "/Lotus/Sounds/Finishers/AssassinationDualSkana01A",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_LOCAL_ONLY",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "AssassinationDualSkanaSound3D",
+                "Sound": "/Lotus/Sounds/Finishers/AssassinationDualSkana01A3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "GauntletPowerPunch",
+                "Sound": "/Lotus/Sounds/Weapons/Gauntlets/GauntletPowerPunch",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_LOCAL_ONLY",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "GauntletPowerPunch3D",
+                "Sound": "/Lotus/Sounds/Weapons/Gauntlets/GauntletPowerPunch3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_REMOTE_ONLY",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "DaggerStealthHit",
+                "Sound": "/Lotus/Sounds/Finishers/StealthHits/DaggerStealthHit",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "DualSwordStealthHit",
+                "Sound": "/Lotus/Sounds/Finishers/StealthHits/DualSwordStealthHit",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "GauntletsStealthHit",
+                "Sound": "/Lotus/Sounds/Finishers/StealthHits/GauntletsStealthHit",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "BulletParryMetal",
+                "Sound": "/Lotus/Sounds/Weapons/Swords/Sounds/Swipes/SwordSwipeParry",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "BulletParryAxe",
+                "Sound": "/Lotus/Sounds/Weapons/Swords/Sounds/Swipes/SwordSwipeParry",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "BulletParryDagger",
+                "Sound": "/Lotus/Sounds/Weapons/DualDaggers/DaggerWhooshParry3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "BulletParryMetalHeavy",
+                "Sound": "/Lotus/Sounds/Impacts/BulletParries/BulletParryMetalHeavy",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "GauntletsGroundHit",
+                "Sound": "/Lotus/Sounds/Finishers/GauntletsGroundHit/GauntletsGroundHit",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "GlaiveStealthHit",
+                "Sound": "/Lotus/Sounds/Finishers/StealthHits/GlaiveStealthHit",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "StealthDualDaggerAttack",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Stealth/StealthDualDaggerAttack",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "TennoRessurectLoop",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/PlayerResurrect/PlayerResurrect",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "TennoRessurectStart",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/PlayerResurrect/PlayerResurrectStart",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "TennoResurrectEnd",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/PlayerResurrect/PlayerResurrectEnd",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "StealthPunch",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Stealth/StealthPunch",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "TennoGenericHit",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Generic/TennoGenericHit",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "TennoGenericGrab",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Generic/TennoGenericGrab",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "TennoGenericGrabMetal",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Generic/TennoGenericGrabMetal",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "TennoNeckSnap",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Generic/TennoStealthNeckSnap",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "GrabZipline",
+                "Sound": "/Lotus/Sounds/Gadgets/Zipline/ParkourZipline/ZiplineGrab",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "BulletParryStaff",
+                "Sound": "/Lotus/Sounds/Weapons/Staff/StaffSwingParry3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMantleFoley",
+                "Sound": "/Lotus/Sounds/Characters/GenericFoley/GenericMantleFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXGenericFlipWhoosh",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxBackflipWhoosh",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTennoDownloadAction",
+                "Sound": "/Lotus/Sounds/Misc/DownloadContextAction",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTennoRemoveBoltZapA",
+                "Sound": "/Lotus/Sounds/Levels/Tutorial/TennoRemoveBoltZap",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTennoRemoveBoltZapB",
+                "Sound": "/Lotus/Sounds/Levels/Tutorial/TennoRemoveBoltZapB",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXWarframeReleaseGunFoley",
+                "Sound": "/Lotus/Sounds/Levels/Tutorial/WarframeReleaseGunFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTennoRevivePowerBoost",
+                "Sound": "/Lotus/Sounds/Warframes/Revive/TennoRevivePowerBoost",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeSpinWhooshStealth",
+                "Sound": "/Lotus/Sounds/Weapons/Swords/Sounds/Swipes/SwordSpinWhoosh3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXFuraxSwingBurst",
+                "Sound": "/Lotus/Sounds/Weapons/Furax/FuraxSwingBurst",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXGenericBackflipWhoosh",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxBackflipWhoosh",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTennoHackButton",
+                "Sound": "/Lotus/Sounds/Misc/ConsoleHackButtonPress/ConsoleHackButtonPress",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTennoItemPickupFoley",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Foley/TennoItemPickupFoleyA",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeKickWhoosh",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/MeleeKickWhoosh",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeKickWhooshImpact",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Impacts/KickHitDefault",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeKickImpactMetal",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Impacts/KickHitDefaultMetal",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXSharkwingWaterEnter",
+                "Sound": "/Lotus/Sounds/Vehicles/Sharkwing/SharkwingWaterEnter",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "DoubleJump",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxBackflipWhoosh",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXWallJumpFoley",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Footsteps/WallRun/TennoWallJumpFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXParkourKickImpact",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Impacts/ParkourKickHitDefault",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXZiplineBrakeFoley",
+                "Sound": "/Lotus/Sounds/Gadgets/Zipline/ParkourZipline/ZiplineBrakeFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXZiplineBrakeContact",
+                "Sound": "/Lotus/Sounds/Gadgets/Zipline/ParkourZipline/ZiplineBrakeFoleyContact",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXJumpProjection",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Footsteps/WallRun/TennoJumpProjection",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTennoSpinWhoosh",
+                "Sound": "/Lotus/Sounds/Characters/GenericFoley/GenericSpinWhoosh",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "BulletJump",
+                "Sound": "/Lotus/Sounds/Characters/GenericFoley/BulletJump",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXZiplineSteps",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Footsteps/Walk/TennoStepZipline",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXZiplineRunSteps",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Footsteps/Run/TennoRunZipline",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTurretGrabA",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Foley/WallGrabMetalFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTurretGrabB",
+                "Sound": "/Lotus/Sounds/Characters/Tenno/Foley/WallGrabMetalFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTurretLoad",
+                "Sound": "/Lotus/Sounds/Weapons/Grineer/GrineerEmplacement/GrineerEmplacementMountLoad",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTurretUnload",
+                "Sound": "/Lotus/Sounds/Weapons/Grineer/GrineerEmplacement/GrineerEmplacementMountUnLoad",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeChargeUpGeneric",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/HeavyAttacks/MeleeHeavyAttackCharge3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXMeleeChargeFinished"
+            },
+            {
+                "EventName": "SFXInfestedDevourerTeleportStart",
+                "Sound": "/Lotus/Sounds/Enemies/Infested/Devourer/InfestedDevourerTeleportStart",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXInfestedDevourerTeleportEnd",
+                "Sound": "/Lotus/Sounds/Enemies/Infested/Devourer/InfestedDevourerTeleportEnd",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeFinisherHitBipedSword",
+                "Sound": "/Lotus/Sounds/Weapons/Swords/Sounds/Impacts/SwordArmourImpactFinisher",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeFinisherHitBipedDagger",
+                "Sound": "/Lotus/Sounds/Weapons/DualDaggers/HitEffects/DaggerMetalImpactFinisher",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeFinisherHitBipedWhip",
+                "Sound": "/Lotus/Sounds/Weapons/Corpus/CorpusWhip/Impacts/CorpusWhipImpactDefaultFinisher",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeFinisherHitBipedStaff",
+                "Sound": "/Lotus/Sounds/Weapons/Staff/Impacts/Metal/StaffImpactMetalFinisher",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeFinisherHitBipedFist",
+                "Sound": "/Lotus/Sounds/Weapons/Furax/Impacts/FuraxImpactMetalFinisher",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeChargeTurboDashActivate",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/MeleeChargeTurboDashActivateLocal",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_LOCAL_ONLY",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXArchwingAttach",
+                "Sound": "/Lotus/Sounds/Vehicles/Archwing/Generic/ArchwingLandAttach",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeHeavyAttackWhoosh",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/HeavyAttacks/MeleeHeavyAttackWhoosh3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeHeavyAttackShortWhoosh",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/HeavyAttacks/MeleeHeavyAttackShortWhoosh3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeHeavyAttackLargeWhoosh",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/HeavyAttacks/MeleeHeavyAttackLargeWhoosh3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeHeavyAttackShortBladeWhoosh",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/HeavyAttacks/MeleeHeavyAttackShortBladeWhoosh3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeHeavyAttackWhipWhoosh",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/HeavyAttacks/MeleeHeavyAttackWhipWhoosh3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXJumpSlamImpact",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/JumpSlam/MeleeJumpSlamImpact3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXJumpShortSlamImpact",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/JumpSlam/MeleeJumpShortSlamImpact3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeBlock",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/Blocks/MeleeBlockStart3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeChargeUpGenericSmall",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/HeavyAttacks/MeleeHeavyAttackSmallCharge3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXMeleeChargeFinished"
+            },
+            {
+                "EventName": "SFXMeleeChargeUpGenericLarge",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/HeavyAttacks/MeleeHeavyAttackLargeCharge3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXMeleeChargeFinished"
+            },
+            {
+                "EventName": "SFXJumpLargeSlamImpact",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/JumpSlam/MeleeJumpLargeSlamImpact3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeHeavyAttackSlam",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/JumpSlam/MeleeHeavyAttackSlam3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeSlideAttack",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/Blocks/MeleeBlockAttack3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXMeleeChargeUpGenericSmallNoStop",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/HeavyAttacks/MeleeHeavyAttackSmallCharge3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXHoverboardRecallGrab",
+                "Sound": "/Lotus/Sounds/Vehicles/Venus/VenusHoverboard/VenusHoverboardMount",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "MeleeSlam",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/JumpSlam/MeleeJumpShortSlamImpact3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXCamperFinisherTennoLanding",
+                "Sound": "/Lotus/Sounds/Cinematics/Venus/OrbHeist/OrbEndFinisherTennoLanding",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXCamperFinisherTennoLandingSteps",
+                "Sound": "/Lotus/Sounds/Cinematics/Venus/OrbHeist/OrbEndFinisherTennoLandingSteps",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXRailjackTurretHarnessPilotEquip",
+                "Sound": "/Lotus/Sounds/Vehicles/RailJack/RailJackTurretHarness/RailjackTurretHarnessPilotEquip",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXRailjackTurretHarnessUnderneathEquip",
+                "Sound": "/Lotus/Sounds/Vehicles/RailJack/RailJackTurretHarness/RailjackTurretHarnessUnderneathEquip",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXRailjackTurretHarnessSideEquip",
+                "Sound": "/Lotus/Sounds/Vehicles/RailJack/RailJackTurretHarness/RailjackTurretHarnessSideEquip",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXRailjackTurretHarnessPilotUnequip",
+                "Sound": "/Lotus/Sounds/Vehicles/RailJack/RailJackTurretHarness/RailjackTurretHarnessPilotUnequip",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXRailjackTurretHarnessSideUnequip",
+                "Sound": "/Lotus/Sounds/Vehicles/RailJack/RailJackTurretHarness/RailjackTurretHarnessSideUnequip",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXRailjackTurretHarnessUnderneathUnequip",
+                "Sound": "/Lotus/Sounds/Vehicles/RailJack/RailJackTurretHarness/RailjackTurretHarnessUnderneathUnequip",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXRopalolystMeleeSlamImpact",
+                "Sound": "/Lotus/Sounds/Enemies/Teralyst/Ropalolyst/Abilities/MeleeGrab/RopalolystMeleeSlamImpact",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXRopaGrabFailEscapeWhoosh",
+                "Sound": "/Lotus/Sounds/Enemies/Teralyst/Ropalolyst/Abilities/MeleeGrab/RopaGrabFailEscapeWhoosh",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXJumpSpinA",
+                "Sound": "/Lotus/Sounds/Characters/GenericFoley/GenericSpinRollWhooshA",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXJumpSpinB",
+                "Sound": "/Lotus/Sounds/Characters/GenericFoley/GenericSpinRollWhooshB",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "GroundAttackEffect",
+                "Sound": "/Lotus/Sounds/Weapons/Melee/Whooshes/JumpSlam/MeleeHeavyAttackSlam3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXRailjackForgeEnter",
+                "Sound": "/Lotus/Sounds/UI/RailjackPlayerShip/RailjackForgeEnter",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXRailjackForgeExit",
+                "Sound": "/Lotus/Sounds/UI/RailjackPlayerShip/RailjackForgeExit",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXArchcannonMount",
+                "Sound": "/Lotus/Sounds/Cinematics/RailJack/RailJackArchwingCanon/RailJackArchwingCanonJump3D",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriDaxBodyRoll",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxBodyRoll",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriDaxJumpWhoosh",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxJumpWhoosh",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "SurfaceSensitiveEffects": [
+            {
+                "AnimEventSymbols": [
+                    "StepL"
+                ],
+                "RaycasterBoneName": "GAME_L1_LEG4",
+                "HitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavySteps",
+                "OverridePostures": [
+                    {
+                        "Posture": "RUN",
+                        "OverrideHitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxRun"
+                    },
+                    {
+                        "Posture": "WALLRUNNING_LEFT",
+                        "OverrideHitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavySteps"
+                    },
+                    {
+                        "Posture": "WALLRUNNING_RIGHT",
+                        "OverrideHitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavySteps"
+                    },
+                    {
+                        "Posture": "WALLRUNNING_UP",
+                        "OverrideHitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavySteps"
+                    }
+                ],
+                "ExclusiveFxDuration": 1,
+                "AnimTreeVarsToSet": [
+                    {
+                        "Type": "IV_FOOT_FALL",
+                        "Value": 0,
+                        "Style": "ATVU_NORMAL"
+                    }
+                ]
+            },
+            {
+                "AnimEventSymbols": [
+                    "StepR"
+                ],
+                "RaycasterBoneName": "GAME_R1_LEG4",
+                "HitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavySteps",
+                "OverridePostures": [
+                    {
+                        "Posture": "RUN",
+                        "OverrideHitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxRun"
+                    },
+                    {
+                        "Posture": "WALLRUNNING_LEFT",
+                        "OverrideHitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavySteps"
+                    },
+                    {
+                        "Posture": "WALLRUNNING_RIGHT",
+                        "OverrideHitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavySteps"
+                    },
+                    {
+                        "Posture": "WALLRUNNING_UP",
+                        "OverrideHitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavySteps"
+                    }
+                ],
+                "ExclusiveFxDuration": 1,
+                "AnimTreeVarsToSet": [
+                    {
+                        "Type": "IV_FOOT_FALL",
+                        "Value": 1,
+                        "Style": "ATVU_NORMAL"
+                    }
+                ]
+            },
+            {
+                "AnimEventSymbols": [
+                    "SFXAnimControllerSurfaceEffectBodyfall"
+                ],
+                "RaycasterBoneName": "GAME_C1_SPINE1",
+                "HitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxBodyFallHitEffect",
+                "OverridePostures": [],
+                "ExclusiveFxDuration": 1,
+                "AnimTreeVarsToSet": []
+            },
+            {
+                "AnimEventSymbols": [
+                    "SFXTauDaxBodyfallHeavy"
+                ],
+                "RaycasterBoneName": "GAME_C1_SPINE1",
+                "HitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxBodyFallHitEffect",
+                "OverridePostures": [],
+                "ExclusiveFxDuration": 1,
+                "AnimTreeVarsToSet": []
+            },
+            {
+                "AnimEventSymbols": [
+                    "SFXTauDaxBodyfallLight"
+                ],
+                "RaycasterBoneName": "GAME_C1_SPINE1",
+                "HitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxBodyFallLightHitEffect",
+                "OverridePostures": [],
+                "ExclusiveFxDuration": 1,
+                "AnimTreeVarsToSet": []
+            },
+            {
+                "AnimEventSymbols": [
+                    "SFXDaxFallKnees"
+                ],
+                "RaycasterBoneName": "GAME_C1_SPINE1",
+                "HitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxBodyFallLightHitEffect",
+                "OverridePostures": [],
+                "ExclusiveFxDuration": 1,
+                "AnimTreeVarsToSet": []
+            }
+        ]
+    }
+}

@@ -9,7 +9,7 @@
         "ReplicaRunScriptInstance": 1,
         "CollisionDebugVis": "CDV_ALL",
         "ControlData": "ZephyrPrimeHipClothCClothData",
-        "Collision": "/Lotus/Powersuits/All/DefaultPowerSuitSimCollision",
+        "Collision": "/Lotus/Powersuits/Tengu/ZephyrPrimePowerSuitSimCollision",
         "Attribs": {
             "dampeningRange": [
                 0.082000002,
@@ -53,6 +53,9 @@
             ],
             "useCollision": 0,
             "usePeerCollision": 0,
+            "collisionExemptions": [
+                "ZephyrPrimeHip"
+            ],
             "orientationBasis": "X_Y",
             "simulateCollisionLast": 0
         },

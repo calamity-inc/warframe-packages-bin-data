@@ -1,0 +1,84 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.51999998,
+                    0.052999999,
+                    0.022,
+                    1
+                ]
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 7
+            }
+        ],
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            1.25,
+            1.25
+        ],
+        "Size": [
+            2,
+            2
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0
+                },
+                {
+                    "Time": 0.050000001,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.15000001
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "RibbonSegmentLength": 0.2,
+        "SpewCount": [
+            50,
+            50
+        ],
+        "VelocityCount": [
+            50,
+            50
+        ],
+        "VelocityCountIsDensity": 1,
+        "Shape": "SH_RIBBON",
+        "Material": "TauHighwaysMafiaLimoCarTrailMat",
+        "RibbonTextureStretch": 0,
+        "ColorMin": [
+            190,
+            67,
+            45,
+            255
+        ],
+        "ColorMax": [
+            190,
+            67,
+            45,
+            255
+        ],
+        "FadeInOut": [
+            0.050000001,
+            0.34999999
+        ]
+    }
+}

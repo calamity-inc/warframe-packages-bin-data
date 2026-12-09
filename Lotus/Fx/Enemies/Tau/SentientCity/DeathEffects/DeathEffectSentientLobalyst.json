@@ -1,0 +1,27 @@
+{
+    "parent": "/EE/Types/Engine/DeathEffect",
+    "data": {
+        "OnDeathScript": {
+            "Script": "SentientDeath.lua",
+            "Function": "SentientDeath",
+            "_cloneDeco": "FornaxSentientDeathCloneDeco",
+            "_chunkDeco": "SentientDeathDebrisDeco",
+            "_chunkMeshes": [
+                "Chunks/LobalystChunk0.fbx",
+                "Chunks/LobalystChunk1.fbx",
+                "Chunks/LobalystChunk2.fbx",
+                "Chunks/LobalystChunk3.fbx"
+            ],
+            "_chunkOffset": [
+                0,
+                0,
+                0
+            ],
+            "_attachEffect": "/Lotus/Types/Enemies/TauFornax/Sentients/TscLobalyst/TscLobalystDeathFX"
+        },
+        "DoDissolve": 1,
+        "UseDitherDissolve": 0,
+        "DissolveDelay": 0.1,
+        "DissolveTimeLength": 0.25
+    }
+}

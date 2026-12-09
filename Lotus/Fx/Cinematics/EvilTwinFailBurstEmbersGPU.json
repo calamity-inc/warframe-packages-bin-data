@@ -1,0 +1,99 @@
+{
+    "parent": "/EE/Types/Effects/GPUParticleSys",
+    "data": {
+        "CullDissolveRatio": 0,
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 20
+            }
+        ],
+        "SpawnRate": 1500,
+        "BoundsExpansionOverride": 10,
+        "EnergyTintMethod": "ETM_LIFE",
+        "VortexCurve": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0
+                },
+                {
+                    "Time": 0.050000001,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.1,
+                    "Value": 0.2
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ]
+        },
+        "useCollisions": 0,
+        "resilience": 0,
+        "mass": [
+            0.1,
+            0.30000001
+        ],
+        "life": [
+            0.5,
+            1
+        ],
+        "size": [
+            0.0035000001,
+            0.0089999996
+        ],
+        "sizeByLifeMultiplier": [
+            1,
+            0,
+            0
+        ],
+        "velocity": [
+            5,
+            6
+        ],
+        "windAttenuation": [
+            0,
+            0.1
+        ],
+        "windKillDistance": 0,
+        "streaksFactor": 25,
+        "collisionDelay": 0.029999999,
+        "velocityDeviation": [
+            0,
+            1
+        ],
+        "useForceFieldForSpawn": 1,
+        "spawnScale": [
+            1,
+            1,
+            1
+        ],
+        "flowScale": [
+            0.40000001,
+            0.40000001,
+            0.40000001
+        ],
+        "flowForceEnd": [
+            2,
+            2,
+            2
+        ],
+        "flowScrolling": [
+            1,
+            1,
+            1
+        ],
+        "forceField": "/Lotus/Fx/Common/PerlinVolume_v.png",
+        "drawingMaterial": "/Lotus/Fx/Common/GpuMats/FlowSparksEnergyColor",
+        "numColors": 2,
+        "simVortex": 1,
+        "vortexSpeed": 0.5,
+        "vortexDecay": 0.5,
+        "vortexRadialForce": 0.125
+    }
+}

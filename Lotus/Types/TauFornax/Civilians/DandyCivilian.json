@@ -1,0 +1,228 @@
+{
+    "parent": "TauCivilian",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/Dandy/Dandy_skel.fbx",
+        "MeshScale": 1.1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE3",
+                "Type": "/Lotus/Fx/Enemies/Sentients/TauSentientSparkDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "SoundEvents": [
+            {
+                "EventName": "SFXTscBloomHeadJunkieCowerA",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityBloomHeadJunkieCower",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBloomHeadIdleMovement",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityBloomHeadIdleMovment",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTscBloomHeadAddictMovement",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityBloomHeadMovement",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDockWorkerGrindLongA",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityDockWorkerMetalGrinderLong",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDockWorkerGrindLongB",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityDockWorkerMetalGrinderLong",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDockWorkerGrindShortA",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityDockWorkerMetalGrinderShort",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDockWorkerGrindStopA",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityDockWorkerMetalGrinderStop",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDockWorkerGrindStopB",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityDockWorkerMetalGrinderStop",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDockWorkerGrindStopC",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityDockWorkerMetalGrinderStop",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "ParticleEvents": [
+            {
+                "EventName": "DrugBedLoop",
+                "CancelEventName": "DrugBedExit",
+                "ParticleSys": "/Lotus/Fx/Levels/Tau/SentientCity/FNXxCasinoDrugBedCoreEffectsSpawner",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_NECK1",
+                "LocalPosition": [
+                    0.2,
+                    -0.2,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "DrugBedLoop",
+                "CancelEventName": "DrugBedExit",
+                "ParticleSys": "/Lotus/Fx/Levels/Tau/SentientCity/FNXxCasinoDrugBedEffectsSpawner",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_SPINE1",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "PipeInhale",
+                "CancelEventName": "PipeExhale",
+                "ParticleSys": "/Lotus/Fx/Levels/Tau/SentientCity/TauBloomPipeHitSpawner",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_SPINE3",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "PipeExhale",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Levels/Tau/SentientCity/TauBloomPipeExhaleSpawner",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_HEAD1",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ],
+        "TriggeredAnims": [
+            {
+                "Tag": "RouletteWin",
+                "AnimList": [
+                    "/Lotus/Animations/Tau/GameTableAnims/RouletteWin_anim.fbx",
+                    "/Lotus/Animations/Tau/GameTableAnims/RouletteWin02_anim.fbx"
+                ]
+            },
+            {
+                "Tag": "RouletteLose",
+                "AnimList": [
+                    "/Lotus/Animations/Tau/GameTableAnims/RouletteLose_anim.fbx",
+                    "/Lotus/Animations/Tau/GameTableAnims/RouletteLose02_anim.fbx"
+                ]
+            },
+            {
+                "Tag": "SlotMachineWin",
+                "AnimList": [
+                    "/Lotus/Animations/Tau/GameTableAnims/SlotsWin01_anim.fbx",
+                    "/Lotus/Animations/Tau/GameTableAnims/SlotsWin02_anim.fbx"
+                ]
+            },
+            {
+                "Tag": "SlotMachineLose",
+                "AnimList": [
+                    "/Lotus/Animations/Tau/GameTableAnims/SlotsLose01_anim.fbx",
+                    "/Lotus/Animations/Tau/GameTableAnims/SlotsLose02_anim.fbx",
+                    "/Lotus/Animations/Tau/GameTableAnims/SlotsLose03_anim.fbx"
+                ]
+            },
+            {
+                "Tag": "SlotMachineButtonPress",
+                "AnimList": [
+                    "/Lotus/Animations/Tau/GameTableAnims/SlotsButtonPress_anim.fbx"
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,64 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 50
+            }
+        ],
+        "UseParentVisibility": 0,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "SleepOffscreen": 0,
+        "Life": [
+            0.015,
+            0.02
+        ],
+        "Size": [
+            0.75,
+            1
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 5
+                },
+                {
+                    "Time": 1,
+                    "Value": 10
+                }
+            ]
+        },
+        "DistanceScale": 1,
+        "InitialCount": [
+            1,
+            1
+        ],
+        "Shape": "SH_MESH",
+        "ColorMin": [
+            66,
+            193,
+            255,
+            255
+        ],
+        "ColorMax": [
+            30,
+            76,
+            199,
+            255
+        ],
+        "RandOrientation": 1,
+        "ParticleMeshes": [
+            "/Lotus/Fx/Weapons/Basic/Ballistic/Muzzle/MuzzleFlashMeshA.fbx"
+        ],
+        "FadeInOut": [
+            0.1,
+            0.69999999
+        ],
+        "DrawRelative": 1
+    }
+}

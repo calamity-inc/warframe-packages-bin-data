@@ -1,0 +1,73 @@
+{
+    "parent": "/Lotus/Types/Game/LotusParticleSys",
+    "data": {
+        "CullDistance": 70,
+        "CullDissolveRatio": 0.69999999,
+        "MaterialParams": [
+            {
+                "name": "Hardness",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.5
+            },
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.69999999
+            }
+        ],
+        "SortAgainstFog": 1,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            5,
+            7
+        ],
+        "Size": [
+            1.5,
+            1.5
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.85000002
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "SpewCount": [
+            3,
+            5
+        ],
+        "Material": "/Lotus/Fx/PowersuitAbilities/Infestation/InfestationSprite",
+        "RandomStartFrame": 1,
+        "ColorMin": [
+            231,
+            231,
+            231,
+            255
+        ],
+        "RandOrientation": 1,
+        "FadeInOut": [
+            0.15000001,
+            0.5
+        ],
+        "Nozzle": "RING",
+        "NozzleSize": 1.5,
+        "Drag": 0.69999999,
+        "Mass": [
+            -0.1,
+            -0.050000001
+        ]
+    }
+}

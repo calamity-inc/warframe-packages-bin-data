@@ -1,0 +1,147 @@
+{
+    "parent": "/Lotus/Powersuits/PowersuitAbilities/PlayerPowerSuitAbility",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauMafia/BryskoRevolverAbilityName",
+        "LocalizeDescTag": "/Lotus/Language/TauMafia/BryskoRevolverAbilityDesc",
+        "Icon": "/Lotus/Interface/Icons/Abilities/BryskoCorecracker.png",
+        "UniquePowerIdentifier": "BRYSKO_REVOLVER",
+        "AdditionalPowerIdentifiers": [
+            "EFFECT_DAMAGE",
+            "POWER_WEAPON"
+        ],
+        "Script": {
+            "Script": "BryskoRevolver.lua",
+            "Function": "ActivateAbility",
+            "_activateAnim": "/Lotus/Animations/Tenno/Powers/Brysko/CoreCrackerEquipTC_cin.fbx",
+            "_activateAnimInAir": "/Lotus/Animations/Tenno/Powers/Brysko/CoreCrackerEquipInAirTC_cin.fbx",
+            "_deactivateAnim": "/Lotus/Animations/Tenno/Powers/Brysko/CoreCrackerHolsterTC_anim.fbx",
+            "_revolverProjectiles": [
+                "/Lotus/Powersuits/Brysko/BryskoRevolverWaveProj"
+            ],
+            "_laserOrbDeco": "",
+            "_laserBeamType": "",
+            "_laserSpawn": "",
+            "_castSound": "/Lotus/Sounds/Warframes/Brysko/ExaltedRevolver/BryskoExaltedRevolverCastStart",
+            "_deactivateSound": "/Lotus/Sounds/Warframes/Brysko/ExaltedRevolver/BryskoExaltedRevolverHolster",
+            "_laserFireSound": "",
+            "_laserFireLocalSound": "",
+            "_orbDespawnSound": "",
+            "_orbDespawnLocalSound": "",
+            "_gunSpawnFx": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoCastA"
+        },
+        "SecondaryScripts": [
+            {
+                "tag": "GiveWeapon",
+                "executionMode": "EM_HOST",
+                "inheritPrimary": 0,
+                "functionName": "",
+                "scriptInstance": {
+                    "Script": "BryskoRevolver.lua",
+                    "Function": "GiveWeapon",
+                    "_activateAnim": "",
+                    "_activateAnimInAir": "",
+                    "_deactivateAnim": "",
+                    "_revolverProjectiles": [],
+                    "_laserOrbDeco": "",
+                    "_laserBeamType": "",
+                    "_laserSpawn": "",
+                    "_castSound": "",
+                    "_deactivateSound": "",
+                    "_laserFireSound": "",
+                    "_laserFireLocalSound": "",
+                    "_orbDespawnSound": "",
+                    "_orbDespawnLocalSound": "",
+                    "_gunSpawnFx": ""
+                }
+            },
+            {
+                "tag": "RemoveWeapon",
+                "executionMode": "EM_HOST",
+                "inheritPrimary": 0,
+                "functionName": "",
+                "scriptInstance": {
+                    "Script": "BryskoRevolver.lua",
+                    "Function": "RemoveWeapon",
+                    "_activateAnim": "",
+                    "_activateAnimInAir": "",
+                    "_deactivateAnim": "",
+                    "_revolverProjectiles": [],
+                    "_laserOrbDeco": "",
+                    "_laserBeamType": "",
+                    "_laserSpawn": "",
+                    "_castSound": "",
+                    "_deactivateSound": "",
+                    "_laserFireSound": "",
+                    "_laserFireLocalSound": "",
+                    "_orbDespawnSound": "",
+                    "_orbDespawnLocalSound": "",
+                    "_gunSpawnFx": ""
+                }
+            }
+        ],
+        "AbilityEvents": [
+            {
+                "tag": "OnRevolverKill",
+                "eventType": "ET_ON_KILL",
+                "scriptInstance": {
+                    "Script": "BryskoRevolver.lua",
+                    "Function": "OnRevolverKill",
+                    "_activateAnim": "",
+                    "_activateAnimInAir": "",
+                    "_deactivateAnim": "",
+                    "_revolverProjectiles": [],
+                    "_laserOrbDeco": "/Lotus/Powersuits/Brysko/BryskoLaserOrbDeco",
+                    "_laserBeamType": "",
+                    "_laserSpawn": "",
+                    "_castSound": "",
+                    "_deactivateSound": "",
+                    "_laserFireSound": "",
+                    "_laserFireLocalSound": "",
+                    "_orbDespawnSound": "",
+                    "_orbDespawnLocalSound": "",
+                    "_gunSpawnFx": ""
+                }
+            }
+        ],
+        "EnergyRequiredToActivate": 5,
+        "PvpEnergyRequiredToActivate": 5,
+        "AllowToggle": 1,
+        "AllowOnZipLines": 1,
+        "ActivationXP": 25,
+        "VideoTexture": "/Lotus/Interface/AbilityVideos/BryskoPower4_s.bk2",
+        "SoundEvents": [
+            {
+                "EventName": "SFXBryskoRevolverPullOut",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/ExaltedRevolver/BryskoExaltedRevolverCastPullOut",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBryskoRevolverSpin",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/ExaltedRevolver/BryskoExaltedRevolverCastSpin",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBryskoRevolverImpact",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/ExaltedRevolver/BryskoExaltedRevolverCastImpact",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBryskoRevolverSettle",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/ExaltedRevolver/BryskoExaltedRevolverCastSettle",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
+    }
+}

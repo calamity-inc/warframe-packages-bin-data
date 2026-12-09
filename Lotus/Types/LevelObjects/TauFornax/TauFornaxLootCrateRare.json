@@ -1,0 +1,128 @@
+{
+    "parent": "/Lotus/Types/PickUps/BaseMediumLootCrate",
+    "data": {
+        "Mesh": "/Lotus/Objects/Fornax/Gameplay/Crates/FNXxCrateRoundA_skel.fbx",
+        "MeshScale": 1.6,
+        "MotionBlurred": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Game/MarkerInfos/LootMarkerInfo",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0.1,
+                    -0.1
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "LootCrateRareHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 0,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Gameplay/LootCrates/UltraRareCrateProj",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    1,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Objects/StorageContainer/StorageContainerHiddenLoopASeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ShowDamageNumbers": 0,
+        "SurvivesMigration": 1,
+        "LocTag": "[HC] Fornax Common Crate Name",
+        "LongDesc": "[HC] Fornax Common Crate Description",
+        "Icon": "/EE/Materials/Defaults/Textures/PlaceholderTexture_d.png",
+        "DeathAnimation": "/Lotus/Objects/Fornax/Gameplay/Crates/FNXxCrateRoundAClosedToOpen_anim.fbx",
+        "Health": 1000,
+        "RemoveOnDestroy": 0,
+        "DestroyOwnedOnDestroy": 1,
+        "CreateOnDestroy": {
+            "Type": ""
+        },
+        "PlayOnDestroy": "/Lotus/Sounds/Gameplay/TauSentientCity/LootCrates/TauSentientCityMushroomFlowerLootCrateHit",
+        "StateChangeScript": {
+            "_dropTable": "/Lotus/Types/DropTables/TauFornax/TauFornaxRareLootCrateDropTable",
+            "_nightmareModeDropTable": "/Lotus/Types/DropTables/TauFornax/TauFornaxRareLootCrateDropTable",
+            "_survivalDropTable": "/Lotus/Types/DropTables/TauFornax/TauFornaxRareLootCrateDropTable",
+            "_evacDropTable": "/Lotus/Types/DropTables/TauFornax/TauFornaxRareLootCrateDropTable",
+            "_basicDropTable": "/Lotus/Types/DropTables/TauFornax/TauFornaxRareLootCrateDropTable",
+            "_placement": [
+                0,
+                1.5,
+                0.75
+            ]
+        },
+        "MaterialForSwap": "/Lotus/Objects/Fornax/Materials/Props/FNXxCrateRoundAEmisOFF",
+        "MaterialSwapOnDestroy": 1,
+        "AcceptDecals": 0,
+        "NavMeshInfluence": "NMI_NONE",
+        "DisplayStatusOnHud": 0
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "parent": "/Lotus/Types/Game/WarframeCosmeticEnhancer",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/Arcanes/HeatFromHealthPickupOrbDmgBuffName",
+        "LocalizeDescTag": "",
+        "StatusDescTag": "/Lotus/Language/Buffs/HeatDmgBuffFromHealthPickupDesc",
+        "Icon": "/Lotus/Interface/Icons/Damage/Heat_d.png",
+        "Upgrades": [
+            {
+                "UpgradeType": "WEAPON_PERCENT_BASE_DAMAGE_ADDED_POST_COALESCE",
+                "OperationType": "ADD",
+                "Value": 0.039999999,
+                "DamageType": "DT_FIRE",
+                "AutoType": 0,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Arcanes/HeatFromHealthPickupOrbDmgBuffUpgrade",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 1,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 1
+            }
+        ],
+        "ApplyUpgradesByDefault": 0,
+        "FusionLimit": "QA_HIGH",
+        "IncompatibilityTags": [],
+        "EnhancementTag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+        "EnhancementTagLocScript": {
+            "Script": ""
+        },
+        "UpgradeChance": 1,
+        "UpgradeDuration": 20,
+        "DurationScalesWithRank": 0,
+        "ChanceScalesWithRank": 0,
+        "MaxConditionalStacks": 10,
+        "ConditionalUpgrades": [
+            "/Lotus/Upgrades/CosmeticEnhancers/Utility/OnHealthPickupCondition"
+        ],
+        "ConditionTag": "/Lotus/Language/Upgrades/OnHealthPickupCondition_Description",
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/ArcaneBuffs/PickupOrbDmgHeatBuff.png"
+    }
+}

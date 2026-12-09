@@ -1,0 +1,49 @@
+{
+    "parent": "/Lotus/Types/Game/LotusArtifactUpgrades/BaseArtifactUpgrade",
+    "data": {
+        "Rarity": "UNCOMMON",
+        "MarketMode": "MM_HIDDEN",
+        "LocalizeTag": "/Lotus/Language/Upgrades/WeaponTauDamageArchMeleeMod",
+        "Icon": "/Lotus/Interface/Cards/Images/ArchwingMods/ArchwingMelee/ArchwingWeaponFireDamageModMelee.png",
+        "ExcludeFromCodex": 0,
+        "SearchTags": [
+            "/Lotus/Language/Game/DT_SENTIENT_NoIcon",
+            "/Lotus/Language/Game/DT_SENTIENT_SLASH_NoIcon",
+            "/Lotus/Language/Game/DT_SENTIENT_PUNCTURE_NoIcon",
+            "/Lotus/Language/Game/DT_SENTIENT_IMPACT_NoIcon"
+        ],
+        "Upgrades": [
+            {
+                "UpgradeType": "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
+                "OperationType": "ADD",
+                "Value": 0.2,
+                "DamageType": "DT_SENTIENT",
+                "AutoType": 1,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Upgrades/WeaponTauDamage",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 1,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ArtifactPolarity": "AP_TACTIC",
+        "BaseDrain": "QA_MEDIUM",
+        "ItemCompatibility": "/Lotus/Weapons/Tenno/Archwing/Melee/ArchMeleeWeapon",
+        "InstallSound": "/Lotus/Sounds/UI/NewUI/Mods/UITauModInstall"
+    }
+}

@@ -1,0 +1,213 @@
+{
+    "parent": "/EE/Types/Effects/Spawner",
+    "data": {
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Quests/TauFornax/TauQuestEffects.lua",
+            "Function": "ElderEmissive",
+            "_adisSparkDeco": "",
+            "_adisBodyDeco": "",
+            "_flareColorA": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_flareColorB": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_emissiveParams": [
+                "EmissiveMapAtten"
+            ],
+            "_emissiveMin": [
+                1
+            ],
+            "_emissiveMax": [
+                10
+            ],
+            "_twinsTopAttachments": [],
+            "_twinsBottomAttachments": [],
+            "_eyeWitnessTransmission": "",
+            "_time": 1,
+            "_color": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_materialParams": [],
+            "_revertTime": 2,
+            "_talkTime": 1.35,
+            "_wallyProj": "",
+            "_elderLightColor": [
+                191,
+                223,
+                230,
+                255
+            ],
+            "_elderRedColor": [
+                239,
+                66,
+                26,
+                255
+            ]
+        },
+        "ReplicaRunScriptInstance": 1,
+        "CreatedTypes": [
+            {
+                "Type": "ElderAttachLight",
+                "Sound": "",
+                "AttachSound": 1,
+                "Attach": "SELF",
+                "InheritAttachBone": 0,
+                "InheritAttachPosRot": 0,
+                "AttachBone": "GAME_C1_HEAD",
+                "WorldRotation": 0,
+                "Delay": [
+                    0,
+                    0
+                ],
+                "AutoDestroy": 0,
+                "LifeSpan": [
+                    30,
+                    60
+                ],
+                "Chance": 255,
+                "Force": [
+                    0,
+                    0
+                ],
+                "Torque": [
+                    0,
+                    0
+                ],
+                "LocalPosition": [
+                    0,
+                    0,
+                    1.8
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "UseFullRandomRotation": 0,
+                "InheritVelocity": 0,
+                "InheritCreator": 0
+            },
+            {
+                "Type": "ElderGlowDeco",
+                "Sound": "",
+                "AttachSound": 1,
+                "Attach": "SELF",
+                "InheritAttachBone": 0,
+                "InheritAttachPosRot": 0,
+                "AttachBone": "GAME_C1_HEAD",
+                "WorldRotation": 0,
+                "Delay": [
+                    0,
+                    0
+                ],
+                "AutoDestroy": 0,
+                "LifeSpan": [
+                    30,
+                    60
+                ],
+                "Chance": 255,
+                "Force": [
+                    0,
+                    0
+                ],
+                "Torque": [
+                    0,
+                    0
+                ],
+                "LocalPosition": [
+                    0,
+                    0,
+                    1.6
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "UseFullRandomRotation": 0,
+                "InheritVelocity": 0,
+                "InheritCreator": 0
+            },
+            {
+                "Type": "ElderAttachFlare",
+                "Sound": "",
+                "AttachSound": 1,
+                "Attach": "SELF",
+                "InheritAttachBone": 0,
+                "InheritAttachPosRot": 0,
+                "AttachBone": "GAME_C1_HEAD",
+                "WorldRotation": 0,
+                "Delay": [
+                    0,
+                    0
+                ],
+                "AutoDestroy": 0,
+                "LifeSpan": [
+                    30,
+                    60
+                ],
+                "Chance": 255,
+                "Force": [
+                    0,
+                    0
+                ],
+                "Torque": [
+                    0,
+                    0
+                ],
+                "LocalPosition": [
+                    0,
+                    0,
+                    1.8
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "UseFullRandomRotation": 0,
+                "InheritVelocity": 0,
+                "InheritCreator": 0
+            }
+        ],
+        "OwnChildren": 1,
+        "Mode": "ONE_SHOT"
+    }
+}

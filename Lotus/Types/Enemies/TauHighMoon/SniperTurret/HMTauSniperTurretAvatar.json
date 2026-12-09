@@ -1,0 +1,173 @@
+{
+    "parent": "/Lotus/Types/Enemies/Corpus/Turrets/TurretAvatars/AutoTurretAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Dax/DaxArcher/SumpDaxArcher/SumpDaxArcherFemaleBody_skel.fbx",
+        "RootMotionChannel": "GAME_C1_ROOT",
+        "AttachBone": "",
+        "UseParentAnimState": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_L1_TWIST1",
+                "Type": "/Lotus/Characters/Dax/DaxArcher/SumpDaxArcher/Cloth/SumpDaxArcherFemaleBodyShoulderLClothSkeletalCloth",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_R1_TWIST1",
+                "Type": "/Lotus/Characters/Dax/DaxArcher/SumpDaxArcher/Cloth/SumpDaxArcherFemaleBodyShoulderRClothSkeletalCloth",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HIP1",
+                "Type": "/Lotus/Characters/Dax/DaxArcher/SumpDaxArcher/Cloth/SumpDaxArcherFemaleBodyWaistClothSkeletalCloth",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Dax/DaxArcher/SumpDaxArcher/SumpDaxArcherFemaleHelmetDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Dax/DaxArcher/DaxArcherFemaleHeadDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ServerChildren": [],
+        "PhysicsBehavior": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DaxWalk",
+        "OnlyRegisterBounds": 0,
+        "EyeOffset": [
+            0,
+            0,
+            0
+        ],
+        "HeadBone": "GAME_C1_HEAD1",
+        "HeadRotation": [
+            270,
+            0,
+            0
+        ],
+        "UseHeadBoneForEyePosition": 1,
+        "WeaponBone": "GAME_R1_WEAPON1",
+        "CrouchOffset": [
+            0,
+            1.1,
+            0
+        ],
+        "Faction": "Dazannah",
+        "LocTag": "/Lotus/Language/TauHighMoon/SniperName",
+        "ShortDesc": "/Lotus/Language/TauHighMoon/SniperDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Perita/HMTauDaxArcher.png",
+        "MaxHealth": 80,
+        "CanRun": 1,
+        "DropTable": "/Lotus/Types/DropTables/TauHighMoon/TauHMRareEnemyDropTable",
+        "AgentControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerAgentController",
+        "AnimControllerType": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxArcher/HMTauDaxArcherAnimTreeController",
+        "CameraControllerType": "/EE/Types/DefaultAvatar/DefaultCamera",
+        "WallSlideControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerWallSlideController",
+        "DamageControllerType": "/Lotus/Types/Enemies/Tau/Dax/TauDaxArcher/TauDaxArcherDamageController",
+        "InputControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerInputController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DuviriDaxInventory",
+        "MotionControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerMotionController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_HIP",
+            "Type": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DaxFullBody"
+        },
+        "OnDeathScript": {
+            "Script": ""
+        },
+        "FactionResistanceKeyword": "RK_DAZANNAH_FACTION",
+        "SoundStateContainer": "/Lotus/Sounds/Dialog/PeritaEnemies/SumpDazannah/TauPeritaSumpDazannahSoundStateContainer",
+        "StateSound": "/Lotus/Sounds/Dialog/PeritaEnemies/SumpDazannah/TauPeritaSumpDazannahMasterD",
+        "StartActive": 1
+    }
+}

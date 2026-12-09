@@ -1,0 +1,53 @@
+{
+    "parent": "/Lotus/Types/PickUps/LotusAutoPickUp",
+    "data": {
+        "AcceptType": "/Lotus/Types/Player/TennoAvatar",
+        "OnlyCountPlayerControlledAvatars": 1,
+        "ActionSound": "",
+        "CylinderRadius": 2,
+        "NeedMasterEvaluate": 1,
+        "EvaluateScript": {
+            "Script": "/Lotus/Scripts/Modes/TauRacketMission.lua",
+            "Function": "PickupEvaluate",
+            "_racketRewardsMovie": "",
+            "_smallPickupType": "",
+            "_mediumPickupType": "",
+            "_largePickupType": "",
+            "_pickupSound": "",
+            "_moveOnSound": "",
+            "_extractionAvailableSound": "",
+            "_killEnemiesSound": "",
+            "_depositAgentTypes": [],
+            "_depositAvatarWeakRes": "",
+            "_largeEligibleAvatarsWeakRes": [],
+            "_thiefSuit": "",
+            "_thiefIgnoreTypes": [],
+            "_nearbyKillMarker": "/Lotus/Types/TauFornax/RacketMission/RacketKillObjectiveMarker",
+            "_killThiefChallengeMarker": "/Lotus/Types/TauFornax/RacketMission/KillThiefChallengeMarker",
+            "_dropshipAgentType": "",
+            "_dropshipSpawner": "",
+            "_dropshipSpawnWindow": 10,
+            "_dropPointSearchRadius": 150,
+            "_filterIgnoreTypeList": [],
+            "_killTeamPassengerType": "",
+            "_killTeamEximusTypes": [],
+            "_killTeamPassangerBones": [
+                "GAME_R1_PASSREARATTCH1",
+                "GAME_R1_PASSREARATTCH2",
+                "GAME_L1_PASSREARATTCH1",
+                "GAME_L1_PASSREARATTCH2"
+            ],
+            "_killTeamEximusBones": [
+                "GAME_L1_PASSATTCH1",
+                "GAME_L1_PASSATTCH2",
+                "GAME_R1_PASSATTCH1",
+                "GAME_R1_PASSATTCH2"
+            ],
+            "_killTeamDriverbone": "GAME_C1_DRIVERATTCH",
+            "_stuckDetectionTypes": [
+                "/EE/Types/Npc/PathFollowStuckDetection",
+                "/EE/Types/Npc/PausedStuckDetection"
+            ]
+        }
+    }
+}

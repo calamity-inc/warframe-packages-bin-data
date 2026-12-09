@@ -1,0 +1,63 @@
+{
+    "parent": "SentSlotMachineScriptAction",
+    "data": {
+        "AltActionText": "/Lotus/Language/TauMafia/SlotMachineStopReel",
+        "AvatarUse": "AU_ALLY_ONLY",
+        "ClientCanExecute": 1,
+        "CompleteScript": {
+            "Script": "RngSlotMachine.lua",
+            "_baseSpeed": [
+                8,
+                10,
+                14
+            ],
+            "_slotRampUpTimes": [
+                1.5,
+                1.8,
+                2.2
+            ],
+            "_weaponPickups": [
+                "WeaponPickups/SlotMachineReward/VondarReward",
+                "WeaponPickups/SlotMachineReward/TonkorReward",
+                "WeaponPickups/SlotMachineReward/ExergisReward",
+                "WeaponPickups/SlotMachineReward/AkmagnusReward",
+                "WeaponPickups/SlotMachineReward/TwinRoggaReward"
+            ],
+            "_weaponOffsets": [
+                [
+                    0.18000001,
+                    0,
+                    0
+                ],
+                [
+                    0.079999998,
+                    0,
+                    0
+                ],
+                [
+                    0.14,
+                    0,
+                    0
+                ],
+                [
+                    0.14,
+                    0,
+                    0
+                ],
+                [
+                    0.18000001,
+                    0,
+                    0
+                ]
+            ],
+            "_coinsAmount": 25000,
+            "_coinTrayAction": "SentSlotMachineCoinTrayAction",
+            "_tauMessageResources": [
+                "/Lotus/Interface/HudGraphics/TauFornax/ImpactMessage/DividerLine.png",
+                "/Lotus/Interface/HudGraphics/TauFornax/ImpactMessage/Backer.png",
+                "/Lotus/Interface/HudGraphics/TauFornax/ImpactMessage/FornaxImpactMaterial"
+            ],
+            "_operationMode": 1
+        }
+    }
+}

@@ -1,0 +1,70 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Powersuits/Trapper/Deployables/DeploySphere.x",
+        "MeshScale": 2,
+        "OverrideMaterial": [
+            "VulchieDropRedeemedAuraMat"
+        ],
+        "UseParentAnimState": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "VulchieDropRedeemedEmbers",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "VulchieDropRedeemedEnergySpewPS",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "TestRotate": 1,
+        "TestRotateSpeed": [
+            100,
+            100,
+            100
+        ],
+        "EnableReplicaMoveNoise": 1,
+        "ReplicaPositionNoise": [
+            0,
+            0,
+            0,
+            0.1
+        ]
+    }
+}

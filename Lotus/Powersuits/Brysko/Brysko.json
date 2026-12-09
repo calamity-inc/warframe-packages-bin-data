@@ -1,0 +1,151 @@
+{
+    "parent": "BryskoBaseSuit",
+    "data": {
+        "MarketMode": "MM_VISIBLE",
+        "PremiumPrice": 370,
+        "AdditionalItems": [
+            "BryskoRevolver",
+            "Hound/BryskoHoundSuit"
+        ],
+        "Icon": "/Lotus/Interface/Icons/StoreIcons/Warframes/Brysko.png",
+        "ExcludeFromCodex": 0,
+        "OverrideDateAddedToManifest": 1796821200,
+        "RecipeHelpText": "/Lotus/Language/Recipes/BryskoRecipeHelpText",
+        "OwnerSetScript": {
+            "_colorCorrection": "/Lotus/Fx/ColorGradingData/Captura/BryskoMonologueColorGrading"
+        },
+        "DefaultCustomization": {
+            "CustomEmblem": {
+                "MAIN_HAND": [
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            0.14,
+                            0,
+                            -0.125
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0,
+                            -0.104528,
+                            0,
+                            0.99452198
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 1,
+                        "Scale": 1
+                    }
+                ]
+            },
+            "EventEmblem": {
+                "OFF_HAND": [
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            -0.14,
+                            0,
+                            0.125
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0,
+                            -0.104528,
+                            0,
+                            0.99452198
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 1,
+                        "Scale": 1
+                    }
+                ]
+            }
+        },
+        "DefaultEnergyColor": [
+            77,
+            186,
+            224,
+            255
+        ],
+        "DefaultEnergyColor1": [
+            54,
+            117,
+            190,
+            255
+        ],
+        "ApplyEnergyColor": 1,
+        "ParticleEvents": [
+            {
+                "EventName": "ReviveFXStart",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoReviveStartSpawner",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_SPINE5",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "SwapHide",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoReviveSwapSpawner",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_SPINE5",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ],
+        "SpecialSlotItem": {
+            "SPECIAL_A_SLOT": {
+                "ItemType": "Hound/BryskoHoundSuit"
+            },
+            "SPECIAL_B_SLOT": {
+                "ItemType": "Hound/BryskoHoundWeapon"
+            },
+            "SPECIAL_C_SLOT": {
+                "ItemType": "BryskoRevolver",
+                "AbilityIndex": 3
+            }
+        }
+    }
+}

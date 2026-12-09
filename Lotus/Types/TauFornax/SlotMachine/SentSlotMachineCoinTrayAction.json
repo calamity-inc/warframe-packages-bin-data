@@ -1,0 +1,101 @@
+{
+    "parent": "/EE/Types/Actions/ScriptAction",
+    "data": {
+        "ReplicationOverride": "RO_ALWAYS",
+        "Enabled": 0,
+        "Shape": "VES_SPHERE",
+        "Radius": 1.5,
+        "DisabledDebugColor": [
+            254,
+            15,
+            15,
+            0
+        ],
+        "Action": "CONSOLE_USE",
+        "ActionPriority": "CA_PRIORITY_HIGHEST",
+        "ActionText": "/Lotus/Language/TauMafia/SlotMachineCollect",
+        "PlayerNpcUse": "PN_PLAYERS_ONLY",
+        "CompleteScript": {
+            "Script": "RngSlotMachine.lua",
+            "Function": "PickUpCoins",
+            "_baseSpeed": [
+                70,
+                80.5,
+                100
+            ],
+            "_slotRampUpTimes": [
+                10.5,
+                20,
+                30
+            ],
+            "_slotDistanceSlowDownThreshold": 200,
+            "_rewardPortTag": "",
+            "_pickupCoinsSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineRewardChips",
+            "_rewardSound": "",
+            "_initializeSound": "",
+            "_interactSound": "",
+            "_winAnimSound": "",
+            "_winAnimEndSound": "",
+            "_wakeUpSound": "",
+            "_prizeCreateSound": "",
+            "_slotLoopSeq": "",
+            "_spinLoopSeq": "",
+            "_jingleLoopSeq": "",
+            "_inactiveLoopSeq": "",
+            "_landSounds": [],
+            "_slotWakeAnim": "",
+            "_slotIdleAnim": "",
+            "_slotReactAnim": "",
+            "_slotLoseAnim": "",
+            "_slotWinStartAnim": "",
+            "_slotWinIdleAnim": "",
+            "_slotWinEndAnim": "",
+            "_userStartAnim": "",
+            "_userLoopAnim": "",
+            "_userInteractAnim": "",
+            "_userEndAnim": "",
+            "_hackPosOffset": [
+                0,
+                -1.15,
+                0.5
+            ],
+            "_pickupAnim": "",
+            "_weaponPickups": [],
+            "_weaponOffsets": [
+                [
+                    0,
+                    0,
+                    0
+                ]
+            ],
+            "_rewardWeaponOverride": 0,
+            "_inventoryAmmoAmount": 0,
+            "_agentType": "",
+            "_coinsEntityType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChips",
+            "_coinsDeco": "SentSlotMachineCoinsPickUp",
+            "_coinsAmount": 10000,
+            "_coinTrayAction": "",
+            "_buttonPushEffect": "",
+            "_tauMessageResources": [],
+            "_increasedWeaponOdds": [
+                0.175,
+                0.30000001,
+                0.175,
+                0.175,
+                0.175
+            ],
+            "_increasedWeaponOddsUpgradeSym": "SentSlotIncreasedWeaponOddsUpgrade",
+            "_healthManaComboUpgradeSym": "SentSlotHealthManaComboUpgrade",
+            "_moreAmmoMult": 2,
+            "_moreAmmoUpgradeSym": "SentSlotWeaponAmmoUpgrade",
+            "_isDebug": 0,
+            "_rewardOverride": 0,
+            "_operationMode": 0
+        },
+        "HudIndicatorOffset": [
+            0,
+            0.30000001,
+            -0.1
+        ]
+    }
+}

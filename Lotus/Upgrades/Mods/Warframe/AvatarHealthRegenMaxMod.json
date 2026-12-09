@@ -1,0 +1,66 @@
+{
+    "parent": "AvatarHealthMaxMod",
+    "data": {
+        "Rarity": "UNCOMMON",
+        "LocalizeTag": "/Lotus/Language/Mods/WarframeHealthRegenMaxMod",
+        "Icon": "/Lotus/Interface/Cards/Images/AvatarMods/AvatarHealthRegenMaxMod.png",
+        "Upgrades": [
+            {
+                "UpgradeType": "AVATAR_HEALTH_MAX",
+                "OperationType": "STACKING_MULTIPLY",
+                "Value": 0.068099998,
+                "DamageType": "DT_ANY",
+                "AutoType": 0,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Upgrades/AvatarHealthMax",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 1,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            },
+            {
+                "UpgradeType": "AVATAR_HEAL_RATE",
+                "OperationType": "ADD",
+                "Value": 2.27,
+                "DamageType": "DT_ANY",
+                "AutoType": 0,
+                "ValidType": "/Lotus/Types/Player/TennoAvatar",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Upgrades/HealthRegen",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 0,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "IncludeInBoosterPack": 0,
+        "VariantIcons": []
+    }
+}

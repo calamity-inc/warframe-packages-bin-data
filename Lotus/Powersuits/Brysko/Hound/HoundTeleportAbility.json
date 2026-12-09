@@ -1,0 +1,26 @@
+{
+    "parent": "/Lotus/Powersuits/PowersuitAbilities/PlayerPowerSuitAbility",
+    "data": {
+        "Icon": "/Lotus/Interface/Icons/Abilities/NokkoShrink.png",
+        "Script": {
+            "Script": "/Lotus/Powersuits/Brysko/Abilities/BryskoHoundTeleport.lua",
+            "Function": "InitializeAbility",
+            "_teleportFx": ""
+        },
+        "InputEvents": [
+            {
+                "tag": "DodgeTeleport",
+                "inputCode": "ACTION",
+                "onDown": 1,
+                "scriptInstance": {
+                    "Script": "/Lotus/Powersuits/Brysko/Abilities/BryskoHoundTeleport.lua",
+                    "Function": "DodgeTeleport",
+                    "_teleportFx": "/Lotus/Fx/PowersuitAbilities/Brysko/HoundTeleportFx"
+                }
+            }
+        ],
+        "EnergyRequiredToActivate": 0,
+        "PvpEnergyRequiredToActivate": 0,
+        "ActivationXP": 0
+    }
+}

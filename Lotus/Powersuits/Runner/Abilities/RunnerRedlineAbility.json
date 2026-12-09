@@ -14,11 +14,81 @@
             "Function": "ActivateAbility",
             "_activateAnim": "/Lotus/Animations/Tenno/Powers/Runner/Redline_anim.fbx",
             "_projectileType": "/Lotus/Powersuits/Runner/RedlineProjectile",
+            "_projectileAugmentType": "/Lotus/Powersuits/Runner/RedlineAugmentProjectile",
             "_projectileLaunchSound": "/Lotus/Sounds/Warframes/Runner/RunnerRedlineProjectileLaunch",
             "_colorCorrection": "/Lotus/Fx/ColorGradingData/BrightContrastColorGrading",
             "_deactivateSound": "/Lotus/Sounds/Warframes/Runner/RunnerRedlineDisable",
-            "_overloadSound": "/Lotus/Sounds/Warframes/Runner/RunnerRedlineFull"
+            "_overloadSound": "/Lotus/Sounds/Warframes/Runner/RunnerRedlineFull",
+            "_augmentOneCollisionTrigger": "/Lotus/Powersuits/Runner/RunnerRedlineAugmentHitTrigger",
+            "_missileBuffAbility": "/Lotus/Powersuits/Runner/MissileCountHudBuff",
+            "_augmentOneLaunchSound": "",
+            "_augmentChargeDecoType": "/Lotus/Powersuits/Runner/RedlineAugmentChargeDeco"
         },
+        "SecondaryScripts": [
+            {
+                "tag": "FireMissiles",
+                "executionMode": "EM_ALL",
+                "inheritPrimary": 0,
+                "functionName": "FireMissiles",
+                "scriptInstance": {
+                    "Script": "RunnerRedline.lua",
+                    "Function": "FireMissiles",
+                    "_activateAnim": "/Lotus/Animations/Tenno/Powers/Runner/Redline_anim.fbx",
+                    "_projectileType": "/Lotus/Powersuits/Runner/RedlineProjectile",
+                    "_projectileAugmentType": "/Lotus/Powersuits/Runner/RedlineAugmentProjectile",
+                    "_projectileLaunchSound": "/Lotus/Sounds/Warframes/Runner/RunnerRedlineProjectileLaunch",
+                    "_colorCorrection": "/Lotus/Fx/ColorGradingData/BrightContrastColorGrading",
+                    "_deactivateSound": "/Lotus/Sounds/Warframes/Runner/RunnerRedlineDisable",
+                    "_overloadSound": "/Lotus/Sounds/Warframes/Runner/RunnerRedlineFull",
+                    "_augmentOneCollisionTrigger": "/Lotus/Powersuits/Runner/RunnerRedlineAugmentHitTrigger",
+                    "_missileBuffAbility": "/Lotus/Powersuits/Runner/MissileCountHudBuff",
+                    "_augmentOneLaunchSound": "",
+                    "_augmentChargeDecoType": "/Lotus/Powersuits/Runner/RedlineAugmentChargeDeco"
+                }
+            }
+        ],
+        "InputEvents": [
+            {
+                "tag": "OnAugmentOneInputStart",
+                "inputCode": "ACTIVATE_ABILITY_3",
+                "onDown": 1,
+                "scriptInstance": {
+                    "Script": "RunnerRedline.lua",
+                    "Function": "OnAugmentOneInputStart",
+                    "_activateAnim": "",
+                    "_projectileType": "",
+                    "_projectileAugmentType": "",
+                    "_projectileLaunchSound": "",
+                    "_colorCorrection": "",
+                    "_deactivateSound": "",
+                    "_overloadSound": "",
+                    "_augmentOneCollisionTrigger": "",
+                    "_missileBuffAbility": "/Lotus/Powersuits/Runner/MissileCountHudBuff",
+                    "_augmentOneLaunchSound": "/Lotus/Sounds/Warframes/Runner/RunnerRedlineAugmentProjectileLaunch",
+                    "_augmentChargeDecoType": ""
+                }
+            },
+            {
+                "tag": "OnAugmentOneInputEnd",
+                "inputCode": "ACTIVATE_ABILITY_3",
+                "onDown": 0,
+                "scriptInstance": {
+                    "Script": "RunnerRedline.lua",
+                    "Function": "OnAugmentOneInputEnd",
+                    "_activateAnim": "",
+                    "_projectileType": "",
+                    "_projectileAugmentType": "",
+                    "_projectileLaunchSound": "",
+                    "_colorCorrection": "",
+                    "_deactivateSound": "",
+                    "_overloadSound": "",
+                    "_augmentOneCollisionTrigger": "",
+                    "_missileBuffAbility": "",
+                    "_augmentOneLaunchSound": "",
+                    "_augmentChargeDecoType": ""
+                }
+            }
+        ],
         "NpcCooldownDuration": 40,
         "EnergyRequiredToActivate": 100,
         "AllowToggle": 1,

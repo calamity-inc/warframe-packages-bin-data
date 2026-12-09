@@ -1,0 +1,70 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/HalfSphere.fbx",
+        "MeshScale": 0.2,
+        "OverrideMaterial": [
+            "TscAlkonostProjectileSpikyDecoMat"
+        ],
+        "CullDistance": 500,
+        "CullDissolveRatio": 0.75,
+        "Tag": "BlackRainActive",
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 3,
+                "Multiplier": 4,
+                "FadeRange": [
+                    0.2,
+                    0.2
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0.0058823498,
+                            "Value": 1.056667
+                        },
+                        {
+                            "Time": 0.791641,
+                            "Value": 0.88
+                        },
+                        {
+                            "Time": 0.99225998,
+                            "Value": 0.0033333299
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 1
+            }
+        ],
+        "TriggeredMaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 0.5,
+                "Multiplier": 0.60000002,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ]
+    }
+}

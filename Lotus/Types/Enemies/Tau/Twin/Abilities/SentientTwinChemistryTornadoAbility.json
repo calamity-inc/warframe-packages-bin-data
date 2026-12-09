@@ -1,0 +1,69 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "SentientTwinChemistryVortex.lua",
+            "Function": "ActivateAbility",
+            "_spinStartAnimTop": "/Lotus/Animations/Tau/Twins/Upper/UpperFloatingTornadoStart_anim.fbx",
+            "_spinLoopAnimTop": "/Lotus/Animations/Tau/Twins/Upper/UpperFloatingTornadoLoop_anim.fbx",
+            "_spinEndAnimTop": "/Lotus/Animations/Tau/Twins/Upper/UpperFloatingTornadoEnd_anim.fbx",
+            "_tornadoDecoTypeFire": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinOrbBlueSpawner",
+            "_tornadoAttachFxFire": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinFireTornadoAttach",
+            "_tornadoVortexType": "",
+            "_tornadoDamageTrigFire": "SentientTwinChemistryTornadoDamageTrigFire",
+            "_tornadoDamage": 10,
+            "_timeOut": 30,
+            "_chaseSpeed": 20,
+            "_maxChaseSpeed": 80,
+            "_chaseFriction": 0.80000001,
+            "_stunTime": 5,
+            "_decoAttachTypes": [],
+            "_postFxAttach": "",
+            "_stunAttachFx": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinElectrocutedSpawner",
+            "_TRIGGER_ATTACH_BONE_TOP": "GAME_C1_USPINE2",
+            "_ATTACH_BONE": "GAME_C1_ROOT",
+            "_ATTACH_OFFSET": [
+                0,
+                1.5,
+                0
+            ]
+        },
+        "SecondaryScripts": [
+            {
+                "tag": "VortexSecondary",
+                "executionMode": "EM_ALL",
+                "inheritPrimary": 1,
+                "functionName": "VortexSecondary",
+                "scriptInstance": {
+                    "Script": "SentientTwinChemistryVortex.lua",
+                    "Function": "ActivateAbility",
+                    "_spinStartAnimTop": "/Lotus/Animations/Tau/Twins/Upper/UpperFloatingTornadoStart_anim.fbx",
+                    "_spinLoopAnimTop": "/Lotus/Animations/Tau/Twins/Upper/UpperFloatingTornadoLoop_anim.fbx",
+                    "_spinEndAnimTop": "/Lotus/Animations/Tau/Twins/Upper/UpperFloatingTornadoEnd_anim.fbx",
+                    "_tornadoDecoTypeFire": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinOrbBlueSpawner",
+                    "_tornadoAttachFxFire": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinFireTornadoAttach",
+                    "_tornadoVortexType": "",
+                    "_tornadoDamageTrigFire": "SentientTwinChemistryTornadoDamageTrigFire",
+                    "_tornadoDamage": 10,
+                    "_timeOut": 30,
+                    "_chaseSpeed": 20,
+                    "_maxChaseSpeed": 80,
+                    "_chaseFriction": 0.80000001,
+                    "_stunTime": 5,
+                    "_decoAttachTypes": [],
+                    "_postFxAttach": "",
+                    "_stunAttachFx": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinElectrocutedSpawner",
+                    "_TRIGGER_ATTACH_BONE_TOP": "GAME_C1_USPINE2",
+                    "_ATTACH_BONE": "GAME_C1_ROOT",
+                    "_ATTACH_OFFSET": [
+                        0,
+                        1.5,
+                        0
+                    ]
+                }
+            }
+        ],
+        "ActivationXP": 0,
+        "EvaluateScript": 0
+    }
+}

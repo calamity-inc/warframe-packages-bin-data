@@ -1,0 +1,28 @@
+{
+    "parent": "/Lotus/Types/Game/Transmission",
+    "data": {
+        "Fullscreen": 1,
+        "Sound": "DTheSlums0323SeekingPluvalyst_en.wav",
+        "Sender": "/Lotus/Language/TauMafia/TscRaknolystName",
+        "Text": "/Lotus/Language/Subtitles/TauMafiaTCDemo/DTheSlums0323SeekingPluvalyst",
+        "Severity": "TS_ALERT",
+        "TagToPlayOn": "RainCollectorB",
+        "Script": {
+            "Script": "/Lotus/Scripts/Audio/PlaySoundFromTransmission.lua",
+            "Function": "PlaySoundFromTransmission",
+            "_sound": "",
+            "_soundEmitterTag": "",
+            "_enableSequencersWithTags": [
+                "RainCollectorA",
+                "RainCollectorC"
+            ],
+            "_disableSequencersWithTags": [],
+            "_enableSoundVolumesWithTags": [],
+            "_disableSoundVolumesWithTags": [],
+            "_firePortForwarderWithTags": [],
+            "_waitForEnd": 0,
+            "_delay": 0
+        },
+        "EndInterruptTime": 0.5
+    }
+}

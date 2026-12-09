@@ -1,0 +1,73 @@
+{
+    "parent": "/EE/Types/Npc/NpcAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "TscRaknolystAvatar",
+            "EXIMUS": "TscRaknolystLeaderAvatar"
+        },
+        "NewAdditionalInventory": [
+            {
+                "item": "/Lotus/Weapons/TauFornax/Sentients/TscRaknolystWeapon",
+                "forceEquip": 0,
+                "hand": "MAIN_HAND"
+            },
+            {
+                "item": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauFornax/TscRaknolytPowerSuit",
+                "forceEquip": 0,
+                "hand": "MAIN_HAND"
+            }
+        ],
+        "DefaultSlot": "SLOT_6",
+        "NeverPauseByAiDirector": 1,
+        "SuicideOffNavAndHidden": 0,
+        "BehaviorDatabase": [
+            "/EE/Types/Npc/Logic/LogicGraphAction"
+        ],
+        "LogicGraphAction": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "GraphRes": "TscRaknolystLogicGraph"
+        },
+        "CustomRunToCoverBehavior": "",
+        "LocomotionController:DynamicPathFollowerGround": {
+            "MinWalkWhenTurningAngle": 360,
+            "ReduceSpeedForTightTurns": 0,
+            "InitialAngleDiffForTurn": 30,
+            "AngleDiffTolerance": 30
+        },
+        "LocomotionController:PathingPreferences": {
+            "coverBias": 0,
+            "maxHeight": 3,
+            "avoidanceRadius": 1,
+            "dangerRadius": 0.75,
+            "avoidSpeedMultiplier": 1.1
+        },
+        "ShootingController:DefaultFiringPrefs": {
+            "minAngleToTurn": 30
+        },
+        "ViewIdleFov": 90,
+        "IdleVerticalFov": 15,
+        "ViewIdleDistance": 30,
+        "ViewFov": 170,
+        "ViewDistance": 120,
+        "DarkVisionSensitivity": [
+            0.5,
+            1
+        ],
+        "AwarenessDecayTime": 20,
+        "TargetLostTime": 10,
+        "TargetLowHealthPercent": 0.30000001,
+        "SuperAlertDecayTime": 20,
+        "ReactionControllerType": "/Lotus/Types/Enemies/Grineer/GrineerReactionControllerImpl",
+        "PerceiverType": "/Lotus/Types/Enemies/Sentients/Troopers/SentientPerceiver",
+        "SightReactionProbability": 0.80000001,
+        "CoverIllumBias": 0.80000001,
+        "IsCoverUseEnabled": 0,
+        "TargetEvaluatorType": "/Lotus/Types/Enemies/MeleeTargetEvaluator"
+    }
+}

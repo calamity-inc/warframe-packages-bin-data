@@ -1,0 +1,44 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "ReceivesShadows": 1,
+        "ShadowLightmaps": 1,
+        "ShadowDynamics": 1,
+        "UseAmbient": 1,
+        "UseParentSH": 0,
+        "Mesh": "DrippingGooTendrilA.fbx",
+        "MeshScale": 0.5,
+        "OverrideMaterial": [
+            "EmbryoDrippingGooMat"
+        ],
+        "CullDistance": 25,
+        "MaterialParams": [
+            {
+                "name": "vScales",
+                "type": "Float4",
+                "slot": -1,
+                "value": 1,
+                "value1": 1,
+                "value2": 1,
+                "value3": 1
+            }
+        ],
+        "RandomMaterialParameters": [
+            {
+                "Parameter": "UvOffset",
+                "RandomLow": [
+                    0,
+                    0,
+                    1,
+                    1
+                ],
+                "RandomHigh": [
+                    0,
+                    5,
+                    1,
+                    1
+                ]
+            }
+        ]
+    }
+}

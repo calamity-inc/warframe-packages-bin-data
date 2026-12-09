@@ -1,0 +1,51 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Characters/Tenno/Brysko/QuestAlbrechtsHideawayChair_skel.fbx",
+        "ParticleEvents": [
+            {
+                "EventName": "ChairSpawnFX",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Mitw/LootboxSandImpactDust",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_CHAIR",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "ChairDespawnFX",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Mitw/LootboxSandImpactDust",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_CHAIR",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ],
+        "ApplyColorCustomization": 1
+    }
+}

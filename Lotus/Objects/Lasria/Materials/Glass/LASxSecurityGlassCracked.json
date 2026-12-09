@@ -1,33 +1,39 @@
 {
     "parent": "LASxSecurityGlass",
     "data": {
-        "PIXEL_EFFECT": "CRACKS",
+        "FRESNEL": 0,
         "SPECULAR_MAP": 1,
-        "SPECULARMAP_IS_METALMAP": 0,
-        "ENERGY_CONSERVING_SPECULAR": 0,
         "CRACKS_EX": 1,
-        "VS:NormalTile": [
-            3,
-            3
+        "ENERGY_CONSERVING_SPECULAR": 0,
+        "VS:UvTile": [
+            0.75,
+            0.75
         ],
-        "PS:EnviroAtten": 0.69999999,
+        "VS:NormalTile": [
+            2,
+            2
+        ],
+        "PS:EnviroAtten": 0.75,
         "PS:SpecularColor": [
             1,
             1,
             1,
             1
         ],
-        "PS:CracksPanScale": [
-            0,
-            0,
-            3,
-            3
+        "PS:TintColor": [
+            0.017000001,
+            0.017000001,
+            0.017000001,
+            1
         ],
-        "PS:cracksScale": 1,
-        "PS:NormalAttenuation": 0.69999999,
-        "PS:LowResLightingAttenuation": 0.69999999,
-        "TX:NormalMap": "/Lotus/Objects/Zariman/Textures/ZARxGlassCrackedDirty_n.png",
-        "TX:SpecularMap": "/Lotus/Objects/Lasria/Textures/LASxSecurityGlass_s.png",
-        "TX:CracksMap": "/Lotus/Objects/Zariman/Textures/ZARxGlassCrackedDirty_d.png"
+        "PS:AlphaAtten": 0.89999998,
+        "PS:BaseColor": [
+            0.00018,
+            0.00026,
+            0.00026,
+            0
+        ],
+        "TX:NormalMap": "/Lotus/Objects/Zariman/Textures/ZARxGlassCracked_n.png",
+        "TX:SpecularMap": "/Lotus/Objects/Lasria/Textures/LASxSecurityGlass_s.png"
     }
 }

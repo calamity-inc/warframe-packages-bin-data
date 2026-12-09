@@ -1,0 +1,42 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "BakeShadowsOnLightMaps": 0,
+        "Mesh": "/Lotus/Objects/Fornax/Props/Interior/Veins/FNXxVeinDamagedB.fbx",
+        "CullDistance": 80,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Ambience/TauSentientCity/Props/TauSentientCityMetalLotusFlowerLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "Tag": "Uncommon",
+        "AllowMantle": 0,
+        "Health": 5,
+        "DestroyedMesh": "Chunks/FNXVeinDamageBNewBase.fbx",
+        "MasterCreateOnDestroy": {
+            "Type": "Spawners/FNXxVeinDamagedBDestructibleSpawner"
+        },
+        "PlayOnDestroy": "/Lotus/Sounds/Ambience/TauSentientCity/Gameplay/TauSentientCityMetalPipeDestroy",
+        "TrackDamage": 0
+    }
+}

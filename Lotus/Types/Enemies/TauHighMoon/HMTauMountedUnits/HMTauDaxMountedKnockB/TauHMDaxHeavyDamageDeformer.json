@@ -1,0 +1,1089 @@
+{
+    "parent": "/EE/Types/Game/DamageDeformerControl",
+    "data": {
+        "DamageDeformers": [
+            {
+                "Trigger": {
+                    "draw": 0,
+                    "drawColor": [
+                        109,
+                        109,
+                        16,
+                        0
+                    ],
+                    "position": [
+                        0,
+                        1.75,
+                        0.00030000001
+                    ],
+                    "rotation": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "angularTolerance": 30,
+                    "scale": [
+                        0.40000001,
+                        0.30000001,
+                        0.30000001
+                    ],
+                    "acceptedDamageTypes": [
+                        {
+                            "onlyCrits": 0,
+                            "damageType": "DT_ANY",
+                            "percentageThreshold": 1,
+                            "triggerChance": 0.30000001,
+                            "useAngularTolerance": 1
+                        },
+                        {
+                            "onlyCrits": 0,
+                            "damageType": "DT_SLASH",
+                            "percentageThreshold": 0.5,
+                            "triggerChance": 1,
+                            "useAngularTolerance": 0
+                        }
+                    ]
+                },
+                "Results": [
+                    {
+                        "draw": 0,
+                        "drawColor": [
+                            115,
+                            27,
+                            27,
+                            0
+                        ],
+                        "position": [
+                            0,
+                            1.79,
+                            0.02
+                        ],
+                        "rotation": [
+                            9.1400003,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            0.23999999,
+                            0.31,
+                            0.34
+                        ],
+                        "regenerateIfNotDead": 0,
+                        "regenerateDelayAndTime": [
+                            5,
+                            15
+                        ],
+                        "regeneratePosition": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "regenerateRotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "regenerateScale": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "injuryPartOverride": "ANY_PART",
+                        "attachedGore": {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                0,
+                                0,
+                                0,
+                                1
+                            ],
+                            "BoneName": "GAME_C1_NECK1",
+                            "Type": "/Lotus/Fx/Gore/WoundSystem/TorsoUpperHoleDeco",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1.05
+                        },
+                        "severedGore": {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                0,
+                                0,
+                                0,
+                                1
+                            ],
+                            "BoneName": "GAME_C1_NECK1",
+                            "Type": "/Lotus/Characters/Dax/DaxHammerBrute/SumpDaxHammerBrute/Gore/SumpDaxHammerBruteHelmetGoreDeco",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 0,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1,
+                            "partForMeshSwap": "HEAD"
+                        },
+                        "severedEffect": {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                -0.70710677,
+                                0,
+                                0,
+                                0.70710677
+                            ],
+                            "BoneName": "GAME_C1_NECK1",
+                            "Type": "/Lotus/Fx/Gore/Rework/SlicedPointEffect",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1
+                        },
+                        "severedSound": "",
+                        "severedBoneNames": [
+                            "GAME_C1_NECK1"
+                        ]
+                    }
+                ],
+                "DeformerType": "DDT_UNDEFINED"
+            },
+            {
+                "Trigger": {
+                    "draw": 0,
+                    "drawColor": [
+                        94,
+                        94,
+                        14,
+                        0
+                    ],
+                    "position": [
+                        -0.52999997,
+                        1.2,
+                        0.0070000002
+                    ],
+                    "rotation": [
+                        -10.78,
+                        0.28,
+                        -43.709999
+                    ],
+                    "angularTolerance": 90,
+                    "scale": [
+                        0.5,
+                        0.5,
+                        0.60000002
+                    ],
+                    "acceptedDamageTypes": [
+                        {
+                            "onlyCrits": 0,
+                            "damageType": "DT_ANY",
+                            "percentageThreshold": 1,
+                            "triggerChance": 0.25,
+                            "useAngularTolerance": 1
+                        },
+                        {
+                            "onlyCrits": 0,
+                            "damageType": "DT_SLASH",
+                            "percentageThreshold": 0.5,
+                            "triggerChance": 1,
+                            "useAngularTolerance": 0
+                        }
+                    ]
+                },
+                "Results": [
+                    {
+                        "draw": 0,
+                        "drawColor": [
+                            151,
+                            27,
+                            27,
+                            0
+                        ],
+                        "position": [
+                            -0.64999998,
+                            1.02,
+                            -0.050000001
+                        ],
+                        "rotation": [
+                            -10.78,
+                            0.28,
+                            -43.709999
+                        ],
+                        "scale": [
+                            0.30000001,
+                            0.36000001,
+                            0.30000001
+                        ],
+                        "regenerateIfNotDead": 0,
+                        "regenerateDelayAndTime": [
+                            5,
+                            15
+                        ],
+                        "regeneratePosition": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "regenerateRotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "regenerateScale": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "injuryPartOverride": "ANY_PART",
+                        "attachedGore": {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                0,
+                                0,
+                                0,
+                                1
+                            ],
+                            "BoneName": "GAME_L1_ARM2",
+                            "Type": "/Lotus/Fx/Gore/WoundSystem/StumpADeco",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 0.5
+                        },
+                        "severedGore": {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                0,
+                                0,
+                                0,
+                                1
+                            ],
+                            "BoneName": "GAME_L1_ARM2",
+                            "Type": "/Lotus/Characters/Dax/DaxHammerBrute/SumpDaxHammerBrute/Gore/SumpDaxHammerBruteHandLGoreDeco",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 0,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1,
+                            "partForMeshSwap": "ANY_PART"
+                        },
+                        "severedEffect": {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                0.241845,
+                                -0.66446298,
+                                0.241845,
+                                0.66446298
+                            ],
+                            "BoneName": "GAME_L1_ARM2",
+                            "Type": "/Lotus/Fx/Gore/Rework/SlicedPointEffect",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 0,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1
+                        },
+                        "severedSound": "",
+                        "severedBoneNames": [
+                            "GAME_L1_ARM2"
+                        ]
+                    }
+                ],
+                "DeformerType": "DDT_UNDEFINED"
+            },
+            {
+                "Trigger": {
+                    "draw": 0,
+                    "drawColor": [
+                        50,
+                        50,
+                        0,
+                        0
+                    ],
+                    "position": [
+                        0.52999997,
+                        1.2,
+                        0.0070000002
+                    ],
+                    "rotation": [
+                        -10.78,
+                        0.28,
+                        43.709999
+                    ],
+                    "angularTolerance": 90,
+                    "scale": [
+                        0.5,
+                        0.5,
+                        0.60000002
+                    ],
+                    "acceptedDamageTypes": [
+                        {
+                            "onlyCrits": 0,
+                            "damageType": "DT_ANY",
+                            "percentageThreshold": 1,
+                            "triggerChance": 0.25,
+                            "useAngularTolerance": 1
+                        },
+                        {
+                            "onlyCrits": 0,
+                            "damageType": "DT_SLASH",
+                            "percentageThreshold": 0.5,
+                            "triggerChance": 0,
+                            "useAngularTolerance": 0
+                        }
+                    ]
+                },
+                "Results": [
+                    {
+                        "draw": 0,
+                        "drawColor": [
+                            187,
+                            69,
+                            69,
+                            0
+                        ],
+                        "position": [
+                            0.64999998,
+                            1.02,
+                            -0.050000001
+                        ],
+                        "rotation": [
+                            -10.78,
+                            0.28,
+                            43.709999
+                        ],
+                        "scale": [
+                            0.30000001,
+                            0.36000001,
+                            0.30000001
+                        ],
+                        "regenerateIfNotDead": 0,
+                        "regenerateDelayAndTime": [
+                            5,
+                            15
+                        ],
+                        "regeneratePosition": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "regenerateRotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "regenerateScale": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "injuryPartOverride": "ANY_PART",
+                        "attachedGore": {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                0,
+                                1,
+                                0,
+                                0
+                            ],
+                            "BoneName": "GAME_R1_ARM2",
+                            "Type": "/Lotus/Fx/Gore/WoundSystem/StumpADeco",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1
+                        },
+                        "severedGore": {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                -0.353553,
+                                0.146447,
+                                0.353553,
+                                0.853553
+                            ],
+                            "BoneName": "GAME_R1_ARM2",
+                            "Type": "/Lotus/Characters/Dax/DaxHammerBrute/SumpDaxHammerBrute/Gore/SumpDaxHammerBruteHandRGoreDeco",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 0,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1,
+                            "partForMeshSwap": "ANY_PART"
+                        },
+                        "severedEffect": {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                0.241845,
+                                0.66446298,
+                                -0.241845,
+                                0.66446298
+                            ],
+                            "BoneName": "GAME_R1_ARM2",
+                            "Type": "/Lotus/Fx/Gore/Rework/SlicedPointEffect",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1
+                        },
+                        "severedSound": "",
+                        "severedBoneNames": [
+                            "GAME_R1_ARM2"
+                        ]
+                    }
+                ],
+                "DeformerType": "DDT_UNDEFINED"
+            },
+            {
+                "Trigger": {
+                    "draw": 0,
+                    "drawColor": [
+                        50,
+                        50,
+                        0,
+                        0
+                    ],
+                    "position": [
+                        -0.17,
+                        0.38999999,
+                        -0.044
+                    ],
+                    "rotation": [
+                        2.28,
+                        -0.059,
+                        -5.1999998
+                    ],
+                    "angularTolerance": 90,
+                    "scale": [
+                        0.2,
+                        0.75,
+                        0.40000001
+                    ],
+                    "acceptedDamageTypes": [
+                        {
+                            "onlyCrits": 0,
+                            "damageType": "DT_ANY",
+                            "percentageThreshold": 1,
+                            "triggerChance": 0.25,
+                            "useAngularTolerance": 1
+                        },
+                        {
+                            "onlyCrits": 0,
+                            "damageType": "DT_SLASH",
+                            "percentageThreshold": 0.5,
+                            "triggerChance": 1,
+                            "useAngularTolerance": 0
+                        }
+                    ]
+                },
+                "Results": [
+                    {
+                        "draw": 0,
+                        "drawColor": [
+                            136,
+                            33,
+                            33,
+                            0
+                        ],
+                        "position": [
+                            -0.23,
+                            0.43000001,
+                            -0.044
+                        ],
+                        "rotation": [
+                            2.28,
+                            -0.059,
+                            -5.1999998
+                        ],
+                        "scale": [
+                            0.25,
+                            0.5,
+                            0.5
+                        ],
+                        "regenerateIfNotDead": 0,
+                        "regenerateDelayAndTime": [
+                            5,
+                            15
+                        ],
+                        "regeneratePosition": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "regenerateRotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "regenerateScale": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "injuryPartOverride": "ANY_PART",
+                        "attachedGore": {
+                            "LocalPosition": [
+                                -0.1,
+                                -0.02,
+                                0
+                            ],
+                            "LocalRotation": [
+                                0,
+                                0,
+                                0,
+                                1
+                            ],
+                            "BoneName": "GAME_L1_LEG1",
+                            "Type": "/Lotus/Fx/Gore/WoundSystem/StumpADeco",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1.5
+                        },
+                        "severedGore": {
+                            "LocalPosition": [
+                                -0.5,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                -0.5,
+                                -0.5,
+                                -0.5,
+                                0.5
+                            ],
+                            "BoneName": "GAME_L1_LEG1",
+                            "Type": "/Lotus/Characters/Dax/DaxHammerBrute/SumpDaxHammerBrute/Gore/SumpDaxHammerBruteLegLGoreDeco",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 0,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1,
+                            "partForMeshSwap": "ANY_PART"
+                        },
+                        "severedEffect": {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                0.70068997,
+                                0.092344001,
+                                -0.092248,
+                                0.701424
+                            ],
+                            "BoneName": "GAME_L1_LEG1",
+                            "Type": "/Lotus/Fx/Gore/Rework/SlicedPointEffect",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1
+                        },
+                        "severedSound": "",
+                        "severedBoneNames": [
+                            "GAME_L1_LEG2"
+                        ]
+                    }
+                ],
+                "DeformerType": "DDT_UNDEFINED"
+            },
+            {
+                "Trigger": {
+                    "draw": 0,
+                    "drawColor": [
+                        50,
+                        50,
+                        0,
+                        0
+                    ],
+                    "position": [
+                        0.17,
+                        0.38999999,
+                        -0.044
+                    ],
+                    "rotation": [
+                        2.28,
+                        -0.059,
+                        5.1999998
+                    ],
+                    "angularTolerance": 90,
+                    "scale": [
+                        0.2,
+                        0.75,
+                        0.40000001
+                    ],
+                    "acceptedDamageTypes": [
+                        {
+                            "onlyCrits": 0,
+                            "damageType": "DT_ANY",
+                            "percentageThreshold": 1,
+                            "triggerChance": 0.25,
+                            "useAngularTolerance": 1
+                        },
+                        {
+                            "onlyCrits": 0,
+                            "damageType": "DT_SLASH",
+                            "percentageThreshold": 0.5,
+                            "triggerChance": 1,
+                            "useAngularTolerance": 0
+                        }
+                    ]
+                },
+                "Results": [
+                    {
+                        "draw": 0,
+                        "drawColor": [
+                            122,
+                            38,
+                            38,
+                            0
+                        ],
+                        "position": [
+                            0.23,
+                            0.43000001,
+                            -0.044
+                        ],
+                        "rotation": [
+                            2.28,
+                            -0.059,
+                            5.1999998
+                        ],
+                        "scale": [
+                            0.25,
+                            0.5,
+                            0.5
+                        ],
+                        "regenerateIfNotDead": 0,
+                        "regenerateDelayAndTime": [
+                            5,
+                            15
+                        ],
+                        "regeneratePosition": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "regenerateRotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "regenerateScale": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "injuryPartOverride": "ANY_PART",
+                        "attachedGore": {
+                            "LocalPosition": [
+                                -0.1,
+                                -0.02,
+                                0
+                            ],
+                            "LocalRotation": [
+                                1,
+                                0,
+                                0,
+                                0
+                            ],
+                            "BoneName": "GAME_R1_LEG1",
+                            "Type": "/Lotus/Fx/Gore/WoundSystem/StumpADeco",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1.4
+                        },
+                        "severedGore": {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                -0.5,
+                                -0.5,
+                                -0.5,
+                                0.5
+                            ],
+                            "BoneName": "GAME_R1_LEG2",
+                            "Type": "/Lotus/Characters/Dax/DaxHammerBrute/SumpDaxHammerBrute/Gore/SumpDaxHammerBruteLegRGoreDeco",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 0,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1,
+                            "partForMeshSwap": "ANY_PART"
+                        },
+                        "severedEffect": {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                0.69636399,
+                                -0.122788,
+                                0.122788,
+                                0.69636399
+                            ],
+                            "BoneName": "GAME_R1_LEG2",
+                            "Type": "/Lotus/Fx/Gore/Rework/SlicedPointEffect",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1
+                        },
+                        "severedSound": "",
+                        "severedBoneNames": [
+                            "GAME_R1_LEG2"
+                        ]
+                    }
+                ],
+                "DeformerType": "DDT_UNDEFINED"
+            },
+            {
+                "Trigger": {
+                    "draw": 0,
+                    "drawColor": [
+                        193,
+                        90,
+                        54,
+                        0
+                    ],
+                    "position": [
+                        0,
+                        1.2,
+                        0
+                    ],
+                    "rotation": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "angularTolerance": 30,
+                    "scale": [
+                        0.40000001,
+                        0.5,
+                        0.40000001
+                    ],
+                    "acceptedDamageTypes": [
+                        {
+                            "onlyCrits": 0,
+                            "damageType": "DT_ANY",
+                            "percentageThreshold": 0.5,
+                            "triggerChance": 1,
+                            "useAngularTolerance": 0
+                        }
+                    ]
+                },
+                "Results": [
+                    {
+                        "draw": 0,
+                        "drawColor": [
+                            119,
+                            34,
+                            34,
+                            0
+                        ],
+                        "position": [
+                            0,
+                            0.55000001,
+                            0.1
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            0.60000002,
+                            0.60000002,
+                            1
+                        ],
+                        "regenerateIfNotDead": 0,
+                        "regenerateDelayAndTime": [
+                            5,
+                            15
+                        ],
+                        "regeneratePosition": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "regenerateRotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "regenerateScale": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "injuryPartOverride": "ANY_PART",
+                        "attachedGore": {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                0,
+                                0,
+                                0,
+                                1
+                            ],
+                            "BoneName": "",
+                            "Type": "/Lotus/Fx/Gore/WoundSystem/TopBisectionHorizontalDeco",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1
+                        },
+                        "severedGore": {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                0,
+                                0,
+                                0,
+                                1
+                            ],
+                            "BoneName": "",
+                            "Type": "",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1,
+                            "partForMeshSwap": "ANY_PART"
+                        },
+                        "severedEffect": {
+                            "LocalPosition": [
+                                0,
+                                1.1,
+                                0
+                            ],
+                            "LocalRotation": [
+                                0.70710677,
+                                0,
+                                0,
+                                0.70710677
+                            ],
+                            "BoneName": "",
+                            "Type": "/Lotus/Fx/Gore/Rework/SlicedPointEffect",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1
+                        },
+                        "severedSound": "",
+                        "severedBoneNames": [
+                            "GAME_L1_LEG1",
+                            "GAME_R1_LEG1"
+                        ]
+                    },
+                    {
+                        "draw": 0,
+                        "drawColor": [
+                            50,
+                            0,
+                            0,
+                            0
+                        ],
+                        "position": [
+                            0,
+                            1.51,
+                            0
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            3,
+                            0.60000002,
+                            2
+                        ],
+                        "regenerateIfNotDead": 0,
+                        "regenerateDelayAndTime": [
+                            5,
+                            15
+                        ],
+                        "regeneratePosition": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "regenerateRotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "regenerateScale": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "injuryPartOverride": "ANY_PART",
+                        "attachedGore": {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                0,
+                                0,
+                                0,
+                                1
+                            ],
+                            "BoneName": "",
+                            "Type": "/Lotus/Fx/Gore/WoundSystem/BottomBisectionHorizontalDeco",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1
+                        },
+                        "severedGore": {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                0,
+                                0,
+                                0,
+                                1
+                            ],
+                            "BoneName": "",
+                            "Type": "",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1,
+                            "partForMeshSwap": "ANY_PART"
+                        },
+                        "severedEffect": {
+                            "LocalPosition": [
+                                0,
+                                0.94999999,
+                                0
+                            ],
+                            "LocalRotation": [
+                                -0.70710677,
+                                0,
+                                0,
+                                0.70710677
+                            ],
+                            "BoneName": "",
+                            "Type": "/Lotus/Fx/Gore/Rework/SlicedPointEffect",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 0,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1
+                        },
+                        "severedSound": "",
+                        "severedBoneNames": [
+                            "GAME_C1_SPINE2"
+                        ]
+                    }
+                ],
+                "DeformerType": "DDT_HORIZONTAL_SPLIT"
+            }
+        ]
+    }
+}

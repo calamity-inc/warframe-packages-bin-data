@@ -97,6 +97,8 @@
         "MiniMapAllyMarker": "MMMT_CATBROW",
         "ReviveInvulnTime": 5,
         "ReactionAnims": "/Lotus/Types/Game/ReactionAnims/CatbrowReactionAnims",
+        "CanSelfRespawn": 1,
+        "BaseSelfRespawnTime": 60,
         "SentinelOnReviveScript": {
             "Script": "/Lotus/Types/Sentinels/SentinelAbilities/SentinelOnRevive.lua",
             "Function": "OnReviveFromPredeath",
@@ -105,8 +107,6 @@
             "_reviveProj": "/Lotus/Fx/Sentinels/Precepts/Mod/ReviveCompanionProj",
             "_reviveEffectBone": "GAME_C1_SPINE3"
         },
-        "OnOwnerDeath": "MDS_REMOVE",
-        "CanSelfRespawn": 1,
-        "BaseSelfRespawnTime": 60
+        "OnOwnerDeath": "MDS_REMOVE"
     }
 }

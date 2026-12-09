@@ -1,0 +1,56 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "Mesh": "/Lotus/Powersuits/Trapper/Deployables/DeploySphere.x",
+        "MeshScale": 1.3,
+        "OverrideMaterial": [
+            "/Lotus/Fx/PowersuitAbilities/Loki/InvisibilityMat"
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Weapons/Melee/SentEntTonfa/SentEntTonfaProjectileLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "",
+        "ScriptInstance": {
+            "Script": "SentEntTonfa.lua",
+            "Function": "DecoLoop",
+            "_orbType": "",
+            "_launchLocalSound": "",
+            "_launchRemoteSound": "",
+            "_laserType": "SentEntBryskoTonfaLaserBeam",
+            "_laserDeco": "SentEntBryskoTonfaLaserDeco",
+            "_debugDraw": 0,
+            "_duration": 4,
+            "_maxOrbs": 3,
+            "_pitchRange": [
+                3,
+                6
+            ],
+            "_spinRate": 300,
+            "_procStacks": 1,
+            "_directHitStacks": 8,
+            "_radius": 15,
+            "_innerRadius": 0.15000001
+        }
+    }
+}

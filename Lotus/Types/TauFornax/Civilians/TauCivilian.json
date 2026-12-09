@@ -1,0 +1,55 @@
+{
+    "parent": "/Lotus/Types/Game/LotusHubNpcEntity",
+    "data": {
+        "PhysicsSleep": 1,
+        "SharpenSH": 1,
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/Dandy/SentientNPCDandy_skel.fbx",
+        "Tag": "TauCivilian",
+        "Shape": "VES_SPHERE",
+        "Radius": 3,
+        "AcceptType": "/Lotus/Types/Player/TennoAvatar",
+        "CapsulesSetupType": "/Lotus/Types/Player/HumanCapsulesSetup",
+        "SoundEvents": [
+            {
+                "EventName": "SFXTscBloomHeadJunkieCowerA",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityBloomHeadJunkieCower",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "RandomizeStartAnimDelta": 1,
+        "InactiveAnims": [
+            "/Lotus/Animations/Tau/Addicts/DaisyIdle01_anim.fbx"
+        ],
+        "OnSpeak": {
+            "Script": "/Lotus/Scripts/Venus/Hub/HubNpcConversation.lua",
+            "Function": "OnSpeak",
+            "_flickerEmissive": 1,
+            "_emissiveParam": "EmissiveMapAtten",
+            "_emissiveMin": 0.1,
+            "_emissiveMax": 6,
+            "_applyToChildren": 1,
+            "_returnToBaseline": 0,
+            "_flickerEffects": 0,
+            "_baseEffectAtten": 1
+        },
+        "maxTrackingAngle": 90,
+        "HeadTrackSpeed": 0.15000001,
+        "HeadTrackBlendWeight": 0.80000001,
+        "EnableEyeTracking": 0,
+        "EyeClampMin": [
+            -20,
+            0,
+            0
+        ],
+        "EyeClampMax": [
+            25,
+            25,
+            0
+        ],
+        "EnableEyeDarting": 0,
+        "EnableBlinking": 0
+    }
+}

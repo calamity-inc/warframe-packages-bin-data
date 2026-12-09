@@ -1,0 +1,74 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/OutwardEnergy10mShell.fbx",
+        "MeshScale": 0.25,
+        "OverrideMaterial": [
+            "RasposDeathShockwaveMat"
+        ],
+        "UseOcclusionQuery": 0,
+        "IgnoreParentRotation": 1,
+        "IgnoreParentScale": 1,
+        "TestRotateSpeed": [
+            0,
+            0,
+            25
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "Scale",
+                "Slot": -1,
+                "TimeLength": 1,
+                "Multiplier": 0.5,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.5,
+                            "Value": 0.90595001
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 1
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 1,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 1,
+                "Multiplier": 50,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "FaceCamera": 1
+    }
+}

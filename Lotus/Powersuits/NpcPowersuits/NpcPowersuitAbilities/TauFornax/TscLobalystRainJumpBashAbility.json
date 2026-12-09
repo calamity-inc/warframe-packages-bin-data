@@ -1,0 +1,70 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscLobalystRainJumpBash.lua",
+            "Function": "ActivateAbility",
+            "_telegraphAnim": "/Lotus/Animations/Tau/Sentients/Lobalyst/HitReactFront_anim.fbx",
+            "_handtrailVfx": "/Lotus/Fx/Enemies/Tau/SentientCity/TscLobalyst/TscLobalystHandTrail",
+            "_telegraphFX": "/Lotus/Fx/Corpus/Ambulas/AmbulasShieldProjector",
+            "_leapAnim": "/Lotus/Animations/Tau/Sentients/Lobalyst/Hive-Drowned/DiveBomb_anim.fbx",
+            "_attachFX": "/Lotus/Fx/Enemies/Tau/SentientCity/TscLobalyst/TscLobalystJumpTrail",
+            "_leapAnimTime": 1.4,
+            "_explodeFx": "/Lotus/Fx/Enemies/Tau/SentientCity/TscLobalyst/TscLobalystSlamJumpFX",
+            "_minRange": 2,
+            "_maxRange": 20,
+            "_explodeDamage": 30,
+            "_explodeProc": "PT_KNOCKED_DOWN",
+            "_explodeDamageType": "DT_CORROSIVE",
+            "_explodeDoForceProc": 1,
+            "_explodeRadius": 4,
+            "_teamCooldown": 3,
+            "_barkSoundTag": "UsingAbilityA",
+            "_explodeSound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerDiveBombExplosion"
+        },
+        "ActivationXP": 0,
+        "EvaluateScript": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXBoxThrowerRainDiveCast",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerDiveBombCast",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXBoxThrowerRainJumpStop"
+            },
+            {
+                "EventName": "SFXBoxThrowerRainDivePlant",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerDiveBombPlant",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXBoxThrowerRainJumpStop"
+            },
+            {
+                "EventName": "SFXBoxThrowerRainDiveLeap",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerDiveBombLeap",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXBoxThrowerRainJumpStop"
+            },
+            {
+                "EventName": "SFXBoxThrowerRainDivePre",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerDiveBombPre",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBoxThrowerRainDiveFoley",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerDiveBombFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "parent": "/Lotus/Types/Game/WarframeCosmeticEnhancer",
+    "data": {
+        "Rarity": "RARE",
+        "LocalizeTag": "/Lotus/Language/Arcanes/ColdFromEnergyPickupOrbDmgBuffName",
+        "LocalizeDescTag": "",
+        "StatusDescTag": "/Lotus/Language/Buffs/ColdDmgBuffFromEnergyPickupDesc",
+        "Icon": "/Lotus/Interface/Icons/Damage/Cold_d.png",
+        "Upgrades": [
+            {
+                "UpgradeType": "WEAPON_PERCENT_BASE_DAMAGE_ADDED_POST_COALESCE",
+                "OperationType": "ADD",
+                "Value": 0.039999999,
+                "DamageType": "DT_FREEZE",
+                "AutoType": 0,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Arcanes/ColdFromEnergyPickupOrbDmgBuffUpgrade",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 1,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ApplyUpgradesByDefault": 0,
+        "FusionLimit": "QA_HIGH",
+        "IncompatibilityTags": [],
+        "EnhancementTag": "/Lotus/Language/Upgrades/CosmeticEnhancerDescriptionNoChanceWithDuration",
+        "EnhancementTagLocScript": {
+            "Script": ""
+        },
+        "UpgradeChance": 1,
+        "UpgradeDuration": 20,
+        "DurationScalesWithRank": 0,
+        "ChanceScalesWithRank": 0,
+        "MaxConditionalStacks": 10,
+        "ConditionalUpgrades": [
+            "/Lotus/Upgrades/CosmeticEnhancers/Utility/OnEnergyPickupCondition"
+        ],
+        "ConditionTag": "/Lotus/Language/Upgrades/OnEnergyPickupCondition_Description",
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/ArcaneBuffs/PickupOrbDmgColdBuff.png"
+    }
+}

@@ -1,0 +1,119 @@
+{
+    "parent": "/Lotus/Fx/Weapons/Syndicates/NewLoka/NLCastanasExplosionLightningBeam",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 1000
+            },
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    1,
+                    0.089000002,
+                    0,
+                    1
+                ]
+            }
+        ],
+        "MirrorDraw": "MF_CULL_FROM_MIRRORS",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    10
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "FornaxLightningRodBlackSpaceGreenLensflare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 0,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "Material": "/EE/Materials/HiddenNonShadowing",
+        "Tint": [
+            128,
+            255,
+            207,
+            255
+        ],
+        "TexturePanRateV": 2,
+        "TextureScaleV": 0.1,
+        "NormalizedV": 1,
+        "Radius": 1,
+        "RadiusTaper": 0,
+        "SectionLength": 3,
+        "MaxSections": 500,
+        "Waves": [
+            {
+                "Frequency": 0.80000001,
+                "Amplitude": [
+                    0,
+                    0.25,
+                    0.1
+                ],
+                "RadiusAmplitude": 0.30000001,
+                "PhaseShift": -20
+            },
+            {
+                "Frequency": 0.5,
+                "Amplitude": [
+                    0.25,
+                    -0.2,
+                    -0.1
+                ],
+                "RadiusAmplitude": 0.1,
+                "PhaseShift": -12
+            },
+            {
+                "Frequency": 0.2,
+                "Amplitude": [
+                    -0.25,
+                    0.1,
+                    2
+                ],
+                "RadiusAmplitude": 0.1,
+                "PhaseShift": -5
+            }
+        ],
+        "WaveTaperDistance": 0,
+        "WaveTaperExponent": 100,
+        "CurveTaperDistance": 0,
+        "UseCustomEndPointOffset": 1,
+        "EndPointOffset": [
+            0,
+            0,
+            20
+        ],
+        "RaycastForEndPoint": 0,
+        "RandomBeamAmplitude": [
+            0,
+            0.5
+        ],
+        "FadeBetweenPoints": [
+            0,
+            0.5
+        ],
+        "MaterialFade": [],
+        "Lifespan": [
+            0,
+            0
+        ],
+        "ApplyColorCustomization": 0
+    }
+}

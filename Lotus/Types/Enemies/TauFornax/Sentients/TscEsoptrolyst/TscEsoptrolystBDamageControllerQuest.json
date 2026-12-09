@@ -1,0 +1,45 @@
+{
+    "parent": "TscEsoptrolystBDamageController",
+    "data": {
+        "DynamicDamageModifiers": [
+            {
+                "sourceName": "VondarQuestBuff",
+                "damageType": "DT_ANY",
+                "applyToOtherDamageTypes": 0,
+                "hitPart": "ANY_PART",
+                "hitType": "DHT_NONE",
+                "damageSourceObjectType": "/Lotus/Weapons/Sentients/SentBryskoShotgun/SentBryskoShotgun",
+                "multiplier": 8,
+                "showInHUD": 1
+            },
+            {
+                "sourceName": "MeleeQuestBuff",
+                "damageType": "DT_ANY",
+                "applyToOtherDamageTypes": 0,
+                "hitPart": "ANY_PART",
+                "hitType": "DHT_NONE",
+                "damageSourceObjectType": "/Lotus/Weapons/Sentients/SentEntBryskoFists/SentEntBryskoFistWeapon",
+                "multiplier": 8,
+                "showInHUD": 0
+            }
+        ],
+        "DamageResistanceThresholds": [
+            {
+                "HealthPercentage": 0.89999998,
+                "DamageResistance": 0.34999999
+            },
+            {
+                "HealthPercentage": 0.75,
+                "DamageResistance": 0.34999999
+            },
+            {
+                "HealthPercentage": 0.64999998,
+                "DamageResistance": 0.34999999
+            },
+            {
+                "HealthPercentage": 0.44999999,
+                "DamageResistance": 0.34999999
+            }
+        ]
+    }
+}

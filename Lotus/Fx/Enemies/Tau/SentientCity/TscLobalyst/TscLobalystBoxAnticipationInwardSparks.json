@@ -1,0 +1,86 @@
+{
+    "parent": "/EE/Types/Effects/GPUParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 30
+            },
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.22,
+                    1,
+                    0.94999999,
+                    1
+                ]
+            }
+        ],
+        "SpawnRate": 300,
+        "EmissionTime": 1,
+        "ApplyColorCustomization": 1,
+        "fireOnce": 0,
+        "affectedByWind": 1,
+        "resilience": 0.2,
+        "drag": 1.2,
+        "mass": [
+            0.1,
+            0.1
+        ],
+        "life": [
+            0.050000001,
+            0.2
+        ],
+        "size": [
+            0.02,
+            0.059999999
+        ],
+        "sizeByLifeMultiplier": [
+            0.1,
+            0.30000001,
+            1
+        ],
+        "velocity": [
+            -5,
+            -2
+        ],
+        "velocityDeviation": [
+            0,
+            0.1
+        ],
+        "useForceFieldForSpawn": 1,
+        "spawnScale": [
+            2,
+            2,
+            2
+        ],
+        "spawnFlowBlend": 0.090000004,
+        "flowScale": [
+            0.2,
+            0.2,
+            0.2
+        ],
+        "flowForce": [
+            5,
+            5,
+            5
+        ],
+        "flowScrolling": [
+            0,
+            -0.30000001,
+            0
+        ],
+        "forceField": "/Lotus/Fx/Common/PerlinVolume_v.png",
+        "drawingMaterial": "/Lotus/Fx/Common/GpuMats/FlowSparksEnergyColor",
+        "colorKeys[0]": [
+            0.078000002,
+            0.36000001,
+            0.86000001,
+            1
+        ]
+    }
+}

@@ -1,0 +1,90 @@
+{
+    "parent": "/EE/Types/Engine/Sequencer",
+    "data": {
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/RtpcFunctions.lua",
+            "Function": "InitializeInterpSpeedRtpc",
+            "_parameterName": "Speed",
+            "_speedThreshold": 0.1,
+            "_retrigerDelay": 0,
+            "_netVariableNames": []
+        },
+        "ReplicaRunScriptInstance": 1,
+        "AllowReplay": 1,
+        "Channels": [
+            {
+                "LoopCount": 1,
+                "TimeOfDay": "",
+                "Startup": [],
+                "Events": [
+                    {
+                        "Sound": "TauCityFlyingLotusGuideLoop",
+                        "Parameter": [
+                            0,
+                            0
+                        ],
+                        "Latency": [
+                            0,
+                            0
+                        ],
+                        "Duration": 0,
+                        "FadeTime": 0,
+                        "FadeAmount": 1
+                    }
+                ],
+                "Shutdown": []
+            },
+            {
+                "LoopCount": 1,
+                "TimeOfDay": "",
+                "Startup": [],
+                "Events": [],
+                "Shutdown": []
+            },
+            {
+                "LoopCount": 0,
+                "TimeOfDay": "",
+                "Startup": [
+                    {
+                        "Sound": "TauCityFlyingLotusGuideStart",
+                        "Parameter": [
+                            0,
+                            0
+                        ],
+                        "Latency": [
+                            0,
+                            0
+                        ],
+                        "Duration": 0,
+                        "FadeTime": 0,
+                        "FadeAmount": 1
+                    }
+                ],
+                "Events": [
+                    {
+                        "Sound": "TauCityFlyingLotusGuideVocal",
+                        "Parameter": [
+                            0,
+                            0
+                        ],
+                        "Latency": [
+                            0.5,
+                            2
+                        ],
+                        "Duration": 0,
+                        "FadeTime": 0,
+                        "FadeAmount": 1
+                    }
+                ],
+                "Shutdown": []
+            },
+            {
+                "LoopCount": 1,
+                "TimeOfDay": "",
+                "Startup": [],
+                "Events": [],
+                "Shutdown": []
+            }
+        ]
+    }
+}

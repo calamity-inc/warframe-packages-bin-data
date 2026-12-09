@@ -1,0 +1,26 @@
+{
+    "parent": "TauFornaxBaseUpgrade",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauFornaxUpgrades/SentSlotWeaponIncreaseOrbDropChanceUpgradeName",
+        "LocalizeDescTag": "",
+        "Icon": "/Lotus/Interface/Icons/TauProgression/Casino/Pair2B.png",
+        "ApplyUpgradesByDefault": 0,
+        "Script": {
+            "Script": "IncreaseItemDropChance.lua",
+            "Function": "OnKill",
+            "_dropChanceMultiplier": 2,
+            "_itemTypes": [
+                "/Lotus/Types/PickUps/EnergyIncreaseSmall",
+                "/Lotus/Types/PickUps/HealthIncrease"
+            ]
+        },
+        "EnhancementTag": "/Lotus/Language/TauFornaxUpgrades/SentSlotWeaponIncreaseOrbDropChanceUpgradeDesc",
+        "EnhancementTagLocScript": {
+            "Script": ""
+        },
+        "UpgradeChance": 1,
+        "ConditionalUpgrades": [
+            "OnSentSlotWeaponKillCondition"
+        ]
+    }
+}

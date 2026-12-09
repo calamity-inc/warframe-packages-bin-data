@@ -1,0 +1,39 @@
+{
+    "parent": "/Lotus/Types/Game/MeleeCosmeticEnhancer",
+    "data": {
+        "Rarity": "RARE",
+        "MarketMode": "MM_HIDDEN",
+        "LocalizeTag": "/Lotus/Language/Arcanes/RandomProcsOnComboName",
+        "LocalizeDescTag": "",
+        "Icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauF.png",
+        "ExcludeFromCodex": 0,
+        "ExtraUpgradeFusionLevel": "QA_NONE",
+        "ApplyUpgradesByDefault": 0,
+        "Script": {
+            "Script": "ConvertMeleeComboToProc.lua",
+            "Function": "OnDamage",
+            "_resetComboOnConvert": 0,
+            "_baseProcsToApply": 2,
+            "_extraProcsPerLevel": 1,
+            "_maxComboHits": 0,
+            "_maxComboHitMultiplier": 5
+        },
+        "EnhancementTag": "/Lotus/Language/Arcanes/RandomProcsOnComboDesc",
+        "EnhancementTagLocScript": {
+            "Script": "ConvertMeleeComboToProc.lua",
+            "Function": "GetDescriptionInfo",
+            "_resetComboOnConvert": 1,
+            "_baseProcsToApply": 2,
+            "_extraProcsPerLevel": 1,
+            "_maxComboHits": 0,
+            "_maxComboHitMultiplier": 5
+        },
+        "UpgradeChance": 0.15000001,
+        "ChanceScalesWithRank": 0,
+        "ConditionalUpgrades": [
+            "OnMeleeHitCondition"
+        ],
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/ArcaneBuffs/ArcaneTauFBuff.png",
+        "BaseDistillPointValue": 12
+    }
+}

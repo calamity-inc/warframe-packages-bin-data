@@ -1,0 +1,127 @@
+{
+    "parent": "/EE/Types/Engine/Projectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Weapons/Corpus/CrpAirPistol/AirPistolProjMesh.fbx",
+        "OverrideMaterial": [
+            "/EE/Materials/Hidden"
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinPoolVolleyDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1.5
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinPoolVolleyTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1.5
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainPillarProjLaunchSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+        "ReplicationOverride": "RO_ALWAYS",
+        "AttackData": {
+            "Type": "DT_CORROSIVE",
+            "Amount": 5
+        },
+        "ExplosiveAttack": {
+            "Type": "DT_CORROSIVE",
+            "Amount": 25
+        },
+        "ExplosionIgnoreSource": 1,
+        "DamageRadius": 2,
+        "IgnoreTypes": [
+            "/Lotus/Types/Enemies/Tau/Twin/SentientTwinAvatar"
+        ],
+        "MaxLife": 10,
+        "WhizzBySound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainPillarProjWhizBy",
+        "WhizzByRadius": 25,
+        "IgnoreFriendlyAvatars": 1,
+        "SendEvents": 0,
+        "BasePunctureDepth": 1,
+        "DamageMultPerHit": 2,
+        "KinematicMovement": 1,
+        "KinematicInitialSpeed": 8,
+        "KinematicMaxSpeed": 12,
+        "KinematicRestitution": 0,
+        "KinematicRestitutionParallel": 0,
+        "KinematicBulletRaycast": 0,
+        "ProjectileReplication": "REPLICATED",
+        "OnProjectileDeathScript": {
+            "Script": "SentientTwinPrimeDeliveryMain.lua",
+            "Function": "SpawnPool",
+            "_splitHalfTopType": "",
+            "_splitHalfBottomType": "",
+            "_twinBossAvatar": "",
+            "_kickAnimationUpper": "",
+            "_kickAnimationLower": "",
+            "_boxProjectileType": "",
+            "_boxDecoType": "",
+            "_poolType": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinRainPoolSpawner",
+            "_poolTriggerType": "",
+            "_explosionType": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinRainProjExplosionSpawner",
+            "_returnRangeUpper": 5,
+            "_returnRangeLower": 15,
+            "_projectileDamage": 100,
+            "_targetPredictionTime": 1,
+            "_kickdelay": 0.60000002,
+            "_poolDuration": 60,
+            "_perAgentCooldown": 15
+        }
+    }
+}

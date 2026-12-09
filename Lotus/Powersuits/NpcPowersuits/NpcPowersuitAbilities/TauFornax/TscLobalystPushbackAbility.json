@@ -1,0 +1,70 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscLobalystPushback.lua",
+            "Function": "ActivateAbility",
+            "_evalDistance": 6,
+            "_timeInRangeToCast": 1,
+            "_waveDistance": 4,
+            "_waveDamage": 35,
+            "_waveDamageType": "DT_IMPACT",
+            "_waveProc": "PT_STAGGERED",
+            "_waveDoForceProc": 1,
+            "_handtrailVfx": "/Lotus/Fx/Enemies/Tau/SentientCity/TscLobalyst/TscLobalystHandTrail",
+            "_castEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscLobalyst/TscLobalystPushbackAnticipationFX",
+            "_activateAnim": "/Lotus/Animations/Tau/Sentients/Lobalyst/PushBack_anim.fbx",
+            "_impostorList": [
+                "/Lotus/Types/Enemies/TauFornax/Sentients/TscLobalyst/LobalystAccessories/LobalystPushbackADeco"
+            ],
+            "_shockwaveEntity": "/Lotus/Types/Enemies/TauFornax/Sentients/TscLobalyst/LobalystAccessories/LobalystPushShockwaveEntity",
+            "_shockwaveSound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThowerPushBurst",
+            "_barkSoundTag": "UsingAbilityA"
+        },
+        "ActivationXP": 0,
+        "CastSound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThowerPushCast",
+        "EvaluateScript": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXBoxThrowerSpawn",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerBoxSpawn",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBoxThrowerRiser",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerBoxRiser",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBoxThrowerFoley",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerBoxFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBoxThrowerThrow",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerBoxThrow",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBoxThrowerLand",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerBoxLand",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
+    }
+}

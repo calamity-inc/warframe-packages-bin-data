@@ -1,0 +1,103 @@
+{
+    "parent": "/Lotus/Upgrades/Mods/Pistol/WeaponFireRateMod",
+    "data": {
+        "Rarity": "LEGENDARY",
+        "LocalizeTag": "/Lotus/Language/Mods/PistolAllianceModB",
+        "Icon": "/Lotus/Interface/Cards/Images/Pistol/PistolAllianceModB.png",
+        "CodexSecret": 1,
+        "TradeCapability": "RO_NEVER",
+        "Upgrades": [
+            {
+                "UpgradeType": "WEAPON_FIRE_RATE",
+                "OperationType": "STACKING_MULTIPLY",
+                "Value": 0.12,
+                "DamageType": "DT_ANY",
+                "AutoType": 1,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Upgrades/FireRateModDesc",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 1,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            },
+            {
+                "UpgradeType": "GAMEPLAY_FACTION_DAMAGE",
+                "OperationType": "STACKING_MULTIPLY",
+                "Value": 0.029999999,
+                "DamageType": "DT_ANY",
+                "AutoType": 1,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "Sentient",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Upgrades/WeaponFactionDamageSentientsDesc",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 1,
+                "DisplayAsPercent": 0,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.0099999998,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            },
+            {
+                "UpgradeType": "GAMEPLAY_FACTION_DAMAGE",
+                "OperationType": "STACKING_MULTIPLY",
+                "Value": 0.029999999,
+                "DamageType": "DT_ANY",
+                "AutoType": 1,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "TauSentient",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 1,
+                "DisplayAsPercent": 0,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.0099999998,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ArtifactPolarity": "AP_UMBRA",
+        "BaseDrain": "QA_HIGH",
+        "FusionLimit": "QA_VERY_HIGH",
+        "IncludeInBoosterPack": 0,
+        "ModSet": "AllianceSetMod",
+        "ModSetValues": [
+            0.25,
+            0.5
+        ],
+        "IsUnsellable": 1
+    }
+}

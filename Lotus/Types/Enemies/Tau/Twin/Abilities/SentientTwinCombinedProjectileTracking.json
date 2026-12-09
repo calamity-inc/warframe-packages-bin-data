@@ -1,0 +1,176 @@
+{
+    "parent": "/EE/Types/Engine/GuidedProjectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinProjMeshRed.fbx",
+        "MeshScale": 2,
+        "MaterialParams": [
+            {
+                "name": "EmissiveMapAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0
+            }
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinProjectileEmbersRed",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 0,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinProjEnergySpewRedPS",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 0,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinProjTrialRed",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicAvatarsWalkThrough",
+        "ScriptInstance": {
+            "Script": "SentientTwinBlastExplosion.lua",
+            "Function": "TrackingProjectileLoop",
+            "_addAgentType": "",
+            "_addSpawnAnimLedge": "",
+            "_addSpawnAnimGround": "",
+            "_addCount": [
+                6,
+                8,
+                10,
+                12
+            ],
+            "_addsSpawnedAtOnce": 3,
+            "_floorAddsSpawnedAtOnce": 2,
+            "_addSpawnPuddle": "",
+            "_addDropTable": "",
+            "_castEffect": "",
+            "_startAnim": "",
+            "_loopAnim": "",
+            "_endAnim": "",
+            "_roarTime": 3,
+            "_projectileRate": 0.5,
+            "_explodeEffect": "",
+            "_explosionDamage": 200,
+            "_explosionRange": 8,
+            "_explosionDT": "DT_EXPLOSION",
+            "_explosionProcType": "PT_STAGGERED",
+            "_explosionSound": "",
+            "_projectileType": "",
+            "_trackingProjectileType": "",
+            "_telegraphFxType": "",
+            "_totalProjectiles": [
+                10,
+                20
+            ],
+            "_screamScreenEffect": "",
+            "_ATTACH_BONE": "GAME_C1_ROOT",
+            "_ATTACH_OFFSET": [
+                0,
+                3,
+                0
+            ],
+            "_trackingProjectileVelocity": 20,
+            "_trackingProjectileAcceleration": 2,
+            "_trackingProjectileLifetime": 10,
+            "_unguidedFlightTime": 0.25
+        },
+        "ReplicaRunScriptInstance": 1,
+        "ReplicateCreator": 1,
+        "AttackData": {
+            "Type": "DT_EXPLOSION",
+            "Amount": 5
+        },
+        "ExplosiveAttack": {
+            "Amount": 25
+        },
+        "ExplosionIgnoreSource": 1,
+        "ExplosionIgnoreCover": 0,
+        "ExplodeOnFriendlies": 0,
+        "ExplodeEffect": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinRainProjHitSpawner",
+        "PostFireInvulnDuration": 1,
+        "AllowedDamageTypes": [],
+        "DamageRadius": 6,
+        "DieEffectOffset": [
+            0.1,
+            0.1,
+            0.1
+        ],
+        "IgnoreCollisionsWithSameType": 1,
+        "MaxLife": 30,
+        "WhizzByRadius": 7,
+        "VerticalImpulse": 150,
+        "HorizontalImpulse": 300,
+        "Health": 5,
+        "ContactDelayTimer": 0.25,
+        "KinematicMovement": 1,
+        "KinematicInitialSpeed": 25,
+        "KinematicMaxSpeed": 25,
+        "KinematicNoise": 20,
+        "KinematicRestitution": 0,
+        "KinematicRestitutionParallel": 0,
+        "KinematicBulletRaycast": 0,
+        "ProjectileReplication": "REPLICATED",
+        "FaceVelocity": 1,
+        "ForwardVel": 15,
+        "HomingAccel": 5,
+        "AvatarTargetPart": "TORSO",
+        "UnguidedFlightTime": 0.1,
+        "AimRate": 90,
+        "ReducedAimRate": 60,
+        "SeekAllEntities": 1,
+        "CanTurnAround": 1
+    }
+}

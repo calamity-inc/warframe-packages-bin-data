@@ -1,0 +1,181 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "PhysicsBehavior": "",
+        "Tag": "RacketMission",
+        "SurvivesMigration": 1,
+        "Dimensions": [
+            0,
+            0,
+            0
+        ],
+        "AllowReentrant": 0,
+        "Replication": "BOTH",
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Scripts/Modes/TauRacketMission.lua",
+                    "Function": "Mission",
+                    "_racketRewardsMovie": "/Lotus/Interface/SurvivalReward.swf",
+                    "_smallPickupType": "Pickups/RacketPickUpSmall",
+                    "_mediumPickupType": "Pickups/RacketPickUpMed",
+                    "_largePickupType": "Pickups/RacketPickUpLarge",
+                    "_pickupSound": "",
+                    "_moveOnSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxRacketMoveOn",
+                    "_extractionAvailableSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxRacketExtractionAvailable",
+                    "_killEnemiesSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxRacketKillEnemies",
+                    "_depositAgentTypes": [
+                        "Npc/RacketDepositAgentA",
+                        "Npc/RacketDepositAgentB",
+                        "Npc/RacketDepositAgentC",
+                        "Npc/RacketDepositAgentD",
+                        "Npc/RacketDepositAgentE"
+                    ],
+                    "_depositAvatarWeakRes": "Npc/RacketDepositAvatarA",
+                    "_largeEligibleAvatarsWeakRes": [
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscSummulyst/TscSummulystAvatar",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscRaknolyst/TscRaknolystAvatar",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscAlkonost/TscAlkonostAvatar",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/TscEsoptrolystAvatar",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscClotholyst/TscClotholystAvatar",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscAerolyst/TscAerolystAvatar",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscLobalyst/TscLobalystAvatar"
+                    ],
+                    "_thiefSuit": "Npc/TauRacketThiefSuit",
+                    "_thiefIgnoreTypes": [
+                        "Npc/RacketDepositAvatarA",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscVomalyst/TscVomalystAvatar",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscDropship/SentientLimoDropshipAvatar",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/TscEsoptrolystAvatar",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscVulchie/TscVulchieAvatar",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscVulchie/VulchieCrawler/TscVulchieCrawlerAvatar",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscDropship/Turret/TscDropshipTurretAvatar"
+                    ],
+                    "_nearbyKillMarker": "RacketKillObjectiveMarker",
+                    "_killThiefChallengeMarker": "KillThiefChallengeMarker",
+                    "_dropshipAgentType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscDropship/SentientLimoDropshipAgent",
+                    "_dropshipSpawner": "/Lotus/Types/Enemies/AdvancedSpawners/TauFornaxDropshipSpawner",
+                    "_dropshipSpawnWindow": 10,
+                    "_dropPointSearchRadius": 150,
+                    "_filterIgnoreTypeList": [
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscDropship/SentientLimoDropshipAvatar",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscDropship/Turret/TscDropshipTurretAvatar",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscVulchie/TscVulchieAvatar",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscVulchie/VulchieCrawler/TscVulchieCrawlerAvatar",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/TscEsoptrolystAvatar"
+                    ],
+                    "_killTeamPassengerType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscSoldato/TscSoldatoAgent",
+                    "_killTeamPassangerBones": [
+                        "GAME_R1_PASSREARATTCH1",
+                        "GAME_R1_PASSREARATTCH2",
+                        "GAME_L1_PASSREARATTCH1",
+                        "GAME_L1_PASSREARATTCH2"
+                    ],
+                    "_killTeamEximusBones": [
+                        "GAME_L1_PASSATTCH1",
+                        "GAME_L1_PASSATTCH2",
+                        "GAME_R1_PASSATTCH1",
+                        "GAME_R1_PASSATTCH2"
+                    ],
+                    "_killTeamDriverbone": "GAME_C1_DRIVERATTCH",
+                    "_stuckDetectionTypes": [
+                        "/EE/Types/Npc/PausedStuckDetection",
+                        "/EE/Types/Npc/PathFollowStuckDetection",
+                        "/Lotus/Types/Gameplay/TauFornax/TauSentientFarFromPlayerStuckDetection"
+                    ]
+                }
+            },
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Scripts/Modes/TauRacketMission.lua",
+                    "Function": "TrackDrops",
+                    "_racketRewardsMovie": "",
+                    "_smallPickupType": "Pickups/RacketPickUpSmall",
+                    "_mediumPickupType": "Pickups/RacketPickUpMed",
+                    "_largePickupType": "",
+                    "_pickupSound": "",
+                    "_moveOnSound": "",
+                    "_extractionAvailableSound": "",
+                    "_killEnemiesSound": "",
+                    "_depositAgentTypes": [],
+                    "_depositAvatarWeakRes": "",
+                    "_largeEligibleAvatarsWeakRes": [],
+                    "_thiefSuit": "",
+                    "_thiefIgnoreTypes": [],
+                    "_nearbyKillMarker": "RacketKillObjectiveMarker",
+                    "_killThiefChallengeMarker": "KillThiefChallengeMarker",
+                    "_dropshipAgentType": "",
+                    "_dropshipSpawner": "",
+                    "_dropshipSpawnWindow": 10,
+                    "_dropPointSearchRadius": 150,
+                    "_filterIgnoreTypeList": [],
+                    "_killTeamPassengerType": "",
+                    "_killTeamPassangerBones": [
+                        "GAME_R1_PASSREARATTCH1",
+                        "GAME_R1_PASSREARATTCH2",
+                        "GAME_L1_PASSREARATTCH1",
+                        "GAME_L1_PASSREARATTCH2"
+                    ],
+                    "_killTeamEximusBones": [
+                        "GAME_L1_PASSATTCH1",
+                        "GAME_L1_PASSATTCH2",
+                        "GAME_R1_PASSATTCH1",
+                        "GAME_R1_PASSATTCH2"
+                    ],
+                    "_killTeamDriverbone": "GAME_C1_DRIVERATTCH",
+                    "_stuckDetectionTypes": [
+                        "/Lotus/Types/Gameplay/TauFornax/TauSentientFarFromPlayerStuckDetection",
+                        "/EE/Types/Npc/PathFollowStuckDetection"
+                    ]
+                }
+            },
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Scripts/Modes/TauRacketMission.lua",
+                    "Function": "FailureTransmission",
+                    "_racketRewardsMovie": "",
+                    "_smallPickupType": "",
+                    "_mediumPickupType": "",
+                    "_largePickupType": "",
+                    "_pickupSound": "",
+                    "_moveOnSound": "",
+                    "_extractionAvailableSound": "",
+                    "_killEnemiesSound": "",
+                    "_depositAgentTypes": [],
+                    "_depositAvatarWeakRes": "",
+                    "_largeEligibleAvatarsWeakRes": [],
+                    "_thiefSuit": "",
+                    "_thiefIgnoreTypes": [],
+                    "_nearbyKillMarker": "RacketKillObjectiveMarker",
+                    "_killThiefChallengeMarker": "KillThiefChallengeMarker",
+                    "_dropshipAgentType": "",
+                    "_dropshipSpawner": "",
+                    "_dropshipSpawnWindow": 10,
+                    "_dropPointSearchRadius": 150,
+                    "_filterIgnoreTypeList": [],
+                    "_killTeamPassengerType": "",
+                    "_killTeamPassangerBones": [
+                        "GAME_R1_PASSREARATTCH1",
+                        "GAME_R1_PASSREARATTCH2",
+                        "GAME_L1_PASSREARATTCH1",
+                        "GAME_L1_PASSREARATTCH2"
+                    ],
+                    "_killTeamEximusBones": [
+                        "GAME_L1_PASSATTCH1",
+                        "GAME_L1_PASSATTCH2",
+                        "GAME_R1_PASSATTCH1",
+                        "GAME_R1_PASSATTCH2"
+                    ],
+                    "_killTeamDriverbone": "GAME_C1_DRIVERATTCH",
+                    "_stuckDetectionTypes": [
+                        "/EE/Types/Npc/PathFollowStuckDetection",
+                        "/EE/Types/Npc/PausedStuckDetection"
+                    ]
+                }
+            }
+        ]
+    }
+}

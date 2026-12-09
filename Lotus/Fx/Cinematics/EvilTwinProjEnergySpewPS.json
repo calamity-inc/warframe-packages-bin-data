@@ -1,0 +1,87 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            0.5,
+            0.5
+        ],
+        "Size": [
+            0.125,
+            0.2
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.5
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ]
+        },
+        "GrowthRate": [
+            0.25,
+            2
+        ],
+        "InitialCount": [
+            10,
+            10
+        ],
+        "BurstProbability": 0,
+        "SpewCount": [
+            10,
+            10
+        ],
+        "Material": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinMuzzleFlashRingMat",
+        "RandomStartFrame": 1,
+        "ColorMin": [
+            40,
+            158,
+            255,
+            255
+        ],
+        "ColorMax": [
+            123,
+            211,
+            255,
+            255
+        ],
+        "RandOrientation": 1,
+        "FadeInOut": [
+            0.096386001,
+            0.57831299
+        ],
+        "Nozzle": "SPHERE",
+        "NozzleBox": [
+            7,
+            7,
+            0.1
+        ],
+        "NozzleSize": 0.1,
+        "Speed": [
+            0.1,
+            0.2
+        ],
+        "SpeedOverEmissionTime": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.30000001,
+                    "Value": 0.1
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ]
+        },
+        "Drag": 1.5
+    }
+}

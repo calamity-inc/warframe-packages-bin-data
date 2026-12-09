@@ -1,0 +1,119 @@
+{
+    "parent": "/EE/Types/Effects/LaserBeam",
+    "data": {
+        "Position": [
+            0,
+            1,
+            0
+        ],
+        "MirrorDraw": "MF_CULL_FROM_MIRRORS",
+        "Attached": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Objects/Fornax/Gameplay/FNXxSpyLaserADeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0.079999998
+                ],
+                "LocalRotation": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Levels/Tau/SentientCity/SpyVaults/FornaxSpyLaserFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "ReplicationOverride": "RO_ALWAYS",
+        "BeamMaterial": "/Lotus/Fx/Levels/Tau/SentientCity/SpyVaults/FornaxSpyLaserMat",
+        "FlareSize": 1,
+        "Tint": [
+            247,
+            73,
+            73,
+            128
+        ],
+        "NumPlanes": 3,
+        "Radius": 0.15000001,
+        "DynamicEndPoint": 1,
+        "IgnoreTypes": [
+            "/Lotus/Types/Game/Pets/PetAvatar",
+            "/Lotus/Types/Sentinels/SentinelAvatar",
+            "/Lotus/Powersuits/Wisp/LightAvatar"
+        ],
+        "TraceDist": 75,
+        "DotSize": 1,
+        "LockSize": 1,
+        "DotPushout": 0,
+        "DotDepthCue": 1,
+        "TimedOff": 0.1,
+        "OpacityRate": 10,
+        "EndPointFollowSpeed": 0.5,
+        "Faction": "TauSentient",
+        "EndPointEffectType": "/Lotus/Fx/Levels/Tau/SentientCity/SpyVaults/FornaxSpyLaserFlare",
+        "HitEntityAttack": {
+            "Type": "DT_ELECTRICITY",
+            "ProcChance": 1,
+            "ForcedProcs": [
+                "PT_KNOCKED_DOWN"
+            ]
+        },
+        "HitEntityHitEffect": "/Lotus/Fx/OrokinDeathLaserHitEffect",
+        "DamageFrequency": 0.1,
+        "HitEntityScript": {
+            "Script": "/Lotus/Scripts/LaserBeamDetect.lua",
+            "Function": "DetectionLaserHit",
+            "_dmgPercent": 80,
+            "_minDmgPercent": 80,
+            "_healthBonus": 200,
+            "_baseHealth": 200,
+            "_dmgType": "DT_ELECTRICITY",
+            "_bodyPart": "TORSO",
+            "_impulse": 0,
+            "_impulseDir": [
+                0,
+                0,
+                0
+            ],
+            "_hitEffect": "FornaxSpyLaserBeamHitEffect",
+            "_damagePlayers": 1,
+            "_hasKnockDown": 1,
+            "_typesToIgnore": []
+        },
+        "HostAuthoritativeScript": 1,
+        "FollowPlayerSequencerType": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxSpyLaserLoopSeq",
+        "RiftStatus": "RS_OUT_RIFT",
+        "IgnoreAvatarsWithTag": "LaserDoor"
+    }
+}

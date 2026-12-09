@@ -1,0 +1,96 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/PowersuitAbilities/BuildUpMesh.fbx",
+        "MeshScale": 3,
+        "OverrideMaterial": [
+            "TscSummulystRainProjectileAuraMat"
+        ],
+        "MaterialParams": [
+            {
+                "name": "DistortAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.69999999
+            }
+        ],
+        "DistortionEffect": 1,
+        "DrawInTransparentPass": 1,
+        "GridZoningExpansion": 5,
+        "DeadParentInheritanceRule": "NONE",
+        "IgnoreParentRotation": 1,
+        "IgnoreParentScale": 1,
+        "RandomMeshScale": [
+            0.1,
+            0.2
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 2,
+                "Multiplier": 1,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 1,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": 0,
+                "Slot": -1,
+                "TimeLength": 2,
+                "Multiplier": 0.1,
+                "FadeRange": [
+                    0,
+                    0.30000001
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0.40000001
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 1
+                        }
+                    ],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0.5,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 1,
+                "IsRepeating": 0
+            }
+        ],
+        "RandomMaterialParameters": [
+            {
+                "Parameter": "CustomTime",
+                "RandomLow": [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "RandomHigh": [
+                    20,
+                    20,
+                    20,
+                    20
+                ]
+            }
+        ]
+    }
+}

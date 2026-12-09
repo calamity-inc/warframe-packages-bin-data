@@ -1,0 +1,97 @@
+{
+    "parent": "/EE/Types/Engine/EffectDecoration",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "PivotTilingInfluence",
+                "type": "Float4",
+                "slot": -1,
+                "value": 0,
+                "value1": 0,
+                "value2": 0,
+                "value3": 0
+            },
+            {
+                "name": "PivotLayerTilingInfluence",
+                "type": "Float4",
+                "slot": -1,
+                "value": 0,
+                "value1": 0,
+                "value2": 0,
+                "value3": 0
+            },
+            {
+                "name": "TintGradientPivotInfluence",
+                "type": "Float",
+                "slot": -1,
+                "value": 0
+            },
+            {
+                "name": "MeshScaleLayerTilingInfluence",
+                "type": "Float4",
+                "slot": -1,
+                "value": 0,
+                "value1": 0,
+                "value2": 0,
+                "value3": 0
+            }
+        ],
+        "MotionBlurred": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Fire/FireSpotFlamesL",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Env/General/RisingSmokePillar",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/DynamicPlayerAvatarPushThroughHeavy",
+        "ExplicitMass": 500,
+        "ContactImpactEffect": "/Lotus/Sounds/Quests/TauSentientCity/Stage01FirstDream/Gameplay/TauCityGlassHitEffect",
+        "HitEffectVelocityThreshold": 7,
+        "ContactMinImpactForce": 7,
+        "UseDitherDissolve": 1,
+        "TimeLengthMultiplierRange": [
+            0.80000001,
+            1.2
+        ]
+    }
+}

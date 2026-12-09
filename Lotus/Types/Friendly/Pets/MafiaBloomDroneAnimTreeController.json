@@ -1,0 +1,127 @@
+{
+    "parent": "/Lotus/Types/Enemies/Infested/InfestedAvatars/ZombieQuadrupedAnimTreeController",
+    "data": {
+        "AnimTree": "MafiaBloomDroneAnimTree.animtree",
+        "SoundEvents": [
+            {
+                "EventName": "SFXFinisherBodyfall",
+                "Sound": "/Lotus/Sounds/Enemies/Infested/Runners/Foley/InfestedRunnerBodyfall",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "GrabZipline",
+                "Sound": "/Lotus/Sounds/Enemies/Grineer/Foley/GrabZiplineGrineer",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "VoiceBoxEvents": [
+            {
+                "EventName": "SFXInfestedMinionJumpVocal",
+                "Phrase": "CHARGE_SCREAM",
+                "Filter": "InfestedMinionJumpVocal",
+                "Chance": 1
+            },
+            {
+                "EventName": "InfestedMinionBiteVocal",
+                "Phrase": "GRENADE",
+                "Filter": "InfestedMinionBiteVocal",
+                "Chance": 1
+            }
+        ],
+        "SurfaceSensitiveEffects": [
+            {
+                "AnimEventSymbols": [
+                    "StepL"
+                ],
+                "RaycasterBoneName": "GAME_L1_LEG4",
+                "HitEffect": "/Lotus/Sounds/Warframes/Infestation/InfestedMinions/InfestedMinionStepHitEffect",
+                "OverridePostures": [
+                    {
+                        "Posture": "RUN",
+                        "OverrideHitEffect": "/Lotus/Sounds/Warframes/Infestation/InfestedMinions/InfestedMinionStepHitEffect"
+                    },
+                    {
+                        "Posture": "WALLRUNNING_LEFT",
+                        "OverrideHitEffect": ""
+                    },
+                    {
+                        "Posture": "WALLRUNNING_RIGHT",
+                        "OverrideHitEffect": ""
+                    },
+                    {
+                        "Posture": "WALLRUNNING_UP",
+                        "OverrideHitEffect": ""
+                    }
+                ],
+                "ExclusiveFxDuration": 1,
+                "AnimTreeVarsToSet": [
+                    {
+                        "Type": "IV_FOOT_FALL",
+                        "Value": 0,
+                        "Style": "ATVU_NORMAL"
+                    }
+                ]
+            },
+            {
+                "AnimEventSymbols": [
+                    "StepR"
+                ],
+                "RaycasterBoneName": "GAME_R1_LEG4",
+                "HitEffect": "/Lotus/Sounds/Warframes/Infestation/InfestedMinions/InfestedMinionStepHitEffect",
+                "OverridePostures": [
+                    {
+                        "Posture": "RUN",
+                        "OverrideHitEffect": "/Lotus/Sounds/Warframes/Infestation/InfestedMinions/InfestedMinionStepHitEffect"
+                    },
+                    {
+                        "Posture": "WALLRUNNING_LEFT",
+                        "OverrideHitEffect": ""
+                    },
+                    {
+                        "Posture": "WALLRUNNING_RIGHT",
+                        "OverrideHitEffect": ""
+                    },
+                    {
+                        "Posture": "WALLRUNNING_UP",
+                        "OverrideHitEffect": ""
+                    }
+                ],
+                "ExclusiveFxDuration": 1,
+                "AnimTreeVarsToSet": [
+                    {
+                        "Type": "IV_FOOT_FALL",
+                        "Value": 1,
+                        "Style": "ATVU_NORMAL"
+                    }
+                ]
+            },
+            {
+                "AnimEventSymbols": [
+                    "LandSoft"
+                ],
+                "RaycasterBoneName": "GAME_C1_HIP1",
+                "HitEffect": "/Lotus/Sounds/Warframes/Infestation/InfestedMinions/InfestedMinionStepHitEffect",
+                "OverridePostures": [],
+                "ExclusiveFxDuration": 0,
+                "AnimTreeVarsToSet": []
+            },
+            {
+                "AnimEventSymbols": [
+                    "LandHeavy"
+                ],
+                "RaycasterBoneName": "GAME_C1_HIP1",
+                "HitEffect": "/Lotus/Sounds/Warframes/Infestation/InfestedMinions/InfestedMinionStepHitEffect",
+                "OverridePostures": [],
+                "ExclusiveFxDuration": 0,
+                "AnimTreeVarsToSet": []
+            }
+        ],
+        "CinematicID": "MafiaBloomDrone"
+    }
+}

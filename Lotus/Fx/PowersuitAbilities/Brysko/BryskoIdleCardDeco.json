@@ -1,0 +1,42 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Characters/Tenno/Brysko/BryskoPlayingCard_skel.fbx",
+        "ScriptInstance": {
+            "Script": "/Lotus/Powersuits/Brysko/Abilities/BryskoCards.lua",
+            "Function": "ApplyCardRank",
+            "_activateAnimStart": "",
+            "_activateAnimEnd": "",
+            "_cardFx": "",
+            "_cardSpawnFx": "",
+            "_cardProjectileTypes": [],
+            "_bloomsCardMat": "/Lotus/Objects/Fornax/Gameplay/PlayingCardsMiniGame/FNXxPlayingCardsBloom",
+            "_rankOverride": 0
+        },
+        "ReplicaRunScriptInstance": 1,
+        "ParticleEvents": [
+            {
+                "EventName": "CardStartFX",
+                "CancelEventName": "CardEndFX",
+                "ParticleSys": "BryskoIdleElectricFX",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_CARD1",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ],
+        "ApplyColorCustomization": 1
+    }
+}

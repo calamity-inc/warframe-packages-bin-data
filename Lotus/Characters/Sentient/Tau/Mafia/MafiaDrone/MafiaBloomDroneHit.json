@@ -1,0 +1,25 @@
+{
+    "parent": "/EE/Types/Engine/HitProxy",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/HitProxyAvatarsSlide",
+        "Type": "CAPSULE",
+        "CapsuleHeight": 0.44999999,
+        "Radius": 0.85000002,
+        "PhysicsRegister": 1,
+        "NormalCollision": 1,
+        "CollisionAndRaycast": 1,
+        "CanBeAutoTargeted": 1,
+        "AimAssistEnabled": 1,
+        "Health": 1,
+        "CreateOnDestroy": {
+            "LocalPosition": [
+                0,
+                1,
+                0
+            ],
+            "BoneName": "GAME_C1_ROOT",
+            "Type": "/Lotus/Fx/Enemies/Tau/Drone/TauDroneDeathExplosion",
+            "DestroyParentOnDeath": 1
+        }
+    }
+}

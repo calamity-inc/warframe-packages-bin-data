@@ -1,0 +1,201 @@
+{
+    "parent": "/Lotus/Types/Game/LotusNpcAvatar",
+    "data": {
+        "Mesh": "/Lotus/Objects/Tau/SentientMoon/TauHighMoon/Grineer/Vehicles/GrineerConvoyVehicle/STMxGrnPrimeConvoy.fbx",
+        "OverrideMaterial": [
+            "/EE/Materials/HiddenNonShadowing",
+            "/EE/Materials/HiddenNonShadowing",
+            "/EE/Materials/HiddenNonShadowing",
+            "/EE/Materials/HiddenNonShadowing",
+            "/EE/Materials/HiddenNonShadowing",
+            "/EE/Materials/HiddenNonShadowing",
+            "/EE/Materials/HiddenNonShadowing",
+            "/EE/Materials/HiddenNonShadowing",
+            "/EE/Materials/HiddenNonShadowing"
+        ],
+        "IsHighlightEnabled": 0,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Game/MarkerInfos/DefendMarkerInfo",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    1,
+                    3.5
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "FrontBumper/FrontBumperScriptTrigger",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    1,
+                    -3.5999999
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "FrontBumper/BackBumperScriptTrigger",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    -5,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "FrontBumper/OverrunTrigger",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    3,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "FrontBumper/OverrunWaypoint",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    -3,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "FrontBumper/OverrunWaypoint",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/HitProxyAvatarWalkThrough",
+        "Tag": "ConvoyAvatar",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/TauHighMoon/ConvoyDefense/ConvoyAvatar.lua",
+            "Function": "InitConvoyAvatar"
+        },
+        "ReplicaRunScriptInstance": 1,
+        "Faction": "TENNO",
+        "LocTag": "/Lotus/Language/TauHighMoon/ConvoyVehicleName",
+        "MaxHealth": 5000,
+        "IsPriorityTarget": 1,
+        "SuicideImmune": 1,
+        "AnimControllerType": "/Lotus/Types/Friendly/Agents/DefenseAnimTreeController",
+        "CameraControllerType": "/EE/Characters/BoxMan/BoxmanCamera",
+        "DamageControllerType": "ConvoyDamageController",
+        "InventoryControllerType": "/Lotus/Types/Friendly/Agents/DefenseInventory",
+        "MotionControllerType": "/EE/Characters/BoxMan/BoxmanMotion",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_HIP1"
+        },
+        "CollisionProxy": {
+            "BoneName": "GAME_C1_HIP1",
+            "Type": "/EE/Types/Physics/FullBody"
+        },
+        "OnDamageScript": {
+            "Script": "/Lotus/Scripts/TauHighMoon/ConvoyDefense/ConvoyAvatar.lua",
+            "Function": "OnDamage"
+        },
+        "OnPreDeathScript": {
+            "Script": "/Lotus/Scripts/TauHighMoon/ConvoyDefense/ConvoyAvatar.lua",
+            "Function": "OnDeath"
+        },
+        "PreDeathLocOverride": "/Lotus/Language/TauHighMoon/ConvoyVehicleDisabledHudMessage",
+        "AppliesToKillStats": 0,
+        "ShowMiniMapMarker": 0,
+        "ShowLevelInHud": 0,
+        "ExcludedFromCodex": 1,
+        "ExcludedFromSimulacrum": 1,
+        "ReviveInvulnTime": 5,
+        "NaturalReviveInvulnTime": 5,
+        "SpawnInvulnTime": 5,
+        "AbilityResistanceData": "/Lotus/Types/Game/LotusAbilityResistanceDatas/AbilityResistanceDataImmuneAll",
+        "CanBeRevived": 0,
+        "ShouldDieBeforeSelfRevive": 0
+    }
+}

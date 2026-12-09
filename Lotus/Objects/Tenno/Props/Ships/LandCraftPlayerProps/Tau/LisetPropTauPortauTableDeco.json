@@ -1,0 +1,111 @@
+{
+    "parent": "/Lotus/Types/Game/DojoPlaceableDecorations/MarketPlaceableDecoration",
+    "data": {
+        "UseLightMap": 0,
+        "BakeShadowsOnLightMaps": 0,
+        "ShadowDynamics": 1,
+        "UseAmbient": 1,
+        "Mesh": "/Lotus/Fx/Weapons/Ballistic/PistolShell.fbx",
+        "OverrideMaterial": [
+            "/EE/Materials/Hidden"
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0.050000001,
+                    -0.40000001
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/TauFornax/Portau/SentPortauTable",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0.050000001,
+                    -0.40000001
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "LisetPropTauPortauTableHighlightDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "LisetPropTauPortauTableHitProxyStub",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "LocTag": "/Lotus/Language/ShipDecorations/LisetPropTauPortauTableName",
+        "LongDesc": "/Lotus/Language/ShipDecorations/LisetPropTauPortauTableDesc",
+        "DisablePhysicsWhenInvisible": 0,
+        "NonDojoPlaceableDecorationChildRenderPolicy": "MOP_APPLY_MAT_OVERRIDE",
+        "KinematicPhysics": "/EE/Types/Physics/KinematicAvatarsWalkThroughIgnoreCamera",
+        "MeshScaleBounds": [
+            1,
+            1
+        ],
+        "BoundsIgnoreChildTypes": [
+            "/Lotus/Types/TauFornax/Portau/SentPortauTable",
+            "LisetPropTauPortauTableHighlightDeco"
+        ],
+        "OverridePreviewCamera": 1,
+        "PreviewCameraPositionOffset": [
+            0,
+            2.5,
+            3
+        ],
+        "PreviewCameraTargetOffset": [
+            1.2,
+            0.5,
+            0
+        ],
+        "PreviewScaleOverride": 0.75,
+        "PreviewPositionOverride": [
+            -1,
+            0.1,
+            1.5
+        ]
+    }
+}

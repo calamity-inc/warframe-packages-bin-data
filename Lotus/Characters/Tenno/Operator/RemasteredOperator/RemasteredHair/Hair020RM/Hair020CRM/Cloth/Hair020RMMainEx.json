@@ -1,7 +1,7 @@
 {
     "parent": "/EE/Types/Effects/SkeletalClothEx",
     "data": {
-        "Mesh": "Hair020RMMain_skel.fbx",
+        "Mesh": "/Lotus/Characters/Tenno/Operator/RemasteredOperator/RemasteredHair/Hair020RM/Cloth/Hair020RM_skel.fbx",
         "MaterialParams": [
             {
                 "name": "FacialAccessory",
@@ -35,29 +35,43 @@
                 "Scale": 1
             }
         ],
-        "ControlData": "Hair020RMMainData",
-        "Collision": "Hair020RMMainSimCollision",
+        "DebugVis": "CV_BACKSTOP_CONSTRAINTS",
+        "CollisionDebugVis": "CDV_ALL",
+        "ControlData": "/Lotus/Characters/Tenno/Operator/RemasteredOperator/RemasteredHair/Hair020RM/Cloth/Hair020MainSkeletalClothData",
+        "Collision": "/Lotus/Characters/Tenno/Operator/RemasteredOperator/RemasteredHair/Hair020RM/Cloth/Hair020SimCollision",
         "Attribs": {
             "dampeningRange": [
-                0.046828002,
-                0.056828
+                0.07,
+                0.1
             ],
             "collidingDampeningRange": [
                 0.07,
                 0.1
             ],
             "massRange": [
-                0.60000002,
-                0.69999999
+                0.40000001,
+                0.5
             ],
             "distConstraintRange": [
                 0,
-                0.5
+                0.30000001
             ],
             "useBackstopConstraints": 1,
-            "useHardConstraints": 1,
-            "reduceStretchExponent": 1,
-            "shearingStiffness": 1
-        }
+            "backstopConstraintRange": [
+                -0.001,
+                0
+            ],
+            "reduceStretchExponent": 0.73020899,
+            "shearingStiffness": 0.80000001,
+            "compressibility": 0.0099999998,
+            "windVelocityScale": 0.5,
+            "windStrength": [
+                -0.1,
+                0.1
+            ]
+        },
+        "UseClothCollision": 1,
+        "ZoneWindScale": 1,
+        "VolumetricWindScale": 1
     }
 }

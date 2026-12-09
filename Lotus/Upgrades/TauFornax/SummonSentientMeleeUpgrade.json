@@ -1,0 +1,28 @@
+{
+    "parent": "TauFornaxBaseUpgrade",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauFornaxUpgrades/SummonSentientMeleeUpgradeName",
+        "LocalizeDescTag": "",
+        "Icon": "/Lotus/Interface/Icons/TauProgression/Docks/Pair5A.png",
+        "Script": {
+            "Script": "SummonSentientAllies.lua",
+            "Function": "AddSentientSummonToGearwheel",
+            "_summonGearType": [
+                "/Lotus/Types/Restoratives/Consumable/SentientMeleeBall"
+            ],
+            "__summonAgentTypes": [
+                "/Lotus/Types/Enemies/TauFornax/Sentients/TscClotholyst/Ally/TscClotholystAllyAgent",
+                "/Lotus/Types/Enemies/TauFornax/Sentients/TscSoldato/Ally/TscSoldatoAllyAgent"
+            ],
+            "_numSoldiers": 2
+        },
+        "EnhancementTag": "/Lotus/Language/TauFornaxUpgrades/SummonSentientMeleeUpgradeDesc",
+        "EnhancementTagLocScript": {
+            "Script": "SummonSentientAllies.lua",
+            "Function": "GetDescriptionInfo",
+            "_summonGearType": [],
+            "__summonAgentTypes": [],
+            "_numSoldiers": 2
+        }
+    }
+}

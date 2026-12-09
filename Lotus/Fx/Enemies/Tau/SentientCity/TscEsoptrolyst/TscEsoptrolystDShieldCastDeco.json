@@ -1,0 +1,146 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/PowersuitAbilities/Volt/ShieldMesh.fbx",
+        "OverrideMaterial": [
+            "TscEsoptrolystDShieldDecoMatA",
+            "/EE/Materials/Hidden"
+        ],
+        "DistortionEffect": 1,
+        "DrawInTransparentPass": 1,
+        "DistortionMaterial": "/Lotus/Fx/PowersuitAbilities/Volt/ShieldDistort",
+        "UseOcclusionQuery": 0,
+        "DedicatedServerRunScriptInstance": 0,
+        "ReplicationOverride": "RO_ALWAYS",
+        "ReplicateCreator": 1,
+        "AllowMantle": 0,
+        "AllowWallRun": 0,
+        "AcceptCrits": 1,
+        "Invulnerable": 1,
+        "CanDie": 0,
+        "PreventPunchthrough": 1,
+        "CreateOnDestroy": {
+            "Type": "/Lotus/Fx/Levels/AladVTrailer/VoltShieldBreakLightning"
+        },
+        "MarkHostile": 1,
+        "AcceptsHitEffects": 0,
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 0.75,
+                "Multiplier": 20,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.040567201,
+                            "Value": 2.005738
+                        },
+                        {
+                            "Time": 0.491862,
+                            "Value": 1.85748
+                        },
+                        {
+                            "Time": 0.66942,
+                            "Value": 0.393426
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "vScalesFade",
+                "Slot": -1,
+                "TimeLength": 1,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0.45221901,
+                            "Value": 0.00212766
+                        },
+                        {
+                            "Time": 0.61276197,
+                            "Value": 0.66363603
+                        },
+                        {
+                            "Time": 0.781443,
+                            "Value": 0.96305603
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 1
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0.1,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "MeshScale",
+                "Slot": -1,
+                "TimeLength": 1,
+                "Multiplier": 5,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.185573,
+                            "Value": 0.58936203
+                        },
+                        {
+                            "Time": 0.53033298,
+                            "Value": 0.92359799
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 1
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 1,
+                "IsRepeating": 0
+            }
+        ],
+        "ApplyColorCustomization": 1
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "Script": {
+            "Script": "HighwayVehicleLaserSpin.lua",
+            "Function": "ActivateAbility",
+            "_spinTime": 1.5,
+            "_numRotations": 3,
+            "_laserDecoType": "/Lotus/Fx/Levels/Tau/SentientCity/Vehicles/Abilities/HighwayLaserDeco",
+            "_laserImpactFX": "/Lotus/Fx/Levels/Tau/SentientCity/Vehicles/Abilities/HighwayLaserHitSpawn",
+            "_castSound": "/Lotus/Sounds/Vehicles/TauHighwayVehicle/Abilities/TauCarEMPCast",
+            "_castFailSound": ""
+        },
+        "InputEvents": [
+            {
+                "tag": "DoAbilityOnCooldownEffects",
+                "inputCode": "ACTIVATE_ABILITY_0",
+                "onDown": 1,
+                "scriptInstance": {
+                    "Script": "HighwayVehicleLaserSpin.lua",
+                    "Function": "DoAbilityOnCooldownEffects",
+                    "_spinTime": 1.5,
+                    "_numRotations": 3,
+                    "_laserDecoType": "",
+                    "_laserImpactFX": "",
+                    "_castSound": "",
+                    "_castFailSound": "/Lotus/Sounds/Vehicles/TauHighwayVehicle/Abilities/TauCarAbilityFailed"
+                }
+            }
+        ],
+        "Icon": "/Lotus/Interface/Icons/Abilities/TauHighways/LaserSpin.png",
+        "CooldownDuration": 16,
+        "EnergyRequiredToActivate": 0,
+        "PvpEnergyRequiredToActivate": 0,
+        "IsBlockable": 0,
+        "CanCastWhileDodging": 1
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "parent": "/EE/Types/Actions/HitSwitch",
+    "data": {
+        "ActionText": "[HC] Play Roulette",
+        "ActivateCancelsRun": 1,
+        "CompleteScript": {
+            "Script": "/Lotus/Scripts/Tau/LogicTauRoulette.lua",
+            "Function": "StartRouletteGame",
+            "_tableSpinStartAnim": "/Lotus/Animations/Tau/Sentients/RouletteTable/SpinStart_anim.fbx",
+            "_tableSpinStopAnim": "/Lotus/Animations/Tau/Sentients/RouletteTable/SpinEnd01_anim.fbx",
+            "_dealerSpinLoopAnim": "/Lotus/Animations/Tau/Sentients/RouletteTable/DealerSpinLoop",
+            "_ballSpinLoopAnim": "/Lotus/Animations/Tau/Sentients/RouletteTable/BallSpinLoop_anim.fbx",
+            "_ballSpinStartAnim": "/Lotus/Animations/Tau/Sentients/RouletteTable/BallSpinStart",
+            "_ballSpinEndFullCircleAnim": "/Lotus/Animations/Tau/Sentients/RouletteTable/BallSpinEndFullCircle"
+        },
+        "HudIndicatorOffset": [
+            0,
+            0.2,
+            0.30000001
+        ]
+    }
+}

@@ -1,0 +1,66 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuit",
+    "data": {
+        "LocalizeTag": "[HC] TscEsoptrolystSuitE",
+        "DefaultEnergyColor": [
+            70,
+            155,
+            224,
+            255
+        ],
+        "AbilityTypes": [
+            "TscEsoptrolystEnergyVollyAbility",
+            "TscEsoptrolystFourfoldInvocationAbility",
+            "TscEsoptrolystDashAbility",
+            "TscEsoptrolystStompAbility"
+        ],
+        "ArmourRatingOverride": 0,
+        "AttachedFX": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE2",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientSparkDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 10
+            }
+        ],
+        "ParticleEvents": [
+            {
+                "EventName": "VFXHealDomeStart",
+                "CancelEventName": "VFXHealDomeEnd",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/TscEsoptrolystHealDomeFX",
+                "Attached": 0,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ]
+    }
+}

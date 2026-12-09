@@ -1,0 +1,68 @@
+{
+    "parent": "/Lotus/Types/Weapon/WaveProjectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/Sphere.fbx",
+        "MeshScale": 2,
+        "OverrideMaterial": [
+            "/EE/Materials/Hidden"
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystClapWaveDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+        "OnlyRegisterBounds": 0,
+        "AttackData": {
+            "Type": "DT_SENTIENT",
+            "Amount": 15,
+            "ProcChance": 0,
+            "HitType": "DHT_PROJECTILE"
+        },
+        "DealDamageThroughImpactBehavior": 1,
+        "ExplosiveAttack": {
+            "Type": "DT_SENTIENT",
+            "Amount": 20,
+            "ProcChance": 0,
+            "HitType": "DHT_RADIAL"
+        },
+        "HitEffect": "TscAerolystClapProjHitEffect",
+        "DieEffect": "/Lotus/Fx/Explosions/Generic/ExplosionFXAlienSmall",
+        "PassThroughEffect": "/Lotus/Fx/Enemies/Sentients/Aerolyst/AerolystVolleyHitPassthruNoSound",
+        "MaxLife": 3,
+        "WhizzBySound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystClapProjBy",
+        "WhizzByRadius": 40,
+        "WhizzByLocal": 1,
+        "KinematicMovement": 1,
+        "StopOnCollision": 0,
+        "KinematicAccel": 10,
+        "KinematicInitialSpeed": 20,
+        "KinematicMaxSpeed": 20,
+        "ApplyColorCustomization": 1,
+        "InitialWidth": 8,
+        "InitialRadius": 0.30000001,
+        "DestroyOnContactTypes": [
+            "/Lotus/Types/Enemies/Corpus/Spaceman/AIWeek/NullifyShieldDecoCollision"
+        ],
+        "DamageAttenuationPerAvatarHit": 0.2
+    }
+}

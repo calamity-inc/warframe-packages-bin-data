@@ -1,0 +1,43 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuit",
+    "data": {
+        "LocalizeTag": "[HC] TscRaknolytPowerSuit",
+        "DefaultEnergyColor": [
+            70,
+            155,
+            224,
+            255
+        ],
+        "AbilityTypes": [
+            "TscRaknolystPushbackAbility",
+            "TscRaknolystHealingDropsAbility",
+            "TscRaknolystRainChargeAbility"
+        ],
+        "ArmourRatingOverride": 0,
+        "AttachedFX": [
+            {
+                "LocalPosition": [
+                    0,
+                    0.5,
+                    0.30000001
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_COG",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientSparkDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ApplyEnergyColor": 1
+    }
+}

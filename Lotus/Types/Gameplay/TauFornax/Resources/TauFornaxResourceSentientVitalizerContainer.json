@@ -1,0 +1,90 @@
+{
+    "parent": "/Lotus/Types/PickUps/BaseMediumLootCrate",
+    "data": {
+        "Mesh": "/Lotus/Objects/Fornax/Gameplay/Resources/FNXxSentientVitalizerPile.fbx",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Game/MarkerInfos/LootMarkerInfo",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/EE/Types/Pickups/PickupGlowTau",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    -0.1,
+                    0.2,
+                    0
+                ],
+                "LocalRotation": [
+                    0.122788,
+                    0.69636399,
+                    -0.122788,
+                    0.69636399
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/PickUps/ResourceContainers/RubedoMeleeHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "SurvivesMigration": 1,
+        "LocTag": "/Lotus/Language/TauMafia/TauFornaxResourceSentientVitalizerContainerName",
+        "LongDesc": "/Lotus/Language/TauMafia/TauFornaxResourceSentientVitalizerContainerDesc",
+        "Icon": "/Lotus/Interface/Icons/Objects/Tau/Fornax/TauFornaxResourceSentientVitalizerContainer.png",
+        "ReqScans": 5,
+        "CreateOnDestroy": {
+            "Type": "/Lotus/Fx/Gameplay/ResourceContainers/TauFornax/TauFornaxResourceSentientVitalizerContainerOpen"
+        },
+        "StateChangeScript": {
+            "Function": "DropTableSingle",
+            "_dropTable": "/Lotus/Types/DropTables/ResourceContainerDropTables/TauFornaxResourceSentientVitalizerContainerDropTable",
+            "_nightmareModeDropTable": "/Lotus/Types/DropTables/ResourceContainerDropTables/TauFornaxResourceSentientVitalizerContainerDropTable",
+            "_survivalDropTable": "/Lotus/Types/DropTables/ResourceContainerDropTables/TauFornaxResourceSentientVitalizerContainerDropTable",
+            "_evacDropTable": "/Lotus/Types/DropTables/ResourceContainerDropTables/TauFornaxResourceSentientVitalizerContainerDropTable",
+            "_basicDropTable": "/Lotus/Types/DropTables/ResourceContainerDropTables/TauFornaxResourceSentientVitalizerContainerDropTable"
+        }
+    }
+}

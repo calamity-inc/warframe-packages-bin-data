@@ -1,0 +1,100 @@
+{
+    "parent": "/Lotus/Types/PickUps/BaseMediumLootCrate",
+    "data": {
+        "Mesh": "/Lotus/Objects/Tau/SentientMoon/Grineer/Gameplay/STMxGrnLootCrateA.fbx",
+        "OverrideMaterial": [
+            "/Lotus/Objects/Tau/SentientMoon/Materials/Grineer/Props/HMxGrnLootCrateA"
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Game/MarkerInfos/LootMarkerInfo",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/EE/Types/Pickups/PickupGlow",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Objects/Tau/SentientMoon/Materials/TauHighMoon/HMxMossProjB",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "SurvivesMigration": 1,
+        "LocTag": "/Lotus/Language/TauPrequel/TauPrequelFinal/TNWLootCrateCommon",
+        "Icon": "/Lotus/Interface/Icons/Objects/Tau/TMWLootCrateCommon.png",
+        "AllowMantle": 0,
+        "AllowWallRun": 0,
+        "RemoveOnDestroy": 0,
+        "DestroyOwnedOnDestroy": 1,
+        "DestroyedMesh": "/Lotus/Objects/Tau/SentientMoon/Grineer/Gameplay/STMxGrnLootCrateADestroyed.fbx",
+        "CreateOnDestroy": {
+            "Type": "/Lotus/Fx/Quests/TauPrequel/HMTauLootCrateDestructionFx"
+        },
+        "PlayOnDestroy": "/Lotus/Sounds/Gameplay/TauSentientCity/LootCrates/TauSentientCityLootCrateGenericOpen",
+        "StateChangeScript": {
+            "Function": "DropTableSingle",
+            "_dropTable": "/Lotus/Types/DropTables/ResourceContainerDropTables/TauPeritaResourceUncommonContainerDropTable",
+            "_nightmareModeDropTable": "/Lotus/Types/DropTables/ContainerDropTables/TauTMWLootCrateDropTableCommon",
+            "_survivalDropTable": "/Lotus/Types/DropTables/ContainerDropTables/TauTMWLootCrateDropTableCommon",
+            "_evacDropTable": "/Lotus/Types/DropTables/ContainerDropTables/TauTMWLootCrateDropTableCommon",
+            "_basicDropTable": "/Lotus/Types/DropTables/ContainerDropTables/TauTMWLootCrateDropTableCommon"
+        },
+        "MaterialForSwap": "/Lotus/Objects/Tau/SentientMoon/Materials/Grineer/Props/HMxGrnLootCrateADestroyedA",
+        "MaterialSwapOnDestroy": 1,
+        "DisplayStatusOnHud": 0
+    }
+}

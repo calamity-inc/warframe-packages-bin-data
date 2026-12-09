@@ -1,0 +1,59 @@
+{
+    "parent": "/Lotus/Types/Enemies/Corpus/Turrets/TurretAvatars/AutoTurretAvatar",
+    "data": {
+        "Mesh": "/Lotus/Objects/Sentient/Ships/SentVehicleTurret/SentVehicleTurret_skel.fbx",
+        "AttachBone": "",
+        "PhysicsBehavior": "TscDropshipTurretPhysicsBehavior",
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/Enemies/Corpus/Dropship/DropShipMonitor.lua",
+            "Function": "Start",
+            "_turretReactivationTime": 10
+        },
+        "ReplicaRunScriptInstance": 1,
+        "EyeOffset": [
+            0,
+            0,
+            0
+        ],
+        "HeadBone": "GAME_C1_GUN",
+        "HeadRotation": [
+            0,
+            90,
+            0
+        ],
+        "LockViewConeToHorizontal": 0,
+        "WeaponBone": "GAME_C1_MUZZLE",
+        "Faction": "TauSentient",
+        "LocTag": "/Lotus/Language/TauMafia/TscSentientLimoDropshipTurretName",
+        "Icon": "/Lotus/Interface/Icons/Npcs/GrnBrig.png",
+        "MaxHealth": 600,
+        "AnimControllerType": "TscDropshipTurretAnimTreeController",
+        "DamageControllerType": "TscDropshipTurretDamageController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Corpus/Drones/DroneAvatars/DroneInventoryController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                -1.5,
+                0
+            ],
+            "Type": "/Lotus/Types/Enemies/Corpus/Dropship/HitProxies/DropshipTurretFullbodyProxy"
+        },
+        "OnPreDeathScript": {
+            "Script": "/Lotus/Types/Enemies/Corpus/Dropship/DropShipMonitor.lua",
+            "Function": "TurretPreDeath",
+            "_turretReactivationTime": 10
+        },
+        "OnDeathScript": {
+            "Script": ""
+        },
+        "KillXPReward": 100,
+        "ShowLevelInHud": 0,
+        "CodexSecret": 1,
+        "ExcludedFromCodex": 1,
+        "AbilityResistanceData": "/Lotus/Types/Game/LotusAbilityResistanceDatas/AbilityResistanceDataImmuneAll",
+        "FactionResistanceKeyword": "RK_TAU_SENTIENT_FACTION",
+        "PauseDelay": 2.5,
+        "DisableUpdateWhenPaused": 1,
+        "ToggleInvulnerability": 1
+    }
+}

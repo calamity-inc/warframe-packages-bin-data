@@ -1,0 +1,147 @@
+{
+    "parent": "/EE/Types/Engine/Mover",
+    "data": {
+        "PhysicsSleep": 0,
+        "UseLightMap": 0,
+        "ReceivesShadows": 1,
+        "ShadowLightmaps": 1,
+        "ShadowDynamics": 1,
+        "UseAmbient": 1,
+        "Mesh": "MafiaBloomDrone_skel.fbx",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Ambience/TauSentientCity/Levels/HubDocks/TauSentientCityDocksDroneLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ServerChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    1.25,
+                    -0.25
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_ROOT",
+                "Type": "MafiaBloomDroneHit",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 0,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "SoundEvents": [
+            {
+                "EventName": "",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Levels/HubDocks/TauSentientCityDocksDroneChatter",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "AnimationEvents": [
+            {
+                "EventName": "FloatIdle",
+                "Animation": "/Lotus/Animations/Tau/Sentients/BloomDrone/FloatIdle_anim.fbx",
+                "BlendIndex": 0,
+                "Rate": 1,
+                "Loop": 0,
+                "Queue": 0,
+                "Transition": 0,
+                "FreezeAtEnd": 0,
+                "PreserveDelta": 0,
+                "ChildrenOnly": 0
+            },
+            {
+                "EventName": "FloatInteractA",
+                "Animation": "/Lotus/Animations/Tau/Sentients/BloomDrone/FloatInteractA_anim.fbx",
+                "BlendIndex": 0,
+                "Rate": 1,
+                "Loop": 0,
+                "Queue": 0,
+                "Transition": 0,
+                "FreezeAtEnd": 0,
+                "PreserveDelta": 0,
+                "ChildrenOnly": 0
+            },
+            {
+                "EventName": "FloatInteractB",
+                "Animation": "/Lotus/Animations/Tau/Sentients/BloomDrone/FloatInteractB_anim.fbx",
+                "BlendIndex": 0,
+                "Rate": 1,
+                "Loop": 0,
+                "Queue": 0,
+                "Transition": 0,
+                "FreezeAtEnd": 0,
+                "PreserveDelta": 0,
+                "ChildrenOnly": 0
+            },
+            {
+                "EventName": "GroundIdle",
+                "Animation": "/Lotus/Animations/Tau/Sentients/BloomDrone/Idle_anim.fbx",
+                "BlendIndex": 0,
+                "Rate": 1,
+                "Loop": 0,
+                "Queue": 0,
+                "Transition": 0,
+                "FreezeAtEnd": 0,
+                "PreserveDelta": 0,
+                "ChildrenOnly": 0
+            },
+            {
+                "EventName": "GroundInteract",
+                "Animation": "/Lotus/Animations/Tau/Sentients/BloomDrone/InteractA_anim.fbx",
+                "BlendIndex": 0,
+                "Rate": 1,
+                "Loop": 0,
+                "Queue": 0,
+                "Transition": 0,
+                "FreezeAtEnd": 0,
+                "PreserveDelta": 0,
+                "ChildrenOnly": 0
+            }
+        ],
+        "LocTag": "/Lotus/Language/TauMafia/TscBloomDroneName",
+        "LongDesc": "/Lotus/Language/TauMafia/TscBloomDroneDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/BloomDrone.png",
+        "AmbientAnimation": "/Lotus/Animations/Tau/Sentients/BloomDrone/FloatIdle_anim.fbx",
+        "DeathAnimation": "/Lotus/Animations/Tau/Sentients/BloomDrone/FloatInteractA_anim.fbx",
+        "TriggeredAnimation": "/Lotus/Animations/Tau/Sentients/BloomDrone/FloatInteractB_anim.fbx",
+        "Health": 1,
+        "DestructionDelay": 0.15000001,
+        "RemoveOnDestroy": 1,
+        "UseIndividualSplines": 1,
+        "SplineType": "BEZIER_SPLINE",
+        "CardinalTension": 0.46000001,
+        "AnimationTime": 14,
+        "ConstantMoveSpeed": 1,
+        "SpeedType": "ST_LINEAR"
+    }
+}

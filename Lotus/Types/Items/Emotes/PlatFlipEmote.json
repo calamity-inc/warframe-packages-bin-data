@@ -1,0 +1,35 @@
+{
+    "parent": "Emote",
+    "data": {
+        "MarketMode": "MM_HIDDEN",
+        "LocalizeTag": "/Lotus/Language/Emotes/PlatFlipEmoteName",
+        "LocalizeDescTag": "/Lotus/Language/Emotes/PlatFlipEmoteDesc",
+        "MarketDescriptionOverride": "/Lotus/Language/Emotes/PlatFlipEmoteMarketDesc",
+        "Icon": "/Lotus/Interface/Icons/StoreIcons/Emotes/CoinFlipEmote.png",
+        "ExcludeFromCodex": 0,
+        "Anim": "/Lotus/Animations/Tenno/Emotes/Generic/PlatToss_anim.fbx",
+        "ParticleEvents": [
+            {
+                "EventName": "PlatFlipCoin",
+                "CancelEventName": "PlatFlipCoinRemove",
+                "ParticleSys": "/Lotus/Fx/Gameplay/Emotes/PlatFlipAttach",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_R1_WEAPON1",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ]
+    }
+}

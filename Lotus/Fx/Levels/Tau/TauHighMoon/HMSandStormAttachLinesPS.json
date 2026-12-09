@@ -1,0 +1,122 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 3
+            }
+        ],
+        "CompositedEffect": 1,
+        "UseParentDissolve": 0,
+        "UseParentVisibility": 0,
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Sigil.lua",
+            "Function": "Init",
+            "_applyTintColor": 1,
+            "_colorParam": "TintColor",
+            "_applyEnergyColor": 0,
+            "_energyParam": "FlipTintColor",
+            "_applyAlpha": 1,
+            "_minAlpha": 0.1,
+            "_maxAlpha": 1,
+            "_illumBase": 0,
+            "_illumAtten": 1,
+            "_emblemType": "ET_NONE",
+            "_useLegacyMastery": 0,
+            "_legacyMasteryTextures": [],
+            "_sigilType": ""
+        },
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "AtLeastOneFrame": 1,
+        "SleepOffscreen": 0,
+        "Life": [
+            0.80000001,
+            1
+        ],
+        "Size": [
+            0.02,
+            0.050000001
+        ],
+        "Aspect": [
+            0.2,
+            2
+        ],
+        "SpewCount": [
+            512,
+            512
+        ],
+        "MaxParticlesInSystem": 1024,
+        "Shape": "SH_LINE",
+        "Material": "/Lotus/Fx/Levels/TheWarWithin/TWWBlowingSnowLinesAtlasPMat",
+        "ColorMin": [
+            215,
+            213,
+            213,
+            255
+        ],
+        "ColorMax": [
+            166,
+            155,
+            131,
+            188
+        ],
+        "RandOrientation": 1,
+        "Spin": [
+            -0.0099999998,
+            0.0099999998
+        ],
+        "SpinNormalized": 1,
+        "FadeInOut": [
+            0.40000001,
+            0.80000001
+        ],
+        "EyeFadeDist": 1.5,
+        "Nozzle": "PLANE",
+        "NozzleDev": 0.1,
+        "NozzleBox": [
+            25,
+            9,
+            32
+        ],
+        "NozzleSize": 0.40000001,
+        "Speed": [
+            16,
+            32
+        ],
+        "Drag": 0.40000001,
+        "Mass": [
+            -0.1,
+            -0.029999999
+        ],
+        "PushVector": [
+            0,
+            8,
+            4
+        ],
+        "PushMass": [
+            0.80000001,
+            1
+        ],
+        "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+        "FlowVelocityEndLife": [
+            8,
+            8,
+            8
+        ],
+        "FlowScale": [
+            0.1,
+            1,
+            1
+        ],
+        "FlowOffsetRate": [
+            0.1,
+            0,
+            0
+        ]
+    }
+}

@@ -1,0 +1,205 @@
+{
+    "parent": "/Lotus/Types/Weapon/WaveProjectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Enemies/Tau/SentientCity/TscRaknolyst/TscLRaknolystRangedProj.fbx",
+        "MeshScale": 1.5,
+        "OverrideMaterial": [
+            "/Lotus/Fx/Enemies/Tau/SentientCity/TscRaknolyst/TscRaknolystMeleeProjMeshMat"
+        ],
+        "MaterialParams": [
+            {
+                "name": "MorphAmount",
+                "type": "Float",
+                "slot": -1,
+                "value": 1
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0
+            }
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    2
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscRaknolyst/TscRaknolystMeleeProjLensFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    1.6
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0.70710677,
+                    0.70710677
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscRaknolyst/TscRaknolystMeleeProjTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscRaknolyst/TscRaknolystMeleeProjEdgeDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/SentientAddictSparks",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    2
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscRaknolyst/TscRaknolystMeleeProjEmbers",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscRaknolyst/TscRaknolystMeleeProjGlowEdgeDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+        "OnlyRegisterBounds": 0,
+        "ScriptInstance": {
+            "Script": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/Arachnoid/ArachnoidWraithShieldPassive.lua",
+            "Function": "ProjectileEffects",
+            "_activateFx": "",
+            "_deactivateFx": "",
+            "_headAttachType": "",
+            "_activateSound": "",
+            "_deactivateSound": "",
+            "_shieldProj": "",
+            "_scaleFactor": 0.18000001,
+            "_unlitAtten": 1
+        },
+        "ReplicaRunScriptInstance": 1,
+        "ReplicationOverride": "RO_ALWAYS",
+        "ReplicateCreator": 1,
+        "AttackData": {
+            "Type": "DT_SENTIENT",
+            "ProcChance": 0
+        },
+        "HitEffect": "/Lotus/Types/Enemies/TauFornax/Sentients/TscRaknolyst/TscRaknolystMeleeHitEffect",
+        "DieEffect": "/Lotus/Fx/Weapons/Corpus/Shotgun/AICrpShotgunProjExplosion",
+        "DieSound": "/Lotus/Sounds/Enemies/TauCitySentients/Raknolyst/Abilities/TscRaknolystMeleeProjExplosion",
+        "PassThroughEffect": "/Lotus/Fx/Weapons/Procs/ElectricityNoLight",
+        "MaxLife": 3,
+        "WhizzBySound": "/Lotus/Sounds/Enemies/TauCitySentients/Raknolyst/Abilities/TscRaknolystMeleeProjBy",
+        "WhizzByRadius": 12,
+        "KinematicMovement": 1,
+        "StopOnCollision": 0,
+        "KinematicAccel": 15,
+        "KinematicInitialSpeed": 20,
+        "KinematicMaxSpeed": 80,
+        "ApplyColorCustomization": 1,
+        "InitialWidth": 5,
+        "InitialRadius": 0.5,
+        "AllowNormalContactBehavior": 1,
+        "ProjectileResizes": [
+            {
+                "Time": 10,
+                "ResizeWidth": 5,
+                "ResizeRadius": 0.34999999
+            }
+        ],
+        "DestroyOnContactTypes": [
+            "/Lotus/Powersuits/Frost/IceShieldDeco"
+        ]
+    }
+}

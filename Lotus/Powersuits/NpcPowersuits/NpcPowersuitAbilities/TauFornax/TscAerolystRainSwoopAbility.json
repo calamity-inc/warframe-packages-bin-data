@@ -1,0 +1,41 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscAerolystRainSwoop.lua",
+            "Function": "ActivateAbility",
+            "_evalMinDistance": 5,
+            "_evalMaxDistance": 120,
+            "_teamCooldown": 2,
+            "_dashPredictionTime": 1,
+            "_maxTravelDist": 120,
+            "_swoopAttachedEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystDivebombTrail",
+            "_pathDamage": 10,
+            "_damageRate": 0.2,
+            "_damageType": "DT_IMPACT",
+            "_pathProcType": "PT_STAGGERED",
+            "_swoopDamage": 25,
+            "_swoopDmgRadius": 2,
+            "_swoopProcType": "PT_BIG_STAGGER",
+            "_swoopHitVFX": "/Lotus/Fx/Destruction/VesoMoaExplosionNoSound",
+            "_startAnim": "/Lotus/Animations/Tau/Sentients/Aerolyst/ChargeDashStart_anim.fbx",
+            "_loopAnim": "/Lotus/Animations/Tau/Sentients/Aerolyst/ChargeDashLoop_anim.fbx",
+            "_endingAnim": "/Lotus/Animations/Tau/Sentients/Aerolyst/ChargeDashEndHit_anim.fbx",
+            "_blockedAnim": "/Lotus/Animations/Tau/Sentients/Aerolyst/ChargeDashEndMiss_anim.fbx",
+            "_deathExplRange": 4,
+            "_deathExplDmg": 200,
+            "_deathExpDT": "DT_IMPACT",
+            "_deathExpProcType": "PT_STAGGERED",
+            "_deathExplVFX": "/Lotus/Fx/Enemies/Grineer/Railjack/Admirals/AdmiralFireballProjectileExplosion",
+            "_chargeSound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystRainSwoopCharge",
+            "_castSound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystRainSwoopCast",
+            "_swoopHitSound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystRainSwoopHit",
+            "_playBark": 0,
+            "_barkSoundTag": "UsingAbilityA"
+        },
+        "CooldownDuration": 6,
+        "ActivationXP": 0,
+        "TurnToTarget": 1,
+        "EvaluateScript": 0
+    }
+}

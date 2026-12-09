@@ -1,0 +1,63 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "Script": {
+            "Script": "SentientTwinDancingRopeMain.lua",
+            "Function": "ActivateAbility",
+            "_splitHalfTopType": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinTopAvatar",
+            "_splitHalfBottomType": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinBottomAvatar",
+            "_startAnimationUpper": "/Lotus/Animations/Tau/Twins/Upper/UpperDancingRopeStart_anim.fbx",
+            "_splineAnimationUpper": "/Lotus/Animations/Tau/Twins/Upper/UpperDancingRopeLoop_anim.fbx",
+            "_startAnimationLower": "/Lotus/Animations/Tau/Twins/Lower/LowerFloatingDancingRopeStart_anim.fbx",
+            "_splineAnimationLower": "/Lotus/Animations/Tau/Twins/Lower/LowerFloatingDancingRopeLoop_anim.fbx",
+            "_duration": 8,
+            "_beamDamage": 35,
+            "_speed": 20,
+            "_beamType": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinRopeBeamDeco",
+            "_beamMuzzleTypeTop": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinRopeBeamBlueSphereDeco",
+            "_beamMuzzleTypeBottom": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinRopeBeamPinkSphereDeco",
+            "_beamDamageTrigType": "SentientTwinDancingRopeBeamDamageTrig",
+            "_beamStartRadius": 0.0099999998,
+            "_beamFullRadius": 0.5,
+            "_beamExpandDuration": 2,
+            "_projectileType": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinBottomDanceProjectile",
+            "_projectileFireRate": 0.30000001,
+            "_heightLimitFromBeam": 5,
+            "_healthThresholdCheck": 0.5,
+            "_waitAtSplineDuration": 1,
+            "_waitAfterSplineDuration": 0.25,
+            "_TOP_ATTACH_BONE": "GAME_C1_ROOT",
+            "_TOP_ATTACH_OFFSET": [
+                0,
+                1,
+                0
+            ],
+            "_BOTTOM_ATTACH_BONE": "GAME_C1_ROOT",
+            "_BOTTOM_ATTACH_OFFSET": [
+                0,
+                1,
+                0
+            ],
+            "_BEAM_OFFSET": [
+                0,
+                1.5,
+                0
+            ]
+        },
+        "CooldownDuration": 40,
+        "NpcCooldownDuration": 40,
+        "EnergyRequiredToActivate": 0,
+        "IsBlockable": 0,
+        "CastSound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsDancingRopeChargeUp",
+        "SoundEvents": [
+            {
+                "EventName": "SFXTwinsDancingRopeStart",
+                "Sound": "",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
+    }
+}

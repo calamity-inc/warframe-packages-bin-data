@@ -1,0 +1,45 @@
+{
+    "parent": "/Lotus/Types/Enemies/Grineer/AIWeek/GrineerMeleeStaffAgentNoLeader",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "TscAddictAvatarA",
+            "RARE": ""
+        },
+        "MinLevel": 15,
+        "BaseLevel": 1,
+        "NewAdditionalInventory": [
+            {
+                "item": "/Lotus/Weapons/TauFornax/Sentients/TscVulchieMeleeWeapon",
+                "forceEquip": 0,
+                "hand": "MAIN_HAND"
+            }
+        ],
+        "AllowTeleportedByAiDirector": 0,
+        "BehaviorDatabase": [
+            "/EE/Types/Npc/Logic/LogicGraphAction"
+        ],
+        "LogicGraphAction": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "GraphRes": "TscAddictLogicGraph"
+        },
+        "CustomUseContextActionBehavior": "/Lotus/Types/Enemies/Grineer/Behaviors/ManicUseContextActionBehavior",
+        "LocomotionController:PathingPreferences": {
+            "maxHeight": 4,
+            "nearbyNavSearchRadius": 5
+        },
+        "ViewIdleFov": 360,
+        "IdleVerticalFov": 90,
+        "ViewIdleDistance": 60,
+        "ViewFov": 360,
+        "IgnoredFactions": [
+            "Sentient"
+        ],
+        "MusicWeight": 0
+    }
+}

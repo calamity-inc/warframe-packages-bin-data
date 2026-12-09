@@ -1,0 +1,234 @@
+{
+    "parent": "/Lotus/Types/Friendly/Pets/ZanukaPets/ZanukaPetPowerSuit",
+    "data": {
+        "AdditionalItems": [
+            "BryskoHoundWeapon"
+        ],
+        "ProductCategory": "SpecialItems",
+        "LocalizeTag": "/Lotus/Language/TauMafia/BryskoHoundName",
+        "LocalizeDescTag": "/Lotus/Language/TauMafia/BryskoHoundDesc",
+        "Icon": "/Lotus/Interface/Icons/StoreIcons/Companions/Zanukas/BryskoHoundSkin.png",
+        "CompatibilityTags": [
+            "ZANUKA_MOD",
+            "LAIKA_MOD"
+        ],
+        "DefaultUpgrades": [
+            "/Lotus/Powersuits/Brysko/BryskoHoundInnateMod"
+        ],
+        "OwnerSetScript": {
+            "Script": "/Lotus/Powersuits/Brysko/BryskoPassive.lua",
+            "Function": "HoundCustomization",
+            "_houndAgentType": "",
+            "_houndSpawnAnim": "",
+            "_houndReviveAnim": "",
+            "_houndSuitType": "",
+            "_controllableHoundAvatarType": "",
+            "_controllableHoundSuitType": "",
+            "_customDC": "",
+            "_predeathExitSubTree": "",
+            "_revivePickupType": "",
+            "_revivePickupDecoType": "",
+            "_revivePickupMarkerInfo": "",
+            "_corelessMeshRes": "",
+            "_guideAgentType": "",
+            "_guideAgentDecoType": "",
+            "_colorCorrection": "",
+            "_reviveCoreFx": "",
+            "_reviveHoundFx": "",
+            "_reviveEndFx": "",
+            "_reviveFlyerFx": "",
+            "_deathEffect": "",
+            "_reviveFailedSound": "",
+            "_reviveSuccessSound": "",
+            "_reviveSuccessRemoteSound": "",
+            "_reviveStartSound": "",
+            "_reviveHowlSound": "",
+            "_reviveInitiateSound": "",
+            "_reviveRiserSound": "",
+            "_houndRespawnSound": "",
+            "_houndRespawnBarkSound": "",
+            "_houndRespawnWhistleSound": "",
+            "_houndSpawnBarkSound": "",
+            "_allyVisionProjType": "/Lotus/Fx/Common/AllyVisionNew",
+            "_endingSeqType": "",
+            "_movementSeqType": "",
+            "_runeLoopSeqType": ""
+        },
+        "ArtifactSlots": [
+            "AP_PRECEPT",
+            "AP_UNIVERSAL",
+            "AP_UNIVERSAL",
+            "AP_UNIVERSAL",
+            "AP_ANY",
+            "AP_PRECEPT",
+            "AP_UNIVERSAL",
+            "AP_UNIVERSAL",
+            "AP_UNIVERSAL",
+            "AP_PRECEPT"
+        ],
+        "DefaultModTemplate": "/Lotus/Types/ModLists/Companion/Laika",
+        "MaxHealthOverride": 750,
+        "MaxShieldOverride": 275,
+        "ArmourRatingOverride": 500,
+        "AttachedFX": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoHoundProj",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    -0.15000001,
+                    -0.15000001,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE3",
+                "Type": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoHoundCoreGlowDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    -0.15000001,
+                    -0.15000001,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE3",
+                "Type": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoHoundCoreGlowA",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    -0.15000001,
+                    -0.15000001,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE3",
+                "Type": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoHoundCoreGlowB",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_TAIL1",
+                "Type": "/Lotus/Characters/Wildlife/Kubrow/BryskoHound/Cloth/BryskoHoundTailSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HEAD1",
+                "Type": "/Lotus/Characters/Wildlife/Kubrow/BryskoHound/Cloth/BryskoHoundWhiskersSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ApplyEnergyColor": 1,
+        "IncompatibleWeapons": [
+            "/Lotus/Types/Sentinels/SentinelWeapons/SentGlaiveWeapon",
+            "/Lotus/Types/Sentinels/SentinelWeapons/BurstLaserPistol",
+            "/Lotus/Types/Sentinels/SentinelWeapons/DethMachineRifle",
+            "/Lotus/Types/Sentinels/SentinelWeapons/Gremlin",
+            "/Lotus/Types/Sentinels/SentinelWeapons/LaserRifle",
+            "/Lotus/Types/Sentinels/SentinelWeapons/SentBioWeapon",
+            "/Lotus/Types/Sentinels/SentinelWeapons/SentElecRailgun",
+            "/Lotus/Types/Sentinels/SentinelWeapons/SentShotgun",
+            "/Lotus/Types/Sentinels/SentinelWeapons/SentStickyBeam",
+            "/Lotus/Types/Sentinels/SentinelWeapons/SentinelFreezeRayRifle",
+            "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetComponents/CryoxionWeapon",
+            "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetComponents/HextraWeapon",
+            "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetComponents/MoaPetMeleeWeapon",
+            "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetComponents/SwarmerWeapon",
+            "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetComponents/TazronWeapon",
+            "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetComponents/ThermocorMoaWeapon"
+        ],
+        "SpecialSlotItem": {
+            "SPECIAL_B_SLOT": {
+                "ItemType": "BryskoHoundWeapon"
+            }
+        },
+        "UiName": "/Lotus/Language/TauMafia/BryskoHoundName",
+        "DefaultWeapon": ""
+    }
+}

@@ -69,8 +69,6 @@
             360,
             0.1
         ],
-        "ApplyColorCustomization": 1,
-        "InheritCreatorColors": 1,
         "RandomMeshScale": [
             0.89999998,
             1.3
@@ -78,6 +76,7 @@
         "MaterialFade": [
             {
                 "Parameter": "UnlitAtten",
+                "Slot": -1,
                 "TimeLength": 9,
                 "Multiplier": 1,
                 "FadeRange": [
@@ -99,6 +98,7 @@
         "TriggeredMaterialFade": [
             {
                 "Parameter": "UnlitAtten",
+                "Slot": -1,
                 "TimeLength": 0.40000001,
                 "Multiplier": 1,
                 "FadeRange": [
@@ -116,6 +116,8 @@
                 "IsMeshScale": 0,
                 "IsRepeating": 0
             }
-        ]
+        ],
+        "ApplyColorCustomization": 1,
+        "InheritCreatorColors": 1
     }
 }

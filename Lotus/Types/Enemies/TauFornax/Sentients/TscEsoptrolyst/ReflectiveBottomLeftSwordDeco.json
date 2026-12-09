@@ -1,0 +1,47 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Mafia/Juggernaut/JuggernautCWeaponBotL.fbx",
+        "UseParentAnimState": 1,
+        "PhysicsBehavior": "/EE/Types/Physics/HitProxyAvatarWalkThrough",
+        "ShowDamageNumbers": 0,
+        "HealthScalingLevel": 150,
+        "Health": 50000,
+        "Redirector": 1,
+        "CanDie": 0,
+        "OnDamageScript": {
+            "Script": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauFornax/TscEsoptrolystSiphonGuardAbility.lua",
+            "Function": "HealTheJuggernaut",
+            "_startAnim": "",
+            "_endAnim": "",
+            "_healRecoveryRatio": 0.0099999998,
+            "_healFrequency": 0.5,
+            "_attackRangeMax": 100,
+            "_attackRangeMin": 10,
+            "_shouldDebugDrawRange": 0,
+            "_weakPointType": "",
+            "_weakPointOffset": [
+                0,
+                0,
+                0
+            ],
+            "_reflectiveHitTopRightDeco": "",
+            "_reflectiveHitTopLeftDeco": "",
+            "_reflectiveHitBottomRightDeco": "",
+            "_reflectiveHitBottomLeftDeco": "",
+            "_weakPointBone": "GAME_C1_HEAD2",
+            "_coreShatterAnim": "",
+            "_guardDuration": 120,
+            "_shatterCoreSound": "",
+            "_castSound": "",
+            "_deactivateSound": "",
+            "_healLoopSeq": "",
+            "_barkSoundTag": "SiphonGuardBark",
+            "_barkInterruptSoundTag": "SiphonGuardInterruptBark",
+            "_startGuardAction": "GuardStart",
+            "_stopGuardAction": "GuardEnd"
+        },
+        "ShowHealthInHud": 0,
+        "ApplyColorCustomization": 1
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "Shape": "VES_SPHERE",
+        "Radius": 30,
+        "AcceptType": "Player/TauHighwayVehicleAvatar",
+        "RunOnInstigator": 1,
+        "AllowReentrant": 0,
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Types/Vehicles/Highway/HighwayVehicle.lua",
+                    "Function": "OnCameraFocusTest",
+                    "_focusEntity": "",
+                    "_slideFocusEndEntity": "",
+                    "_slideStartTime": 0,
+                    "_slideEndTime": 1,
+                    "_focusDuration": 3,
+                    "_cameraRotationSpeedMult": 0.1,
+                    "_focusViewOffset": 8,
+                    "_viewOffsetTime": 1,
+                    "_easeInTime": 1,
+                    "_easeOutTime": 1,
+                    "_activeEffect": ""
+                }
+            }
+        ]
+    }
+}

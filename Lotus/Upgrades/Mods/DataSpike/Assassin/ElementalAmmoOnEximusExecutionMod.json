@@ -1,0 +1,39 @@
+{
+    "parent": "/Lotus/Upgrades/Mods/DataSpike/BaseDataSpikeMod",
+    "data": {
+        "MarketMode": "MM_HIDDEN",
+        "LocalizeTag": "/Lotus/Language/Mods/ParazonElementalAmmoMod",
+        "Icon": "/Lotus/Interface/Cards/Images/DataSpike/ElementalAmmoOnEximusExecutionMod.png",
+        "ExcludeFromCodex": 0,
+        "SearchTags": [
+            "/Lotus/Language/Weapons/DataKnife"
+        ],
+        "ApplyUpgradesByDefault": 0,
+        "ItemCompatibility": "/Lotus/Weapons/Tenno/HackingDevices/TnHackingDevice/TnHackingDeviceWeapon",
+        "Script": {
+            "Script": "/Lotus/Powersuits/Frumentarius/ElementalAmmo.lua",
+            "Function": "GiveDurationUpgrade",
+            "_elementalAmmoType": "DT_ANY",
+            "_elementalAmmoDuration": 10,
+            "_refillMagazine": 1,
+            "_baseElementalAmmoUpgradeType": "/Lotus/Powersuits/Frumentarius/BaseElementalAmmoUpgrade"
+        },
+        "SubUpgrades": [
+            "/Lotus/Powersuits/Frumentarius/BaseElementalAmmoReloadSubUpgrade",
+            "/Lotus/Powersuits/Frumentarius/BaseElementalAmmoOnHitSubUpgrade",
+            "/Lotus/Powersuits/Frumentarius/BaseElementalAmmoOnKillSubUpgrade"
+        ],
+        "EnhancementTag": "/Lotus/Language/Upgrades/ParazonElementalAmmoModDesc",
+        "EnhancementTagLocScript": {
+            "Script": ""
+        },
+        "UpgradeChance": 1,
+        "UpgradeDuration": 10,
+        "ChanceScalesWithRank": 0,
+        "ConditionalUpgrades": [
+            "OnEximusExecutionCondition"
+        ],
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/TauFornax/EssenceSyphon.png",
+        "ShowConditionalUpgradeBuffNotification": 0
+    }
+}

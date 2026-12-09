@@ -1,0 +1,322 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Casino/TauSlots/TauSlots_skel.fbx",
+        "MotionBlurred": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0.991445,
+                    0,
+                    0,
+                    0.13052601
+                ],
+                "BoneName": "GAME_L1_SLOT",
+                "Type": "/Lotus/Characters/Sentient/Tau/Casino/TauSlots/TauSlotsRSlotDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0.991445,
+                    0,
+                    0,
+                    0.13052601
+                ],
+                "BoneName": "GAME_C1_SLOT",
+                "Type": "/Lotus/Characters/Sentient/Tau/Casino/TauSlots/TauSlotsMidSlotDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0.991445,
+                    0,
+                    0,
+                    0.13052601
+                ],
+                "BoneName": "GAME_R1_SLOT",
+                "Type": "/Lotus/Characters/Sentient/Tau/Casino/TauSlots/TauSlotsLSlotDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_DRUM",
+                "Type": "/Lotus/Characters/Sentient/Tau/Casino/TauSlots/TauSlotsMidDrumDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0.061048999,
+                    0,
+                    0,
+                    0.99813497
+                ],
+                "BoneName": "GAME_C1_DRUM",
+                "Type": "/Lotus/Characters/Sentient/Tau/Casino/TauSlots/TauSlotsMidDrumFXDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0.28999999,
+                    0,
+                    1.25
+                ],
+                "LocalRotation": [
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "SlotMachineStandSpot",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    1,
+                    1
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "SentSlotMachineWakeTrigger",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ServerChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    1.15,
+                    0.25
+                ],
+                "LocalRotation": [
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "SentSlotMachineScriptAction",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "Tag": "DECO_SlotMachine",
+        "ScriptInstance": {
+            "Script": "SentSlotMachine.lua",
+            "Function": "SetStartingEmissives",
+            "_baseSpeed": [
+                7,
+                8.5,
+                10
+            ],
+            "_slotRampUpTimes": [
+                1.5,
+                2,
+                3
+            ],
+            "_slotDistanceSlowDownThreshold": 200,
+            "_rewardPortTag": "",
+            "_completePortTag": "",
+            "_pickupCoinsSound": "",
+            "_rewardSound": "",
+            "_loseSound": "",
+            "_initializeSound": "",
+            "_initializeWhooshSound": "",
+            "_interactSound": "",
+            "_winAnimSound": "",
+            "_winAnimEndSound": "",
+            "_wakeUpSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineWakeUp",
+            "_prizeCreateSound": "",
+            "_prizeDestroySound": "",
+            "_exitWhooshSound": "",
+            "_slotLoopSeq": "",
+            "_spinLoopSeq": "",
+            "_jingleLoopSeq": "",
+            "_inactiveLoopSeq": "",
+            "_landSounds": [],
+            "_loseAnimSound": "",
+            "_slotWakeAnim": "",
+            "_slotIdleAnim": "",
+            "_slotReactAnim": "",
+            "_slotLoseAnim": "",
+            "_slotWinStartAnim": "",
+            "_slotWinIdleAnim": "",
+            "_slotWinEndAnim": "",
+            "_userStartAnim": "",
+            "_userLoopAnim": "",
+            "_userInteractAnim": "",
+            "_userEndAnim": "",
+            "_hackPosOffset": [
+                0,
+                -1.15,
+                0.5
+            ],
+            "_hubNpcTypes": [],
+            "_hubNpcIdleAnim": "",
+            "_hubNpcButtonPressAnimLength": 0.40000001,
+            "_pickupAnim": "",
+            "_weaponPickups": [],
+            "_weaponOffsets": [
+                [
+                    0,
+                    0,
+                    0
+                ]
+            ],
+            "_rewardWeaponOverride": 0,
+            "_inventoryAmmoAmount": 0,
+            "_agentType": "",
+            "_coinsEntityType": "",
+            "_coinsDeco": "",
+            "_coinsAmount": 10,
+            "_buttonPushEffect": "",
+            "_slowSpeed": [
+                4,
+                5.5,
+                7
+            ],
+            "_increasedWeaponOdds": [
+                0.175,
+                0.30000001,
+                0.175,
+                0.175,
+                0.175
+            ],
+            "_increasedWeaponOddsUpgradeSym": "SentSlotIncreasedWeaponOddsUpgrade",
+            "_healthManaComboUpgradeSym": "SentSlotHealthManaComboUpgrade",
+            "_moreAmmoMult": 2,
+            "_moreAmmoUpgradeSym": "SentSlotWeaponAmmoUpgrade",
+            "_isDebug": 0,
+            "_rewardOverride": 0,
+            "_operationMode": 0
+        },
+        "ReplicationOverride": "RO_ALWAYS",
+        "SurvivesMigration": 1,
+        "ParticleEvents": [
+            {
+                "EventName": "SlotsWinSpawn",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Levels/Tau/SentientCity/Games/SlotMachineWinSpawn",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ],
+        "AmbientAnimation": "/Lotus/Characters/Sentient/Tau/Casino/TauSlots/Proxy/TauSlotMachineBaseIdle_anim.fbx",
+        "TestRotateMode": "TRM_AUTONOMOUS",
+        "TestRotateSpeed": [
+            0,
+            0,
+            0
+        ],
+        "ReplicaPositionNoise": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "ReplicaRotationNoise": [
+            0,
+            0,
+            0,
+            0
+        ]
+    }
+}

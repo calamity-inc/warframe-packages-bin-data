@@ -1,0 +1,63 @@
+{
+    "parent": "/EE/Types/Effects/SkeletalClothEx",
+    "data": {
+        "Mesh": "/Lotus/Characters/Tenno/Operator/RemasteredOperator/RemasteredHair/Hair015RM/Cloth/Hair015MainRM_skel.fbx",
+        "OverrideMaterial": [
+            "/Lotus/Characters/Dax/Catulast/Textures/CatulastHairMat",
+            "/Lotus/Characters/Dax/Catulast/Textures/CatulastHairMat"
+        ],
+        "AttachBone": "GAME_C1_HEAD1",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "CatulastHairSecSkeletalClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "CollisionDebugVis": "CDV_ALL",
+        "ShowSimCollisionTags": 1,
+        "ControlData": "/Lotus/Characters/Tenno/Operator/RemasteredOperator/RemasteredHair/Hair015RM/Cloth/Hair015MainRMSkeletalClothData",
+        "Collision": "/Lotus/Characters/Tenno/Operator/RemasteredOperator/RemasteredHair/Hair015RM/Cloth/Hair015RMSimCollision",
+        "Attribs": {
+            "dampeningRange": [
+                0.1,
+                0.19
+            ],
+            "collidingDampeningRange": [
+                0.097999997,
+                0.168
+            ],
+            "massRange": [
+                0.23999999,
+                0.36000001
+            ],
+            "distConstraintRange": [
+                0.064000003,
+                0.068000004
+            ],
+            "useBackstopConstraints": 1,
+            "reduceStretchExponent": 0.64999998,
+            "shearingStiffness": 0.02,
+            "compressibility": 0.0099999998
+        },
+        "UseDynamicCollision": 0,
+        "UseClothCollision": 1
+    }
+}

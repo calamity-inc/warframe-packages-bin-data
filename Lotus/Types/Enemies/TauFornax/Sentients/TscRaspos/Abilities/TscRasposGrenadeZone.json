@@ -1,0 +1,29 @@
+{
+    "parent": "/EE/Types/Engine/Trigger",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "Tag": "RasposIceField",
+        "ScriptInstance": {
+            "Script": "TscRasposDamageZones.lua",
+            "Function": "DamageZoneEntity",
+            "_damageZoneTickRate": 0.5,
+            "_damageZoneLifeSpan": 20,
+            "_damageZoneTickDamage": 20,
+            "_impactVFX": "/Lotus/Fx/Enemies/Tau/RasposBoss/RasposGrenadeLandFX",
+            "_areaLingerVFX": "/Lotus/Fx/Enemies/Tau/RasposBoss/RasposGrenadeLingerFX",
+            "_detonateVFX": "/Lotus/Fx/Enemies/Tau/RasposBoss/RasposGrenadeImpactFX",
+            "_detonateDamage": 10,
+            "_bombRadius": 30,
+            "_bombExpandDuration": 10,
+            "_bombLinger": 5
+        },
+        "Shape": "VES_SPHERE",
+        "Radius": 5,
+        "DebugColor": [
+            17,
+            229,
+            189,
+            255
+        ]
+    }
+}

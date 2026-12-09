@@ -1,0 +1,84 @@
+{
+    "parent": "TauCivilian",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/Doctor/Doctor_skel.fbx",
+        "MeshScale": 1.1,
+        "OverrideMaterial": [
+            "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/Doctor/Textures/DoctorMat"
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_NECK1",
+                "Type": "/Lotus/Fx/Enemies/Sentients/TauSentientSparkDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "SoundEvents": [
+            {
+                "EventName": "SFXTscBloomHeadJunkieCowerA",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityBloomHeadJunkieCower",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBloomHeadWaveFast",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityBloomHeadWaveFast",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBloomHeadIdleMovement",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityBloomHeadIdleMovment",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTscBloomHeadAddictMovement",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityBloomHeadMovement",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXAmbHammerImpact",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityDockWorkerHammer",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDockWorkerRepairFidget",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityDockWorkerRepairFidget",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
+    }
+}

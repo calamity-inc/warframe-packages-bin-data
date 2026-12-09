@@ -7,12 +7,18 @@
         "Script": {
             "Script": "/Lotus/Scripts/Effects/TransmissionEffects.lua",
             "Function": "TransmissionEmissives",
-            "_entityTagToPlayOn": "NyxNpc",
-            "_emissiveParam": "UnlitAtten",
+            "_entityTagToPlayOn": "NyxNPC",
+            "_entityTagsToPlayOn": [],
+            "_emissiveParam": "EmissiveMapAtten",
             "_emissiveMin": 1,
-            "_emissiveMax": 700,
+            "_emissiveMax": 100,
+            "_emissiveIdle": 2,
+            "_transmissionTag": "",
             "_applyToChildren": 0,
-            "_materialIndex": 1
+            "_materialIndex": 1,
+            "_cinematicSoundTag": "",
+            "_allowPlayerAvatar": 0,
+            "_pulseFlares": 0
         }
     }
 }

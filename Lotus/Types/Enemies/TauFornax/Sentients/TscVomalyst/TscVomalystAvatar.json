@@ -1,0 +1,213 @@
+{
+    "parent": "/Lotus/Types/Enemies/Sentients/SentientBaseAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Mafia/TauMessengerDrone/TauMessengerDrone_skel.fbx",
+        "MeshScale": 1.5,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE0",
+                "Type": "/Lotus/Characters/Sentient/Tau/Mafia/TauMessengerDrone/TauMessengerDroneEngineDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE0",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientSparkDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "TscVomalystSpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Enemies/TauCitySentients/Vomalyst/TscVomalystMoveLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/Lotus/Types/Enemies/Grineer/SpecialEvents/SurveillanceDroneCorpusHover",
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/Enemies/TauSentientCityEnemiesUtil.lua",
+            "Function": "RainCheck",
+            "_rainCheckDelay": 1,
+            "_rainNetVarName": "IsRaining",
+            "_netVarValue": 1,
+            "_rainEnemyEnhacement": "/Lotus/Types/Enemies/TauFornax/Sentients/SentientFornaxRainEnhancement",
+            "_zoneAttribsRainCovered": "/Lotus/Levels/TauFornax/Templates/TauFornaxInteriorZoneAttribs",
+            "_normalSoundState": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscVomalyst/TscVomalystMaster",
+            "_isRainingSoundState": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscVomalyst/TscVomalystRainMaster",
+            "_rainEnrageSound": "/Lotus/Sounds/Enemies/TauCitySentients/Common/BlackRain/TscSntBlackRainTransform",
+            "_rainHeatMeleeWeapon": "",
+            "_decoAgentType": "",
+            "_rainEnrageAnimation": "",
+            "_rainEnrageVFX": "",
+            "_enrageAnimEventToWaitFor": "",
+            "_rainEnrageDowntime": 3,
+            "_needTriggeredAnimation": 1,
+            "_rainActiveDelay": [
+                0,
+                4
+            ],
+            "_recastRainCheck": 1,
+            "_decoSleepAnim": "",
+            "_decoSpawnAnim": "",
+            "_animEventToWaitFor": "",
+            "_spawnOffset": [
+                0,
+                0.050000001,
+                0
+            ],
+            "_needTrigger": 1,
+            "_triggerSearchRange": 10,
+            "_rainFaction": "RainMad",
+            "_abilityType": "",
+            "_abilityCooldownDelay": 0,
+            "_summulystRainRightWeapon": "",
+            "_summulystRainLeftWeapon": "",
+            "_esoptrolystSpawnAnim": "",
+            "_esoptrolystSpawnSound": "",
+            "_useBossBar": 0
+        },
+        "EyeOffset": [
+            0,
+            0.55000001,
+            0
+        ],
+        "HeadBone": "GAME_C1_ROOT",
+        "HeadRotation": [
+            0,
+            0,
+            0
+        ],
+        "WeaponBone": "GAME_C1_SPINE0",
+        "Faction": "TauSentient",
+        "LocTag": "/Lotus/Language/TauMafia/TscVomvalystName",
+        "ShortDesc": "/Lotus/Language/TauMafia/TscVomvalystDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/Vomvalyst.png",
+        "VoiceBox": "",
+        "AnimControllerType": "/Lotus/Types/Enemies/Sentients/Eidolon/VomvalystAnimTreeController",
+        "DamageControllerType": "TscVomvalystDamageController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Sentients/Eidolon/VomvalystInventoryController",
+        "MotionControllerType": "/Lotus/Types/Enemies/Grineer/AIWeek/Avatars/CameraDroneMotionController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0.2,
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_SPINE1",
+            "Type": "HitProxies/TscVomalystFullBody"
+        },
+        "UseZDepthReserve": 0,
+        "OnPreDeathScript": {
+            "Script": "/Lotus/Types/Enemies/Sentients/Eidolon/VomvalystSpectralForm.lua",
+            "Function": "OnSwarmalystPreDeath",
+            "_deathEffectType": "/Lotus/Fx/Enemies/Sentients/Vomvalyst/VomvalystPreDeath",
+            "_reassembleEffectType": "/Lotus/Fx/Enemies/Sentients/Vomvalyst/VomvalystReassemble",
+            "_spectralMaterial": "/Lotus/Fx/Enemies/Sentients/Vomvalyst/VomvalystSpectralMat",
+            "_spectralFlareType": "/Lotus/Fx/Sentients/Teralyst/VomvalystSpiritFlare",
+            "_spectralTime": 30,
+            "_spectralHealthRatio": 0.30000001,
+            "_spectralSpeedMult": 0.5
+        },
+        "SoundEvents": [
+            {
+                "EventName": "SFXSntReanimate",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Common/Foley/TauCitySentientReanimate",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "AiDirEncounterScore": 300,
+        "UINameAttachOffset": [
+            0,
+            0.55000001,
+            0
+        ],
+        "FactionResistanceKeyword": "RK_TAU_SENTIENT_FACTION",
+        "ReactionAnims": "/Lotus/Types/Game/ReactionAnims/EidolonReactionAnims",
+        "Randomizer:RandomizationScript": {
+            "Script": "/Lotus/Types/Enemies/Sentients/Eidolon/VomvalystSpectralForm.lua",
+            "Function": "SwarmalystSetup",
+            "_deathEffectType": "",
+            "_reassembleEffectType": "",
+            "_spectralMaterial": "",
+            "_spectralFlareType": "",
+            "_spectralTime": 30,
+            "_spectralHealthRatio": 0.40000001,
+            "_spectralSpeedMult": 0.60000002
+        },
+        "SoundStateContainer": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscVomalyst/TscVomalystSoundStateContainer",
+        "StateSound": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscVomalyst/TscVomalystMaster"
+    }
+}

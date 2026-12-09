@@ -1,0 +1,65 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "PhysicsBehavior": "",
+        "Tag": "MayhemMission",
+        "ReplicationOverride": "RO_ALWAYS",
+        "AllowReentrant": 0,
+        "Replication": "BOTH",
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Scripts/Modes/MayhemMission.lua",
+                    "Function": "Mission",
+                    "_killMarkerType": "MayhemHitSquadMarkerInfo",
+                    "_leadingMarkerType": "MayhemAreaMarker",
+                    "_destroyMarkerType": "MayhemDestructibleMarker",
+                    "_destroyRareMarkerType": "MayhemDestructibleRareMarker",
+                    "_commonTypes": [
+                        "/Lotus/Objects/Fornax/Destructibles/FNXxDrugUrnClosedDestructible",
+                        "/Lotus/Objects/Fornax/Destructibles/FNXxDrugUrnOpenEmptyDestructible",
+                        "/Lotus/Objects/Fornax/Destructibles/FNXxDrugUrnOpenFullDestructible"
+                    ],
+                    "_uncommonTypes": [
+                        "/Lotus/Objects/Fornax/Destructibles/FNXxDrugUrnClosedLargeDestructible",
+                        "/Lotus/Objects/Fornax/Destructibles/FNXxDrugUrnOpenEmptyLargeDestructible",
+                        "/Lotus/Objects/Fornax/Destructibles/FNXxDrugUrnOpenFullLargeDestructible",
+                        "/Lotus/Objects/Fornax/Destructibles/DrugBoxCrateSmallDestructible"
+                    ],
+                    "_overlayMovie": "/Lotus/Interface/InWorldPopupOverlay.swf",
+                    "_limoDestructibleType": "/Lotus/Objects/Fornax/Destructibles/SentMafiaLimoDestructible",
+                    "_crateDestructibleType": "/Lotus/Objects/Fornax/Destructibles/DrugBoxCrateDestructible",
+                    "_cageDestructibleType": "/Lotus/Objects/Fornax/Destructibles/FNXxCageLargeADestructible",
+                    "_cageStandDestructibleType": "/Lotus/Objects/Fornax/Destructibles/FNXxCageStandDestructible",
+                    "_cagePhysicsSwap": "",
+                    "_alertIcons": [
+                        "/Lotus/Interface/Graphics/TauMayhem/MayhemAlert0.png",
+                        "/Lotus/Interface/Graphics/TauMayhem/MayhemAlert1.png",
+                        "/Lotus/Interface/Graphics/TauMayhem/MayhemAlert2.png",
+                        "/Lotus/Interface/Graphics/TauMayhem/MayhemAlert3.png"
+                    ],
+                    "_mayhemBacker": "/Lotus/Interface/Graphics/TauMayhem/MayhemBacker.png",
+                    "_destructibleProjectorType": "MayhemDestructibleProjector",
+                    "_dropshipSpawner": "/Lotus/Types/Enemies/AdvancedSpawners/TauFornaxDropshipSpawner",
+                    "_musicSequencer": "",
+                    "_notorietyIncreaseSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxMayhemNotorietyLevelUp",
+                    "_nextAreaSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxMayhemMoveNextArea",
+                    "_maxLevelSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxMayhemDamageLevelMaxLimit",
+                    "_highValueDestroyedSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxMayhemHighValueDestroy",
+                    "_hardModeGlyphRewards": [],
+                    "_hardModeGlyphSuitTypes": [],
+                    "_hardModeReward": "",
+                    "_survivalRewardsMovie": "/Lotus/Interface/SurvivalReward.swf",
+                    "_stuckDetectionTypes": [
+                        "/Lotus/Types/Gameplay/TauFornax/TauSentientFarFromPlayerStuckDetection",
+                        "/EE/Types/Npc/PausedStuckDetection",
+                        "/EE/Types/Npc/PathFollowStuckDetection"
+                    ],
+                    "_cageJointType": "",
+                    "_cageType": ""
+                }
+            }
+        ]
+    }
+}

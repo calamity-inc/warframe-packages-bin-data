@@ -1,0 +1,20 @@
+{
+    "parent": "/Lotus/Objects/Tau/SentientMoon/Sentient/Gameplay/Destructibles/TauPrequelDestructibleTemplate",
+    "data": {
+        "Mesh": "/Lotus/Objects/Tau/SentientMoon/Natural/Tunnels/Pillars/STMxSntTunnelPillarBaseLrgA.fbx",
+        "OverrideMaterial": [
+            "/Lotus/Objects/Tau/SentientMoon/Materials/TauHighMoon/HMxSntTunnelPillarBasePBRLrgA"
+        ],
+        "ContactDamageSelfVelocityReject": 10,
+        "ContactUseRelativeVelocity": 1,
+        "DamageOnContact": 1,
+        "ContactExplicitSelfDamage": 5,
+        "RemoveOnDestroy": 0,
+        "DestroyedMesh": "Chunks/HMxSntTunnelPillarBaseLrgAChunkA.fbx",
+        "MasterCreateOnDestroy": {
+            "Type": "Spawners/HMxSntTunnelPillarBaseLrgADestructionSpawner"
+        },
+        "PlayOnDestroy": "/Lotus/Sounds/Ambience/Tau/Gameplay/DestructibleDynamic/TauSentientColumnDestruction",
+        "NavMeshInfluence": "NMI_DEFAULT"
+    }
+}

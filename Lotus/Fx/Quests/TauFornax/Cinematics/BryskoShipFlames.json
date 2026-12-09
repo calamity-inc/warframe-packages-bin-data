@@ -1,0 +1,121 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "BryskoShipTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/Melee/WeaponTrails/Glaives/Infested/InfestedGlaiveProjectileTurboTrailSparksGPU",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            }
+        ],
+        "DetailLevel": "PQ_MEDIUM",
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "InheritVelocity": [
+            0.40000001,
+            0.80000001
+        ],
+        "Life": [
+            0.85000002,
+            1.35
+        ],
+        "Size": [
+            1.5,
+            2
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1.2
+                },
+                {
+                    "Time": 1,
+                    "Value": 1.5
+                }
+            ],
+            "SplineType": "CARDINAL_SPLINE"
+        },
+        "EmissionTime": [
+            10,
+            10
+        ],
+        "SpewCount": [
+            18,
+            18
+        ],
+        "Material": "/Lotus/Fx/Explosions/Generic/ExplosionFireballMat",
+        "AnimateTiles": 1,
+        "AnimatePower": [
+            1,
+            2
+        ],
+        "ColorMin": [
+            255,
+            111,
+            49,
+            255
+        ],
+        "ColorMax": [
+            255,
+            161,
+            65,
+            255
+        ],
+        "RandOrientation": 1,
+        "Spin": [
+            -0.0020000001,
+            0.0020000001
+        ],
+        "FadeInOut": [
+            0.2,
+            0.60000002
+        ],
+        "Nozzle": "SPHERE",
+        "NozzleSize": 0.1,
+        "Speed": [
+            0,
+            2
+        ],
+        "Drag": 4
+    }
+}

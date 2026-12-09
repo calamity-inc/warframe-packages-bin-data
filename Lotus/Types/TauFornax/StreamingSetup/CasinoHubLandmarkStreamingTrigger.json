@@ -1,0 +1,45 @@
+{
+    "parent": "/Lotus/Levels/Proc/CivilianHubs/LandscapeToTownTrigger",
+    "data": {
+        "Tag": "StreamTownCasino",
+        "Dimensions": [
+            27,
+            14,
+            25
+        ],
+        "OnFirstTouchedScript": {
+            "_eidolonExtractionTeleportOffset": [
+                0,
+                0,
+                -7
+            ],
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingLandmarkCasino/Scope",
+            "_hubNodeTag": "FornaxCasinoHub",
+            "_tagPostFix": "Casino",
+            "_requireCompletionToExtract": 1
+        },
+        "OnEmptiedScript": {
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingLandmarkCasino/Scope",
+            "_hubNodeTag": "FornaxCasinoHub",
+            "_tagPostFix": "Casino"
+        },
+        "OnFullScript": {
+            "_levelToStream": "/Lotus/Levels/Proc/TauFornax/CasinoHub",
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingLandmarkCasino/Scope",
+            "_hubNodeTag": "FornaxCasinoHub",
+            "_tagPostFix": "Casino"
+        },
+        "ReplicatedScript": {
+            "_levelToStream": "/Lotus/Levels/Proc/TauFornax/CasinoHub",
+            "_streamingOffset": [
+                0,
+                1,
+                0
+            ],
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingLandmarkCasino/Scope",
+            "_hubNodeTag": "FornaxCasinoHub",
+            "_tagPostFix": "Casino",
+            "_requireCompletionToExtract": 1
+        }
+    }
+}

@@ -1,0 +1,79 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 4
+            }
+        ],
+        "DistortionEffect": 1,
+        "DrawInTransparentPass": 1,
+        "HasLifeSpan": 1,
+        "AutoKill": 1,
+        "LifeSpan": 0.6,
+        "AlwaysRespectParentVisibility": 1,
+        "Life": [
+            1,
+            1
+        ],
+        "Size": [
+            0.1,
+            0.2
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.25
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.89999998
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "SpewCount": [
+            6,
+            8
+        ],
+        "Material": "/Lotus/Fx/Common/RadialBlurCleanMat",
+        "ColorMin": [
+            0,
+            0,
+            0,
+            255
+        ],
+        "ColorMax": [
+            0,
+            0,
+            0,
+            255
+        ],
+        "RandOrientation": 1,
+        "MeshFullRotation": 1,
+        "FadeInOut": [
+            0.2,
+            0.2
+        ],
+        "FadeByLife": {
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "DrawRelative": 1,
+        "Nozzle": "MESH",
+        "NozzleMesh": "PortauBlueDiamond.fbx",
+        "UseMeshVertexColors": 1,
+        "NozzleMeshScale": [
+            0.60000002,
+            0.2,
+            0.25
+        ]
+    }
+}

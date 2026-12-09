@@ -1,0 +1,127 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "UseLightProbes": 1,
+        "MaterialParams": [
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 1
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 3
+            }
+        ],
+        "ApplyColorCustomization": 1,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            0.80000001,
+            1.25
+        ],
+        "Size": [
+            0.0099999998,
+            0.2
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.177279
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.87784201
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "EmissionTime": [
+            0.5,
+            0.5
+        ],
+        "SpewCount": [
+            50,
+            50
+        ],
+        "Material": "BryskoCigarSmokeCaustic",
+        "AnimateTiles": 1,
+        "RandomStartFrame": 1,
+        "AnimateRate": 0.1,
+        "ColorMin": [
+            253,
+            118,
+            118,
+            40
+        ],
+        "ColorMax": [
+            192,
+            29,
+            12,
+            70
+        ],
+        "EnergyTintMethod": "ETM_LIFE",
+        "RandOrientation": 1,
+        "ConstrainY": 1,
+        "Spin": [
+            -0.0049999999,
+            0.0049999999
+        ],
+        "FadeInOut": [
+            0.050000001,
+            0.30000001
+        ],
+        "FadeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0
+                },
+                {
+                    "Time": 0.25,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.25999999
+                },
+                {
+                    "Time": 0.75,
+                    "Value": 0.1
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ]
+        },
+        "DrawRelative": 1,
+        "NozzleBox": [
+            1,
+            0,
+            1
+        ],
+        "Speed": [
+            0.25,
+            0.5
+        ],
+        "Drag": 3,
+        "Mass": [
+            -0.050000001,
+            -0.050000001
+        ],
+        "PushVector": [
+            -1,
+            0,
+            0
+        ]
+    }
+}

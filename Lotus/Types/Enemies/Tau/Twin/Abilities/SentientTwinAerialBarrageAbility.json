@@ -1,0 +1,52 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "Script": {
+            "Script": "SentientTwinAerialBarrage.lua",
+            "Function": "ActivateAbility",
+            "_projectileType": "SentientTwinCombinedProjectileAir",
+            "_fireAnimation": "/Lotus/Animations/Tau/Twins/Combined/BlackRainRoarStart_anim.fbx",
+            "_numProjectiles": 4,
+            "_internalNonFlyingCoolDown": 30,
+            "_heightDifference": 7
+        },
+        "CooldownDuration": 5,
+        "NpcCooldownDuration": 5,
+        "EnergyRequiredToActivate": 0,
+        "IsBlockable": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXTwinsPillarJump",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainPillarJump",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTwinsPillarToPillarJump",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainPillarToPillarJump",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTwinsPillarImpact",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainPillarImpact",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTwinsPillarImpactHeavy",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainPillarImpactHeavy",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
+    }
+}

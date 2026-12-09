@@ -1,0 +1,251 @@
+{
+    "parent": "/Lotus/Types/Game/LotusNpcAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Docks/Twins/TauTwinsCombined_skel.fbx",
+        "MeshScale": 1.5,
+        "MaterialParams": [
+            {
+                "name": "PreserveDefaultTints",
+                "type": "Float",
+                "slot": -1,
+                "value": 0
+            }
+        ],
+        "AnimationName": "Guild",
+        "RootMotionChannel": "GAME_C1_ROOT",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HEAD1",
+                "Type": "/Lotus/Characters/Sentient/Tau/Docks/Twins/Cloth/TauTwinHeadSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_USPINE2",
+                "Type": "/Lotus/Characters/Sentient/Tau/Docks/Twins/Cloth/TauTwinTorsoSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_L1_SHOULDEREXT",
+                "Type": "/Lotus/Characters/Sentient/Tau/Docks/Twins/Cloth/TauTwinArmPitLSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_R1_SHOULDEREXT",
+                "Type": "/Lotus/Characters/Sentient/Tau/Docks/Twins/Cloth/TauTwinArmPitRSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_LSPINE1",
+                "Type": "/Lotus/Characters/Sentient/Tau/Docks/Twins/Cloth/TauTwinLowerHeadSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "TwinSpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "Tag": "SentientTwinBossAvatar",
+        "ScriptInstance": {
+            "Script": "SentientTwinAvatarScript.lua",
+            "Function": "TwinBossScript",
+            "_steelPathBaseHealthIncrease": 150000,
+            "_healthMultipliersPerPlayer": [
+                1,
+                1.33,
+                1.66,
+                2
+            ],
+            "_healthMultipliersPerPlayerSteelPathOnly": [
+                1,
+                1.33,
+                1.66,
+                2
+            ],
+            "_dashDuration": 5,
+            "_topDashTrail": "",
+            "_bottomDashTrail": "",
+            "_splitHalfTopType": "",
+            "_splitHalfBottomType": "",
+            "_bossExecuteContextAction": "",
+            "_bossExecuteCinTag": "Phase2FinisherCin",
+            "_parazonFinisherAnim": "",
+            "_bossDefeatedSound": "",
+            "_parazonPropDeco": ""
+        },
+        "ReplicaRunScriptInstance": 1,
+        "EyeOffset": [
+            0,
+            3.5,
+            0
+        ],
+        "HeadBone": "GAME_C1_UHEAD1",
+        "HeadRotation": [
+            0,
+            90,
+            0
+        ],
+        "CrouchOffset": [
+            0,
+            1.1,
+            0
+        ],
+        "InputFilter": "/EE/Types/Input/HaydenInputFilter",
+        "Faction": "TauSentient",
+        "LocTag": "/Lotus/Language/TauMafia/SentientTwinBossName",
+        "ShortDesc": "/Lotus/Language/TauMafia/SentientTwinBossDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Infested/Deimos/SplitterAvatar.png",
+        "MaxHealth": 30000,
+        "AgentControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerAgentController",
+        "AnimControllerType": "SentientTwinAnimTreeController",
+        "CameraControllerType": "/EE/Types/DefaultAvatar/DefaultCamera",
+        "WallSlideControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerWallSlideController",
+        "DamageControllerType": "SentientTwinPhase1ScaledDamageController",
+        "InputControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerInputController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Infested/InfestedAvatars/AncientEventInventory",
+        "MotionControllerType": "/Lotus/Types/Enemies/Infested/InfestedAvatars/ZombieMotionController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "BoneName": "GAME_C1_HIP1",
+            "Type": ""
+        },
+        "UseZDepthReserve": 0,
+        "MorphName:ALERT": "Morphs.Alert",
+        "MorphName:RAGE": "Morphs.Rage",
+        "MorphName:FEAR": "Morphs.Fear",
+        "MorphName:DEAD": "Morphs.Dead",
+        "MorphName:SMUG": "Morphs.Smug",
+        "MorphName:PAIN": "Morphs.Pain",
+        "WaterSimChild": {
+            "Type": "/EE/Types/Engine/WaterSimInjectionTrigger"
+        },
+        "WaterSimParts": [
+            {
+                "BoneName": "GAME_L1_LEG3",
+                "PartSize": 0.25,
+                "RippleIntensity": 1,
+                "CheckForBelowSurface": 0
+            },
+            {
+                "BoneName": "GAME_R1_LEG3",
+                "PartSize": 0.25,
+                "RippleIntensity": 1,
+                "CheckForBelowSurface": 0
+            }
+        ],
+        "AppliesToKillStats": 0,
+        "ShowMiniMapMarker": 0,
+        "ShowLevelInHud": 0,
+        "CodexSecret": 1,
+        "ExcludedFromCodex": 1,
+        "ExcludedFromSimulacrum": 1,
+        "AbilityResistanceData": "/Lotus/Types/Game/LotusAbilityResistanceDatas/AbilityResistanceDataImmuneAll",
+        "FactionResistanceKeyword": "RK_TAU_SENTIENT_FACTION"
+    }
+}

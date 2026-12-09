@@ -1,0 +1,56 @@
+{
+    "parent": "/EE/Types/Npc/NpcAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "TscEsoptrolystAvatar"
+        },
+        "IgnoredByAiDirector": 1,
+        "NeverPauseByAiDirector": 1,
+        "AllowTeleportedByAiDirector": 0,
+        "BehaviorDatabase": [
+            "/EE/Types/Npc/Logic/LogicGraphAction"
+        ],
+        "LogicGraphAction": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "GraphRes": "TscEsoptrolystLogicGraph"
+        },
+        "CustomRunToCoverBehavior": "",
+        "LocomotionController:limitToNav": 1,
+        "LocomotionController:PathingPreferences": {
+            "coverBias": 0,
+            "maxHeight": 3,
+            "avoidanceRadius": 0.75,
+            "dangerRadius": 0.75,
+            "avoidSpeedMultiplier": 1.1,
+            "avoidanceFactor": 0.050000001,
+            "allowedLinkFlags": 17104879
+        },
+        "ViewIdleFov": 90,
+        "IdleVerticalFov": 90,
+        "ViewIdleDistance": 30,
+        "ViewFov": 170,
+        "VerticalFov": 120,
+        "ViewDistance": 120,
+        "DarkVisionSensitivity": [
+            0.5,
+            1
+        ],
+        "AwarenessDecayTime": 20,
+        "TargetLostTime": 10,
+        "TargetLowHealthPercent": 0.30000001,
+        "SuperAlertDecayTime": 600,
+        "ReactionControllerType": "/Lotus/Types/Enemies/Infested/ZombieReactionController",
+        "PerceiverType": "/Lotus/Types/Enemies/Tau/Monolyst/MonolystPerceiver",
+        "SightReactionProbability": 0.80000001,
+        "CoverIllumBias": 0.80000001,
+        "IsCoverUseEnabled": 0,
+        "TargetEvaluatorType": "/Lotus/Types/Enemies/MeleeTargetEvaluator",
+        "MusicWeight": 5
+    }
+}

@@ -1,0 +1,130 @@
+{
+    "parent": "/Lotus/Weapons/Tenno/Grenades/GrenadeProjectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Weapons/Corpus/CrpAirPistol/AirPistolProjMesh.fbx",
+        "OverrideMaterial": [
+            "/EE/Materials/Hidden"
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscLobalyst/TscLobalystBoxProjTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerBoxPrjLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0.70710677,
+                    0,
+                    0.70710677
+                ],
+                "BoneName": "",
+                "Type": "LobalystProjAProjectileDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicAvatarsWalkThroughIgnoreCamera",
+        "ReplicationOverride": "RO_ALWAYS",
+        "AttackData": {
+            "Type": "DT_FREEZE",
+            "Amount": 20,
+            "ProcChance": 0,
+            "ForcedProcs": [
+                "PT_CHILLED",
+                "PT_STUNNED"
+            ]
+        },
+        "ExplosiveAttack": {
+            "Type": "DT_FREEZE",
+            "Amount": 10,
+            "ProcChance": 0,
+            "ForcedProcs": [
+                "PT_CHILLED",
+                "PT_STUNNED"
+            ]
+        },
+        "DamageRadius": 3,
+        "DieEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscLobalyst/TscLobalystProjectileHitFX",
+        "DieSound": "/Lotus/Sounds/Enemies/TauCitySentients/BoxThrower/Abilities/TauCityBoxThrowerBoxExplosion",
+        "IgnoreCollisionsWithSameType": 1,
+        "IgnoreTypes": [
+            "/Lotus/Types/Enemies/TauFornax/Sentients/TscLobalyst/TscLobalystAvatar"
+        ],
+        "VerticalImpulse": 150,
+        "HorizontalImpulse": 300,
+        "Health": 250,
+        "AngleSpeed": [
+            0.5,
+            2
+        ],
+        "KinematicMovement": 1,
+        "HelixSpreadRate": 0,
+        "KinematicInitialSpeed": 17,
+        "KinematicMaxSpeed": 17,
+        "KinematicGravity": 1,
+        "KinematicGravityMultiplier": 0.80000001,
+        "KinematicRestitution": 0,
+        "KinematicRestitutionParallel": 0,
+        "KinematicBulletRaycast": 0,
+        "KinematicSpinRate": [
+            0,
+            10,
+            0
+        ],
+        "ProjectileReplication": "REPLICATED",
+        "FaceVelocity": 1,
+        "KinematicIgnoredTypes": [
+            "/Lotus/Types/Enemies/TauFornax/Sentients/TscLobalyst/TscLobalystAvatar"
+        ]
+    }
+}

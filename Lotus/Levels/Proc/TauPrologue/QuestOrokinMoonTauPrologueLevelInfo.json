@@ -95,6 +95,7 @@
             "Function": "InitializeWithAIXpPool",
             "_MusicSequencerType": "",
             "_RandomMusicSequencerType": [],
+            "_DisableRegionalMusic": 0,
             "_hasDayNightCycle": 0,
             "_alwaysDay": 0,
             "_alwaysNight": 0,
@@ -117,6 +118,9 @@
             "_useCustomCrateSpawning": 0,
             "_customCrateCap": 50,
             "_customCrateChance": 0.25,
+            "_useDynamicResourceCrateWeights": 0,
+            "_resourceCrateDistanceTagsUncommon": [],
+            "_resourceCrateWeightFlattenThreshold": 0,
             "_barrelTypes": [
                 "/Lotus/Objects/OrokinExplodingBarrel"
             ],
@@ -165,6 +169,9 @@
             "_syndicatePickupTypes": [],
             "_syndicatePickupCount": 6,
             "_syndicateGuaranteedPickupTypes": [],
+            "_syndicatePickupSpawnWeights": [
+                0
+            ],
             "_ultraRareLootWaypointType": "/Lotus/Types/LevelObjects/UltraRareLootCrateWaypoint",
             "_ultraRareCrateType": "/Lotus/Types/PickUps/UltraRareOrokinLootCrate",
             "_altUltraRareCrateType": "",
@@ -178,13 +185,15 @@
             "_disableLockers": 0,
             "_disableCrateLootDrops": 0,
             "_isOpenSpace": 0,
-            "_isArchwingMission": 0
+            "_isArchwingMission": 0,
+            "_voidTearScriptType": "/Lotus/Types/Game/ScriptTriggers/VoidTearScriptTrigger"
         },
         "OnLocalAvatarCreatedScript": {
             "Script": "/Lotus/Scripts/ProceduralLevel.lua",
             "Function": "InitializeMusic",
             "_MusicSequencerType": "",
             "_RandomMusicSequencerType": [],
+            "_DisableRegionalMusic": 0,
             "_hasDayNightCycle": 0,
             "_alwaysDay": 0,
             "_alwaysNight": 0,
@@ -205,6 +214,9 @@
             "_useCustomCrateSpawning": 0,
             "_customCrateCap": 50,
             "_customCrateChance": 0.25,
+            "_useDynamicResourceCrateWeights": 0,
+            "_resourceCrateDistanceTagsUncommon": [],
+            "_resourceCrateWeightFlattenThreshold": 0,
             "_barrelTypes": [],
             "_barrelProbability": [
                 1
@@ -251,6 +263,9 @@
             "_syndicatePickupTypes": [],
             "_syndicatePickupCount": 6,
             "_syndicateGuaranteedPickupTypes": [],
+            "_syndicatePickupSpawnWeights": [
+                0
+            ],
             "_ultraRareLootWaypointType": "",
             "_ultraRareCrateType": "",
             "_altUltraRareCrateType": "",
@@ -264,7 +279,8 @@
             "_disableLockers": 0,
             "_disableCrateLootDrops": 0,
             "_isOpenSpace": 0,
-            "_isArchwingMission": 0
+            "_isArchwingMission": 0,
+            "_voidTearScriptType": "/Lotus/Types/Game/ScriptTriggers/VoidTearScriptTrigger"
         },
         "WeatherAutoChild": {
             "Type": "/Lotus/Fx/Levels/Orokin/OrokinWeatherAttach"

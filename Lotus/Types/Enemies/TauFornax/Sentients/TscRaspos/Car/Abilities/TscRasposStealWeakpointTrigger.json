@@ -1,0 +1,50 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "Shape": "VES_SPHERE",
+        "Radius": 1.75,
+        "DebugColor": [
+            222,
+            0,
+            0,
+            255
+        ],
+        "AcceptType": "/Lotus/Types/Player/LotusOperatorAvatar",
+        "OnlyCountPlayerControlledAvatars": 1,
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "TscRasposCarStealFrame.lua",
+                    "Function": "DecoWeakPointDashed",
+                    "_projectileType": "",
+                    "_projectileTelegraphType": "",
+                    "_armTime": 2.5,
+                    "_warningFlashes": 3,
+                    "_monitorVolumeType": "",
+                    "_auraDeco": "",
+                    "_startupVFX": "",
+                    "_startingRadius": 1,
+                    "_maxRadius": 10,
+                    "_chargeUpRate": 3,
+                    "_collapseRate": 1,
+                    "_lifespan": 15,
+                    "_pushedAwayAnim": "",
+                    "_stationaryAnim": "",
+                    "_beamType": "",
+                    "_childBeamType": "",
+                    "_weakPointHelperType": "",
+                    "_bryskoDecoType": "",
+                    "_frameStealCameraType": "",
+                    "_returnHelper": "",
+                    "_snapInVFX": "",
+                    "_snapInAnim": "",
+                    "_snapEndVFX": "",
+                    "_snapOutBank": "",
+                    "_hideTeleportFX": ""
+                }
+            }
+        ]
+    }
+}

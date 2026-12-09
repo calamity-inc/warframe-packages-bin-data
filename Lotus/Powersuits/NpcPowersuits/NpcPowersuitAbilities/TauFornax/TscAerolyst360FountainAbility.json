@@ -1,0 +1,40 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscAerolyst360Fountain.lua",
+            "Function": "ActivateAbility",
+            "_fireAnim": "/Lotus/Animations/Sentient/Aerolyst/ProjectileFountain_anim.fbx",
+            "_chargeSound": "",
+            "_castSound": "",
+            "_chargeCastFxType": "",
+            "_castFxType": "",
+            "_projType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscAerolyst/AerolystAccessories/TscAerolystDoubleMiniProjectile",
+            "_spawnFxType": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystVolley360BurstStreaks",
+            "_fountainNumProj": 24,
+            "_fountainRadius": 1.5,
+            "_range": 50
+        },
+        "CooldownDuration": 6,
+        "ActivationXP": 0,
+        "TurnToTarget": 1,
+        "SoundEvents": [
+            {
+                "EventName": "SFXSentAerolystFountainCharge",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystFountainCharge",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXSentAerolystFountainEnd"
+            },
+            {
+                "EventName": "SFXSentAerolystFountainCast",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystFountainCast",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXSentAerolystFountainEnd"
+            }
+        ]
+    }
+}

@@ -1,0 +1,117 @@
+{
+    "parent": "/Lotus/Types/Game/WarframeEnergyCosmeticEnhancer",
+    "data": {
+        "Rarity": "RARE",
+        "MarketMode": "MM_HIDDEN",
+        "LocalizeTag": "/Lotus/Language/Arcanes/EnergyPickupIncreaseMaxEnergyName",
+        "LocalizeDescTag": "",
+        "StatusDescTag": "/Lotus/Language/Buffs/EnergyPickupIncreaseMaxEnergyBuffDesc",
+        "Icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauA.png",
+        "ExcludeFromCodex": 0,
+        "ExtraUpgrades": [
+            {
+                "UpgradeType": "GAMEPLAY_FREE_REVIVE_COUNT",
+                "OperationType": "ADD",
+                "Value": 1,
+                "DamageType": "DT_ANY",
+                "AutoType": 0,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 0,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ApplyUpgradesByDefault": 0,
+        "FusionLimit": "QA_HIGH",
+        "Script": {
+            "Script": "PickupEnergyIncreaseMaxEnergy.lua",
+            "Function": "ApplyUpgrade",
+            "_energyIncreasePerOrb": [
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+            ],
+            "_energyIncreaseCapacity": [
+                100,
+                200,
+                300,
+                400,
+                500,
+                600
+            ]
+        },
+        "UnappliedScript": {
+            "Script": "PickupEnergyIncreaseMaxEnergy.lua",
+            "Function": "RemoveUpgrade",
+            "_energyIncreasePerOrb": [
+                1,
+                1,
+                2,
+                2,
+                3,
+                3
+            ],
+            "_energyIncreaseCapacity": [
+                100,
+                200,
+                300,
+                400,
+                500,
+                600
+            ]
+        },
+        "EnhancementTag": "/Lotus/Language/Upgrades/EnergyPickupIncreaseMaxEnergyDesc",
+        "EnhancementTagLocScript": {
+            "Script": "PickupEnergyIncreaseMaxEnergy.lua",
+            "Function": "GetDescriptionInfo",
+            "_energyIncreasePerOrb": [
+                2,
+                4,
+                6,
+                8,
+                10,
+                12
+            ],
+            "_energyIncreaseCapacity": [
+                100,
+                200,
+                300,
+                400,
+                500,
+                600
+            ]
+        },
+        "UpgradeChance": 1,
+        "DurationScalesWithRank": 0,
+        "ChanceScalesWithRank": 0,
+        "MaxConditionalStacks": 255,
+        "PlayEffect": 0,
+        "ConditionalUpgrades": [
+            "OnEnergyPickupCondition"
+        ],
+        "ConditionTag": "/Lotus/Language/Upgrades/OnEnergyPickupCondition_Description",
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/ArcaneBuffs/ArcaneTauABuff.png",
+        "ShowConditionalUpgradeBuffNotification": 0,
+        "IsInfinite": 1,
+        "BaseDistillPointValue": 20
+    }
+}

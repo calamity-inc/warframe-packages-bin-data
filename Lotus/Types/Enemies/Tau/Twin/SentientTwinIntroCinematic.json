@@ -1,0 +1,73 @@
+{
+    "parent": "/Lotus/Types/Game/LotusCinematic",
+    "data": {
+        "AnimationScene": "/Lotus/Animations/RemasterCinematics/Tau/BossFightIntro_cin.fbx",
+        "AnimationName": "CinematicCamera",
+        "CinematicFOV": [
+            {
+                "EventId": 0,
+                "Key": [
+                    "BossFightIntro_cin.fbx",
+                    0
+                ],
+                "Snap": 0,
+                "Speed": 2,
+                "FOV": 38.318428
+            }
+        ],
+        "Scenes": [
+            "/Lotus/Animations/RemasterCinematics/Tau/BossFightIntro_cin.fbx"
+        ],
+        "StopAction": "SA_NONE",
+        "HorizontalFOVHack": 1,
+        "AllowAvatarsAsActors": 1,
+        "CrossFadeIn": {
+            "CrossFade": "CF_BLACK",
+            "CrossFadeTime": 0.46755701
+        },
+        "PlayerAnimName": "Brysko",
+        "InterpolateToGameCameraRelativeToAvatar": 0,
+        "InterpolateToGameCameraTime": 0.5,
+        "PreserveAvatarPositions": 1,
+        "AllowPlayingWithAvatarsDead": 1,
+        "PrepareScript": {
+            "Script": "SentientTwinArenaScript.lua",
+            "Function": "PrepareBossIntroCinematic",
+            "_twinPhase1AgentType": "",
+            "_twinPhase2AgentType": "",
+            "_twinPhase1AgentTypeHardMode": "",
+            "_twinPhase2AgentTypeHardMode": "",
+            "_twinPhase1TopAgentType": "",
+            "_twinPhase1TopAvatarType": "",
+            "_twinPhase1BottomAgentType": "",
+            "_twinPhase1BottomAvatarType": "",
+            "_transmissionSet": "",
+            "_bossIntroCinAnimationName": "Twins",
+            "_playerIntroCinAnimationName": "Brysko",
+            "_bossTransitionCinAnimationName": "",
+            "_playerTransitionCinAnimationName": "",
+            "_twinTeleportFxTop": "",
+            "_twinTeleportFxBottom": "",
+            "_bossFactionSym": "Sentient",
+            "_twinPhase1HealthThresholdAdds": 0.60000002,
+            "_twinPhase1HealthThresholdRivalry": 0.30000001,
+            "_healthMultipliersPerPlayer": [
+                1,
+                1.33,
+                1.66,
+                2
+            ],
+            "_healthMultipliersPerPlayerSteelPathOnly": [
+                1,
+                1.33,
+                1.66,
+                2
+            ],
+            "_lowerBodyHeadCloth": "/Lotus/Characters/Sentient/Tau/Docks/Twins/Cloth/TauTwinLowerHeadSkelClothEx"
+        },
+        "ValidBossAvatarTypes": [
+            "SentientTwinPackAvatar"
+        ],
+        "DoZoneCheck": 1
+    }
+}

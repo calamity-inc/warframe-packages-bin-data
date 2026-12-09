@@ -1,0 +1,94 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "AlphaScale",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.5
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 12
+            },
+            {
+                "name": "Hardness",
+                "type": "Float",
+                "slot": -1,
+                "value": 2
+            }
+        ],
+        "HasLifeSpan": 0,
+        "Life": [
+            1,
+            1
+        ],
+        "Size": [
+            0.69999999,
+            1
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.85000002
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "SpewCount": [
+            8,
+            8
+        ],
+        "Material": "/Lotus/Fx/Levels/Settlement/FallingWaterSplashPMat",
+        "ColorMin": [
+            128,
+            135,
+            94,
+            255
+        ],
+        "ColorMax": [
+            162,
+            170,
+            129,
+            255
+        ],
+        "RandOrientation": 1,
+        "Spin": [
+            -0.0070000002,
+            0.0070000002
+        ],
+        "FadeInOut": [
+            0.1,
+            0.69999999
+        ],
+        "EyeFadeDist": 7,
+        "InvertEyeFadeDist": 1,
+        "NozzleDev": 0.5,
+        "NozzleBox": [
+            0.15000001,
+            0.15000001,
+            0
+        ],
+        "Speed": [
+            0.55000001,
+            0.60000002
+        ],
+        "Drag": 1.5,
+        "Mass": [
+            0.15000001,
+            0.15000001
+        ]
+    }
+}

@@ -1,0 +1,243 @@
+{
+    "parent": "/Lotus/Types/Game/LotusNpcAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Mafia/Juggernaut/JuggernautUpperOrigin_skel.fbx",
+        "MeshScale": 0.44999999,
+        "OverrideMaterial": [
+            "",
+            "/Lotus/Characters/Guild/FlyingDrone/OspreyTintOrokin"
+        ],
+        "RootMotionChannel": "GAME_C1_ROOT",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    -0.40000001,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "BoneName": "GAME_L1_ARM3",
+                "Type": "/Lotus/Fx/Grineer/Drone/AttackDroneJet",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0.40000001,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    -0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "BoneName": "GAME_R1_ARM3",
+                "Type": "/Lotus/Fx/Grineer/Drone/AttackDroneJet",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_L1_ARM3",
+                "Type": "/Lotus/Fx/Grineer/Drone/AttackDroneTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_R1_ARM3",
+                "Type": "/Lotus/Fx/Grineer/Drone/AttackDroneTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystDroneLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/EsoptrolystDroneHoverFX",
+                "Chance": 0,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/Lotus/Types/Enemies/Corpus/Drones/DroneAvatars/DroneHover",
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/Enemies/TauSentientCityEnemiesUtil.lua",
+            "Function": "RainCheck",
+            "_rainCheckDelay": 1,
+            "_rainNetVarName": "IsRaining",
+            "_netVarValue": 1,
+            "_rainEnemyEnhacement": "/Lotus/Types/Enemies/TauFornax/Sentients/SentientFornaxRainEnhancement",
+            "_zoneAttribsRainCovered": "/Lotus/Levels/TauFornax/Templates/TauFornaxInteriorZoneAttribs",
+            "_normalSoundState": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscEsoptrolyst/TscEsoptrolystEMaster",
+            "_isRainingSoundState": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscEsoptrolyst/TscEsoptrolystRainMaster",
+            "_rainEnrageSound": "",
+            "_rainHeatMeleeWeapon": "",
+            "_decoAgentType": "",
+            "_rainEnrageAnimation": "",
+            "_rainEnrageVFX": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientEnemyRainStartFX",
+            "_enrageAnimEventToWaitFor": "",
+            "_rainEnrageDowntime": 3,
+            "_needTriggeredAnimation": 1,
+            "_rainActiveDelay": [
+                0,
+                4
+            ],
+            "_recastRainCheck": 1,
+            "_decoSleepAnim": "",
+            "_decoSpawnAnim": "",
+            "_animEventToWaitFor": "",
+            "_spawnOffset": [
+                0,
+                0.050000001,
+                0
+            ],
+            "_needTrigger": 1,
+            "_triggerSearchRange": 10,
+            "_rainFaction": "",
+            "_abilityType": "",
+            "_abilityCooldownDelay": 0,
+            "_summulystRainRightWeapon": "",
+            "_summulystRainLeftWeapon": "",
+            "_esoptrolystSpawnAnim": "",
+            "_esoptrolystSpawnSound": "",
+            "_esoptrolystCrashTrailType": "",
+            "_esoptrolystCrashFxType": "",
+            "_esoptrolystCrashAnimEvent": "",
+            "_useBossBar": 0
+        },
+        "ReplicaRunScriptInstance": 1,
+        "EyeOffset": [
+            0,
+            0.5,
+            0
+        ],
+        "InputFilter": "/EE/Types/Input/HaydenInputFilter",
+        "Faction": "TauSentient",
+        "LocTag": "/Lotus/Language/TauMafia/TscEsoptrolystDroneHeadName",
+        "ShortDesc": "/Lotus/Language/TauMafia/TscEsoptrolystDroneHeadDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/EsoptrolystADrone.png",
+        "MaxHealth": 5000,
+        "AnimControllerType": "EsoptrolystDroneAnimTreeController",
+        "CameraControllerType": "/EE/Types/DefaultAvatar/DefaultCamera",
+        "DamageControllerType": "TscEsoptrolystDroneDamageController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Corpus/Drones/DroneAvatars/DroneInventoryController",
+        "MotionControllerType": "/Lotus/Types/Enemies/Corpus/Drones/DroneAvatars/DroneMotionController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                0.75,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0.70710677,
+                0.70710677
+            ],
+            "Type": "HitProxies/TscEsoptrolystDroneFullbody"
+        },
+        "SoundEvents": [
+            {
+                "EventName": "SFXJuggernautDroneTurn",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystDroneTurn",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "KillXPReward": 200,
+        "AiDirEncounterScore": 150,
+        "UINameAttachOffset": [
+            0,
+            2.75,
+            0
+        ],
+        "AbilityResistanceData": "/Lotus/Types/Game/LotusAbilityResistanceDatas/AbilityResistanceDataImmuneAll",
+        "SoundStateContainer": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystDroneVocalSoundStateContainer",
+        "StateSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystDroneVocal"
+    }
+}

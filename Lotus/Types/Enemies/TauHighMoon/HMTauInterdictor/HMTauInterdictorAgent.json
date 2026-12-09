@@ -1,0 +1,33 @@
+{
+    "parent": "/Lotus/Types/Enemies/Corpus/Drones/AIWeek/ShieldDroneAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "HMTauInterdictorAvatar",
+            "EXIMUS": ""
+        },
+        "NewAdditionalInventory": [
+            {
+                "item": "HMTauInterdictorPowerSuit",
+                "forceEquip": 1,
+                "hand": "MAIN_HAND"
+            }
+        ],
+        "IgnoredByAiDirector": 1,
+        "SuicideOffNavAndHidden": 0,
+        "BehaviorDatabase": [
+            "/EE/Types/Npc/Logic/LogicGraphAction"
+        ],
+        "LogicGraphAction": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "GraphRes": "HMInterdictorLogicGraph"
+        },
+        "TargetEvaluatorType": "/EE/Types/Npc/UtilityTargetEvaluator",
+        "IsProxyAgent": 1
+    }
+}

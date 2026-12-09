@@ -3,25 +3,33 @@
     "data": {
         "Blend": "BLEND_ALPHA",
         "CUBEMAP": "ZONE_MAP",
-        "DIFFUSE_MAP": 0,
-        "FRESNEL": 0,
         "DISABLE_FOG": 1,
         "ROUGHNESS_MAP": 1,
         "USE_ZONE_TINT": 1,
-        "PS:EnviroAtten": 0.5,
+        "EXPOSURE_SCALED_REFLECTION": 1,
+        "DISABLE_SSR": 1,
+        "PS:EnviroAtten": 1,
         "PS:DiffuseColor": [
-            0.0018,
-            0.0017,
-            0.0022,
+            0,
+            0,
+            0,
+            1
+        ],
+        "PS:SpecularColor": [
+            0.024,
+            0.024,
+            0.024,
             1
         ],
         "PS:TintColor": [
-            0.23999999,
-            0.23999999,
-            0.23999999,
+            0.15000001,
+            0.15000001,
+            0.15000001,
             1
         ],
-        "PS:AlphaAtten": 0.40000001,
+        "PS:AlphaAtten": 0.5,
+        "PS:FresnelPower": 1,
+        "TX:DiffuseMap": "/Lotus/Objects/Lasria/Textures/LASxVehicleGlass_d.png",
         "TX:NormalMap": "/EE/Materials/Defaults/Textures/Blank_n.png",
         "TX:RoughnessMap": "/Lotus/Objects/Lasria/Textures/LASxVehicleGlass_r.png",
         "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Glass"

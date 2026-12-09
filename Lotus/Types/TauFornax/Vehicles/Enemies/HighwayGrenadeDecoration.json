@@ -1,0 +1,81 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "PhysicsSleep": 0,
+        "Mesh": "/Lotus/Weapons/Tenno/Archwing/Primary/LaunchGrenade/ArchLaunchGrenadeProjectileMirrored.fbx",
+        "MeshScale": 20,
+        "DeadParentInheritanceRule": "INHERIT",
+        "AttachmentDeformerType": "NONE",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/Grenades/FragmentationGrenadeTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 0,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/GrenadeLauncher/LauncherMuzzleFlash",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTriggerIgnoreCamera",
+        "OnlyRegisterBounds": 1,
+        "IgnoreParentScale": 1,
+        "ScriptInstance": {
+            "Script": "HighwayGrenadeAbility.lua",
+            "Function": "GrenadeProjectile",
+            "_driveAheadDistance": 50,
+            "_fakeGrenadeDeco": "",
+            "_grenadeProjType": "",
+            "_triggerHorizontal": "",
+            "_triggerVertical": "",
+            "_explosionSound": "",
+            "_windupTime": 2,
+            "_teamCooldown": 5,
+            "_triggerRadius": 10,
+            "_warmupTime": 4,
+            "_closeDistance": 10,
+            "_grenadeDetonateFx": "HighwayGrenadeDetonationFx",
+            "_explosionCount": 3,
+            "_shockwaveFxType": "",
+            "_detonatePlayerAttach": "",
+            "_beamType": "/Lotus/Fx/Levels/Tau/SentientCity/Quest/TauHighwayColumnEnergyGrenadeBeam",
+            "_shellType": "HighwayGrenadeAreaShellDeco"
+        },
+        "ReplicationOverride": "RO_ALWAYS"
+    }
+}

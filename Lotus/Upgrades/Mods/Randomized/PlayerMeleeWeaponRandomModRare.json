@@ -65,7 +65,7 @@
                         "Upgrade": {
                             "UpgradeType": "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
                             "OperationType": "STACKING_MULTIPLY",
-                            "Value": 0.0133,
+                            "Value": 0.02,
                             "DamageType": "DT_PUNCTURE",
                             "AutoType": 1,
                             "ValidType": "",
@@ -96,7 +96,7 @@
                         "Upgrade": {
                             "UpgradeType": "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
                             "OperationType": "STACKING_MULTIPLY",
-                            "Value": 0.066500001,
+                            "Value": 0.1,
                             "DamageType": "DT_PUNCTURE",
                             "AutoType": 0,
                             "ValidType": "/Lotus/Weapons/Infested/InfestedLich/Melee/InfestedHammer/InfLichHammerWeapon",
@@ -146,7 +146,7 @@
                         "Upgrade": {
                             "UpgradeType": "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
                             "OperationType": "STACKING_MULTIPLY",
-                            "Value": 0.0133,
+                            "Value": 0.02,
                             "DamageType": "DT_IMPACT",
                             "AutoType": 1,
                             "ValidType": "",
@@ -177,7 +177,7 @@
                         "Upgrade": {
                             "UpgradeType": "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
                             "OperationType": "STACKING_MULTIPLY",
-                            "Value": 0.066500001,
+                            "Value": 0.1,
                             "DamageType": "DT_IMPACT",
                             "AutoType": 0,
                             "ValidType": "/Lotus/Weapons/Infested/InfestedLich/Melee/InfestedHammer/InfLichHammerWeapon",
@@ -227,7 +227,7 @@
                         "Upgrade": {
                             "UpgradeType": "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
                             "OperationType": "STACKING_MULTIPLY",
-                            "Value": 0.0133,
+                            "Value": 0.02,
                             "DamageType": "DT_SLASH",
                             "AutoType": 1,
                             "ValidType": "",
@@ -258,7 +258,7 @@
                         "Upgrade": {
                             "UpgradeType": "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
                             "OperationType": "STACKING_MULTIPLY",
-                            "Value": 0.066500001,
+                            "Value": 0.1,
                             "DamageType": "DT_SLASH",
                             "AutoType": 0,
                             "ValidType": "/Lotus/Weapons/Infested/InfestedLich/Melee/InfestedHammer/InfLichHammerWeapon",
@@ -1373,8 +1373,8 @@
                 "CanBeBuff": 1,
                 "CurseRestrictions": [],
                 "CanBeCurse": 0,
-                "LocalizePrefixTag": "/Lotus/Language/Omega/MeleeComboGainBonusPrefix",
-                "LocalizeSuffixTag": "/Lotus/Language/Omega/MeleeComboGainBonusSuffix",
+                "LocalizePrefixTag": "/Lotus/Language/Omega/ChannelingDamagePrefix",
+                "LocalizeSuffixTag": "/Lotus/Language/Omega/ChannelingDamageSuffix",
                 "IsAdvancedTrait": 1
             },
             {
@@ -1419,8 +1419,8 @@
                 "CanBeBuff": 1,
                 "CurseRestrictions": [],
                 "CanBeCurse": 0,
-                "LocalizePrefixTag": "/Lotus/Language/Omega/MeleeComboGainBonusPrefix",
-                "LocalizeSuffixTag": "/Lotus/Language/Omega/MeleeComboGainBonusSuffix",
+                "LocalizePrefixTag": "/Lotus/Language/Omega/ChannelingEfficiencyPrefix",
+                "LocalizeSuffixTag": "/Lotus/Language/Omega/ChannelingEfficiencySuffix",
                 "IsAdvancedTrait": 1
             },
             {
@@ -1465,8 +1465,8 @@
                 "CanBeBuff": 1,
                 "CurseRestrictions": [],
                 "CanBeCurse": 0,
-                "LocalizePrefixTag": "/Lotus/Language/Omega/MeleeComboGainBonusPrefix",
-                "LocalizeSuffixTag": "/Lotus/Language/Omega/MeleeComboGainBonusSuffix",
+                "LocalizePrefixTag": "/Lotus/Language/Omega/ParryAnglePrefix",
+                "LocalizeSuffixTag": "/Lotus/Language/Omega/ParryAngleSuffix",
                 "IsAdvancedTrait": 1
             },
             {
@@ -1511,8 +1511,8 @@
                 "CanBeBuff": 1,
                 "CurseRestrictions": [],
                 "CanBeCurse": 0,
-                "LocalizePrefixTag": "/Lotus/Language/Omega/MeleeComboGainBonusPrefix",
-                "LocalizeSuffixTag": "/Lotus/Language/Omega/MeleeComboGainBonusSuffix",
+                "LocalizePrefixTag": "/Lotus/Language/Omega/SlamDamagePrefix",
+                "LocalizeSuffixTag": "/Lotus/Language/Omega/SlamDamageSuffix",
                 "IsAdvancedTrait": 1
             },
             {
@@ -2070,6 +2070,11 @@
                 "Attenuation": 1.2
             },
             {
+                "ItemType": "/Lotus/Powersuits/Brysko/Hound/BryskoHoundWeapon",
+                "Rarity": "COMMON",
+                "Attenuation": 1.2
+            },
+            {
                 "ItemType": "/Lotus/Powersuits/Excalibur/DoomSword",
                 "Rarity": "NONE",
                 "Attenuation": 1.2
@@ -2560,6 +2565,16 @@
                 "Attenuation": 1.2
             },
             {
+                "ItemType": "/Lotus/Weapons/Sentients/SentEntBryskoFists/SentEntBryskoFistWeaponPlayer",
+                "Rarity": "COMMON",
+                "Attenuation": 1.2
+            },
+            {
+                "ItemType": "/Lotus/Weapons/Sentients/SentEntTonfa/SentEntTonfaWeapon",
+                "Rarity": "COMMON",
+                "Attenuation": 1.2
+            },
+            {
                 "ItemType": "/Lotus/Weapons/Sentients/SentJointedScythe/SentJointedScytheWeapon",
                 "Rarity": "COMMON",
                 "Attenuation": 1.2
@@ -2638,6 +2653,11 @@
                 "ItemType": "/Lotus/Weapons/Tenno/Melee/Axe/PrimeVorunaAxeWeapon",
                 "Rarity": "NONE",
                 "Attenuation": 1.2
+            },
+            {
+                "ItemType": "/Lotus/Weapons/Tenno/Melee/Axe/SWIgnakkHeavyBladeWeapon",
+                "Rarity": "NONE",
+                "Attenuation": 1.35
             },
             {
                 "ItemType": "/Lotus/Weapons/Tenno/Melee/Axe/WolfFrameAxeWeapon",
@@ -3206,6 +3226,11 @@
             },
             {
                 "ItemType": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeTatsu/PrimeTatsuWeapon",
+                "Rarity": "NONE",
+                "Attenuation": 1.2
+            },
+            {
+                "ItemType": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeVitrica/PrimeVitrica",
                 "Rarity": "NONE",
                 "Attenuation": 1.2
             },

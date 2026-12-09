@@ -1,0 +1,124 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "SharpenSH": 1,
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/Dandy/SentientNPCDandy_skel.fbx",
+        "MotionBlurred": 1,
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "Tag": "TauCivilian",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/TauFornax/TauCiviliansUtil.lua",
+            "Function": "DestroySelfWhenNotInNightwalk",
+            "_decoCowerAnims": [],
+            "_distanceToCowerSquared": 225,
+            "_distToCowerSquaredFromMelee": 16,
+            "_fleeArrivalDistSqr": 4,
+            "_fleeChance": 20,
+            "_fleePointsTag": "FLEE_TAG_POINT",
+            "_fleeMoveSpeed": 7,
+            "_fleeAnimRate": 0.89999998,
+            "_fleeMoveSpeedVariancePercent": 10,
+            "_fleeTurnRadiusAmount": 5.5,
+            "_fleeRunForwardAnim": "",
+            "_fleePathMaxVariationPerPoint": 0.75,
+            "_zoneAttribsRainCovered": "/Lotus/Levels/TauFornax/Templates/TauFornaxInteriorZoneAttribs",
+            "_rainFaction": "",
+            "_rainActiveDelay": [
+                0,
+                4
+            ],
+            "_decoSleepAnim": "",
+            "_decoTransitionToRainAgentAnim": "",
+            "_animEventToWaitFor": "",
+            "_decoAgentType": "",
+            "_spawnOffset": [
+                0,
+                0.050000001,
+                0
+            ],
+            "_disableRainTransition": 0,
+            "_neverDestroy": 0
+        },
+        "SurvivesMigration": 1,
+        "SoundEvents": [
+            {
+                "EventName": "SFXTscBloomHeadJunkieCowerA",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityBloomHeadJunkieCower",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBloomHeadWaveFast",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityBloomHeadWaveFast",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBloomHeadIdleMovement",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityBloomHeadIdleMovment",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTscBloomHeadAddictMovement",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityBloomHeadMovement",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "LocTag": "/Lotus/Language/TauMafia/TscAddictDandyName",
+        "LongDesc": "/Lotus/Language/TauMafia/TscAddictDandyDesc",
+        "AmbientAnimation": "/Lotus/Animations/Tau/Addicts/DaisyIdle01_anim.fbx",
+        "StartHidden": 1,
+        "StopSoundOnInvisible": 1,
+        "ContactMinImpactForce": 1.2,
+        "DamageMultipliers": {
+            "DT_CINEMATIC": 100,
+            "DT_ANY": 0.1
+        },
+        "HitTypeMultipliers": {
+            "DHT_NONE": 0.1,
+            "DHT_TRACE": 0.1,
+            "DHT_PROJECTILE": 0.1,
+            "DHT_MELEE": 0.1,
+            "DHT_RADIAL": 0.1,
+            "DHT_SCRIPT": 0.1,
+            "DHT_LINK": 0.1,
+            "DHT_DOT": 0.1
+        },
+        "CanDie": 0,
+        "RemoveOnDestroy": 1,
+        "IgnoreDamageFromCreatorFaction": 1,
+        "IgnoreDamageFromParentFaction": 1,
+        "IgnoreDamageFromFriendlyFactions": 1,
+        "CanBeTargetted": 0,
+        "NeedsHeadTracking": 1,
+        "HeadBone": "GAME_C1_HEAD1",
+        "Neck1Bone": "GAME_C1_NECK1",
+        "Neck2Bone": "GAME_C1_NECK2",
+        "HeadTrackSpeed": 0.15000001,
+        "HeadClampMin": [
+            -45,
+            -30,
+            0
+        ],
+        "HeadClampMax": [
+            45,
+            30,
+            0
+        ],
+        "HeadTrackBlendWeight": 0.80000001,
+        "HeadTrackNeck1BoneWeight": 0.30000001,
+        "HeadTrackNeck2BoneWeight": 0.15000001,
+        "HeadTrackHeadBoneWeight": 0.55000001,
+        "HeadTrackingDistanceSqr": 100
+    }
+}

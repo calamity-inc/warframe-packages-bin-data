@@ -1,0 +1,154 @@
+{
+    "parent": "/Lotus/Types/Game/LotusNpcAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/Dandy/Dandy_skel.fbx",
+        "MeshScale": 1.25,
+        "UseParentAnimState": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE3",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientSparkDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Fx/SpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerWalk",
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/Enemies/TauSentientCityEnemiesUtil.lua",
+            "Function": "RainCheck",
+            "_rainCheckDelay": 1,
+            "_rainNetVarName": "IsRaining",
+            "_netVarValue": 1,
+            "_rainEnemyEnhacement": "/Lotus/Types/Enemies/TauFornax/Sentients/SentientFornaxRainEnhancement",
+            "_zoneAttribsRainCovered": "/Lotus/Levels/TauFornax/Templates/TauFornaxInteriorZoneAttribs",
+            "_normalSoundState": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscAddict/TscAddictRainMaster",
+            "_isRainingSoundState": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscAddict/TscAddictRainMaster",
+            "_rainEnrageSound": "",
+            "_rainHeatMeleeWeapon": "",
+            "_decoAgentType": "",
+            "_rainEnrageAnimation": "",
+            "_rainEnrageVFX": "",
+            "_enrageAnimEventToWaitFor": "",
+            "_rainEnrageDowntime": 3,
+            "_needTriggeredAnimation": 1,
+            "_rainActiveDelay": [
+                0,
+                4
+            ],
+            "_recastRainCheck": 1,
+            "_decoSleepAnim": "",
+            "_decoSpawnAnim": "",
+            "_animEventToWaitFor": "",
+            "_spawnOffset": [
+                0,
+                0.050000001,
+                0
+            ],
+            "_needTrigger": 1,
+            "_triggerSearchRange": 10,
+            "_rainFaction": "",
+            "_abilityType": "",
+            "_abilityCooldownDelay": 0,
+            "_summulystRainRightWeapon": "",
+            "_summulystRainLeftWeapon": "",
+            "_esoptrolystSpawnAnim": "",
+            "_esoptrolystSpawnSound": "",
+            "_useBossBar": 0
+        },
+        "EyeOffset": [
+            0,
+            1.75,
+            0
+        ],
+        "CrouchOffset": [
+            0,
+            1.1,
+            0
+        ],
+        "Faction": "RainMad",
+        "LocTag": "/Lotus/Language/TauMafia/TscAddictDandyName",
+        "ShortDesc": "/Lotus/Language/TauMafia/TscAddictDandyDesc",
+        "MaxHealth": 50,
+        "DefaultThreatLevel": -5,
+        "AnimControllerType": "TscAddictAnimTreeController",
+        "CameraControllerType": "/Lotus/Types/Player/CameraController",
+        "ClimbControllerType": "/Lotus/Types/Player/TennoClimbController",
+        "WallSlideControllerType": "/Lotus/Types/Player/TennoWallSlideController",
+        "DamageControllerType": "TscAddictADamageController",
+        "GameActionControllerType": "/Lotus/Types/Player/TennoGameActionController",
+        "InputControllerType": "/Lotus/Types/Player/InputController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/TennoReplicants/SpectreInventoryController",
+        "MotionControllerType": "/Lotus/Types/Player/TennoMotion",
+        "RaycastProxy": {
+            "Type": "HitProxies/AddictsFullBody"
+        },
+        "CollisionProxy": {
+            "Type": "/EE/Types/Physics/FullBodyCollision"
+        },
+        "UseZDepthReserve": 0,
+        "PreDeathAnimEvent": "None",
+        "SoundEvents": [
+            {
+                "EventName": "SFXAddictMelee",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Vulchie/Melee/TscVulchieMeleeWhoosh",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXAddictBlackRainTransform",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Common/BlackRain/TscSntBlackRainTransform",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "ReviveTime": 10,
+        "ExcludedFromCodex": 1,
+        "PlayerAvatarType": 1,
+        "DisarmAction": "DA_REACTION_ANIM_ONLY",
+        "ReactionAnims": "/Lotus/Types/Game/ReactionAnims/HumanoidReactionAnims",
+        "SoundStateContainer": "/Lotus/Sounds/Dialog/Barks/EnemyBarkLogicCommon/EnemySoundStateContainersCommon/EnemySoundStateContainerCommon",
+        "StateSound": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscAddict/TscAddictRainMaster"
+    }
+}

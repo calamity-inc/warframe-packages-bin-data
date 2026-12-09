@@ -1,0 +1,104 @@
+{
+    "parent": "/EE/Types/Engine/LevelInfo",
+    "data": {
+        "PostProcessInfo": {
+            "targetExposure": 0.015,
+            "useExposureEVCurve": 1,
+            "exposureCurveAdjustClamp": [
+                -10,
+                10
+            ],
+            "exposureCurveBias": -0.31400001,
+            "toneMapType": "TM_ACES_REF",
+            "toneMapLUT": "/EE/Materials/PostFX/FilmLooks/Rec709Fujifilm3513DID55.cube",
+            "toneMapLUTBlend": 0.5,
+            "colorGrading": "/Lotus/Fx/ColorGradingData/Captura/TauSentientCityColorGrading",
+            "radialBlurScale": [
+                0.5,
+                0.5
+            ],
+            "fogColor": [
+                166,
+                198,
+                213,
+                240
+            ],
+            "distanceFogDensity": 0,
+            "fogTexture": "/Lotus/Objects/Natural/Skybox/FogTextures/EidolonMiddayFogTexture.png",
+            "postFXMaterial": "/Lotus/Types/ACESPost",
+            "giOmphAttenuation": 0.050000001,
+            "volumetricFog": {
+                "Enabled": 1,
+                "Extinction": 0.60000002,
+                "ExtinctionConfusion": 0.25,
+                "GlobalFog": {
+                    "Density": 0.0099999998,
+                    "G": 0.60000002
+                },
+                "ClumpyNoise": {
+                    "ClumpAmount": 0.25,
+                    "ClumpStart": 0.40000001,
+                    "ClumpEnd": 0.80000001,
+                    "NoiseScale": 0.0049999999
+                },
+                "ColorGrading": {
+                    "Contrast": 0.1,
+                    "Brightness": 0.64999998
+                }
+            }
+        },
+        "EnableGIVolumes": 1,
+        "LightingParams": {
+            "giEnvironmentIntensity": 0.31400001,
+            "indirectRadiusBoost": 2.2,
+            "emissiveScale": 0,
+            "bakingOptions:Type": "/EE/Types/Darkitect/BakingOptions",
+            "bakingOptions:NovaBakeRadiosity": 1,
+            "bakingOptions:NovaSamplesPerPixel": 1024,
+            "bakingOptions:ExportDiffuseTextures": "ET_256_PIXELS",
+            "bakingOptions:NovaApertureSamplesPerPixel": 144,
+            "bakingOptions:LegacyIndexLighting": 0,
+            "bakingOptions:UseHiddenLights": 1,
+            "bakingOptions:BakeMainLodLightmaps": 1,
+            "bakingOptions:BakeHlodLightmaps": 1,
+            "bakingOptions:RandomSeed": 0,
+            "bakingOptions:ParentLevel": "",
+            "bakingOptions:KeepUnchangedLightmaps": 1,
+            "bakingOptions:UnchangedSignalToNoiseRatio": 40,
+            "bakingOptions:ParentSignalToNoiseRatio": 30,
+            "bakingOptions:ChromaMipBias": 2,
+            "bakingOptions:DirectionMapMipBias": 1,
+            "bakingOptions:MaxObjectLightMapSize": "MLM_2048x2048",
+            "bakingOptions:ObjectLightMapSizeDownscale": 0,
+            "bakingOptions:MaxLightMapPageSize": "MLM_2048x2048",
+            "bakingOptions:AutoGenerateLightProbes": 0,
+            "bakingOptions:LightProbeMinMax": [
+                5,
+                15
+            ],
+            "bakingOptions:LightProbeHeight": 1,
+            "bakingOptions:LightProbeAdaptiveThreshold": 2,
+            "bakingOptions:ProbeLitObjectsAffectLightProbes": 0,
+            "bakingOptions:UseSpatialAtlasingVer": 3,
+            "bakingOptions:LightmapView": "LMV_LIGHT_MAP",
+            "bakingOptions:BakeDirectional": 1,
+            "bakingOptions:BakeIndexed": 1,
+            "bakingOptions:BakeLightProbes": 1,
+            "bakingOptions:BakeCubeMaps": 1,
+            "bakingOptions:BakeSkyProbe": 0,
+            "bakingOptions:EnableApertureLightmapsPreDilate": 0,
+            "bakingOptions:IndirectLightingFilterRadius": 5
+        },
+        "MiniMapParams": {
+            "miniMapType": "MMT_DISTANCE_FIELD"
+        },
+        "BakeFilesEnabled": 1,
+        "EditorMissionAISpec": "/Lotus/Types/Game/EnemySpecs/TauFornax/TauFornaxJunkyardAISpec",
+        "EditorMissionAISpawnCount": 30,
+        "WeatherAutoChild": {
+            "Type": "/Lotus/Fx/Levels/Tau/SentientCity/Weather/TauBlackRainWeather"
+        },
+        "DecalCullDistance": 200,
+        "NavMeshDesignOptions": "/EE/Types/Darkitect/RecastAutoBridgeNavMeshDesignOptions"
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "parent": "/Lotus/Types/Enemies/Grineer/AIWeek/GrineerMeleeStaffAgentNoLeader",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "CivilianAvatarBase",
+            "RARE": ""
+        },
+        "NewAdditionalInventory": [],
+        "IncludeInCombatAxis": 0,
+        "AffectsAiDirIntensity": 0,
+        "AllowTeleportedByAiDirector": 0,
+        "SuicideOffNavAndHidden": 0,
+        "SuicideOnWaterRestrictionViolation": 0,
+        "CountedAsKillObjective": 0,
+        "BehaviorDatabase": [
+            "/EE/Types/Npc/Logic/LogicGraphAction"
+        ],
+        "LogicGraphAction": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "GraphRes": "CivilianLogicGraph"
+        },
+        "LocomotionController:PathingPreferences": {
+            "useAvoidance": 0
+        },
+        "LocomotionController:RepathOnNavBridgeNearbyChanged": 1,
+        "ViewIdleFov": 360,
+        "IdleVerticalFov": 90,
+        "ViewIdleDistance": 60,
+        "ViewFov": 360,
+        "MusicWeight": 0
+    }
+}

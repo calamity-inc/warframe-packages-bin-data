@@ -1,0 +1,114 @@
+{
+    "parent": "/Lotus/Types/Game/PegasusMotionController",
+    "data": {
+        "OnlyYawRotation": 0,
+        "RunTurnRate": 180,
+        "NormalizeMoveDirection": 1,
+        "AllowSubmergeUpdates": 1,
+        "Movements": [
+            {
+                "Type": "/Lotus/Types/NeutralCreatures/ErsatzHorse/PegasusPlayerFlyingMotionType",
+                "AllowMovement": 0,
+                "DefaultPhysicsBehavior": "",
+                "AlwaysFaceCamera": 0,
+                "CameraControlledPitch": 1,
+                "MaxAccel": 15,
+                "GroundPhysicsBehavior": "/Lotus/Types/NeutralCreatures/ErsatzHorse/ErsatzHorseWalk",
+                "AirPhysicsBehavior": "/Lotus/Types/NeutralCreatures/ErsatzHorse/ErsatzHorseGlide",
+                "FlyingLoop": "",
+                "MoveStartSound": "/Lotus/Sounds/Ambience/GrineerShipyards/ShipyardsExitOne/GrnShipyardsFlagFlaps",
+                "MoveStartSoundCooldown": 0,
+                "StartGlidingAction": "StartGlide",
+                "StopGlidingAction": "StopGlide",
+                "MaxTurnRate": 360,
+                "TurnAcceleration": 50,
+                "TurningDampenZone": 20,
+                "FaceDodgingDirectionTime": 0.80000001,
+                "MaxAccelMultiplierDuringDodge": 3,
+                "DesiredTurnForMaxBank": 72,
+                "BankAcceleration": 8,
+                "Gravity": [
+                    0,
+                    -1.5,
+                    0
+                ],
+                "StartGravityMultiplier": 0.25,
+                "StartLowGravityDuration": 0,
+                "DiveAngleDownward": 80,
+                "ClimbAngleUpward": -75,
+                "JumpToggleTimerThreshold": 0.40000001,
+                "DivingRotationSpeed": 120,
+                "DivingSpeedGainMax": 50,
+                "MaxControlledPitch": [
+                    -50,
+                    50
+                ],
+                "OnlyFreePitchWhileSprinting": 0,
+                "SpeedGainAccel": 3,
+                "SpeedGainDecel": 1,
+                "SpeedGainDivingModeAccel": 7,
+                "InitialGainSpeed": 0,
+                "PreventDivingDuration": 0.5,
+                "GainHeightMultiplier": 0.80000001,
+                "MinExcessSpeedFoHeightGain": 1,
+                "ClimbWithoutExcessSpeed": 1,
+                "AnimationPitchRange": 90,
+                "EnableBounce": 0,
+                "FloorCollisionThreshold": 0.75,
+                "EnableCollisionRestitution": 1,
+                "CollisionBounceRestitution": 0.5,
+                "CollisionBounceRestitutionParallel": 1,
+                "CollisionBounceVelocityThreshold": 2.5,
+                "CollisionBigStaggerVelocityThreshold": 5,
+                "CollisionKnockdownVelocityThreshold": 10,
+                "CollisionDamageRange": [
+                    0,
+                    50
+                ],
+                "MidAirStaggerAnim": "",
+                "StaggerAnimRateOverride": 0.40000001,
+                "StaggerThrustPauseDuration": 0,
+                "StaggerCooldownDuration": 0,
+                "StaggerMoveSpeed": 0.5,
+                "ChangeFacingAfterBounce": 0,
+                "ResetGainedSpeedPostStagger": 1,
+                "CollisionNoDamageHitEffect": "",
+                "CollisionHitEffect": "",
+                "CollisionBounceHeadingTransitionTime": 0.5
+            },
+            {
+                "Type": ""
+            }
+        ],
+        "GlideFromBulletJump": 0,
+        "HeightFromGroundToFly": 0,
+        "IsAirborneDetectMinHeight": 0.5,
+        "GroundFindingInterval": 0.25,
+        "StartingSweepOffset": [
+            0,
+            1.1,
+            0
+        ],
+        "DodgeImpulseAir": 22,
+        "DodgeCooldownTime": 8,
+        "MidAirDodgeTakeOffAnim": "/Lotus/Animations/Creatures/ErstazHorse/Flying/DodgeForwardMidAirTakeOff",
+        "HoldJumpTakeOffAnim": "/Lotus/Animations/Creatures/ErstazHorse/Flying/BulletJumpVariant_anim.fbx",
+        "GroundJumpSounds": [
+            "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/FoleyActions/DuviriHorseJump",
+            "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Vocals/DuviriHorseVocalGruntBreathShort"
+        ],
+        "AirborneJumpSounds": [
+            "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/FoleyActions/DuviriHorseJumpHeavy",
+            "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/Vocals/DuviriHorseVocalScreechJump",
+            "/Lotus/Sounds/Vehicles/Duviri/DuviriHorse/FoleyActions/DuviriHorseJumpHeavyDouble"
+        ],
+        "AirborneIgnoreTypes": [
+            "/EE/Types/Game/Avatar",
+            "/EE/Types/Engine/HitProxy",
+            "/EE/Types/Physics/Ragdoll",
+            "/EE/Types/Game/PickUp",
+            "/EE/Types/Engine/Trigger",
+            "/EE/Types/Engine/Projectile"
+        ]
+    }
+}

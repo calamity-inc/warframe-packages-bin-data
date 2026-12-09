@@ -1,0 +1,120 @@
+{
+    "parent": "/EE/Types/Effects/GPUParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 50
+            }
+        ],
+        "UseParentDissolve": 0,
+        "UseParentVisibility": 0,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "MaximumParticles": 300000,
+        "SpawnRate": 2000,
+        "SpawnCurve": {
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "VelocityCurve": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 1,
+                    "Value": 0.15000001
+                }
+            ]
+        },
+        "ApplyColorCustomization": 1,
+        "useCollisions": 0,
+        "affectedByWind": 1,
+        "resilience": 0.050000001,
+        "drag": 1,
+        "mass": [
+            0,
+            0
+        ],
+        "life": [
+            0.1,
+            2
+        ],
+        "size": [
+            0.0060000001,
+            0.029999999
+        ],
+        "velocity": [
+            4,
+            200
+        ],
+        "windAttenuation": [
+            0.2,
+            0.60000002
+        ],
+        "streaksFactor": 15,
+        "collisionDelay": 0.30000001,
+        "useForceFieldForSpawn": 1,
+        "spawnScale": [
+            0.2,
+            0.2,
+            0.2
+        ],
+        "spawnFlowBlend": 0.798742,
+        "flowScale": [
+            0.2,
+            0.2,
+            0.2
+        ],
+        "flowForce": [
+            12,
+            12,
+            12
+        ],
+        "flowScrolling": [
+            0,
+            -1,
+            0
+        ],
+        "forceField": "/Lotus/Fx/Common/PerlinVolume_v.png",
+        "drawingMaterial": "/Lotus/Fx/Common/GpuMats/CircleGradientEnergyColor",
+        "colorKeys[0]": [
+            0.0060000001,
+            0.082999997,
+            1,
+            1
+        ],
+        "colorKeys[1]": [
+            0.023,
+            0.1,
+            0.87,
+            1
+        ],
+        "numColors": 1
+    }
+}

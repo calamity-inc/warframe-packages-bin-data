@@ -5,6 +5,9 @@
         "LocalizeTag": "/Lotus/Language/Pets/BeastPersistentStanceName",
         "LocalizeDescTag": "",
         "Icon": "/Lotus/Interface/Cards/Images/Kubrow/BeastPersistentStance.png",
+        "SearchTags": [
+            "/Lotus/Language/Game/DT_SENTIENT_IMPACT_NoIcon"
+        ],
         "Upgrades": [
             {
                 "UpgradeType": "NONE",
@@ -13,6 +16,7 @@
                 "DamageType": "DT_ANY",
                 "AutoType": 1,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
@@ -37,9 +41,40 @@
                 },
                 "SmallerIsBetter": 0,
                 "RoundTo": 0.1,
-                "RoundingMode": "RM_ROUND"
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
             }
         ],
+        "ExtraUpgrades": [
+            {
+                "UpgradeType": "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
+                "OperationType": "STACKING_MULTIPLY",
+                "Value": 0,
+                "DamageType": "DT_IMPACT",
+                "AutoType": 1,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 0,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ExtraUpgradeFusionLevel": "QA_NONE",
         "Script": {
             "Script": "PostureMods.lua",
             "Function": "SameTargetPosture",

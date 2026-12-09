@@ -1,0 +1,58 @@
+{
+    "parent": "EximusPowerSuit",
+    "data": {
+        "OwnerSetScript": {
+            "Script": "/Lotus/Types/Enemies/Tau/Primes/Volt/SpeedEximus.lua",
+            "Function": "OwnerSetScript",
+            "_SpeedSound": "",
+            "_SpeedEndSound": "",
+            "_SpeedBurstSound": "",
+            "_SpeedTrail": "",
+            "_baseSpdMul": 5,
+            "_eximusAttachFX": "/Lotus/Fx/Enemies/Eximus/Volt/VoltEximusAbilityFXAttachedSpawnerB"
+        },
+        "DefaultEnergyColor": [
+            75,
+            49,
+            168,
+            255
+        ],
+        "DefaultEnergyColor1": [
+            179,
+            158,
+            244,
+            255
+        ],
+        "MergeExistingPowersuitAbilities": 1,
+        "AbilityTypes": [
+            "/Lotus/Types/Enemies/Tau/Primes/Volt/LightningStrikesAbility",
+            "/Lotus/Types/Enemies/Tau/Primes/Volt/SpeedEximusAbility"
+        ],
+        "MovementSpeedMultiplier": 2,
+        "ArmourRatingOverride": 0,
+        "AttachedFX": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Eximus/Volt/VoltEximusAttachFXBlitz",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ]
+    }
+}

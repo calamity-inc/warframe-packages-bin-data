@@ -1,0 +1,42 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscSummulystRainCorrosiveBlast.lua",
+            "Function": "ActivateAbility",
+            "_portalDecoType": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSummulyst/TscSummulystBreachAttachSpawn",
+            "_portalOpenAnim": "/Lotus/Animations/Sentient/Dolicholyst/IdleToGateOpen_anim.fbx",
+            "_portalBlockingAnim": "/Lotus/Animations/Sentient/Dolicholyst/GateOpen_anim.fbx",
+            "_maxRange": 30,
+            "_corrosiveProjectile": "/Lotus/Types/Enemies/TauFornax/Sentients/TscSummulyst/Accessories/TscSummulystCorrosiveRainDirectProjectile",
+            "_numProjectiles": 20,
+            "_shootDelay": 0.1,
+            "_portalOpenSound": "/Lotus/Sounds/Enemies/TauCitySentients/Summulyst/Abilities/TscSummulystPortalOpen",
+            "_portalCloseSound": "/Lotus/Sounds/Enemies/TauCitySentients/Summulyst/Abilities/TscSummulystPortalClose",
+            "_projLoopSound": "/Lotus/Sounds/Enemies/TauCitySentients/Summulyst/Abilities/TscSummulystRainProjShotLoop",
+            "_playBark": 1,
+            "_barkSoundTag": "UsingAbilityA"
+        },
+        "CooldownDuration": 12,
+        "ActivationXP": 0,
+        "TurnToTarget": 1,
+        "SoundEvents": [
+            {
+                "EventName": "SFXSentAerolystFountainCharge",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystFountainCharge",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXSentAerolystFountainEnd"
+            },
+            {
+                "EventName": "SFXSentAerolystFountainCast",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystFountainCast",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXSentAerolystFountainEnd"
+            }
+        ]
+    }
+}

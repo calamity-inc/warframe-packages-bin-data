@@ -1,0 +1,58 @@
+{
+    "parent": "/Lotus/Types/Enemies/Sentients/Troopers/SentientBaseTrooperAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "TscSummulystAvatar",
+            "EXIMUS": "TscSummulystLeaderAvatar"
+        },
+        "BaseLevel": 10,
+        "NewAdditionalInventory": [
+            {
+                "item": "/Lotus/Weapons/TauFornax/Sentients/TscSummulystSmallGunRight",
+                "forceEquip": 1,
+                "hand": "MAIN_HAND"
+            },
+            {
+                "item": "/Lotus/Weapons/TauFornax/Sentients/TscSummulystSmallGunLeft",
+                "forceEquip": 1,
+                "hand": "OFF_HAND"
+            },
+            {
+                "item": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauFornax/TscSummulystPowerSuit",
+                "forceEquip": 0,
+                "hand": "MAIN_HAND"
+            }
+        ],
+        "BehaviorDatabase": [
+            "/EE/Types/Npc/Logic/LogicGraphAction"
+        ],
+        "LogicGraphAction": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "GraphRes": "TscSummulystLogicGraph"
+        },
+        "LocomotionController:MoveModifierCollection": [
+            {
+                "moveModifiers": [
+                    "/EE/Types/Npc/LocomotionMoveModifierCrossOverDoor"
+                ],
+                "LocomotionMoveModifierCrossOverDoor": {
+                    "TotalNextStep": 2,
+                    "DistanceToDoor": 3,
+                    "CrouchDoorHeight": 0,
+                    "VolumeCrouchHeightThreshold": 2,
+                    "ShimmyDoorWidth": 0
+                }
+            }
+        ],
+        "LocomotionController:PathingPreferences": {
+            "preferredHeight": 1,
+            "useAvoidance": 1
+        }
+    }
+}

@@ -1,0 +1,251 @@
+{
+    "parent": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerMarineLeaderAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Mafia/RussianRoulette/RussianRoulette_skel.fbx",
+        "MeshScale": 1.5,
+        "OverrideMaterial": [],
+        "AnimationName": "RussianRoulette",
+        "RootMotionChannel": "",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HEAD1",
+                "Type": "/Lotus/Characters/Sentient/Tau/Mafia/RussianRoulette/RussianRouletteHeadDamagedDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0.33380699,
+                    0,
+                    0,
+                    0.94264102
+                ],
+                "BoneName": "GAME_R1_SHOULDERCAPE1",
+                "Type": "/Lotus/Characters/Sentient/Tau/Mafia/RussianRoulette/Cloth/RussianRouletteRShldrCapeSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_R1_ARM1",
+                "Type": "/Lotus/Characters/Sentient/Tau/Mafia/RussianRoulette/RussianRouletteRArmWkSpotDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Fx/SpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    -0.15000001,
+                    0.1,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_BODYLO1",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientSparkDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Fx/SpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/Lotus/Types/Enemies/Sentients/Vip/Erra/ErraWalk",
+        "Tag": "RasposAvatar",
+        "ScriptInstance": {
+            "Script": "TscRasposAvatar.lua",
+            "Function": "RasposAvatar"
+        },
+        "ReplicaRunScriptInstance": 1,
+        "SurvivesMigration": 1,
+        "AllowDynamicThrottling": 0,
+        "EyeOffset": [
+            0,
+            0.5,
+            0
+        ],
+        "HeadBone": "GAME_C1_NECK1",
+        "HeadRotation": [
+            90,
+            90,
+            0
+        ],
+        "InputFilter": "",
+        "Faction": "TauSentient",
+        "LocTag": "/Lotus/Language/TauMafia/RasposName",
+        "ShortDesc": "/Lotus/Language/TauMafia/RasposShortDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Sentients/SentientTrooper.png",
+        "MaxHealth": 140000,
+        "VoiceBoxVariants": [],
+        "DropTable": "",
+        "AnimControllerType": "TscRasposAnimTreeController",
+        "DamageControllerType": "TscRasposDamageController",
+        "InventoryControllerType": "TscRasposInventory",
+        "MotionControllerType": "/Lotus/Types/Enemies/Sentients/Vip/Erra/ErraSentientFollowerMotionController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                1.5,
+                0
+            ],
+            "BoneName": "",
+            "Type": "/Lotus/Types/Enemies/TauFornax/Sentients/TscRussianRoulette/HitProxies/TscRussianRouletteFullBody"
+        },
+        "SoundEvents": [
+            {
+                "EventName": "SFXMeleeWhoosh",
+                "Sound": "/Lotus/Sounds/Enemies/Sentients/Erra/Weapons/SentErraMeleeWhoosh",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXSentErraGroundSlamImpact",
+                "Sound": "/Lotus/Sounds/Enemies/Sentients/Erra/Abilities/SentErraGroundSlamImpact",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXSentErraGroundSlamWhoosh",
+                "Sound": "/Lotus/Sounds/Enemies/Sentients/Erra/Abilities/SentErraGroundSlamWhoosh",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXSentErraJump",
+                "Sound": "/Lotus/Sounds/Enemies/Sentients/Erra/Foley/SentErraJump",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "ScriptEvents": [
+            {
+                "EventName": "MeleeExplode",
+                "ExecuteScript": {
+                    "Script": "/Lotus/Scripts/Sentient/ErraQuest.lua",
+                    "Function": "CreateEntityOnMelee",
+                    "_boneName": "GAME_L1_ARM2END",
+                    "_createType": "/Lotus/Fx/Weapons/Ostron/Arcanes/AirMeleeProjExplosion",
+                    "_explosionDamage": 10,
+                    "_explosionRadius": 1.5,
+                    "_parryAnimation": ""
+                }
+            }
+        ],
+        "KillXPReward": 300,
+        "AiDirEncounterScore": 300,
+        "UINameAttachOffset": [
+            0,
+            1,
+            0
+        ],
+        "ExcludedFromSimulacrum": 1,
+        "PartialFrozenWarmUpRate": 0.1,
+        "AbilityResistanceData": "/Lotus/Types/Game/LotusAbilityResistanceDatas/AbilityResistanceDataBossHardMode",
+        "FactionResistanceKeyword": "RK_TAU_SENTIENT_FACTION",
+        "DisarmAction": "DA_DAMAGE_ONLY",
+        "ReactionAnims": "/Lotus/Types/Game/ReactionAnims/SentientReactionAnims",
+        "AllowVipNameOverride": 0,
+        "AvatarEnhancements": [],
+        "DisarmWeapon": "",
+        "SoundStateContainer": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscRaspos/TscRasposSoundStateContainer",
+        "StateSound": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscRaspos/TscRasposBarkMaster"
+    }
+}

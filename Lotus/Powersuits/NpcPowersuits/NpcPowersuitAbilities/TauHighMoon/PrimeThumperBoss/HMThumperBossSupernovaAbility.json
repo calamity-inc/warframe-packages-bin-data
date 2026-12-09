@@ -1,0 +1,58 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "Script": {
+            "Script": "ThumperBossSupernovaAbility.lua",
+            "Function": "NpcEvaluateAbility",
+            "_chargeAnim": "/Lotus/Animations/TauHighMoon/Grineer/Thumper/AbilitySupernovaCore_anim.fbx",
+            "_superNovaAnim": "",
+            "_superNovaChargeVFX": "/Lotus/Fx/Levels/Tau/TauHighMoon/THMAssassinationSuperNovaChargeFX",
+            "_superNovaExplosionVFX": "/Lotus/Fx/Levels/Tau/TauHighMoon/THMThumberBossSuperNovaShockwave",
+            "_superNovaChargeSound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaThumperBoss/Abilities/TauPeritaThumperSupernovaChargeLoop",
+            "_explosionYOffset": 3,
+            "_chargingTime": 10,
+            "_baseRadius": 150,
+            "_baseExplosionDamage": 10000,
+            "_baseDuration": 3,
+            "_baseArmourStrip": 10
+        },
+        "SecondaryScripts": [
+            {
+                "tag": "ThumperJump",
+                "executionMode": "EM_ALL",
+                "inheritPrimary": 0,
+                "functionName": "ThumperJump",
+                "scriptInstance": {
+                    "Script": "ThumperBossAvalancheJump.lua",
+                    "Function": "ThumperJump",
+                    "_minJumpDist": 10,
+                    "_maxJumpDist": 50,
+                    "_jumpAnims": [
+                        "/Lotus/Animations/Grineer/Thumper/JumpShort_anim.fbx",
+                        "/Lotus/Animations/Grineer/Thumper/JumpMed_anim.fbx",
+                        "/Lotus/Animations/Grineer/Thumper/JumpLong_anim.fbx"
+                    ],
+                    "_spinnerPoundAnim": "",
+                    "_maxJumpDistances": [
+                        15,
+                        30,
+                        50
+                    ],
+                    "_minDistanceFromNavEdge": 6,
+                    "_numberOfPillars": 4,
+                    "_pillarDeco": "",
+                    "_pillarRotationOffset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "_shockwaveFx": "",
+                    "_shakeSingleEffect": "",
+                    "_shakeTime": 2
+                }
+            }
+        ],
+        "CooldownDuration": 12,
+        "EnergyRequiredToActivate": 0
+    }
+}

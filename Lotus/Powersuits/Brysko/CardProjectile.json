@@ -1,0 +1,110 @@
+{
+    "parent": "/EE/Types/Engine/GuidedProjectile",
+    "data": {
+        "Mesh": "/Lotus/Characters/Tenno/Brysko/BryskoPlayingCard_skel.fbx",
+        "MeshScale": 3,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_ROOT",
+                "Type": "/Lotus/Fx/PowersuitAbilities/Brysko/CardElectricAttachFX",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+        "ReplicationOverride": "RO_NEVER",
+        "AttackData": {
+            "Type": "DT_ELECTRICITY",
+            "Amount": 100,
+            "ForcedProcs": [
+                "PT_BIG_STAGGER"
+            ]
+        },
+        "DealDamageThroughImpactBehavior": 1,
+        "ExplosionIgnoreSource": 1,
+        "DamageRadius": 5,
+        "HitEffect": "CardProjectileHitEffect",
+        "DieSound": "/Lotus/Sounds/Warframes/Brysko/Cards/BryskoCardsExplosion",
+        "DieEffectOffset": [
+            0,
+            0,
+            0
+        ],
+        "Toughness": 1000,
+        "MaxLife": 1.2,
+        "SetLifeOnImpact": 1,
+        "WhizzBySound": "/Lotus/Sounds/Warframes/Brysko/Cards/BryskoCardsWhizzby",
+        "WhizzByRadius": 5,
+        "WhizzByLocal": 1,
+        "OnlyCollideWithTarget": 1,
+        "IgnoreFriendlyAvatars": 1,
+        "BasePunctureDepth": 100,
+        "Embed": 1,
+        "EmbedAttack": {
+            "Amount": 0
+        },
+        "EmbedTime": [
+            0.5,
+            0.5
+        ],
+        "EmbedDeathAttack": {
+            "Type": "DT_ELECTRICITY",
+            "Amount": 100,
+            "ProcChance": 0
+        },
+        "EmbedEffect": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoCardEmbed",
+        "EmbedDeathEffect": "/Lotus/Fx/PowersuitAbilities/Brysko/CardExplosionFX",
+        "ShouldEmbedOnPickups": 0,
+        "KinematicMovement": 1,
+        "KinematicInitialSpeed": 80,
+        "KinematicMaxSpeed": 80,
+        "KinematicRestitution": 0,
+        "KinematicRestitutionParallel": 0,
+        "KinematicSpinRate": [
+            50,
+            0,
+            0
+        ],
+        "InstantTurn": 1,
+        "KinematicIgnoredTypes": [
+            "/Lotus/Powersuits/Volt/ShieldHitProxy",
+            "/Lotus/Powersuits/Frost/IceShieldHitProxy",
+            "/Lotus/Types/Game/PickUps/LotusPickUp",
+            "/EE/Types/Game/WeaponAttachmentEx"
+        ],
+        "OnProjectileContactScript": {
+            "Script": "Abilities/BryskoCards.lua",
+            "Function": "OnCardHit",
+            "_activateAnimStart": "",
+            "_activateAnimEnd": "",
+            "_cardFx": "",
+            "_cardSpawnFx": "",
+            "_cardProjectileTypes": [],
+            "_bloomsCardMat": "",
+            "_rankOverride": 0
+        },
+        "SilentProjectile": 1,
+        "ApplyColorCustomization": 1,
+        "ForwardVel": 80,
+        "AvatarTargetPart": "TORSO",
+        "AimRate": 720,
+        "ReducedAimRate": 720,
+        "SeekAllEntities": 1
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "parent": "TauFornaxBaseUpgrade",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauFornaxUpgrades/RestoreEnergyInBlackRainUpgradeName",
+        "LocalizeDescTag": "",
+        "StatusDescTag": "/Lotus/Language/TauFornaxUpgrades/RestoreEnergyInBlackRainUpgradeBuffDesc",
+        "Icon": "/Lotus/Interface/Icons/TauProgression/Junkyard/Pair4A.png",
+        "Upgrades": [
+            {
+                "UpgradeType": "AVATAR_POWER_RATE",
+                "OperationType": "ADD",
+                "Value": 2,
+                "DamageType": "DT_ANY",
+                "AutoType": 0,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/TauFornaxUpgrades/RestoreEnergyInBlackRainUpgradeDesc",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 0,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ApplyUpgradesByDefault": 0,
+        "Script": {
+            "Script": "/Lotus/Scripts/Gameplay/ShowBuffNotification.lua",
+            "Function": "ShowBuffNotification",
+            "_buffType": "BT_AMOUNT",
+            "_buffData": 2,
+            "_buffDataExtra": 0
+        },
+        "UnappliedScript": {
+            "Script": "/Lotus/Scripts/Gameplay/ShowBuffNotification.lua",
+            "Function": "RemoveBuffNotification",
+            "_buffType": "BT_STATIC",
+            "_buffData": 0,
+            "_buffDataExtra": 0
+        },
+        "UpgradeChance": 1,
+        "DurationStartTag": "BLACK_RAIN_ENDED",
+        "DurationScalesWithRank": 0,
+        "StackMode": "SM_GROUP",
+        "ConditionalUpgrades": [
+            "/Lotus/Upgrades/CosmeticEnhancers/Events/OnTauBlackRainStartedCondition"
+        ],
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/TauProgressionSystem/EnergyRegeneration.png",
+        "ShowConditionalUpgradeBuffNotification": 0,
+        "IsInfinite": 1
+    }
+}

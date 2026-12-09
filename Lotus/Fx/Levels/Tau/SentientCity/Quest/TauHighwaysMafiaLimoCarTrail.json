@@ -1,0 +1,57 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "IgnoreParentScale": 1,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            0.25,
+            0.25
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.15000001
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "SpewCount": [
+            60,
+            60
+        ],
+        "VelocityCount": [
+            50,
+            50
+        ],
+        "VelocityCountIsDensity": 1,
+        "Shape": "SH_RIBBON",
+        "Material": "TauHighwaysMafiaLimoCarTrailMat",
+        "RibbonTextureStretch": 0,
+        "ColorMin": [
+            117,
+            228,
+            241,
+            255
+        ],
+        "ColorMax": [
+            117,
+            228,
+            241,
+            255
+        ],
+        "FadeInOut": [
+            0,
+            0
+        ]
+    }
+}

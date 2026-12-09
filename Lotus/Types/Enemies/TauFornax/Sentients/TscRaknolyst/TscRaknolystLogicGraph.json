@@ -1,0 +1,109 @@
+{
+    "parent": "/EE/Types/Npc/Logic/LogicGraph",
+    "data": {
+        "nodes": [
+            {
+                "key": 0,
+                "value": {
+                    "type": "Selector",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 87,
+                    "posY": 202
+                }
+            },
+            {
+                "key": 31,
+                "value": {
+                    "type": "Condition",
+                    "comment": "",
+                    "requiresChildAction": 1,
+                    "posX": 327,
+                    "posY": 223
+                }
+            },
+            {
+                "key": 32,
+                "value": {
+                    "type": "Subgraph",
+                    "comment": "",
+                    "requiresChildAction": 1,
+                    "posX": 497,
+                    "posY": 217
+                }
+            },
+            {
+                "key": 33,
+                "value": {
+                    "type": "Subgraph",
+                    "comment": "",
+                    "requiresChildAction": 1,
+                    "posX": 489,
+                    "posY": 288
+                }
+            }
+        ],
+        "NodeProperties": {
+            "0": {
+                "links": []
+            },
+            "31": {
+                "conditionProperties:Type": "/EE/Types/Npc/Logic/BlackboardCondition",
+                "conditionProperties:notCondition": 0,
+                "conditionProperties:BlackboardVar": "TauRain",
+                "conditionProperties:UseAvatarBlackboard": 1,
+                "conditionProperties:Check": "BBCT_IsTrue",
+                "randomStartDelay": [
+                    0,
+                    0
+                ],
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 31,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 0,
+                            "prop": 2
+                        }
+                    }
+                ]
+            },
+            "32": {
+                "subgraph": "TscRaknolystRainLogicGraph",
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 32,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 31,
+                            "prop": 1
+                        }
+                    }
+                ]
+            },
+            "33": {
+                "subgraph": "TscRaknolystNoRainLogicGraph",
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 33,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 31,
+                            "prop": 2
+                        }
+                    }
+                ]
+            }
+        },
+        "RootId": 0
+    }
+}

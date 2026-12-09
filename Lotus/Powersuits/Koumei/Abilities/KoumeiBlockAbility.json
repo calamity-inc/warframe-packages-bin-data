@@ -15,7 +15,6 @@
             "Function": "ActivateAbility",
             "_activateAnim": "/Lotus/Animations/Tenno/Powers/Koumei/Ability3_anim.fbx",
             "_emptyDecoType": "/Lotus/Fx/PowersuitAbilities/Koumei/KoumeiBlockParentDeco",
-            "_blockStackDeco": "/Lotus/Fx/PowersuitAbilities/Koumei/KoumeiBlockDeco",
             "_omniBlockAttach": "/Lotus/Fx/PowersuitAbilities/Koumei/BlockOmniAttach",
             "_castEffect": "/Lotus/Fx/PowersuitAbilities/Koumei/BlockCast",
             "_castBurst": "/Lotus/Fx/PowersuitAbilities/Koumei/BlockCastBurst",
@@ -33,7 +32,6 @@
                     "Function": "DoBlock",
                     "_activateAnim": "/Lotus/Animations/Tenno/Powers/Koumei/Ability3_anim.fbx",
                     "_emptyDecoType": "/Lotus/Fx/PowersuitAbilities/Koumei/KoumeiBlockParentDeco",
-                    "_blockStackDeco": "/Lotus/Fx/PowersuitAbilities/Koumei/KoumeiBlockDeco",
                     "_omniBlockAttach": "/Lotus/Fx/PowersuitAbilities/Koumei/BlockOmniAttach",
                     "_castEffect": "/Lotus/Fx/PowersuitAbilities/Koumei/BlockCast",
                     "_castBurst": "/Lotus/Fx/PowersuitAbilities/Koumei/BlockCastBurst",
@@ -51,7 +49,6 @@
                     "Function": "NotifyHeal",
                     "_activateAnim": "/Lotus/Animations/Tenno/Powers/Koumei/Ability3_anim.fbx",
                     "_emptyDecoType": "/Lotus/Fx/PowersuitAbilities/Koumei/KoumeiBlockParentDeco",
-                    "_blockStackDeco": "/Lotus/Fx/PowersuitAbilities/Koumei/KoumeiBlockDeco",
                     "_omniBlockAttach": "",
                     "_castEffect": "/Lotus/Fx/PowersuitAbilities/Koumei/BlockCast",
                     "_castBurst": "/Lotus/Fx/PowersuitAbilities/Koumei/BlockCastBurst",
@@ -69,7 +66,6 @@
                     "Function": "DoInternalCooldown",
                     "_activateAnim": "",
                     "_emptyDecoType": "",
-                    "_blockStackDeco": "",
                     "_omniBlockAttach": "",
                     "_castEffect": "",
                     "_castBurst": "",
@@ -87,7 +83,6 @@
                     "Function": "OnDamageReflect",
                     "_activateAnim": "",
                     "_emptyDecoType": "",
-                    "_blockStackDeco": "",
                     "_omniBlockAttach": "",
                     "_castEffect": "",
                     "_castBurst": "",
@@ -130,6 +125,12 @@
                 "ForceFeedbackEffect": "/Lotus/Sounds/Warframes/Koumei/KoumeiOmamoriChargeFFE"
             }
         ],
-        "HelminthOverrideDescTag": "/Lotus/Language/Suits/KoumeiBlockAbilityDescription_Helminth"
+        "HelminthOverrideDescTag": "/Lotus/Language/Suits/KoumeiBlockAbilityDescription_Helminth",
+        "ResourceOverrides": [
+            {
+                "Tag": "blockStackDeco",
+                "Resource": "/Lotus/Fx/PowersuitAbilities/Koumei/KoumeiBlockDeco"
+            }
+        ]
     }
 }

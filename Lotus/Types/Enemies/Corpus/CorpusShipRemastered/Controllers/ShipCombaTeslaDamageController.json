@@ -12,11 +12,14 @@
                 "RemoveProcs": 0,
                 "Strength": 1,
                 "AllowCarryOverDamage": 1,
+                "ProtectedByOverguard": 0,
+                "ProtectedByShields": 1,
                 "PeakDamage": -1,
                 "Part": "HEAD",
                 "AttachmentTypes": [
                     "/Lotus/Characters/Guild/CorpusModular/CorpusShipRemastered/CorpusModularHelmetBDeco"
                 ],
+                "RestoreAttachments": 0,
                 "UseSpecificHitProxy": 0,
                 "HitProxySubId": 4294967295,
                 "DisableProxyOnDestroy": 0,
@@ -35,14 +38,6 @@
                         0,
                         1
                     ],
-                    "PositionDeviation": [
-                        0,
-                        0
-                    ],
-                    "RotationDeviation": [
-                        0,
-                        0
-                    ],
                     "BoneName": "",
                     "Type": "/Lotus/Characters/Guild/CorpusModular/CorpusShipRemastered/CorpusModularHelmetBSpawner",
                     "Chance": 255,
@@ -55,12 +50,15 @@
                 },
                 "DisablePartOnDestroy": 0,
                 "DestroyedChallengeTag": "HELMET_DESTROYED",
+                "ApplyProcOnDestroyed": 0,
+                "ProcTypeOnDestroyed": "PT_STAGGERED",
                 "DamageProjectorType": "",
                 "ProjectorAttenuationRange": [
                     0.30000001,
                     1
                 ],
                 "MaxVisibilityHealthRatio": 0.85000002,
+                "NotifyWeaponOnDamaged": 1,
                 "OnDamagedScript": {
                     "Script": ""
                 }

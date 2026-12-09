@@ -1,0 +1,78 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/PowersuitAbilities/TurbulentCastMesh.fbx",
+        "MeshScale": 1.5,
+        "OverrideMaterial": [
+            "TscLobalystBoxSwirlBDecoMat"
+        ],
+        "TestRotate": 1,
+        "TestRotateSpeed": [
+            -60,
+            -30,
+            40
+        ],
+        "LifeSpan": 2,
+        "MaterialFade": [
+            {
+                "Parameter": "BlueClipThreshold",
+                "Slot": -1,
+                "TimeLength": 0.5,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 0.5,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0.1
+                        },
+                        {
+                            "Time": 0.1,
+                            "Value": 1
+                        },
+                        {
+                            "Time": 0.89999998,
+                            "Value": 1
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0
+                        }
+                    ],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "ApplyCreatorCastingSpeed": 1,
+        "UseTeamEffectsSetting": 1
+    }
+}

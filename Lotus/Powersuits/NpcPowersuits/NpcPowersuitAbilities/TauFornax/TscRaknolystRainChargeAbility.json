@@ -1,0 +1,30 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "LocalizeTag": "[HC] TscRaknolystRainChargeAbility",
+        "Script": {
+            "Script": "TscRaknolystRainCharge.lua",
+            "Function": "ActivateAbility",
+            "_minRange": 10,
+            "_maxRange": 50,
+            "_jumpOffset": 2,
+            "_jumpStartAnim": "/Lotus/Animations/Tau/RainCollector/RainChargeStart_anim.fbx",
+            "_jumpEndAnim": "/Lotus/Animations/Tau/RainCollector/RainChargeEnd_anim.fbx",
+            "_initAnimEvent": "ArmAttach",
+            "_landingAnimEvent": "Impact",
+            "_damageRadius": 4,
+            "_damageAmount": 75,
+            "_damageRankMod": 1.4,
+            "_damageTrig": "/Lotus/Types/Enemies/TauFornax/Sentients/TscRaknolyst/RaknolystAccessories/TscRaknolystRainChargeDamageTrigger",
+            "_jumpAnticipationFx": "",
+            "_jumpFx": "/Lotus/Fx/Gameplay/HoverBoard/ChargedJumpGroundFX",
+            "_barkSoundTag": "UsingAbilityA",
+            "_playBark": 1,
+            "_chargeSound": "/Lotus/Sounds/Enemies/TauCitySentients/Raknolyst/Abilities/TscRaknolystRainDashCharge",
+            "_castSound": "/Lotus/Sounds/Enemies/TauCitySentients/Raknolyst/Abilities/TscRaknolystRainDashCast",
+            "_attackFxType": "/Lotus/Fx/Enemies/Tau/SentientCity/TscRaknolyst/TscRaknolystChargeSlamFX",
+            "_healthThreshold": 1
+        },
+        "CooldownDuration": 12
+    }
+}

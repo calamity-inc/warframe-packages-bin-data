@@ -1,0 +1,51 @@
+{
+    "parent": "/EE/Types/Engine/AutonomousScriptTrigger",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "Shape": "VES_SPHERE",
+        "Radius": 2.7,
+        "DebugColor": [
+            0,
+            245,
+            255,
+            127
+        ],
+        "AcceptType": "/Lotus/Types/Player/TennoAvatar",
+        "AllowReentrant": 0,
+        "Replication": "AUTONOMOUS",
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "ThumperBossTargetedMineProjectile.lua",
+                    "Function": "TauProximityMineTargetingTrigger",
+                    "_explosionDelay": 4,
+                    "_lifeTimeMin": 8,
+                    "_lifeTimeMax": 12,
+                    "_capExtendTime": 0.25,
+                    "_capExtendDistance": 0.5,
+                    "_ejectTime": 0.5,
+                    "_applyRotationOffsetDuringEject": 0,
+                    "_smokeVFX": "",
+                    "_destroyVFX": "",
+                    "_launchEffect": "",
+                    "_launchFinishedEffect": "",
+                    "_capOpenSound": "",
+                    "_launchSound": "",
+                    "_capCloseSound": "",
+                    "_loopingSound": "",
+                    "_mineHitSound": "",
+                    "_capType": "",
+                    "_activateTriggerType": "",
+                    "_targettingTriggerType": "",
+                    "_flashingLightVFXType": "",
+                    "_splineType": "/Lotus/Weapons/Grineer/LongGuns/GrnFlameSpear/GrnFlameSpearSplineDraw",
+                    "_mineType": "",
+                    "_thumperBossAvatarType": "/Lotus/Types/Enemies/TauHighMoon/PrimeThumperBoss/HMPrimeThumperBossAvatar",
+                    "_projectileType": "",
+                    "_debugDraw": 0
+                }
+            }
+        ]
+    }
+}

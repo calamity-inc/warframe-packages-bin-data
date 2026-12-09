@@ -1,0 +1,55 @@
+{
+    "parent": "SentientCityDynamicDestructibleTemplate",
+    "data": {
+        "UseAmbient": 1,
+        "Mesh": "/Lotus/Objects/Fornax/Props/Exterior/Cages/FNXxCageStand.fbx",
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "Tag": "Rare",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Modes/MayhemMission.lua",
+            "Function": "SetupCageStand",
+            "_killMarkerType": "",
+            "_leadingMarkerType": "",
+            "_destroyMarkerType": "",
+            "_destroyRareMarkerType": "",
+            "_commonTypes": [],
+            "_uncommonTypes": [],
+            "_overlayMovie": "",
+            "_limoDestructibleType": "",
+            "_crateDestructibleType": "",
+            "_cageDestructibleType": "",
+            "_cageStandDestructibleType": "",
+            "_cagePhysicsSwap": "/EE/Types/Physics/DynamicSpecialCollisionThreeDampened",
+            "_alertIcons": [],
+            "_mayhemBacker": "",
+            "_destructibleProjectorType": "",
+            "_dropshipSpawner": "",
+            "_musicSequencer": "",
+            "_notorietyIncreaseSound": "",
+            "_nextAreaSound": "",
+            "_maxLevelSound": "",
+            "_highValueDestroyedSound": "",
+            "_hardModeGlyphRewards": [],
+            "_hardModeGlyphSuitTypes": [],
+            "_hardModeReward": "",
+            "_survivalRewardsMovie": "",
+            "_stuckDetectionTypes": [
+                "/Lotus/Types/Gameplay/TauFornax/TauSentientFarFromPlayerStuckDetection",
+                "/EE/Types/Npc/PausedStuckDetection",
+                "/EE/Types/Npc/PathFollowStuckDetection"
+            ],
+            "_cageJointType": "FornaxCageJoint6DOFObject",
+            "_cageType": "FNXxCageADestructible"
+        },
+        "ContactImpactEffect": "",
+        "ContactUseRelativeVelocity": 1,
+        "Health": 30000,
+        "DestructionDelay": 0.050000001,
+        "MasterCreateOnDestroy": {
+            "Type": "Spawners/FNXxCageStandDestructibleSpawner",
+            "Attach": 1
+        },
+        "PlayOnDestroy": "/Lotus/Sounds/Ambience/TauSentientCity/Gameplay/TauSentientCityCageStandDestroy",
+        "TrackDamage": 1
+    }
+}

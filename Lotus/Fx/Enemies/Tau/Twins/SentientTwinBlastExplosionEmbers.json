@@ -1,0 +1,96 @@
+{
+    "parent": "/EE/Types/Effects/GPUParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.075000003,
+                    0.25999999,
+                    1,
+                    1
+                ]
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 6
+            }
+        ],
+        "UseParentDissolve": 0,
+        "UseParentVisibility": 0,
+        "SpawnRate": 2000,
+        "EmissionTime": 1,
+        "EnergyTintMethod": "ETM_LIFE",
+        "resilience": 0.1,
+        "drag": 0.050000001,
+        "mass": [
+            0,
+            0
+        ],
+        "life": [
+            0.1,
+            3
+        ],
+        "size": [
+            0.125,
+            0.125
+        ],
+        "velocity": [
+            1,
+            60
+        ],
+        "streaksFactor": 0.5,
+        "useForceFieldForSpawn": 1,
+        "spawnScale": [
+            4,
+            4,
+            4
+        ],
+        "spawnFlowBlend": 0.4765,
+        "flowScale": [
+            0.050000001,
+            0.050000001,
+            0.050000001
+        ],
+        "flowForce": [
+            50,
+            50,
+            50
+        ],
+        "flowForceEnd": [
+            2,
+            2,
+            2
+        ],
+        "flowScrolling": [
+            0,
+            -10,
+            0
+        ],
+        "forceField": "/Lotus/Fx/Common/PerlinVolume_v.png",
+        "drawingMaterial": "/Lotus/Fx/Common/GpuMats/FlowSpotFadeCloseAlpha",
+        "colorKeys[0]": [
+            1,
+            0.15000001,
+            0.15000001,
+            1
+        ],
+        "colorKeys[1]": [
+            1,
+            0.0096000005,
+            0.0096000005,
+            1
+        ],
+        "colorKeys[2]": [
+            0.56,
+            0.000013,
+            0.000013,
+            1
+        ],
+        "numColors": 3
+    }
+}

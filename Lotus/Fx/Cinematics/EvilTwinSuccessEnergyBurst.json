@@ -1,0 +1,95 @@
+{
+    "parent": "/Lotus/Types/Game/LotusParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "AlphaScale",
+                "type": "Float",
+                "slot": -1,
+                "value": 1
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.25
+            }
+        ],
+        "IgnoreParentScale": 1,
+        "ReplicaRunScriptInstance": 1,
+        "UseTeamEffectsSetting": 1,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            1,
+            1
+        ],
+        "Size": [
+            0.125,
+            0.125
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.75
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ]
+        },
+        "GrowthRate": [
+            2,
+            4
+        ],
+        "InitialCount": [
+            10,
+            10
+        ],
+        "BurstCount": [
+            10,
+            10
+        ],
+        "Material": "/Lotus/Fx/PowersuitAbilities/Nokko/Abilities/NokkoSporeMat",
+        "RandOrientation": 1,
+        "Spin": [
+            -0.0049999999,
+            0.0049999999
+        ],
+        "FadeInOut": [
+            0.050781,
+            0.29296899
+        ],
+        "EyeFadeDist": 0.5,
+        "Nozzle": "SPHERE",
+        "NozzleMeshScale": [
+            0.125,
+            0.125,
+            0.125
+        ],
+        "NozzleDev": 0.125,
+        "NozzleBox": [
+            2.5,
+            2.5,
+            0.30000001
+        ],
+        "NozzleSize": 0.125,
+        "Speed": [
+            2,
+            4
+        ],
+        "Drag": 10,
+        "Mass": [
+            -0.125,
+            -0.050000001
+        ],
+        "PushVector": [
+            1,
+            1,
+            1
+        ],
+        "FlowVolume": "/EE/Types/GraphicsRes/CurlNoiseFlowVolume"
+    }
+}

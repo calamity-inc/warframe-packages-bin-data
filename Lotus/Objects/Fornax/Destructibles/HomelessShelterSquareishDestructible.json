@@ -1,0 +1,15 @@
+{
+    "parent": "SentientCityDestructibleTemplate",
+    "data": {
+        "Mesh": "/Lotus/Objects/Fornax/Props/Interior/HomelessShelter/FNXxHomelessShelterPanelSquareA.fbx",
+        "ContactDamageSelfVelocityReject": 8,
+        "ContactUseRelativeVelocity": 1,
+        "DamageOnContact": 1,
+        "ContactExplicitSelfDamage": 50,
+        "Health": 1,
+        "MasterCreateOnDestroy": {
+            "Type": "Spawners/HomelessShelterSquareishDestructibleSpawner"
+        },
+        "PlayOnDestroy": "/Lotus/Sounds/Ambience/TauSentientCity/Gameplay/TauSentientCityScaffoldingDestroy"
+    }
+}

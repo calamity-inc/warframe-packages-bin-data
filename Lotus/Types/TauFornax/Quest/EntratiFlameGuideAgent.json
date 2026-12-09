@@ -1,0 +1,155 @@
+{
+    "parent": "/Lotus/Types/Enemies/Corpus/Drones/DroneAttackAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "EntratiFlameGuideAvatar",
+            "EXIMUS": ""
+        },
+        "MaxLevel": 1,
+        "CanScaleLevel": 0,
+        "NewAdditionalInventory": [],
+        "IncludeInCombatAxis": 0,
+        "IgnoredByAiDirector": 1,
+        "NeverPauseByAiDirector": 1,
+        "SuicideOffNavAndHidden": 0,
+        "BehaviorDatabase": [
+            "/Lotus/Types/Behaviors/TargetOffNavBehavior",
+            "/EE/Types/Npc/MoveToDesiredScriptPositionBehavior",
+            "/EE/Types/Npc/WaitBehavior"
+        ],
+        "TargetOffNavBehavior": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "DefaultReevaluationDelay": 0,
+            "OffNavTime": [
+                5,
+                10
+            ],
+            "StopChildrenOnFail": 0,
+            "StopIfAgentIsOffNav": 0,
+            "ReportUnreachableOffNav": 0,
+            "OffNavBehaviors": [
+                "/Lotus/Types/Behaviors/FlyRecoverToNavBehavior",
+                "/EE/Types/Npc/AgentOffNavBehavior"
+            ],
+            "FlyRecoverToNavBehavior": {
+                "Enabled": 1,
+                "OnStartScript": {
+                    "Script": ""
+                },
+                "OnDamagedScript": {
+                    "Script": ""
+                },
+                "DefaultReevaluationDelay": 0,
+                "RecoverToFirstPosition": 1,
+                "AllowTeleportRecovery": 0,
+                "TeleportRecoveryTimeout": 5
+            },
+            "AgentOffNavBehavior": {
+                "Enabled": 1,
+                "OnStartScript": {
+                    "Script": ""
+                },
+                "OnDamagedScript": {
+                    "Script": ""
+                },
+                "DefaultReevaluationDelay": 0,
+                "TimeOffNav": 2,
+                "ToleranceDistance": 0,
+                "DisableWhenFlying": 0,
+                "RerunDelay": 5,
+                "OffNavBehaviors": []
+            }
+        },
+        "MoveToDesiredScriptPositionBehavior": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "DefaultReevaluationDelay": 0,
+            "SpeedMultiplier": 1.5,
+            "StopRadius": 0.5,
+            "NearDistance": 2,
+            "FacingThreshold": 10,
+            "SucceedWhenNearPosition": 1,
+            "MovePosture": "JOG",
+            "FacingControl": "MFC_NONE",
+            "ClearDesiredPosOnAwareness": 0,
+            "TargetAwarenessToClear": "AW_SLEEPING",
+            "ClearDesiredPosOnSuccess": 1,
+            "StopMovingOnComplete": 1,
+            "TryRecover": 1,
+            "RecoverDist": 3,
+            "MaxRecoverTime": 3,
+            "StuckTime": 2,
+            "MaxFailures": 5,
+            "AllowFiring": 0
+        },
+        "WaitBehavior": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "DefaultReevaluationDelay": 0,
+            "TimeOut": 0,
+            "CoverOnly": 0,
+            "AimPosture": 0,
+            "MinimalEnemyDistance": 0,
+            "TrackTarget": 0,
+            "TrackTargetNotVisible": 0,
+            "Peek": 0,
+            "FailOnDamaged": 0,
+            "PreventShooting": 0,
+            "StopMovingOnEnter": 0
+        },
+        "LocomotionController:DynamicPathFinderGround": {
+            "FindLeastTurningRoadDestination": 0
+        },
+        "LocomotionController:DynamicPathFollowerHover": {
+            "RoadNetworkTargetMinDistanceSqr": 25
+        },
+        "LocomotionController:MoveModifierCollection": [
+            {
+                "moveModifiers": [
+                    "/EE/Types/Npc/LocomotionMoveModifierAdjustLeadingSpeed"
+                ],
+                "LocomotionMoveModifierAdjustLeadingSpeed": {
+                    "IdealDistanceAhead": 30,
+                    "AdjustedSpeedRange": [
+                        0.30000001,
+                        5
+                    ],
+                    "MaxSpeedScalingDistanceFromIdealDistance": 12,
+                    "LookAheadPathCount": 10,
+                    "MinLookAheadDistance": 8,
+                    "MaxSpeedMultiplierChangePerSecond": 1.5
+                }
+            }
+        ],
+        "LocomotionController:PathingPreferences": {
+            "maxHeight": 6,
+            "minHeight": -5,
+            "preferredHeight": 1.8,
+            "offNavToleranceRadius": 0.15000001,
+            "shorteningType": "ST_NAVMESH"
+        },
+        "ViewIdleFov": 0,
+        "IdleVerticalFov": 0,
+        "ViewIdleDistance": 0,
+        "ViewFov": 0,
+        "VerticalFov": 0,
+        "ViewDistance": 0,
+        "PerceiverType": "/EE/Types/Npc/NpcPerceiver"
+    }
+}

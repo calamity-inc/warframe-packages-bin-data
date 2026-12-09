@@ -1,0 +1,34 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/SwirlTorus10m.fbx",
+        "MeshScale": 0.5,
+        "OverrideMaterial": [
+            "CoverGooSteamDecoMat"
+        ],
+        "AcceptsDynamicProjectors": 0,
+        "AcceptsHitEffects": 0,
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 6,
+                "Multiplier": 3,
+                "FadeRange": [
+                    0.30000001,
+                    0.5
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ]
+    }
+}

@@ -1,0 +1,108 @@
+{
+    "parent": "/Lotus/Fx/Levels/Settlement/FallingWaterSplashesPS",
+    "data": {
+        "BakeShadowsOnLightMaps": 0,
+        "UseLightProbes": 1,
+        "MaterialParams": [
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 60
+            }
+        ],
+        "Life": [
+            0.40000001,
+            0.69999999
+        ],
+        "Size": [
+            0.5,
+            1
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.5
+                },
+                {
+                    "Time": 0.50163299,
+                    "Value": 0.90723997
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "SpewCount": [
+            12,
+            12
+        ],
+        "Material": "/Lotus/Fx/Gameplay/Muse/InkSplashWaterDropsPMat",
+        "ColorMin": [
+            0,
+            0,
+            0,
+            255
+        ],
+        "ColorMax": [
+            28,
+            25,
+            33,
+            255
+        ],
+        "ColorKeys": [
+            [
+                0,
+                0,
+                0,
+                255
+            ],
+            [
+                0,
+                0,
+                0,
+                255
+            ],
+            [
+                0,
+                0,
+                0,
+                0
+            ]
+        ],
+        "Spin": [
+            -0.0020000001,
+            0.0020000001
+        ],
+        "FadeInOut": [
+            0.5,
+            0.5
+        ],
+        "GoboFOV": -10,
+        "Nozzle": "SPHERE",
+        "NozzleMeshScale": [
+            0.0099999998,
+            0.0099999998,
+            0.0099999998
+        ],
+        "NozzleDev": 0,
+        "NozzleBox": [
+            0,
+            0,
+            0
+        ],
+        "NozzleSize": 0.1,
+        "Speed": [
+            0,
+            5
+        ],
+        "Drag": 3.5,
+        "Mass": [
+            0,
+            0.1
+        ]
+    }
+}

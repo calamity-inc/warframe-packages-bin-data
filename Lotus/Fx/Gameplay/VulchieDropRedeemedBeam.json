@@ -1,0 +1,97 @@
+{
+    "parent": "/Lotus/Types/Game/LotusBeam",
+    "data": {
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Warframes/Trinity/TrinityLinkBeamLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "Material": "VulchieDropRedeemedBeamMat",
+        "Tint": [
+            60,
+            127,
+            241,
+            255
+        ],
+        "TexturePanRateV": 0.2,
+        "TextureScaleV": 0.15000001,
+        "NumPlanes": 2,
+        "Radius": 0.2,
+        "SectionRotationMax": 90,
+        "Waves": [
+            {
+                "Frequency": 1,
+                "Amplitude": [
+                    -0.059999999,
+                    -0.059999999,
+                    -0.0099999998
+                ],
+                "RadiusAmplitude": 0,
+                "PhaseShift": -10
+            }
+        ],
+        "MaxLength": 500,
+        "GrowthRate": 200,
+        "RandomBeamAmplitude": [
+            0,
+            0.050000001
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "TimeLength": 0.34999999,
+                "Multiplier": 1,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsRadius": 0,
+                "IsAmplitude": 0,
+                "IsOffsetCurveScale": 0,
+                "IsRepeating": 0,
+                "IsWorldPosUpdate": 0
+            }
+        ],
+        "TriggeredMaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "TimeLength": 0.30000001,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsRadius": 0,
+                "IsAmplitude": 0,
+                "IsOffsetCurveScale": 0,
+                "IsRepeating": 0,
+                "IsWorldPosUpdate": 0
+            }
+        ]
+    }
+}

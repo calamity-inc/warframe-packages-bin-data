@@ -1,0 +1,29 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscVulchieAuraScreech.lua",
+            "Function": "ActivateAbility",
+            "_castFx": "/Lotus/Fx/Enemies/Tau/SentientCity/TscVulchie/TscVulchieAbilityScreechSpawner",
+            "_startAnim": "/Lotus/Animations/Tau/Sentients/Vulchie/ShriekStart_anim.fbx",
+            "_loopAnim": "/Lotus/Animations/Tau/Sentients/Vulchie/ShriekLoop_anim.fbx",
+            "_endAnim": "/Lotus/Animations/Tau/Sentients/Vulchie/ShriekEnd_anim.fbx",
+            "_crawlStartAnim": "/Lotus/Animations/Tau/Sentients/Vulchie/CrawlShriekStart_anim.fbx",
+            "_crawlLoopAnim": "/Lotus/Animations/Tau/Sentients/Vulchie/CrawlShriekLoop_anim.fbx",
+            "_crawlEndAnim": "/Lotus/Animations/Tau/Sentients/Vulchie/CrawlShriekEnd_anim.fbx",
+            "_healPctPerTick": 0.035,
+            "_damageAmount": 1,
+            "_vampireRadius": 6,
+            "_damageType": "DT_SENTIENT",
+            "_boostDuration": 12,
+            "_tickTime": 0.2,
+            "_castSound": "/Lotus/Sounds/Enemies/TauCitySentients/Vulchie/Abilities/TscVulchieScreechCast",
+            "_barkSoundTag": "UsingAbilityA",
+            "_barkDeactivateTag": "DeactivateAbility",
+            "_loopSoundSeq": "/Lotus/Sounds/Enemies/TauCitySentients/Vulchie/Movement/TscVulchieMovementLoopSeq"
+        },
+        "CooldownDuration": 60,
+        "ActivationXP": 0,
+        "EvaluateScript": 0
+    }
+}

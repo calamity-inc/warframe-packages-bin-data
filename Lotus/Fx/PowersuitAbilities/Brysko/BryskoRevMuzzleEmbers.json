@@ -1,0 +1,164 @@
+{
+    "parent": "/EE/Types/Effects/GPUParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 6
+            },
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.22,
+                    0.82999998,
+                    1,
+                    1
+                ]
+            }
+        ],
+        "UseParentDissolve": 0,
+        "UseParentVisibility": 0,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Explosions/ImplosionWindPersistentParent",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "SpawnRate": 120,
+        "SpawnCurve": {
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "EmissionTime": 1,
+        "VelocityCurve": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 1,
+                    "Value": 0.15000001
+                }
+            ]
+        },
+        "BoundsExpansionOverride": 4,
+        "ApplyColorCustomization": 1,
+        "EnergyTintMethod": "ETM_LIFE",
+        "VortexCurve": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ]
+        },
+        "affectedByWind": 1,
+        "resilience": 0.050000001,
+        "drag": 1.5,
+        "mass": [
+            0,
+            0
+        ],
+        "life": [
+            0.1,
+            0.60000002
+        ],
+        "size": [
+            0.001,
+            0.0089999996
+        ],
+        "velocity": [
+            1.6,
+            3
+        ],
+        "windAttenuation": [
+            0.1,
+            0.2
+        ],
+        "windKillDistance": 0,
+        "streaksFactor": 2,
+        "spawnShape": "SP_PARENT_MESH",
+        "useForceFieldForSpawn": 1,
+        "spawnScale": [
+            0.0099999998,
+            0.0099999998,
+            0.0099999998
+        ],
+        "flowScale": [
+            0.2,
+            0.2,
+            0.2
+        ],
+        "flowForce": [
+            12,
+            12,
+            12
+        ],
+        "flowForceEnd": [
+            4,
+            4,
+            4
+        ],
+        "flowScrolling": [
+            0,
+            -1,
+            0
+        ],
+        "forceField": "/Lotus/Fx/Common/PerlinVolume_v.png",
+        "drawingMaterial": "/Lotus/Fx/Common/GpuMats/FlowSpotFadeCloseAlpha",
+        "colorKeys[0]": [
+            0.0071,
+            0.60000002,
+            1,
+            1
+        ],
+        "colorKeys[1]": [
+            0,
+            0.1,
+            0.15000001,
+            1
+        ],
+        "colorKeys[2]": [
+            0.00015000001,
+            0.00092000002,
+            0.0012000001,
+            1
+        ],
+        "colorKeys[3]": [
+            0.0022,
+            0.000012,
+            0.000012,
+            1
+        ],
+        "numColors": 2,
+        "vortexSpeed": 1,
+        "vortexDecay": 0.1,
+        "vortexRadialForce": 5
+    }
+}

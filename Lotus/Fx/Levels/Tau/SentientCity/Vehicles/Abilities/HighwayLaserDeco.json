@@ -1,0 +1,124 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/Levels/Outpost/AmbulasShipLaser.fbx",
+        "MeshScale": 2,
+        "DepthSortBias": -90,
+        "DissolveOverride": "/Lotus/Fx/Common/SmoothBillow_d.png",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    5
+                ],
+                "LocalRotation": [
+                    0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "BoneName": "",
+                "Type": "HighwayLaserWeaponTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/FadeScaleMesh.lua",
+            "Function": "ScaleFlatPeak",
+            "_Delay": 0,
+            "_DoScale": 1,
+            "_ScaleTimeLength": 0.5,
+            "_ScaleStartEndVal": [
+                1,
+                1,
+                0.1
+            ],
+            "_ScalePeak": 1,
+            "_ScalePeakVal": [
+                0.1,
+                0.1,
+                1
+            ],
+            "_ScalePeakEnd": 0.5,
+            "_destroyAtEnd": 1,
+            "_DebugPlease": 0,
+            "_DoUnlitAtten": 0,
+            "_UAStartEndVal": 0,
+            "_UATimeLength": 1,
+            "_UAPeak": 1,
+            "_UAPeakVal": 1,
+            "_UAPeakEnd": 2,
+            "_Timelength": 2,
+            "_ScaleStart": 0.5,
+            "_ScaleEnd": 1
+        },
+        "ReplicaRunScriptInstance": 1,
+        "TestRotateSpeed": [
+            30,
+            0,
+            0
+        ],
+        "ReplicaPositionNoise": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "ReplicaRotationNoise": [
+            30,
+            0,
+            0,
+            0.30000001
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 0.60000002,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0.30000001,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 0.89999998,
+                "Multiplier": 50,
+                "FadeRange": [
+                    0.1,
+                    0.5
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "ApplyColorCustomization": 1
+    }
+}

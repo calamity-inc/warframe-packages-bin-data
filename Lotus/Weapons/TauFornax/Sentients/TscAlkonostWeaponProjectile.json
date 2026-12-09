@@ -1,0 +1,104 @@
+{
+    "parent": "/Lotus/Types/Game/SwarmProjectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAlkonost/TscAlkonostProj.fbx",
+        "OverrideMaterial": [
+            "/Lotus/Fx/Enemies/Tau/SentientCity/TscAlkonost/TscAlkonostProjectileMat"
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAlkonost/TscAlkonostProjFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAlkonost/TscAlkonostProjTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 0,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+        "AttackData": {
+            "Type": "DT_SENTIENT",
+            "Amount": 5,
+            "ProcChance": 0
+        },
+        "DealDamageThroughImpactBehavior": 1,
+        "CriticalChance": 0.050000001,
+        "CriticalMultiplier": 2,
+        "ExplosiveAttack": {
+            "Type": "DT_SENTIENT",
+            "ProcChance": 0.050000001
+        },
+        "HitEffect": "/Lotus/Fx/CrewmanLaserHitEffect",
+        "DieEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAlkonost/TscAlkonostProjectileHit",
+        "DieSound": "/Lotus/Sounds/Enemies/TauCitySentients/Alkonost/Abilities/TscAlkonostProjectileExplosion",
+        "DieEffectOffset": [
+            0,
+            0,
+            0
+        ],
+        "IgnoreCollisionsWithSameType": 1,
+        "IgnoreTypes": [
+            "/Lotus/Types/Enemies/TauFornax/Sentients/TscAlkonost/TscAlkonostAvatar"
+        ],
+        "WhizzBySound": "/Lotus/Sounds/Enemies/TauCitySentients/Alkonost/Abilities/TscAlkonostProjectilePassBy",
+        "WhizzByRadius": 5,
+        "VerticalImpulse": 150,
+        "HorizontalImpulse": 150,
+        "Health": 1,
+        "KinematicMovement": 1,
+        "KinematicAccel": 10,
+        "KinematicInitialSpeed": 15,
+        "KinematicMaxSpeed": 15,
+        "KinematicNoise": 10,
+        "KinematicNoiseRate": 0.60000002,
+        "KinematicRestitution": 0,
+        "KinematicRestitutionParallel": 0,
+        "KinematicBulletRaycast": 0,
+        "ProjectileReplication": "SYNCED_AUTONOMOUS",
+        "ApplyColorCustomization": 1,
+        "ForwardVel": 8,
+        "AvatarTargetPart": "TORSO",
+        "AimRate": 25,
+        "ReducedAimRate": 25,
+        "SeekAllEntities": 1,
+        "MaxSwarmDistance": 5,
+        "SeparationStrength": 0.30000001,
+        "TargetStrength": 5
+    }
+}

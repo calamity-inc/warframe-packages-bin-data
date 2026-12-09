@@ -1,0 +1,57 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "Tag": "AutoUseHighwayVehicle",
+        "Enabled": 0,
+        "IsCenterBaseOriented": 1,
+        "Dimensions": [
+            1,
+            2,
+            4.5
+        ],
+        "DebugColor": [
+            0,
+            255,
+            46,
+            255
+        ],
+        "DisabledDebugColor": [
+            255,
+            0,
+            0,
+            0
+        ],
+        "AcceptType": "/Lotus/Types/Player/TennoAvatar",
+        "IgnoredTypes": [
+            "/Lotus/Types/Player/LotusOperatorAvatar"
+        ],
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Types/TauFornax/StreamingSetup/FornaxHighwayStream.lua",
+                    "Function": "AutoMountVehicle",
+                    "_postStreamDelay": 1,
+                    "_preStreamed": 0,
+                    "_brakeDuration": 2,
+                    "_playingParkAnimation": 1,
+                    "_veerStateBrakeTo": 40,
+                    "_parkingSpotEnt": "",
+                    "_testTrigger": 0,
+                    "_spawnPointEntity": "",
+                    "_vehicleAgentType": "",
+                    "_vehicleSkin": "",
+                    "_targetRoadNetwork": "",
+                    "_maxDistFromCenterPct": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "_shouldPushBlockInputFilter": 1,
+                    "_allowPause": 1
+                }
+            }
+        ]
+    }
+}

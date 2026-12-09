@@ -1,0 +1,24 @@
+{
+    "parent": "TauFornaxBaseUpgrade",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauFornaxUpgrades/ReducedDamaeFromEximusAbilityUpgradeName",
+        "LocalizeDescTag": "",
+        "Icon": "/Lotus/Interface/Icons/TauProgression/Junkyard/Pair5B.png",
+        "Script": {
+            "Script": "ReduceDamageFromEximusAbility.lua",
+            "Function": "ApplyUpgrade",
+            "_damageReductionPercent": 0.25
+        },
+        "UnappliedScript": {
+            "Script": "ReduceDamageFromEximusAbility.lua",
+            "Function": "RemoveUpgrade",
+            "_damageReductionPercent": 0.25
+        },
+        "EnhancementTag": "/Lotus/Language/TauFornaxUpgrades/ReducedDamaeFromEximusAbilityUpgradeDesc",
+        "EnhancementTagLocScript": {
+            "Script": "ReduceDamageFromEximusAbility.lua",
+            "Function": "GetDescriptionInfo",
+            "_damageReductionPercent": 0.25
+        }
+    }
+}

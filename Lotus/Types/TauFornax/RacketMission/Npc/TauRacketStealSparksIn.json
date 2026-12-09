@@ -1,0 +1,126 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "CullDistance": 45,
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 50
+            },
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    1,
+                    0.035,
+                    0.035,
+                    1
+                ]
+            }
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/PowersuitAbilities/Jade/SBACastWind",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "DetailLevel": "PQ_MEDIUM",
+        "ApplyColorCustomization": 1,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            0.34999999,
+            0.34999999
+        ],
+        "Size": [
+            0.0099999998,
+            0.02
+        ],
+        "Aspect": [
+            0.5,
+            0.5
+        ],
+        "SpewCount": [
+            50,
+            50
+        ],
+        "MaxParticlesInSystem": 2048,
+        "Shape": "SH_LINE",
+        "Material": "/Lotus/Fx/Levels/Outpost/SnowFlakeBlowingCMEnergyColor",
+        "ColorMin": [
+            50,
+            37,
+            37,
+            255
+        ],
+        "ColorMax": [
+            59,
+            41,
+            41,
+            255
+        ],
+        "RandOrientation": 1,
+        "Spin": [
+            -0.02,
+            0.02
+        ],
+        "FadeInOut": [
+            0.75737703,
+            0.895082
+        ],
+        "Nozzle": "SPHERE",
+        "NozzleDev": 1,
+        "NozzleSize": 0.1,
+        "Speed": [
+            5,
+            20
+        ],
+        "Drag": 5,
+        "Mass": [
+            -0.1,
+            0
+        ],
+        "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+        "FlowVelocity": [
+            20,
+            20,
+            20
+        ],
+        "FlowVelocityEndLife": [
+            10,
+            10,
+            10
+        ],
+        "FlowScale": [
+            0.5,
+            0.5,
+            0.5
+        ],
+        "FlowOffsetRate": [
+            0.2,
+            0.2,
+            0.2
+        ]
+    }
+}

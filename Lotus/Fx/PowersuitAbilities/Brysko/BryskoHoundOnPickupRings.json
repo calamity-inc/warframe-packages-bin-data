@@ -1,0 +1,82 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.23999999,
+                    0.54000002,
+                    0.92000002,
+                    1
+                ]
+            },
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 3.5
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 17
+            }
+        ],
+        "AutoKill": 1,
+        "Life": [
+            0.25,
+            0.5
+        ],
+        "Size": [
+            0.25,
+            1
+        ],
+        "GrowthRate": [
+            5,
+            5
+        ],
+        "InitialCount": [
+            5,
+            5
+        ],
+        "Material": "/Lotus/Fx/Gameplay/Pickups/Zariman/VoidEnergyPickupFluidMat",
+        "ColorMin": [
+            134,
+            190,
+            245,
+            255
+        ],
+        "ColorMax": [
+            116,
+            125,
+            217,
+            255
+        ],
+        "FadeInOut": [
+            0,
+            0.14876001
+        ],
+        "FadeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.25496501
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "DrawRelative": 1
+    }
+}

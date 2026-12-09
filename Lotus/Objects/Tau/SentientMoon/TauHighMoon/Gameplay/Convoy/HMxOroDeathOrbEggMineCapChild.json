@@ -1,0 +1,87 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "Mesh": "/Lotus/Objects/Tau/SentientMoon/Orokin/Gameplay/STMxOroDeathOrbACap.fbx",
+        "OverrideMaterial": [
+            "HMxConvoyMinesA"
+        ],
+        "ServerChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Gameplay/Tau/TauBattleMission/MineDisarmObjective/MineHostileGlowProj",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0.80000001
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Gameplay/Tau/TauBattleMission/MineDisarmObjective/DeathOrbExplodingMineArmedFX",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "ShowDamageNumbers": 0,
+        "ReplicationOverride": "RO_ALWAYS",
+        "ReplicaPositionNoise": [
+            3,
+            3,
+            3,
+            0.1
+        ],
+        "ReplicaRotationNoise": [
+            0,
+            0.1,
+            0,
+            0.1
+        ],
+        "Health": 1,
+        "Invulnerable": 1,
+        "CreateOnDestroy": {
+            "DestroyParentOnDeath": 1
+        },
+        "StateChangeScript": {
+            "Script": "/Lotus/Scripts/AutosimParentDestroy.lua",
+            "Function": "FireDestroyOnParent",
+            "_parentColorChange": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_materialForSlot": [],
+            "_removeOverride": 0
+        }
+    }
+}

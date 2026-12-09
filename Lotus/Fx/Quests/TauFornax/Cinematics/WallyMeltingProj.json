@@ -1,0 +1,102 @@
+{
+    "parent": "/Lotus/Types/Game/LotusDynamicProjector",
+    "data": {
+        "MotionBlurred": 1,
+        "UseParentDissolve": 0,
+        "UseParentVisibility": 0,
+        "ReplicationOverride": "RO_NEVER",
+        "Material": "WallyMeltingProjMat",
+        "HideOnTheseMaterials": [
+            "/Lotus/Characters/Shared/Hair/Eyelashes/StochEyelashA",
+            "/Lotus/Characters/Tenno/Operator/RemasteredOperator/OperatorEyes",
+            "/Lotus/Characters/Tenno/Garuda/GarudaGemini/Textures/GarudaGeminiHairCap",
+            "/Lotus/Characters/Tenno/Operator/Hair/Hair1999Ash/HairCapGeminiAsh",
+            "/Lotus/Characters/Tenno/Operator/Hair/Hair1999Excalibur/HairCap1999ExcaliburMat",
+            "/Lotus/Characters/Tenno/Operator/Hair/Hair1999Frost/Haircap1999Frost",
+            "/Lotus/Characters/Tenno/Operator/Hair/Hair1999Harrow/ScalpHarrow",
+            "/Lotus/Characters/Tenno/Operator/Hair/Hair1999Loid/Haircap1999LoidMat",
+            "/Lotus/Characters/Tenno/Operator/Hair/Hair1999Mag/HairCap1999MagMat",
+            "/Lotus/Characters/Tenno/Operator/Hair/Hair1999Nova/Haircap1999Nova",
+            "/Lotus/Characters/Tenno/Operator/Hair/Hair1999Nyx/HairCap1999Nyx",
+            "/Lotus/Characters/Tenno/Operator/Hair/Hair1999Quincy/Hair1999QuincyCapMat",
+            "/Lotus/Characters/Tenno/Operator/Hair/Hair1999Rusalka/HairCap1999RusalkaMat",
+            "/Lotus/Characters/Tenno/Operator/Hair/Hair1999Saryn/HairCap1999Saryn",
+            "/Lotus/Characters/Tenno/Operator/Hair/Hair1999Temple/HairCap1999Temple",
+            "/Lotus/Characters/Tenno/Operator/Hair/Hair1999Trinity/Haircap1999Trinity",
+            "/Lotus/Characters/Tenno/Operator/Hair/Hair1999Volt/Haircap1999Volt",
+            "/Lotus/Characters/Tenno/Operator/Hair/HairCaliberChicksJillian/HairCaliberChicksJillianCapMat",
+            "/Lotus/Characters/Tenno/Operator/Hair/HairCaliberChicksJillian/HairCapCaliberChicksJillianMAT",
+            "/Lotus/Characters/Tenno/Operator/Hair/HairCaliberChicksLillian/HairCapCaliberChicksLillianMat",
+            "/Lotus/Characters/Tenno/Operator/Hair/HairR/HairRCapMat",
+            "/Lotus/Characters/Tenno/Operator/Hair/HairS/HairSCapMat",
+            "/Lotus/Characters/Tenno/Operator/Hair/HairV/HairVCapMat"
+        ],
+        "UseAttachRoot": 0,
+        "MaterialFade": [
+            {
+                "Parameter": "Dissolve",
+                "TimeLength": 0.40000001,
+                "Multiplier": 1,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 1,
+                "DestroyWhenComplete": 0,
+                "IsWorldPosUpdate": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "FresnelClipFade",
+                "TimeLength": 16,
+                "Multiplier": 1,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 0,
+                "IsWorldPosUpdate": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "",
+                "TimeLength": 1,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 0,
+                "IsWorldPosUpdate": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "TexturesToCopy": [
+            {
+                "TextureNameFromParent": "NormalMap",
+                "TextureNameToCopyTo": "MacroNormalMap",
+                "CopyToDissolveOverride": 0
+            }
+        ]
+    }
+}

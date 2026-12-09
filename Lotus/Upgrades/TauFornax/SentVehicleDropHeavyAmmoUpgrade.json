@@ -1,0 +1,27 @@
+{
+    "parent": "TauFornaxBaseUpgrade",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauFornaxUpgrades/SentVehicleDropHeavyAmmoUpgradeName",
+        "LocalizeDescTag": "",
+        "Icon": "/Lotus/Interface/Icons/TauProgression/Junkyard/Pair2B.png",
+        "ApplyUpgradesByDefault": 0,
+        "Script": {
+            "Script": "DropItemOnCondition.lua",
+            "Function": "ApplyUpgrade",
+            "_dropType": "/Lotus/Weapons/Ammo/HeavyAmmoLargePickup",
+            "_dropChance": 0.5
+        },
+        "EnhancementTag": "/Lotus/Language/TauFornaxUpgrades/SentVehicleDropHeavyAmmoUpgradeDesc",
+        "EnhancementTagLocScript": {
+            "Script": "DropItemOnCondition.lua",
+            "Function": "GetDescriptionInfo",
+            "_dropType": "",
+            "_dropChance": 0.5
+        },
+        "UpgradeChance": 1,
+        "ChanceScalesWithRank": 0,
+        "ConditionalUpgrades": [
+            "OnSentientShipKillCondition"
+        ]
+    }
+}

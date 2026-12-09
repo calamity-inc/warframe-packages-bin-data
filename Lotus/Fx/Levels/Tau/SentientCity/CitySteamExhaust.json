@@ -1,0 +1,116 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "UseLightProbes": 1,
+        "CullDistance": 50,
+        "MaterialParams": [
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.40000001
+            },
+            {
+                "name": "LowResLightingStrength",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.94999999
+            },
+            {
+                "name": "SmokeColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.69999999,
+                    0.68000001,
+                    0.68000001,
+                    1
+                ]
+            }
+        ],
+        "DetailLevel": "PQ_MEDIUM",
+        "HasLifeSpan": 0,
+        "PreheatTime": 5,
+        "Life": [
+            2,
+            7
+        ],
+        "Size": [
+            2,
+            6
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.264615
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.449231
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "GrowthRate": [
+            0.60000002,
+            1
+        ],
+        "SpewCount": [
+            5,
+            5
+        ],
+        "Material": "/Lotus/Fx/Explosions/Generic/ExplosionSmokeMat",
+        "AnimateTiles": 1,
+        "RandomStartFrame": 1,
+        "AnimateRate": 0.80000001,
+        "ColorMin": [
+            231,
+            227,
+            224,
+            200
+        ],
+        "ColorMax": [
+            238,
+            234,
+            226,
+            255
+        ],
+        "RandOrientation": 1,
+        "Spin": [
+            -0.0040000002,
+            0.0040000002
+        ],
+        "FadeInOut": [
+            0.30000001,
+            0.30000001
+        ],
+        "EyeFadeDist": 40,
+        "InvertEyeFadeDist": 1,
+        "LightingOffset": [
+            0,
+            0,
+            2
+        ],
+        "Nozzle": "RING",
+        "NozzleBox": [
+            0.5,
+            0.5,
+            0
+        ],
+        "NozzleSize": 0.30000001,
+        "Speed": [
+            0.80000001,
+            1.6
+        ],
+        "Drag": 0.40000001,
+        "Mass": [
+            -0.035,
+            -0.02
+        ]
+    }
+}

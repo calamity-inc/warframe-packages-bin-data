@@ -1,0 +1,169 @@
+{
+    "parent": "/EE/Types/Engine/GuidedProjectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Weapons/Corpus/CrpAirPistol/AirPistolProjMesh.fbx",
+        "OverrideMaterial": [
+            "/EE/Materials/Hidden"
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0.1
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/Sentients/ByrskoWeaponFX/BryskoSGAltProjDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    -0.1
+                ],
+                "LocalRotation": [
+                    -0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/Sentients/ByrskoWeaponFX/BryskoSGAltProjCoreDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/Sentients/ByrskoWeaponFX/BryskoSGAltProjTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/Sentients/ByrskoWeaponFX/BryskoShotgunProjFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 0,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+        "ReplicationOverride": "RO_ALWAYS",
+        "DamageUpgradeTypes": [
+            "WEAPON_DAMAGE_AMOUNT",
+            "WEAPON_FIRE_ITERATIONS"
+        ],
+        "AttackData": {
+            "Type": "DT_IMPACT",
+            "Amount": 2400,
+            "ProcChance": 0.89999998
+        },
+        "DealDamageThroughImpactBehavior": 1,
+        "CriticalChance": 1,
+        "CriticalMultiplier": 3,
+        "ExplosionIgnoreSource": 1,
+        "ExplosionIgnoreCover": 0,
+        "ExplosionIgnoreDynamicCover": 1,
+        "ExplosionFallOff": 0.5,
+        "HitEffect": "/Lotus/Fx/Weapons/Sentients/ByrskoWeaponFX/BryskoShotgunAltProjHitEffect",
+        "DieSound": "/Lotus/Sounds/Weapons/Sentient/BryskoShotgun/BryskoShotgunAltFireProjectileExplosion",
+        "MaxLife": 5,
+        "OnlyCollideWithAvatars": 1,
+        "IgnoreFriendlyAvatars": 1,
+        "StopOnAvatars": 0,
+        "KinematicMovement": 1,
+        "HelixRadius": 0.40000001,
+        "HelixSpreadRate": 3,
+        "HelixRadiusVariance": 0.2,
+        "HelixSpinRate": -7,
+        "HelixSpinRateVariance": 2,
+        "KinematicInitialSpeed": 200,
+        "KinematicMaxSpeed": 200,
+        "KinematicRestitution": 0,
+        "KinematicRestitutionParallel": 0,
+        "KinematicBulletRaycast": 0,
+        "ProjectileReplication": "REPLICATED",
+        "FaceVelocity": 1,
+        "OnProjectileContactScript": {
+            "Script": "BryskoShotgun.lua",
+            "Function": "OnProjectileContact",
+            "_maxProjectileHits": 3,
+            "_turnSpeedVariationRange": [
+                0.18000001,
+                0.25
+            ],
+            "_scaleTurnSpeedByTargetBounds": 1,
+            "_randomPitch": 90,
+            "_consecutiveRandomPitch": 10,
+            "_randomHeading": 60,
+            "_randomDirOnFirstHitOnly": 1,
+            "_onHitSeekCone": 90
+        },
+        "ApplyColorCustomization": 1,
+        "ForwardVel": 25,
+        "HomingAccel": 8,
+        "AutoSeek": 1,
+        "SeekDistance": 15,
+        "AvatarTargetPart": "TORSO",
+        "SeekBasedOnAim": 1,
+        "TargetLockMode": "TLM_CURRENT",
+        "PositionAdjustHeight": 0,
+        "UseAccumulatedDeltaAfterTurn": 1,
+        "UseImprovedTargetting": 1,
+        "AimRate": 720,
+        "ReducedAimRate": 720,
+        "ClearTargetOnDamage": 0,
+        "IgnoreFlares": 1,
+        "CanTurnAround": 1,
+        "ReacquireTargetTimeout": 0.2,
+        "HelixHoneRate": 25
+    }
+}

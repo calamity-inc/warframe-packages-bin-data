@@ -1,0 +1,34 @@
+{
+    "parent": "/EE/Types/Engine/WeatherVolume",
+    "data": {
+        "LocallyControlledAvatarOnly": 1,
+        "OnlyCountPlayerControlledAvatars": 1,
+        "ToggleWeatherVisibility": 0,
+        "WeatherScript": {
+            "Script": "/Lotus/Scripts/Effects/TauBlackRain.lua",
+            "Function": "TauWeatherVolume",
+            "_rainInitialTimerRange": [
+                300,
+                500
+            ],
+            "_rainReOccuringTimerRange": [
+                200,
+                400
+            ],
+            "_rainDurationTimerRange": [
+                40,
+                100
+            ],
+            "_rainRampDuration": 15,
+            "_rayUpDistance": 100,
+            "_avatarRainProjector": "",
+            "_avatarRainProjectorSpawn": "",
+            "_triggerDelay": 0,
+            "_rainEnabledSound": "/Lotus/Sounds/Ambience/TauSentientCity/Gameplay/BlackRain/TauSentientCityBlackRainStinger",
+            "_rainDisabledSound": "/Lotus/Sounds/Ambience/TauSentientCity/Gameplay/BlackRain/TauSentientCityBlackRainStop",
+            "_stuckDetectionTypes": [
+                "/Lotus/Types/Gameplay/TauFornax/RainMadFarFromPlayerStuckDetection"
+            ]
+        }
+    }
+}

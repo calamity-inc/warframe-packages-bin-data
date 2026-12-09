@@ -1,0 +1,31 @@
+{
+    "parent": "/EE/Types/Game/DamageTrigger",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "ReplicationOverride": "RO_NEVER",
+        "DebugColor": [
+            255,
+            0,
+            245,
+            255
+        ],
+        "AcceptType": "/Lotus/Types/Game/LotusAvatar",
+        "AllowRagdolls": 1,
+        "LiveRagdollsOnly": 1,
+        "RiftStatus": "RS_OUT_RIFT",
+        "AttackData": {
+            "Type": "DT_MAGNETIC",
+            "Amount": 50,
+            "ProcChance": 1,
+            "ForcedProcs": [
+                "PT_MAGNETIZED"
+            ]
+        },
+        "DamageOnEnter": 1,
+        "DamageOverTimeInterval": 0.2,
+        "ContinueDOTAfterDurationEnds": 0,
+        "DamageAttachedParent": 0,
+        "ScaleDamageByDifficulty": 1,
+        "Faction": "RainMad"
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscEsoptrolystScanAbility.lua",
+            "Function": "ActivateAbility",
+            "_evaluationFov": 15,
+            "_maxTargetDistance": 10,
+            "_scanAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Drone/Scan_anim.fbx",
+            "_scanFxType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/EsoptrolystScanBeamSheetDeco",
+            "_scanWarningFxType": "/Lotus/Fx/Enemies/Juggernaut/EsoptrolystScanAbilityFlareFx",
+            "_beamType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/EsoptrolystScanBeam",
+            "_scanBone": "GAME_C1_HEAD1",
+            "_scanOriginPosOffset": [
+                -1.2,
+                -2.5,
+                0.2
+            ],
+            "_startScanEvent": "StartScan",
+            "_scanDuration": 1.5,
+            "_scanArc": 30,
+            "_scanFoV": 90,
+            "_numBeamsPerSide": 2,
+            "_beamRotationOffset": [
+                0,
+                90,
+                0
+            ],
+            "_scanRotationOffset": [
+                0,
+                90,
+                0
+            ],
+            "_castSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystScanCast",
+            "_endSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystScanEnd",
+            "_scanLoopSeq": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystScanBeamSeq",
+            "_scanBaseDamage": 50,
+            "_damageRankMod": 8
+        },
+        "CooldownDuration": 10,
+        "ActivationXP": 0,
+        "EvaluateScript": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXJuggernatScanImpact",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystScanCastImpact",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
+    }
+}

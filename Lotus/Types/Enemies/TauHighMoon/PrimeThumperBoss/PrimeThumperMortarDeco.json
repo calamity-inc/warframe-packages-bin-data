@@ -1,0 +1,22 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "Mesh": "/Lotus/Characters/Grineer/Thumper/ThumperBotMortor_skel.fbx",
+        "OverrideMaterial": [
+            "/Lotus/Objects/Tau/SentientMoon/Materials/Grineer/Props/STMxGrnThumperTop"
+        ],
+        "DeadParentInheritanceRule": "INHERIT",
+        "PhysicsBehavior": "",
+        "AmbientAnimation": "/Lotus/Animations/Grineer/Thumper/MortarFoldedIdleGuns_anim.fbx",
+        "DeathAnimation": "/Lotus/Animations/Grineer/Thumper/DeathGuns_anim.fbx",
+        "InitAmbientAnimationAtStart": 1,
+        "AcceptedDamageTypes": [],
+        "Invulnerable": 1,
+        "OnDamageScript": {
+            "Script": "/Lotus/Scripts/NPC/GrineerGhouls.lua",
+            "Function": "ExpiredBagExplosion",
+            "_isRightArm": 0,
+            "_bagExplosionReactionAnim": "/Lotus/Animations/Grineer/Ghouls/Expired/ReactLExplosion_anim.fbx"
+        }
+    }
+}

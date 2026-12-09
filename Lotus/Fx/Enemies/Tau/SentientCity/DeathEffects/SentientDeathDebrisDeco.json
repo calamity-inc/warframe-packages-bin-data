@@ -1,0 +1,110 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "Chunks/AerolystChunk0.fbx",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "SentientDeathDebrisProjector",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "Tag": "EffectsDeco",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/EnergyColorEffects.lua",
+            "Function": "ApplyEnergyColor",
+            "_Param": "TintColor",
+            "_minScale": 1,
+            "_getParentFirst": 0,
+            "_isLightningParticle": 0,
+            "_swapMinMax": 0,
+            "_sleepFirst": 0,
+            "_applyToParentColor": 1,
+            "_applyToChildren": 1,
+            "_invertColor": 0,
+            "_isWeaponProjectile": 0,
+            "_isAttachedToWeapon": 0,
+            "_projectileParents": 0,
+            "_isHitEffect": 0,
+            "_isPrimaryWeapon": 0,
+            "_isMeleeWeapon": 0,
+            "_passCreatorThrough": 0,
+            "_isSentinelWeapon": 0,
+            "_isSecondaryWeapon": 0,
+            "_lensFlareAtten": 1,
+            "_applyLowHigh": 1,
+            "_useAltEnergyColor": 0,
+            "_useOperatorEyes": 0,
+            "_destroyIfIllusionAvatar": 0,
+            "_HueClamp": 0,
+            "_newSaturate": 0.5,
+            "_newBrightness": 1,
+            "_disableParticles": 0,
+            "_isArchwing": 0,
+            "_newEnergyColor": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_applyToWeaponsToo": 0,
+            "_isBaroDangle": 0,
+            "_getRootObjectColor": 0,
+            "_useBossBar": 0
+        },
+        "TestRotate": 1,
+        "TestRotateMode": "TRM_AUTONOMOUS",
+        "TestRotateSpeed": [
+            5,
+            5,
+            5
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 2,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0.050000001,
+                    0.60000002
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "MovementLocalSpace": 1,
+        "MovementVector": [
+            0,
+            3,
+            0
+        ],
+        "MovementTimeLength": 2,
+        "ApplyColorCustomization": 1
+    }
+}

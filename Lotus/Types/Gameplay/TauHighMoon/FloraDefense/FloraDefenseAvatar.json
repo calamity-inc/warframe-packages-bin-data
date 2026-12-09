@@ -1,0 +1,54 @@
+{
+    "parent": "/Lotus/Types/Friendly/Agents/DefenseAvatar",
+    "data": {
+        "Mesh": "/EE/Editor/Darkitect/Objects/MaterialCube.fbx",
+        "OverrideMaterial": [
+            "/EE/Editor/Darkitect/Materials/Invisible"
+        ],
+        "NearCullDistance": 5000,
+        "MotionBlurred": 0,
+        "IsHighlightEnabled": 1,
+        "AutoSimChildren": [],
+        "PhysicsBehavior": "",
+        "Tag": "FloraDefenseAvatar",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/TauHighMoon/FloraDefense/HMFloraWaveDefend.lua",
+            "Function": "DefenseAvatarSpawned",
+            "_spawnTestVis": 1,
+            "_maxSpawnZones": 2,
+            "_damageStates": 0,
+            "_wavesStartSeq": "",
+            "_waveClearSound": "",
+            "_capsuleDepositsForObjective": 3,
+            "_maxExcavators": -1,
+            "_excavatorAgentType": "",
+            "_excavatorInterval": 60,
+            "_excavatorKillHack": 1,
+            "_killMarkerType": "/Lotus/Types/Game/MarkerInfos/EidolonAssassinateMarker",
+            "_markedEnemyThreshold": 10,
+            "_markedEnemyMax": 6,
+            "_enemySpawnInterval": 0.25,
+            "_minNumEnemies": [
+                7,
+                13,
+                22,
+                25
+            ],
+            "_maxNumEnemies": [
+                10,
+                20,
+                26,
+                29
+            ]
+        },
+        "LocTag": "",
+        "ShortDesc": "",
+        "Icon": "",
+        "ForceNotTargetable": 1,
+        "ShowLevelInHud": 0,
+        "ShowHealthInHud": 0,
+        "DirectionalMarkerParams": [],
+        "AcceptsHitEffects": 0,
+        "CanShowMainTargetStatus": 0
+    }
+}

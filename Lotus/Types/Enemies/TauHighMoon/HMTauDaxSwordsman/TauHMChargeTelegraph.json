@@ -1,0 +1,77 @@
+{
+    "parent": "/EE/Types/Engine/DeferredDecalProjector",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "Scalar1",
+                "type": "Float",
+                "slot": -1,
+                "value": 3
+            }
+        ],
+        "IsStatic": 0,
+        "Material": "/Lotus/Fx/ModQuest/TeshinCharge/TeshinChargeTelegraphMat",
+        "Width": 2,
+        "Height": 20,
+        "Length": 4,
+        "IgnoredEntities": [
+            ""
+        ],
+        "IsEffectsMaterial": 1,
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "TimeLength": 0.40000001,
+                "Multiplier": 1,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 0
+            },
+            {
+                "Parameter": "",
+                "TimeLength": 6,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 1
+            }
+        ],
+        "TriggeredFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "TimeLength": 0.5,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 1
+            }
+        ]
+    }
+}

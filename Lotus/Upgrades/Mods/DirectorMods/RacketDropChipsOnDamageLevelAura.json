@@ -1,0 +1,81 @@
+{
+    "parent": "/Lotus/Types/Game/LotusAuraUpgrade",
+    "data": {
+        "TargetType": "/Lotus/Types/Player/TennoAvatar",
+        "AffectedByAuraEffectiveness": 0,
+        "RequiresOwner": 0,
+        "MaxStacks": 1,
+        "OnEnterAuraScript": {
+            "Script": "/Lotus/Scripts/Modes/TauRacketMission.lua",
+            "Function": "AddLoseChipsDamageCallback",
+            "_adisTransmission": "",
+            "_tolvenarTransmission": "",
+            "_racketRewardsMovie": "",
+            "_smallPickupType": "",
+            "_mediumPickupType": "",
+            "_largePickupType": "",
+            "_pickupSound": "",
+            "_depositAgentTypes": [],
+            "_depositAvatarWeakRes": "",
+            "_largeEligibleAvatarsWeakRes": [],
+            "_thiefSuit": "",
+            "_thiefIgnoreTypes": [],
+            "_killMarker": "/Lotus/Types/Enemies/CaptureTargets/KillObjectiveMarker",
+            "_dropshipAgentType": "",
+            "_dropshipAvatarWeakRes": "",
+            "_killTeamPassengerType": "",
+            "_killTeamEximusTypes": [],
+            "_killTeamPassangerBones": [
+                "GAME_R1_PASSREARATTCH1",
+                "GAME_R1_PASSREARATTCH2",
+                "GAME_L1_PASSREARATTCH1",
+                "GAME_L1_PASSREARATTCH2"
+            ],
+            "_killTeamEximusBones": [
+                "GAME_L1_PASSATTCH1",
+                "GAME_L1_PASSATTCH2",
+                "GAME_R1_PASSATTCH1",
+                "GAME_R1_PASSATTCH2"
+            ],
+            "_killTeamDriverbone": "GAME_C1_DRIVERATTCH",
+            "_doubleDropRateBounty": "/Lotus/Types/Challenges/Tau/TauRacketLoseChipsOnDamageChallenge",
+            "_minAgentsBetweenDropships": 5
+        },
+        "OnExitAuraScript": {
+            "Script": "/Lotus/Scripts/Modes/TauRacketMission.lua",
+            "Function": "RemoveLoseChipsDamageCallback",
+            "_adisTransmission": "",
+            "_tolvenarTransmission": "",
+            "_racketRewardsMovie": "",
+            "_smallPickupType": "",
+            "_mediumPickupType": "",
+            "_largePickupType": "",
+            "_pickupSound": "",
+            "_depositAgentTypes": [],
+            "_depositAvatarWeakRes": "",
+            "_largeEligibleAvatarsWeakRes": [],
+            "_thiefSuit": "",
+            "_thiefIgnoreTypes": [],
+            "_killMarker": "/Lotus/Types/Enemies/CaptureTargets/KillObjectiveMarker",
+            "_dropshipAgentType": "",
+            "_dropshipAvatarWeakRes": "",
+            "_killTeamPassengerType": "",
+            "_killTeamEximusTypes": [],
+            "_killTeamPassangerBones": [
+                "GAME_R1_PASSREARATTCH1",
+                "GAME_R1_PASSREARATTCH2",
+                "GAME_L1_PASSREARATTCH1",
+                "GAME_L1_PASSREARATTCH2"
+            ],
+            "_killTeamEximusBones": [
+                "GAME_L1_PASSATTCH1",
+                "GAME_L1_PASSATTCH2",
+                "GAME_R1_PASSATTCH1",
+                "GAME_R1_PASSATTCH2"
+            ],
+            "_killTeamDriverbone": "GAME_C1_DRIVERATTCH",
+            "_doubleDropRateBounty": "/Lotus/Types/Challenges/Tau/TauRacketLoseChipsOnDamageChallenge",
+            "_minAgentsBetweenDropships": 5
+        }
+    }
+}

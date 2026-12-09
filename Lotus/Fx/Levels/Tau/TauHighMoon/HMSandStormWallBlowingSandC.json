@@ -1,0 +1,140 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "UseLightProbes": 1,
+        "MaterialParams": [
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.5
+            }
+        ],
+        "CompositedEffect": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    -0.065403,
+                    0,
+                    0,
+                    0.997859
+                ],
+                "BoneName": "",
+                "Type": "HMSandStormWallBlowingLeaves",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    -0.065403,
+                    0,
+                    0,
+                    0.997859
+                ],
+                "BoneName": "",
+                "Type": "HMSandStormWallBlowingDebris",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "DetailLevel": "PQ_MEDIUM",
+        "HasLifeSpan": 0,
+        "Life": [
+            6,
+            10
+        ],
+        "Size": [
+            1.5,
+            3
+        ],
+        "GrowthRate": [
+            4,
+            4
+        ],
+        "SpewCount": [
+            60,
+            60
+        ],
+        "Material": "/Lotus/Fx/PowersuitAbilities/Sandman/SandmanSandSmoke",
+        "AnimateTiles": 1,
+        "RandomStartFrame": 1,
+        "AnimatePower": [
+            1.2,
+            3
+        ],
+        "ColorMin": [
+            255,
+            255,
+            255,
+            155
+        ],
+        "ColorMax": [
+            255,
+            255,
+            255,
+            188
+        ],
+        "ColorKeys": [
+            [
+                101,
+                87,
+                70,
+                255
+            ],
+            [
+                117,
+                104,
+                91,
+                255
+            ],
+            [
+                0,
+                0,
+                0,
+                0
+            ]
+        ],
+        "RandOrientation": 1,
+        "FadeInOut": [
+            0.30000001,
+            0.30000001
+        ],
+        "EyeFadeDist": 0.5,
+        "Nozzle": "PLANE",
+        "NozzleMeshScale": [
+            0,
+            0,
+            0
+        ],
+        "NozzleBox": [
+            220,
+            2,
+            1
+        ],
+        "Speed": [
+            8,
+            20
+        ],
+        "Drag": 0.34999999
+    }
+}

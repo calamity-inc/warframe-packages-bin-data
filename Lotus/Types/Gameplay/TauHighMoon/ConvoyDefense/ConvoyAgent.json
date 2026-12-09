@@ -1,0 +1,39 @@
+{
+    "parent": "/EE/Types/Npc/NpcAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "ConvoyAvatar"
+        },
+        "CanScaleLevel": 0,
+        "NewAdditionalInventory": [
+            {
+                "item": "ConvoyPowerSuit",
+                "forceEquip": 0,
+                "hand": "MAIN_HAND"
+            }
+        ],
+        "IgnoredByAiDirector": 1,
+        "NeverPauseByAiDirector": 1,
+        "AllowTeleportedByAiDirector": 0,
+        "SuicideOffNavAndHidden": 0,
+        "BehaviorDatabase": [
+            "/EE/Types/Npc/BroadcastPerceptionBehavior"
+        ],
+        "BroadcastPerceptionBehavior": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "DefaultReevaluationDelay": 0,
+            "TimeOut": 0.5
+        },
+        "LocomotionController:PathingPreferences": {
+            "avoidanceRadius": 1,
+            "dangerRadius": 1,
+            "avoidanceFactor": 0
+        }
+    }
+}

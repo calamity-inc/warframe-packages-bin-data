@@ -1,0 +1,86 @@
+{
+    "parent": "/Lotus/Types/Enemies/Grineer/Fortress/Avatars/GrnAutoTurretDamageController",
+    "data": {
+        "HitProxies": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_CANNON2",
+                "Type": "/Lotus/Types/Enemies/Corpus/Dropship/HitProxies/TurretHitProxyBody",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    -0.1,
+                    -0.30000001,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_CANNON4",
+                "Type": "/Lotus/Types/Enemies/Corpus/Dropship/HitProxies/TurretHitProxyBarrel",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0.1,
+                    -0.30000001,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_CANNON7",
+                "Type": "/Lotus/Types/Enemies/Corpus/Dropship/HitProxies/TurretHitProxyBarrel",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "CanClientSideKill": 0,
+        "AcceptCrits": 0,
+        "RejectTeamDamage": 0,
+        "DamageMultiplier": 0,
+        "RejectSelfDamage": 0,
+        "HeadShotSounds": [],
+        "ReplicaCreatedOnDeath": [],
+        "InjuryHandlersEx": {
+            "PT_MAGNETIZED": "/Lotus/Types/Enemies/Corpus/InjuryHandlers/CorpusMagneticDamageProc",
+            "PT_CAUSTIC_BURN": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerCorrosiveDamageProc"
+        },
+        "HealthResistanceKeyword": "RK_ROBOTIC",
+        "ArmourRating": 50
+    }
+}

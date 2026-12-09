@@ -1,0 +1,47 @@
+{
+    "parent": "/EE/Types/Actions/ScriptAction",
+    "data": {
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Game/MarkerInfos/ShipFeatureMarkerInfo",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "Shape": "VES_SPHERE",
+        "Radius": 3,
+        "Action": "HIT_SWITCH",
+        "TriggerOnlyOnce": 1,
+        "ActionPriority": "CA_PRIORITY_HIGHEST",
+        "ActionText": "/Lotus/Language/TauMafia/Stage1RJSystemsLabel",
+        "PlayerNpcUse": "PN_PLAYERS_ONLY",
+        "CompleteScript": {
+            "Script": "/Lotus/Scripts/Quests/TauFornax/TauQuestStage1RJSystemsMonitor.lua",
+            "Function": "ActivateSystems"
+        },
+        "ShowInAlternateHud": 1,
+        "HudIndicatorOffset": [
+            0,
+            1,
+            0
+        ],
+        "HudIndicatorBillboard": 1
+    }
+}

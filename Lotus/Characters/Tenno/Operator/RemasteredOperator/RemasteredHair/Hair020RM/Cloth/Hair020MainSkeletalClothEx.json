@@ -41,7 +41,7 @@
         "Collision": "Hair020SimCollision",
         "Attribs": {
             "dampeningRange": [
-                0.1,
+                0.07,
                 0.1
             ],
             "collidingDampeningRange": [
@@ -49,24 +49,30 @@
                 0.1
             ],
             "massRange": [
-                0.1,
-                0.2
+                0.40000001,
+                0.5
             ],
             "distConstraintRange": [
                 0,
-                0.5
+                0.30000001
             ],
             "useBackstopConstraints": 1,
-            "useHardConstraints": 1,
-            "reduceStretchExponent": 1,
-            "shearingStiffness": 1,
+            "backstopConstraintRange": [
+                -0.001,
+                0
+            ],
+            "reduceStretchExponent": 0.73020899,
+            "shearingStiffness": 0.80000001,
+            "compressibility": 0.0099999998,
             "windVelocityScale": 0.5,
             "windStrength": [
                 -0.1,
                 0.1
-            ]
+            ],
+            "orientationBasis": "X_Y"
         },
-        "UseDynamicCollision": 0,
-        "UseClothCollision": 1
+        "UseClothCollision": 1,
+        "ZoneWindScale": 1,
+        "VolumetricWindScale": 1
     }
 }

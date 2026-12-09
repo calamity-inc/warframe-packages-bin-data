@@ -5,7 +5,8 @@
         "PremiumPrice": 165,
         "AdditionalItems": [
             "VorunaDemionnaHelmet",
-            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWWerewolfDemionnaArmArmor"
+            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWWerewolfDemionnaArmArmor",
+            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWVorunaDemionnaLegAux"
         ],
         "LocalizeTag": "/Lotus/Language/SteamWorkshop/SWVorunaDemionnaSkinName",
         "LocalizeDescTag": "/Lotus/Language/SteamWorkshop/SWVorunaDemionnaSkinDesc",
@@ -68,59 +69,21 @@
                 "DestroyParentOnDeath": 0,
                 "FadeOutOnDestruction": 0,
                 "Scale": 1
-            },
-            {
-                "LocalPosition": [
-                    0,
-                    0,
-                    0
-                ],
-                "LocalRotation": [
-                    0,
-                    0,
-                    0,
-                    1
-                ],
-                "BoneName": "",
-                "Type": "/Lotus/Characters/Tenno/Lycath/SWDemionna/SWDemionnaLegLDeco",
-                "Chance": 255,
-                "RelativeToBounds": 0,
-                "Attach": 1,
-                "DestroyWithOwner": 1,
-                "DestroyParentOnDeath": 0,
-                "FadeOutOnDestruction": 0,
-                "Scale": 1
-            },
-            {
-                "LocalPosition": [
-                    0,
-                    0,
-                    0
-                ],
-                "LocalRotation": [
-                    0,
-                    0,
-                    0,
-                    1
-                ],
-                "BoneName": "",
-                "Type": "/Lotus/Characters/Tenno/Lycath/SWDemionna/SWDemionnaLegRDeco",
-                "Chance": 255,
-                "RelativeToBounds": 0,
-                "Attach": 1,
-                "DestroyWithOwner": 1,
-                "DestroyParentOnDeath": 0,
-                "FadeOutOnDestruction": 0,
-                "Scale": 1
             }
         ],
         "AllowUglyMode": 1,
         "DefaultCustomizationOverrides": {
+            "Helmet": {
+                "ItemType": "VorunaDemionnaHelmet"
+            },
             "ArmLeft": {
                 "ItemType": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWWerewolfDemionnaArmArmor"
             },
             "ArmRight": {
                 "ItemType": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWWerewolfDemionnaArmArmor"
+            },
+            "Face": {
+                "ItemType": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWVorunaDemionnaLegAux"
             }
         },
         "ResourceOverrides": [

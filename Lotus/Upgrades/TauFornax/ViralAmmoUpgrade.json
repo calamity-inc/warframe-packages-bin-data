@@ -1,0 +1,32 @@
+{
+    "parent": "/Lotus/Powersuits/Frumentarius/BaseElementalAmmoUpgrade",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauFornaxUpgrades/ViralAmmoUpgradeName",
+        "LocalizeDescTag": "/Lotus/Language/TauFornaxUpgrades/ViralAmmoUpgradeDesc",
+        "StatusDescTag": "/Lotus/Language/TauFornaxUpgrades/ViralAmmoBuffDesc",
+        "Icon": "/Lotus/Interface/Icons/TauProgression/Casino/Pair5B.png",
+        "ApplyUpgradesByDefault": 0,
+        "ApplicableOnlyWhenEquipped": 0,
+        "ItemCompatibility": "/Lotus/Types/Game/PowerSuits/PlayerPowerSuit",
+        "Script": {
+            "Function": "GiveDurationUpgrade",
+            "_elementalAmmoType": "DT_VIRAL",
+            "_elementalAmmoDuration": 30,
+            "_baseElementalAmmoUpgradeType": "/Lotus/Powersuits/Frumentarius/BaseElementalAmmoUpgrade"
+        },
+        "EnhancementTag": "/Lotus/Language/TauFornaxUpgrades/ViralAmmoUpgradeDesc",
+        "EnhancementTagLocScript": {
+            "Script": "/Lotus/Powersuits/Frumentarius/ElementalAmmo.lua",
+            "Function": "GetDescriptionInfo",
+            "_elementalAmmoType": "DT_ANY",
+            "_elementalAmmoDuration": 30,
+            "_elementalDamageValue": 1,
+            "_refillMagazine": 0,
+            "_baseElementalAmmoUpgradeType": ""
+        },
+        "ConditionalUpgrades": [
+            "OnBlackRainBuffConsumedChallenge"
+        ],
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/TauProgressionSystem/GainViralAmmo.png"
+    }
+}

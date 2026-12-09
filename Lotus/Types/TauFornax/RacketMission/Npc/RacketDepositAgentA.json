@@ -1,0 +1,35 @@
+{
+    "parent": "/Lotus/Types/TauFornax/Civilians/TscAddicts/TscAddictAgentA",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "RacketDepositAvatarA"
+        },
+        "NewAdditionalInventory": [],
+        "IgnoredByAiDirector": 1,
+        "NeverPauseByAiDirector": 1,
+        "SuicideOffNavAndHidden": 0,
+        "LogicGraphAction": {
+            "GraphRes": "RacketDepositLogicGraph"
+        },
+        "LocomotionController:MoveModifierCollection": [
+            {
+                "moveModifiers": [
+                    "/EE/Types/Npc/LocomotionMoveModifierVipDodgeJumpBackToNav"
+                ],
+                "LocomotionMoveModifierVipDodgeJumpBackToNav": {
+                    "DodgeJumpSymbol": "DodgeJump",
+                    "OffNavTimeRequired": 2,
+                    "TotallyStuckTimeRequired": 4,
+                    "SkipPathOnStuck": 0,
+                    "MinTimeSinceLastSeenRequired": 0,
+                    "SkipFallingOrLaunchingAvatars": 0,
+                    "DistanceToInstantTeleport": 100
+                }
+            }
+        ],
+        "LocomotionController:RepathOnNavBridgeNearbyChanged": 1,
+        "ViewIdleDistance": 150,
+        "ViewDistance": 150,
+        "SightReactionProbability": 0.60000002
+    }
+}

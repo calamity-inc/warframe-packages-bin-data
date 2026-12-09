@@ -1,0 +1,68 @@
+{
+    "parent": "/Lotus/Types/Game/WarframeEnergyCosmeticEnhancer",
+    "data": {
+        "Rarity": "RARE",
+        "MarketMode": "MM_HIDDEN",
+        "LocalizeTag": "/Lotus/Language/Arcanes/ConvertHealthIntoEnergyName",
+        "LocalizeDescTag": "",
+        "Icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauG.png",
+        "ExcludeFromCodex": 0,
+        "ExtraUpgrades": [
+            {
+                "UpgradeType": "GAMEPLAY_FREE_REVIVE_COUNT",
+                "OperationType": "ADD",
+                "Value": 1,
+                "DamageType": "DT_ANY",
+                "AutoType": 0,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 0,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "FusionLimit": "QA_HIGH",
+        "Script": {
+            "Script": "ConvertHealthIntoEnergy.lua",
+            "Function": "ApplyUpgrade",
+            "_convertPerSecond": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ]
+        },
+        "EnhancementTag": "/Lotus/Language/Upgrades/ConvertHealthIntoEnergyDesc",
+        "EnhancementTagLocScript": {
+            "Script": "ConvertHealthIntoEnergy.lua",
+            "Function": "GetDescriptionInfo",
+            "_convertPerSecond": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ]
+        },
+        "HudBuffIcon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauG.png",
+        "BaseDistillPointValue": 12
+    }
+}

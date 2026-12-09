@@ -1,0 +1,94 @@
+{
+    "parent": "/EE/Types/GraphicsRes/Material",
+    "data": {
+        "Blend": "BLEND_ALPHA",
+        "Shader2": "/Lotus/Shaders/BlackRainDecal.hlsl",
+        "FLOW_OUT": 0,
+        "SPECULARMAP_IS_METALMAP": 0,
+        "PROJECTOR_TANGENT_SPACE": 0,
+        "PS:TintSmoothRange": [
+            0,
+            0.5
+        ],
+        "PS:RainAtten": 1,
+        "PS:DistortPan": [
+            0.001,
+            0.001,
+            0.40000001,
+            0.2
+        ],
+        "PS:DistortScale": [
+            0.1,
+            0.1
+        ],
+        "PS:DiffusePan": [
+            0.001,
+            -0.001,
+            0.07,
+            0.050000001
+        ],
+        "PS:GreySmoothRange": [
+            0,
+            0.30000001
+        ],
+        "PS:AreaScale": 1,
+        "PS:DiffuseColor": [
+            0.014,
+            0.011,
+            0.011,
+            1
+        ],
+        "PS:SpecularColor": [
+            0.69,
+            0.66000003,
+            0.66000003,
+            1
+        ],
+        "PS:Roughness": 0.050000001,
+        "PS:UvScale": [
+            1,
+            1
+        ],
+        "PS:AtlasUvOffsetScale": [
+            0,
+            0,
+            1,
+            1
+        ],
+        "PS:ColorOpacityMultiplier_NormalOpacityMultiplier_RoughnessOpacityMultiplier": [
+            1,
+            0.89999998,
+            0.89999998,
+            0
+        ],
+        "PS:WallColorOpacityMultiplier_WallNormalOpacityMultiplier_WallRoughnessOpacityMultiplier": [
+            0.89999998,
+            0,
+            0.5,
+            0
+        ],
+        "TX:DiffuseMap": "/Lotus/Fx/Common/SmoothBillowC_d.png",
+        "TX:WallDiffuseMap": "/Lotus/Fx/Common/SmoothBillowB_d.png",
+        "TX:DiffuseMapMask": "/Lotus/Fx/Common/WrapTextureA_d.png",
+        "TX:NormalMap": "/Lotus/Fx/Common/HeatHaze_n.png",
+        "TX:RainMask": "/EE/Materials/Basic/White_d.png",
+        "TX:DepthTexture": "/EE/Materials/Basic/Red_d.png",
+        "TX:RippleTexture": "/Lotus/Fx/Water/Puddles/PuddleLagarde.png",
+        "TX:RippleNoiseTexture": "/Lotus/Fx/Water/Puddles/DistortionNoise.png",
+        "TX:RainDropletsNormalMap": "/Lotus/Fx/Water/Puddles/WaterDroplets_n.png",
+        "TX:RainDripsMask": "/Lotus/Fx/Water/Puddles/RainDripsMask.png",
+        "TX:RainDripsNormalMap": "/Lotus/Fx/Water/Puddles/RainDrips_n.png",
+        "PS:AreaPosition01": [
+            0,
+            0,
+            0,
+            250
+        ],
+        "DepthTest": 0,
+        "DepthBias": -0.00050000002,
+        "CanLight": 0,
+        "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",
+        "CastShadow": 0,
+        "Emissive": 1
+    }
+}

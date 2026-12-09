@@ -1,0 +1,85 @@
+{
+    "parent": "/Lotus/Types/Weapons/GunProjectile",
+    "data": {
+        "MotionBlurred": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainTrafficJamVehicleWhizbySeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+        "OnlyRegisterBounds": 0,
+        "AttackData": {
+            "Amount": 0,
+            "ProcChance": 0
+        },
+        "ExplosiveAttack": {
+            "Amount": 200,
+            "ProcChance": 1,
+            "ForcedProcs": [
+                "PT_KNOCKED_DOWN"
+            ]
+        },
+        "ExplosionIgnoreSource": 1,
+        "ExplosionIgnoreCover": 0,
+        "ExplodeEffect": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinVehicleExplosion",
+        "DamageRadius": 12,
+        "HitEffect": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainTrafficJamVehicleHitEffect",
+        "DieSound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainTrafficJamVehicleExplosion",
+        "IgnoreTypes": [
+            "/Lotus/Types/Enemies/Tau/Twin/SentientTwinAvatar"
+        ],
+        "WhizzByRadius": 25,
+        "Health": 5000,
+        "ContactDelayTimer": 0.25,
+        "KinematicMovement": 1,
+        "KinematicInitialSpeed": 40,
+        "KinematicMaxSpeed": 40,
+        "KinematicGravity": 1,
+        "KinematicSpinRate": [
+            10,
+            10,
+            0
+        ],
+        "OnProjectileDeathScript": {
+            "Script": "SentientTwinTrafficJam.lua",
+            "Function": "ProjectileDeath",
+            "_activateAnim": "",
+            "_loopAnim": "",
+            "_endAnim": "",
+            "_animEventToWaitFor": "",
+            "_tentacleBeam": "",
+            "_carProjectileTypeA": "",
+            "_carProjectileTypeB": "",
+            "_carProjectileTypeC": "",
+            "_carProjectileTypeTruck": "",
+            "_carDecoTypeA": "",
+            "_carDecoTypeB": "",
+            "_carDecoTypeC": "",
+            "_carDecoTypeTruck": "",
+            "_carDecoExpType": "",
+            "_beamTravelDuration": 1,
+            "_targetPredictionTime": 1,
+            "_healthThresholdCheck": 0.5
+        }
+    }
+}

@@ -1,0 +1,145 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "Mesh": "/Lotus/Characters/Zariman/VoidAngel/VoidAngelTendrils.fbx",
+        "MeshScale": 2,
+        "OverrideMaterial": [
+            "/EE/Materials/Hidden"
+        ],
+        "MaterialParams": [
+            {
+                "name": "EmissiveTintColorLo",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    2.1600001,
+                    0.14,
+                    0.28,
+                    1
+                ]
+            }
+        ],
+        "UseParentAnimState": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0.80000001
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Levels/Tau/TauHighMoon/THMEngineerDefenseAbductorBubbleBreak",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    1.5
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Game/MarkerInfos/DroppedWeaponMarkerInfo",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0.80000001
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Levels/Tau/TauHighMoon/THMEngineerDefenseAbductorBubble",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Abilities/TauPeritaDaxMountedAbductLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicAvatarsWalkThroughIgnoreCamera",
+        "ReplicationOverride": "RO_ALWAYS",
+        "ReplicateCreator": 1,
+        "Health": 500,
+        "CreateOnDestroy": {
+            "LocalPosition": [
+                0,
+                0,
+                1.5
+            ],
+            "Type": "/Lotus/Fx/Levels/Tau/TauHighMoon/THMEngineerDefenseAbductorBubbleBreak",
+            "Scale": 0.30000001
+        },
+        "StateChangeScript": {
+            "Script": "AbductorImmobilizeAbility.lua",
+            "Function": "OnDestroyed",
+            "_minRange": 3,
+            "_maxRange": 200,
+            "_spiderWebType": "",
+            "_targetType": "/Lotus/Types/Friendly/TauHighMoon/Engineer/HMEngineerAvatar",
+            "_immobilizedAnim": "/Lotus/Animations/TauHighMoon/Dax/Engineer/Trapped_anim.fbx",
+            "_freedAnim": "/Lotus/Animations/TauHighMoon/Dax/Engineer/TrappedToIdle_anim.fbx",
+            "_abilityReactionAnimSymbol": "STASIS_LOOP",
+            "_abilityReactionEndAnimSymbol": "STASIS_END"
+        },
+        "IgnoreDamageFromSources": [
+            "/Lotus/Types/Friendly/TauHighMoon/Drones/MobDef/HMMobDefDroneAvatar"
+        ],
+        "IgnoreDamageFromParentFaction": 1,
+        "IgnoreDamageFromFriendlyFactions": 1,
+        "Faction": "Dazannah"
+    }
+}

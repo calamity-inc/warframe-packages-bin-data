@@ -1,0 +1,105 @@
+{
+    "parent": "/Lotus/Types/Game/LotusParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.082000002,
+                    0.82999998,
+                    1,
+                    1
+                ]
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.25
+            }
+        ],
+        "DrawInTransparentPass": 1,
+        "UseParentVisibility": 0,
+        "DetailLevel": "PQ_MEDIUM",
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            0.75,
+            0.75
+        ],
+        "Size": [
+            0.1,
+            0.5
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.33000001,
+                    "Value": 0.449231
+                },
+                {
+                    "Time": 0.66000003,
+                    "Value": 0.16
+                },
+                {
+                    "Time": 1,
+                    "Value": 0.066153802
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "EmissionTime": [
+            1,
+            1
+        ],
+        "BurstProbability": 0,
+        "SpewCount": [
+            30,
+            30
+        ],
+        "Shape": "SH_RIBBON",
+        "Material": "BryskoShotgunProjTrailMat",
+        "RibbonTextureScale": 1,
+        "ColorMin": [
+            1,
+            213,
+            255,
+            255
+        ],
+        "ColorMax": [
+            1,
+            148,
+            255,
+            255
+        ],
+        "EnergyTintMethod": "ETM_LIFE",
+        "FadeInOut": [
+            0,
+            0.89999998
+        ],
+        "FadeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.2
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "EyeFadeDist": 2
+    }
+}

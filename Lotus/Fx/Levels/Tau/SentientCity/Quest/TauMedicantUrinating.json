@@ -1,0 +1,112 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 3
+            },
+            {
+                "name": "FadeParams",
+                "type": "Float4",
+                "slot": -1,
+                "value": 0,
+                "value1": 0,
+                "value2": 0,
+                "value3": 0
+            },
+            {
+                "name": "DistortScale",
+                "type": "Float4",
+                "slot": -1,
+                "value": 0.5,
+                "value1": 0.5,
+                "value2": 0,
+                "value3": 0
+            }
+        ],
+        "HasLifeSpan": 0,
+        "InheritVelocity": [
+            1,
+            1.5
+        ],
+        "Life": [
+            0.69999999,
+            0.69999999
+        ],
+        "Size": [
+            0.050000001,
+            0.050000001
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.82307702
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "EmissionTime": [
+            8,
+            8
+        ],
+        "DecayRegenByEmission": 1,
+        "SpewCount": [
+            35,
+            50
+        ],
+        "Shape": "SH_LINE",
+        "Material": "/Lotus/Fx/Levels/JadeShadows/JShadowsDripsPSMat",
+        "ColorMin": [
+            18,
+            255,
+            183,
+            255
+        ],
+        "ColorMax": [
+            15,
+            224,
+            161,
+            255
+        ],
+        "Pivot": [
+            0,
+            0.5,
+            0
+        ],
+        "RandOrient": [
+            0,
+            0
+        ],
+        "FadeInOut": [
+            0,
+            1
+        ],
+        "NozzleBox": [
+            0.25,
+            0,
+            0
+        ],
+        "Speed": [
+            1,
+            1
+        ],
+        "Drag": 1.5,
+        "Mass": [
+            1,
+            1
+        ],
+        "VelocityStretch": 1.7
+    }
+}

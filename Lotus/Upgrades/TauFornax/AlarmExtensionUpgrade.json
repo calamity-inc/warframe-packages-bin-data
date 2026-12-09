@@ -1,0 +1,27 @@
+{
+    "parent": "TauFornaxBaseUpgrade",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauFornaxUpgrades/AlarmExtensionUpgradeName",
+        "LocalizeDescTag": "",
+        "StatusDescTag": "/Lotus/Language/TauFornaxUpgrades/AlarmExtensionUpgradeBuffDesc",
+        "Icon": "/Lotus/Interface/Icons/TauProgression/Casino/Pair3A.png",
+        "Script": {
+            "Script": "AlarmExtension.lua",
+            "Function": "ApplyUpgrade",
+            "_alarmExtension": 10
+        },
+        "UnappliedScript": {
+            "Script": "AlarmExtension.lua",
+            "Function": "RemoveUpgrade",
+            "_alarmExtension": 10
+        },
+        "EnhancementTag": "/Lotus/Language/TauFornaxUpgrades/AlarmExtensionUpgradeDesc",
+        "EnhancementTagLocScript": {
+            "Script": "AlarmExtension.lua",
+            "Function": "GetDescriptionInfo",
+            "_alarmExtension": 10
+        },
+        "UpgradeChance": 1,
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/TauProgressionSystem/GainTimeIfAlarmTrip.png"
+    }
+}

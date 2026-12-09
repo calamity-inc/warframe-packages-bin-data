@@ -1,0 +1,178 @@
+{
+    "parent": "/EE/Types/GraphicsRes/PBRMaterial",
+    "data": {
+        "Shader2": "/EE/Shaders/Deferred/CharacterPBRDetailDeferred.hlsl",
+        "Shader3": "/EE/Shaders/Lighting/ShadowMapCharacter.hlsl",
+        "Shader4": "/EE/Shaders/Lighting/ShadowProject.hlsl",
+        "Shader5": "/EE/Shaders/Lighting/OmniShadow.hlsl",
+        "Shader6": "/EE/Shaders/Lighting/ShadowLightMap.hlsl",
+        "Shader7": "/EE/Shaders/Lighting/OmniShadowLightMap.hlsl",
+        "Shader8": "/EE/Shaders/Lighting/ProjectOnly.hlsl",
+        "Shader10": "/EE/Shaders/DepthCharacter.hlsl",
+        "LAYERS": "X4",
+        "DETAIL_MASK": "DETAIL_MASK_RGBA",
+        "EFFECT": "NONE",
+        "UNIQUE_TEXTURE": "NONE",
+        "VISUALIZATION": "NONE",
+        "FX": "NONE",
+        "UNDO_TINT_FOR_PACKING": 1,
+        "VERTEX_MOTION": 0,
+        "USE_DEFORMERS": 0,
+        "DIFFUSE_MAP": 0,
+        "MACRO_ROUGHNESS": 0,
+        "SKIN_BRDF": 0,
+        "USE_TINT_MASK": 1,
+        "CLEARCOAT": 0,
+        "EMISSIVE_MAP": 1,
+        "EMISSIVE_MASK": 1,
+        "OPACITY": 0,
+        "CLOAK": 1,
+        "WET": 0,
+        "SPECULARMAP_IS_METALMAP": 1,
+        "EMISSIVE_ON_UV1": 0,
+        "VERTEX_AO": 1,
+        "HOLES": 0,
+        "VS:Pan": [
+            0,
+            0,
+            0
+        ],
+        "PS:DiffuseColor": [
+            0.75,
+            0.75,
+            0.75,
+            1
+        ],
+        "PS:SpecularColor": [
+            0.1,
+            0.1,
+            0.1,
+            1
+        ],
+        "PS:Roughness": 0.5,
+        "PS:RoughnessAtten": 1,
+        "PS:ReflectionsLodBias": 0,
+        "PS:MacroLayerStrength": [
+            0.80000001,
+            0.80000001,
+            0.80000001,
+            0.80000001
+        ],
+        "PS:TintColor0": [
+            0.016000001,
+            0.014,
+            0.013,
+            0.5
+        ],
+        "PS:TintColor1": [
+            0.097999997,
+            0.064999998,
+            0.059,
+            0.5
+        ],
+        "PS:TintColor2": [
+            0.37,
+            0.052000001,
+            0.039999999,
+            0.5
+        ],
+        "PS:TintColor3": [
+            1,
+            0.82999998,
+            0.46000001,
+            1
+        ],
+        "PS:CurvatureStrength": 1,
+        "PS:EmissiveTintColorLo": [
+            0.0031000001,
+            0.0038999999,
+            0.34,
+            1
+        ],
+        "PS:EmissiveTintColorHi": [
+            0.52999997,
+            0.74000001,
+            0.77999997,
+            1
+        ],
+        "PS:EmissiveMapAtten": 2,
+        "PS:EmissivePan": [
+            -0.050000001,
+            0.025,
+            8
+        ],
+        "PS:EmissiveMaskBlend": 1,
+        "PS:EmissiveMaskBlueChannelInfluence": 0.69999999,
+        "TX:NormalMap": "KullervoPrimeBody_n.png",
+        "TX:MacroPackMap": "KullervoPrimeBodyPackMap",
+        "TX:TintMask": "KullervoPrimeBodyTint_t.png",
+        "TX:EmissiveMap": "KullervoPrimeBody_e.png",
+        "PS:CloakHDR": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "PS:CloakVector": [
+            0,
+            0,
+            0,
+            1
+        ],
+        "PS:CloakParams": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "PS:LayerNormalStrength": [
+            0.80000001,
+            0.69999999,
+            0.40000001,
+            0
+        ],
+        "PS:UvScaleRedGreen": [
+            10,
+            10,
+            10,
+            10
+        ],
+        "PS:UvScaleBlueAlpha": [
+            5,
+            5,
+            15,
+            15
+        ],
+        "PS:MicroCavityAoStrength": [
+            1,
+            2,
+            1.5,
+            1
+        ],
+        "PS:MicroCavityRoughnessMultiplier": [
+            0.30000001,
+            1,
+            0.40000001,
+            0.5
+        ],
+        "PS:MicroCavitySpecularMultiplier": [
+            1,
+            1,
+            1,
+            1
+        ],
+        "TX:RedNormalMap": "/Lotus/Characters/SharedTileableTextures/Swappable/Concrete_n.png",
+        "TX:GreenNormalMap": "/Lotus/Characters/SharedTileableTextures/CharacterPBRDetail/Textiles/NaturalSuedeCavity_n.png",
+        "TX:BlueNormalMap": "/Lotus/Characters/SharedTileableTextures/CharacterPBRDetail/Textiles/NaturalSuedeCavity_n.png",
+        "TX:AlphaNormalMap": "/Lotus/Characters/SharedTileableTextures/CharacterPBRDetail/ManufacturedSurfaces/ScratchedMetal_n.png",
+        "TX:DetailMask": "KullervoPrimeBodyDetail_t.png",
+        "PS:BaseTintColor": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+        ],
+        "DepthWrite": 1,
+        "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default"
+    }
+}

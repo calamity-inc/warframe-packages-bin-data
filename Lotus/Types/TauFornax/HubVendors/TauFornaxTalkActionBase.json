@@ -1,0 +1,61 @@
+{
+    "parent": "/Lotus/Types/Game/HubNpcs/TalkAction",
+    "data": {
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/TauFornax/TauFornaxDialog.lua",
+            "Function": "InitializeCasinoDialogOptions",
+            "_tag": "",
+            "_transmission": "",
+            "_transmissionTag": "",
+            "_genericFadeToBlackSound": "/Lotus/Sounds/UI/TauSentientCity/Vendors/TscVendorWhooshFadeToBlack",
+            "_genericFadeFromBlackSound": "/Lotus/Sounds/UI/TauSentientCity/Vendors/TscVendorWhooshFadeFromBlack",
+            "_goodPlayTransmission": "",
+            "_badPlayTransmission": "",
+            "_kissCinematic": "",
+            "_tauFornaxSyndicate": "/Lotus/Syndicates/TauFornax/TauFornaxSyndicate",
+            "_dialogueType": "",
+            "_laryndeCustomPicture": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/Larynde.png"
+        },
+        "ReplicaRunScriptInstance": 1,
+        "Dimensions": [
+            2.1860073,
+            1,
+            2.027163
+        ],
+        "OnlyCountPlayerControlledAvatars": 1,
+        "RiftStatus": "RS_NONE",
+        "ActionText": "/Lotus/Language/Actions/TalkAction",
+        "MoveToLaunchPosition": 0,
+        "UseLandingPosition": 0,
+        "OverrideEyePosition": 0,
+        "CompleteScript": {
+            "_speakerName": "[HC] TEMP",
+            "_dialogTags": [
+                "Casino_Test"
+            ],
+            "_onInitFunction": "OnVendorConversationStarted",
+            "_onEndFunction": "OnVendorConversationEnded",
+            "_transmissionSet": "/Lotus/Sounds/Lotus/TransmissionSets/AmbulasEventVendorTransmissions",
+            "_speakerSyndicate": "/Lotus/Syndicates/TauFornax/TauFornaxSyndicate",
+            "_openSound": "/Lotus/Sounds/UI/TauSentientCity/Vendors/TscVendorMenuOpenGeneric",
+            "_closeSound": "/Lotus/Sounds/UI/TauSentientCity/Vendors/TscVendorMenuCloseGeneric",
+            "_walkPlayerToPosition": 1,
+            "_walkToPositionSpeed": 1,
+            "_walkAsync": 1
+        },
+        "HudIndicatorOffset": [
+            -0.25,
+            1.35,
+            0.5
+        ],
+        "HudIndicatorRotationOffset": [
+            15,
+            0,
+            0
+        ],
+        "HudIndicatorPivotRadius": 0,
+        "HudIndicatorBillboard": 0,
+        "UsesAnimation": 0,
+        "Dialogue": "TauFornaxDialogue.dialogue"
+    }
+}

@@ -1,7 +1,13 @@
 {
     "parent": "/EE/Types/Npc/OrderStuckDetection",
     "data": {
-        "StuckOrderBufferDist": 45,
-        "StuckEnteredOrderBufferDist": 55
+        "GeneralParameters": {
+            "ExcludedAvatarTypes": [
+                "/Lotus/Types/Enemies/WF1999Lasrian/LasrianDrone/LasrianDroneAvatar",
+                "/Lotus/Types/Enemies/WF1999Lasrian/Disruption/1999DisruptionNox/1999DisruptionNoxAvatar"
+            ]
+        },
+        "StuckOrderBufferDist": 20,
+        "StuckEnteredOrderBufferDist": 40
     }
 }

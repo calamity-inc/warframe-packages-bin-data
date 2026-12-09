@@ -1,0 +1,58 @@
+{
+    "parent": "/Lotus/Types/Game/LotusDynamicProjector",
+    "data": {
+        "DepthSortBias": -30,
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/MuseumEffects.lua",
+            "Function": "ProjUpdate"
+        },
+        "ReplicaRunScriptInstance": 1,
+        "ReplicationOverride": "RO_ALWAYS",
+        "Material": "RasposIntroBurningMat",
+        "UseAttachRoot": 0,
+        "MaterialFade": [
+            {
+                "Parameter": "Scalar3",
+                "TimeLength": 0.5,
+                "Multiplier": 3,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 0,
+                "IsWorldPosUpdate": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "TriggeredFade": [
+            {
+                "Parameter": "Scalar3",
+                "TimeLength": 0.2,
+                "Multiplier": 3,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 0,
+                "IsWorldPosUpdate": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "Fadeup": 0,
+        "FadeOutTime": 0
+    }
+}

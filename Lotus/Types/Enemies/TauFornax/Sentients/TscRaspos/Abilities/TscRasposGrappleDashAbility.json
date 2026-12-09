@@ -1,0 +1,48 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "UniquePowerIdentifier": "RASPOS_GRAPPLE_DASH",
+        "Script": {
+            "Script": "TscRasposGrappleAbility.lua",
+            "Function": "ActivateAbility",
+            "_beamType": "/Lotus/Fx/Enemies/Tau/RasposBoss/RasposGrappleBeam",
+            "_beamAttachBone": "GAME_L1_CLAW1",
+            "_grappleType": 2,
+            "_grappleStartAnim": "/Lotus/Animations/Tau/Raspos/GrappleStart_anim.fbx",
+            "_grappleLoopAnim": "/Lotus/Animations/Tau/Raspos/GrappleLoop_anim.fbx",
+            "_grappleClimbControllerType": "/Lotus/Types/Gameplay/Tau/LedgeGrappleActionClimbController",
+            "_dashGrappleRangeMin": 10,
+            "_dashGrappleRangeMax": 35,
+            "_parazonImpactFx": "/Lotus/Fx/Enemies/Tau/RasposBoss/RasposGrappleDashBeamImpactFX",
+            "_pullInAttachFx": "/Lotus/Fx/Enemies/Tau/RasposBoss/RasposGrappleDashFX",
+            "_earlyStartEndAnimDist": 0,
+            "_targetDisplacementWeight": 0.1,
+            "_maxTargetDisplacement": 2,
+            "_overridePushVelocity": 1,
+            "_overridePushVelocityAttenuator": [
+                0.40000001,
+                0.25,
+                0.40000001
+            ],
+            "_minimumPushVelocity2D": 10,
+            "_overridePushVelocityDecelerationScaler": 1.5,
+            "_startSound": "/Lotus/Sounds/Enemies/TauCitySentients/Raspos/Abilities/TscRasposGrappleStart",
+            "_leapSound": "/Lotus/Sounds/Enemies/TauCitySentients/Raspos/Abilities/TscRasposGrappleLeap",
+            "_frameImpactSound": "/Lotus/Sounds/Enemies/TauCitySentients/Raspos/Abilities/TscRasposGrappleImpact",
+            "_damageRadius": 10,
+            "_damageAmount": 10,
+            "_offsetDistance": 2,
+            "_slamMaxPredictionDist": 3,
+            "_slamEffect": "/Lotus/Fx/Enemies/Tau/RasposBoss/RasposGrappleSlamFX",
+            "_slamShockwave": "TscRasposDashShockwaveEntity",
+            "_raycastTestHeight": 1,
+            "_landingOffset": 0,
+            "_rideCarLoopAnim": "/Lotus/Animations/Tenno/JetBoard/IdlePoseTenno_anim.fbx",
+            "_escapeBombType": ""
+        },
+        "CooldownDuration": 15,
+        "EnergyRequiredToActivate": 0,
+        "ActivationXP": 0,
+        "EvaluateScript": 0
+    }
+}

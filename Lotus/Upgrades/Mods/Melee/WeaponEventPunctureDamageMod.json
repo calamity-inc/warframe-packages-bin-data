@@ -6,14 +6,18 @@
         "LocalizeTag": "/Lotus/Language/Items/EventPunctureDamageMeleeMod",
         "Icon": "/Lotus/Interface/Cards/Images/Melee/EventPunctureDamageModMelee.png",
         "ExcludeFromCodex": 0,
+        "SearchTags": [
+            "/Lotus/Language/Game/DT_SENTIENT_PUNCTURE_NoIcon"
+        ],
         "Upgrades": [
             {
                 "UpgradeType": "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
                 "OperationType": "STACKING_MULTIPLY",
-                "Value": 0.2,
+                "Value": 0.30000001,
                 "DamageType": "DT_PUNCTURE",
                 "AutoType": 1,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "",
                 "UpgradeObject": "",
                 "ValidPostures": [],
@@ -36,7 +40,7 @@
             {
                 "UpgradeType": "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
                 "OperationType": "STACKING_MULTIPLY",
-                "Value": 1,
+                "Value": 1.5,
                 "DamageType": "DT_PUNCTURE",
                 "AutoType": 0,
                 "ValidType": "/Lotus/Weapons/Infested/InfestedLich/Melee/InfestedHammer/InfLichHammerWeapon",
@@ -61,6 +65,38 @@
                 "AllowConditionalLocMerge": 1
             }
         ],
+        "ExtraUpgrades": [
+            {
+                "UpgradeType": "WEAPON_PROC_MAX_STACK",
+                "OperationType": "ADD",
+                "Value": 1,
+                "DamageType": "DT_ANY",
+                "AutoType": 1,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [
+                    "PT_FRAILTY"
+                ],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Upgrades/WeaponMaxPunctureStacks",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 0,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ExtraUpgradeFusionLevel": "QA_NONE",
         "ArtifactPolarity": "AP_TACTIC",
         "BaseDrain": "QA_HIGH",
         "ItemCompatibility": "/Lotus/Weapons/Tenno/Melee/PlayerMeleeWeapon"

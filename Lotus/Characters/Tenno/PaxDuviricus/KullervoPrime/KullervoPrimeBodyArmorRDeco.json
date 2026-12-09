@@ -1,0 +1,43 @@
+{
+    "parent": "/Lotus/Types/Game/LotusWeaponDecoration",
+    "data": {
+        "Mesh": "KullervoPrimeBodyArmorR_skel.fbx",
+        "MaterialParams": [
+            {
+                "name": "PreserveDefaultTints",
+                "type": "Float",
+                "slot": -1,
+                "value": 0
+            }
+        ],
+        "MotionBlurred": 1,
+        "UseParentAnimState": 1,
+        "DeadParentInheritanceRule": "INHERIT",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_R1_ARM1",
+                "Type": "Cloth/KullervoPrimeArmRSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "",
+        "ColorSlot": "PrimaryColors"
+    }
+}

@@ -1,0 +1,184 @@
+{
+    "parent": "/Lotus/Types/Enemies/Sentients/SentientBaseAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Mafia/Juggernaut/JuggernautLower_skel.fbx",
+        "MeshScale": 0.64999998,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE2",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientSparkDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 10
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Fx/SpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/EsoptrolystDroneDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/Lotus/Types/Player/TennoWalk",
+        "Tag": "ElevatorJuggernaut",
+        "EyeOffset": [
+            0,
+            2.5,
+            0
+        ],
+        "HeadBone": "",
+        "HeadRotation": [
+            0,
+            0,
+            0
+        ],
+        "UseHeadBoneForEyePosition": 0,
+        "Faction": "TENNO",
+        "LocTag": "/Lotus/Language/TauPrequel/TauPrequelFinal/TauSentientSenseiName",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Sentients/Dolicholyst.png",
+        "MaxHealth": 3000,
+        "VoiceBox": "",
+        "DropTable": "/Lotus/Types/DropTables/SentientMeleeDropTable",
+        "AnimControllerType": "JuggernautElevatorAnimController",
+        "MotionControllerType": "/EE/Types/Npc/Avatars/NpcMotionControl",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                1.7,
+                0
+            ],
+            "Type": "/Lotus/Types/Enemies/Sentients/Dolicholyst/DolicholystFullBody"
+        },
+        "CollisionProxy": {
+            "LocalPosition": [
+                0,
+                1.7,
+                0
+            ]
+        },
+        "ParticleEvents": [
+            {
+                "EventName": "ScanFx",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Levels/Tau/SentientCity/Quest/TauJuggernautScanningFx",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_HEAD1",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "ScanFx",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Levels/Tau/SentientCity/Quest/TauJuggernautScanningHandLFx",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_L1_FINGERTP8",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "ScanFx",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Levels/Tau/SentientCity/Quest/TauJuggernautScanningHandRFx",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_R1_FINGERTP8",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ],
+        "KillXPReward": 750,
+        "AiDirEncounterScore": 300,
+        "ShowMiniMapMarker": 0,
+        "ShowLevelInHud": 0,
+        "ShowHealthInHud": 0,
+        "AbilityResistanceData": "/Lotus/Types/Game/LotusAbilityResistanceDatas/AbilityResistanceDataResistTime",
+        "DisarmAction": "DA_REMOVE_ARMS"
+    }
+}

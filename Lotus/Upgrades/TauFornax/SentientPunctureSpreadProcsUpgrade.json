@@ -1,0 +1,39 @@
+{
+    "parent": "TauFornaxBaseUpgrade",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauFornaxUpgrades/SentientPunctureSpreadProcsUpgradeName",
+        "LocalizeDescTag": "",
+        "Icon": "/Lotus/Interface/Icons/TauProgression/Docks/Final6.png",
+        "ApplyUpgradesByDefault": 0,
+        "Script": {
+            "Script": "/Lotus/Scripts/Mods/WeaponSpreadStatusProcsMod.lua",
+            "Function": "SpreadStatus",
+            "_statusSpreadRadius": 7,
+            "_statusSpreadRatioPerLevel": 0.1,
+            "_statusSpreadProcs": [
+                "PT_SENTIENT_PUNCTURE"
+            ],
+            "_statusSpreadPastOrigTargetsProcCount": 1,
+            "_spreadToAllEnemiesInRadius": 1,
+            "_requiredOrigTargetStacks": 8
+        },
+        "EnhancementTag": "/Lotus/Language/TauFornaxUpgrades/SentientPunctureSpreadProcsUpgradeDesc",
+        "EnhancementTagLocScript": {
+            "Script": "/Lotus/Scripts/Mods/WeaponSpreadStatusProcsMod.lua",
+            "Function": "GetDescriptionInfo",
+            "_statusSpreadRadius": 7,
+            "_statusSpreadRatioPerLevel": 0.1,
+            "_statusSpreadProcs": [
+                "PT_KNOCKBACK"
+            ],
+            "_statusSpreadPastOrigTargetsProcCount": 0,
+            "_spreadToAllEnemiesInRadius": 1,
+            "_requiredOrigTargetStacks": 8
+        },
+        "UpgradeChance": 1,
+        "ChanceScalesWithRank": 0,
+        "ConditionalUpgrades": [
+            "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OnSentientPunctureProcCondition"
+        ]
+    }
+}

@@ -1,0 +1,73 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "TauFornaxVendorCameraSpot",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "Tag": "TakkatammaShop",
+        "Dimensions": [
+            0,
+            0,
+            0
+        ],
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Scripts/LibraryUtilities.lua",
+                    "Function": "OpenSyndicateStore",
+                    "_librarySyndicate": "/Lotus/Syndicates/TauFornax/TauFornaxSyndicate",
+                    "_genericVendorMovie": "/Lotus/Interface/GenericVendor.swf",
+                    "_isSupplyDropStore": 0,
+                    "_consoleTag": "",
+                    "_favorsTag": "Takkatamma",
+                    "_transTagPostFix": "Takkatamma",
+                    "_loopingSound": "",
+                    "_openSound": "",
+                    "_closeSound": "",
+                    "_dangerRoomKeyItem": "",
+                    "_lockedMovieRes": "",
+                    "_purchaseTypes": [],
+                    "_purchaseTransTags": [],
+                    "_selectedTypes": [],
+                    "_selectedTransTags": [],
+                    "_unOwnedTypes": [],
+                    "_unOwnedTransTags": [],
+                    "_skipStoreIntroLookup": 0,
+                    "_masteryRankRestriction": 0,
+                    "_syndConsoleLockedTag": "/Lotus/Language/Menu/Collector_LockedScreen",
+                    "_syndConsoleLockedScreenOffset": [
+                        0,
+                        1.25,
+                        -1
+                    ],
+                    "_transmissionIdleDelay": [
+                        20,
+                        25
+                    ]
+                }
+            }
+        ]
+    }
+}

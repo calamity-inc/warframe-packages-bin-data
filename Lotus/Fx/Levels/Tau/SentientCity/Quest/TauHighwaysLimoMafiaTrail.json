@@ -1,0 +1,65 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.18000001,
+                    0.77999997,
+                    0.88,
+                    1
+                ]
+            }
+        ],
+        "IgnoreParentScale": 1,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            0.69999999,
+            0.69999999
+        ],
+        "Size": [
+            0.5,
+            0.5
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.15000001
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "RibbonSegmentLength": 0.2,
+        "SpewCount": [
+            60,
+            60
+        ],
+        "VelocityCount": [
+            50,
+            50
+        ],
+        "VelocityCountIsDensity": 1,
+        "Shape": "SH_RIBBON",
+        "Material": "/Lotus/Fx/Common/RibbonTrailBasicB",
+        "RibbonTextureStretch": 0,
+        "FadeInOut": [
+            0,
+            0
+        ],
+        "EyeFadeDist": 125,
+        "InvertEyeFadeDist": 1
+    }
+}

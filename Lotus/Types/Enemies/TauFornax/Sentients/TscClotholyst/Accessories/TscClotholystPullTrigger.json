@@ -1,0 +1,59 @@
+{
+    "parent": "/EE/Types/Game/PushTrigger",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "ReplicaRunScriptInstance": 1,
+        "ReplicationOverride": "RO_NEVER",
+        "Shape": "VES_SPHERE",
+        "Radius": 15,
+        "DebugColor": [
+            161,
+            9,
+            9,
+            255
+        ],
+        "AcceptType": "/Lotus/Types/Player/TennoAvatar",
+        "PushDatas": [
+            {
+                "Direction": [
+                    0,
+                    0,
+                    -1
+                ],
+                "Acceleration": 6,
+                "Deceleration": 6,
+                "MaxVelocity": 6,
+                "InitialVelocity": 0,
+                "HorizontalVelocityMultiplier": 1,
+                "RagdollMultiplier": 0.25,
+                "Radial": 1,
+                "TransformDependent": 0,
+                "CanJump": 1
+            }
+        ],
+        "Effects": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/Syndicates/AHBoltaceVortexBurst",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ]
+    }
+}

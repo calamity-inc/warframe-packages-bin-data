@@ -5,10 +5,16 @@
         "CUBEMAP": "ZONE_MAP",
         "DIFFUSE_MAP": 0,
         "DISABLE_FOG": 1,
+        "PACK_MAP": 1,
         "ROUGHNESS_MAP": 1,
-        "SPECULAR_MAP": 1,
-        "USE_LOW_RES_LIGHTING": 1,
-        "PS:EnviroAtten": 1,
+        "TINT_AFFECTS_CUBE_MAP": 1,
+        "EXPOSURE_SCALED_REFLECTION": 1,
+        "DISABLE_SSR": 1,
+        "VS:NormalTile": [
+            5,
+            5
+        ],
+        "PS:EnviroAtten": 0.5,
         "PS:DiffuseColor": [
             0,
             0,
@@ -21,11 +27,23 @@
             1,
             1
         ],
-        "PS:AlphaAtten": 0.5,
-        "PS:LowResLightingAttenuation": 0.5,
-        "PS:LowResLightingAttenuationLQ": 0.02,
-        "TX:NormalMap": "/EE/Materials/Defaults/Textures/Blank_n.png",
-        "TX:RoughnessMap": "/Lotus/Objects/Zariman/Materials/ZARxGlass_r.png",
-        "TX:SpecularMap": "/Lotus/Objects/Zariman/Materials/ZARxGlass_s.png"
+        "PS:TintColor": [
+            0.025,
+            0.025,
+            0.025,
+            1
+        ],
+        "PS:AlphaAtten": 0.75,
+        "PS:FresnelPower": 0.5,
+        "PS:BaseColor": [
+            0.00018,
+            0.00026,
+            0.00026,
+            0
+        ],
+        "PS:CubeMapTintSaturation": 0.5,
+        "TX:NormalMap": "/Lotus/Objects/Tenno/Ships/PlayerShip/Structural/Materials/RailjackGlassFloor_n.png",
+        "TX:PackMap": "/Lotus/Objects/Zariman/Materials/ZARxGlassPackMap",
+        "TX:RoughnessMap": "/Lotus/Objects/Zariman/Materials/ZARxGlassB_r.png"
     }
 }

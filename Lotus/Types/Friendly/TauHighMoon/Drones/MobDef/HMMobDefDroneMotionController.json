@@ -1,0 +1,89 @@
+{
+    "parent": "/Lotus/Types/Game/DynamicMotionController",
+    "data": {
+        "OnlyYawRotation": 0,
+        "ForceDisableSmoothingExtrapolation": 1,
+        "Movements": [
+            {
+                "Type": "/Lotus/Types/Sentinels/SentinelMovementType",
+                "AllowMovement": 0,
+                "DefaultPhysicsBehavior": "",
+                "OwnerLocalOffset": [
+                    0.69999999,
+                    2.7,
+                    -0.5
+                ],
+                "OwnerBoneToOffsetFrom": "",
+                "ObstacleAvoidanceOffset": [
+                    0.89999998,
+                    2.9000001,
+                    -1
+                ],
+                "Height": 0.60000002,
+                "AvoidBone": "GAME_C1_SPINE5",
+                "MinDistanceFromBone": 0.5,
+                "MaximumFollowSpeed": 25,
+                "LeashTolerance": 0.30000001,
+                "OffsetFromCamera": 0,
+                "FreezeOffsetAfterInitial": 0,
+                "RotationSpeed": 6,
+                "VelocityNoise": [
+                    0.25,
+                    0.25,
+                    0.25,
+                    0.050000001
+                ],
+                "MaxForce": 90,
+                "MaxSpeed": 15,
+                "Damping": 0.89999998,
+                "SlowDownRange": 2.5,
+                "HardSlowDownRange": 2,
+                "SmoothLag": 0.80000001,
+                "PanicDistanceThreshold": 12,
+                "TimeBeforePanicTeleport": 5
+            },
+            {
+                "Type": "/Lotus/Types/Sentinels/SentinelMainMenuHoverMovementType",
+                "AllowMovement": 0,
+                "DefaultPhysicsBehavior": "",
+                "CanHoverInPreDeath": 1,
+                "MaxAccel": 0.75,
+                "MaxLiftVel": 0.15000001,
+                "MaxDecel": 0,
+                "MaxLiftAccel": 0.75,
+                "MaxDropAccel": 0,
+                "MaxLiftDecel": 0,
+                "MaxPitch": 45,
+                "MaxRoll": 60,
+                "MaxPitchRate": 45,
+                "MaxRollRate": 45,
+                "FullSpeedPitch": 5,
+                "SpeedForMaxPitch": 0,
+                "FullSpeedRoll": 10,
+                "SpeedForMaxRoll": 0,
+                "FullAccelPitch": 30,
+                "FullAccelRoll": 10,
+                "FullTurnRoll": -20,
+                "FullTurnPitch": 15,
+                "BankTurnSpeed": 0,
+                "StopDistance": 0.5,
+                "VerticalStopDistance": 0,
+                "OvershootDistance": 0,
+                "StopOnBlockingAnim": 0,
+                "StraightLineBridgeTraversal": 0,
+                "AlwaysFlyToMinHeight": 1,
+                "ImpactVelocityScale": 0,
+                "HoverUtilityResource": "/Lotus/Types/Sentinels/MainMenuHoverUtility",
+                "ShowCollisionRays": 0,
+                "CollisionSafetyMargin": 2,
+                "DistanceToSlow": 2,
+                "InitialSpeed": 0,
+                "SpawningAvatarSpeedMultiplier": 0,
+                "FallOnFinisher": 0,
+                "FreezeHorizontallyOnZeroNpcDesiredSpeed": 0
+            }
+        ],
+        "StartingMovementIndex": 0,
+        "IsLocallyControlled": 1
+    }
+}

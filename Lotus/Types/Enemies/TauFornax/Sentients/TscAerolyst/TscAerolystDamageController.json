@@ -1,0 +1,65 @@
+{
+    "parent": "/Lotus/Types/Game/LotusDamageController",
+    "data": {
+        "CanClientSideKill": 0,
+        "ExplodeOnDeathDelay": 2,
+        "RejectSelfDamage": 1,
+        "SelfDamageMultiplier": 0,
+        "HeadShotSounds": [],
+        "DeathSounds": [],
+        "DeathEffectType": "/Lotus/Fx/Enemies/Tau/SentientCity/DeathEffects/DeathEffectSentientAerolystB",
+        "AllowDeathEffectOverrides": 0,
+        "DestroyCorpseTime": 0.1,
+        "GloryKillEffect": {
+            "Type": "/Lotus/Types/TauFornax/Grapples/MercyGrappleAction"
+        },
+        "PreDeathHealthDrain": 0,
+        "InvulnerableInPreDeath": 1,
+        "GetUpFromPreDeathHealth": 2,
+        "PreDeathChance": 1,
+        "GloryKillChance": 1,
+        "GloryKillHealthThresholdRange": [
+            0.5,
+            0.64999998
+        ],
+        "RagdollScene": "TscAerolystRagdollVarA",
+        "UnconsciousRagdollSceneOverride": "TscAerolystRagdollVarA",
+        "InjuryHandlersEx": {
+            "PT_KNOCKBACK": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerImpactDamageProc",
+            "PT_FRAILTY": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerPunctureDamageProc",
+            "PT_BLEEDING": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerSlashDamageProc",
+            "PT_IMMOLATION": "/Lotus/Types/Enemies/Sentients/SentientFireDamageProc",
+            "PT_CHILLED": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerFreezeDamageProc",
+            "PT_ELECTROCUTION": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerElectricityDamageProc",
+            "PT_POISONED": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerPoisonDamageProc",
+            "PT_FLASHBANG": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerExplosionDamageProc",
+            "PT_RAD_TOX": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerRadiationDamageProc",
+            "PT_ASPHYXIATION": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerGasDamageProc",
+            "PT_MAGNETIZED": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerMagneticDamageProc",
+            "PT_INFECTED": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerViralDamageProc",
+            "PT_CAUSTIC_BURN": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerCorrosiveDamageProc",
+            "PT_RADIANT": "/Lotus/Types/Game/InjuryHandlers/BaseEnemyRadiantDamageProc",
+            "PT_SENTIENT": "/Lotus/Types/Enemies/BaseInjuryHandlers/BaseSentientDamageProc",
+            "PT_SENTIENT_IMPACT": "/Lotus/Types/Enemies/BaseInjuryHandlers/BaseBlackHoleProc",
+            "PT_SENTIENT_PUNCTURE": "/Lotus/Types/Enemies/BaseInjuryHandlers/BaseDamageLinkProc",
+            "PT_SENTIENT_SLASH": "/Lotus/Types/Enemies/BaseInjuryHandlers/BasePowerupProc",
+            "PT_STAGGERED": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerStaggeredInjuryHandler",
+            "PT_BIG_STAGGER": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerBigStaggeredInjuryHandler",
+            "PT_STUNNED": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerStunnedInjuryHandler",
+            "PT_KNOCKED_DOWN": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerKnockdownInjuryHandler",
+            "PT_RAGDOLL": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerKnockdownInjuryHandler"
+        },
+        "PreDeathHandler": "/Lotus/Types/Game/InjuryHandlers/LotusPreDeathHandler",
+        "HealthResistanceKeyword": "RK_ROBOTIC",
+        "MaxShield": 0,
+        "ShieldRechargeDelay": 0,
+        "ShieldRechargeRate": 0,
+        "ShieldBurnRate": 0,
+        "ArmourRating": 50,
+        "ZeroDamageEffect": {
+            "BoneName": "GAME_C1_SPINE2",
+            "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientZeroDamageFX"
+        },
+        "FinisherTargetPostures": []
+    }
+}

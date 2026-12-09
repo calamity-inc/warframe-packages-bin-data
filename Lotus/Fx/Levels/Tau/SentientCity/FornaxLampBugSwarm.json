@@ -1,0 +1,117 @@
+{
+    "parent": "/EE/Types/Effects/GPUParticleSys",
+    "data": {
+        "BakeShadowsOnLightMaps": 0,
+        "ReceivesShadows": 1,
+        "UseLightProbes": 1,
+        "UseAmbient": 1,
+        "CullDistance": 100,
+        "CullDissolveRatio": 0.5,
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 10
+            }
+        ],
+        "MotionBlurred": 1,
+        "SortAgainstFog": 1,
+        "UseParentDissolve": 0,
+        "UseParentVisibility": 0,
+        "DetailLevel": "PQ_MEDIUM",
+        "SpawnRate": 30,
+        "VelocityCurve": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 1,
+                    "Value": 0.15000001
+                }
+            ]
+        },
+        "fireOnce": 0,
+        "useCollisions": 0,
+        "affectedByWind": 1,
+        "resilience": 0.050000001,
+        "drag": 0.2,
+        "mass": [
+            0,
+            0
+        ],
+        "life": [
+            2,
+            4
+        ],
+        "size": [
+            0.1,
+            0.2
+        ],
+        "sizeByLifeMultiplier": [
+            0,
+            1,
+            0
+        ],
+        "velocity": [
+            0,
+            0.2
+        ],
+        "streaksFactor": 3,
+        "useForceFieldForSpawn": 1,
+        "spawnScale": [
+            3,
+            3,
+            3
+        ],
+        "flowScale": [
+            50,
+            50,
+            50
+        ],
+        "flowForce": [
+            25,
+            25,
+            25
+        ],
+        "flowScrolling": [
+            0,
+            2,
+            0
+        ],
+        "forceField": "/Lotus/Fx/Common/PerlinVolume_v.png",
+        "drawingMaterial": "/Lotus/Fx/Common/GpuMats/CircleGradientEnergyColor",
+        "colorKeys[0]": [
+            1,
+            0.0027000001,
+            0,
+            1
+        ],
+        "colorKeys[1]": [
+            0.050999999,
+            0,
+            0,
+            1
+        ],
+        "colorKeys[2]": [
+            0.050999999,
+            0,
+            0,
+            1
+        ],
+        "colorKeys[3]": [
+            10,
+            0.18000001,
+            0.063000001,
+            1
+        ],
+        "numColors": 1,
+        "simVortex": 1,
+        "vortexSpeed": 0.02,
+        "vortexDecay": 3,
+        "vortexRadialForce": 1.6,
+        "splineStrengthEnd": 5
+    }
+}

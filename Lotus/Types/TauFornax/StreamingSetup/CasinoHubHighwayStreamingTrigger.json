@@ -1,0 +1,50 @@
+{
+    "parent": "/Lotus/Levels/Proc/CivilianHubs/LandscapeToTownTrigger",
+    "data": {
+        "Tag": "StreamTownCasinoHw",
+        "Dimensions": [
+            47,
+            34,
+            20
+        ],
+        "DebugColor": [
+            66,
+            218,
+            206,
+            255
+        ],
+        "AcceptType": "/Lotus/Types/TauFornax/Vehicles/Player/TauHighwayVehicleAvatar",
+        "OnFirstTouchedScript": {
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingGarageCasino/Scope",
+            "_hubNodeTag": "FornaxCasinoHub",
+            "_tagPostFix": "CasinoHw"
+        },
+        "OnEmptiedScript": {
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingGarageCasino/Scope",
+            "_hubNodeTag": "FornaxCasinoHub",
+            "_tagPostFix": "CasinoHw"
+        },
+        "OnFullScript": {
+            "_levelToStream": "/Lotus/Levels/Proc/TauFornax/CasinoHub",
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingGarageCasino/Scope",
+            "_hubNodeTag": "FornaxCasinoHub",
+            "_tagPostFix": "CasinoHw"
+        },
+        "ReplicatedScript": {
+            "_levelToStream": "/Lotus/Levels/Proc/TauFornax/CasinoHub",
+            "_streamingOffset": [
+                0,
+                1,
+                0
+            ],
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingGarageCasino/Scope",
+            "_hubNodeTag": "FornaxCasinoHub",
+            "_isLowPriorityStreaming": 1,
+            "_allowVehicles": 1,
+            "_questKeyChainWRes": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyChain",
+            "_questGameRules": "/Lotus/Types/GameRules/LotusGameRules",
+            "_questGameRulesKey": "/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestStage3Highway",
+            "_tagPostFix": "CasinoHw"
+        }
+    }
+}

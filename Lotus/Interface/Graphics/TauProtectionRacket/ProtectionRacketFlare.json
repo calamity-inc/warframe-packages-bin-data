@@ -1,0 +1,106 @@
+{
+    "parent": "/Lotus/Fx/LensFlares/LensFlareA",
+    "data": {
+        "OverrideMaterial": [
+            ""
+        ],
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 2
+            }
+        ],
+        "DrawPostUI": 1,
+        "MirrorDraw": "MF_CULL_FROM_MIRRORS",
+        "UseOcclusionQuery": 0,
+        "UseParentVisibility": 0,
+        "Tag": "LightFlare",
+        "Size": 1.3,
+        "SizePerturbRange": [
+            0.5,
+            0.5
+        ],
+        "Range": 0,
+        "DepthCue": 0,
+        "QueryScale": 10,
+        "OcclusionAttenExponent": 0.1,
+        "OcclusionUsesVelocity": 0,
+        "FlareBoundsExpansion": 1.727,
+        "Material": "/Lotus/Fx/LensFlares/LensFlarePageAGreyAlphaAdd",
+        "OpacityTime": 0,
+        "SizeOverLifeX": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ]
+        },
+        "Tile": 15,
+        "ScreenAspect": 0.64999998,
+        "LifeSpan": 0.30000001,
+        "AttenByParentDissolve": 0,
+        "FlareParams": [
+            {
+                "GridX": 6,
+                "GridY": 4,
+                "GridSizeX": 2,
+                "GridSizeY": 2,
+                "Tile": 0,
+                "Distance": 0,
+                "Size": 3.5,
+                "Aspect": 0.1,
+                "Tint": [
+                    78,
+                    232,
+                    235,
+                    255
+                ],
+                "FlareTintMethod": "FTM_PRIMARY",
+                "Brightness": 1,
+                "Rotating": 0,
+                "Orientation": 90,
+                "SpinRate": 0,
+                "CenteringScale": 1,
+                "CenteringFade": 1,
+                "AxisConstraint": "AC_NONE",
+                "LensDirt": 0,
+                "LensDirtX": 0,
+                "LensDirtY": 0
+            },
+            {
+                "GridX": 4,
+                "GridY": 0,
+                "GridSizeX": 2,
+                "GridSizeY": 2,
+                "Tile": 0,
+                "Distance": 0,
+                "Size": 6,
+                "Aspect": 0.40000001,
+                "Tint": [
+                    0,
+                    195,
+                    255,
+                    255
+                ],
+                "FlareTintMethod": "FTM_PRIMARY",
+                "Brightness": 1,
+                "Rotating": 0,
+                "Orientation": 90,
+                "SpinRate": 0,
+                "CenteringScale": 1,
+                "CenteringFade": 1,
+                "AxisConstraint": "AC_NONE",
+                "LensDirt": 0,
+                "LensDirtX": 0,
+                "LensDirtY": 0
+            }
+        ]
+    }
+}

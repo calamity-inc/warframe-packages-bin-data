@@ -1,0 +1,34 @@
+{
+    "parent": "Transmission",
+    "data": {
+        "IsDroppable": 0,
+        "Fullscreen": 1,
+        "Sender": "/Lotus/Language/TauMafia/BryskoName",
+        "Script": {
+            "Script": "/Lotus/Scripts/Quests/TauFornax/BryskoMonologue.lua",
+            "Function": "StartMonologue",
+            "_colorGrade": "/Lotus/Fx/ColorGradingData/Captura/BryskoMonologueColorGrading",
+            "_previousGrade": "/Lotus/Fx/ColorGradingData/Captura/TauSentientCityColorGrading",
+            "_radialBlurMult": 5,
+            "_lightmapBoostMult": 1,
+            "_postProcessVolumeTags": [
+                "BlackRainPPvol",
+                "InteriorPPvol",
+                "HunraPPvol",
+                "ppvCasino",
+                "QuestHubJunkyard"
+            ],
+            "_afterTransmissionPpOnVolumes": [
+                "/Lotus/Fx/ColorGradingData/BlackRainColorGrading",
+                "/Lotus/Fx/ColorGradingData/TauSentientCitySlumsColorGrading",
+                "/Lotus/Fx/ColorGradingData/BlackRainColorGrading",
+                "/Lotus/Fx/ColorGradingData/TauSentientCityCasinoColorGrading",
+                "/Lotus/Fx/ColorGradingData/TauSentientCitySlumsColorGrading"
+            ],
+            "_postTransmissionDelay": 0,
+            "_soundVolumeTags": [],
+            "_enableSequencersWithTags": [],
+            "_firePortForwarderWithTags": []
+        }
+    }
+}

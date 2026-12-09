@@ -1,0 +1,170 @@
+{
+    "parent": "/Lotus/Types/Weapon/WaveProjectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Weapons/Corpus/CrpAirPistol/AirPistolProjMesh.fbx",
+        "MeshScale": 0.25,
+        "MaterialParams": [
+            {
+                "name": "vScales",
+                "type": "Float4",
+                "slot": -1,
+                "value": 1,
+                "value1": 1,
+                "value2": 0.64999998,
+                "value3": 0
+            }
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoWaveProjDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoRevProjAltFlareDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/Sentients/ByrskoWeaponFX/BryskoShotgunProjSparks",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            }
+        ],
+        "AttackData": {
+            "UseNewFormat": 1,
+            "DT_IMPACT": 25,
+            "DT_PUNCTURE": 25,
+            "DT_SLASH": 25,
+            "DT_FIRE": 0,
+            "DT_FREEZE": 0,
+            "DT_ELECTRICITY": 0,
+            "DT_POISON": 0,
+            "DT_EXPLOSION": 0,
+            "DT_RADIATION": 0,
+            "DT_GAS": 0,
+            "DT_MAGNETIC": 0,
+            "DT_VIRAL": 0,
+            "DT_CORROSIVE": 0,
+            "DT_RADIANT": 0,
+            "Amount": 75,
+            "ProcChance": 0.40000001,
+            "HitType": "DHT_PROJECTILE"
+        },
+        "CriticalChance": 0.2,
+        "CriticalMultiplier": 1.8,
+        "DamageFallOffMinDamage": 80,
+        "ExplosiveAttack": {
+            "UseNewFormat": 1,
+            "Type": "DT_PHYSICAL",
+            "DT_IMPACT": 50,
+            "DT_PUNCTURE": 25,
+            "DT_SLASH": 25,
+            "DT_FIRE": 0,
+            "DT_FREEZE": 0,
+            "DT_ELECTRICITY": 0,
+            "DT_POISON": 0,
+            "DT_EXPLOSION": 0,
+            "DT_RADIATION": 0,
+            "DT_GAS": 0,
+            "DT_MAGNETIC": 0,
+            "DT_VIRAL": 0,
+            "DT_CORROSIVE": 0,
+            "DT_RADIANT": 0,
+            "Amount": 100,
+            "ProcChance": 0.40000001
+        },
+        "ForcedSourceProcs": [
+            "PT_STAGGERED",
+            "PT_BIG_STAGGER"
+        ],
+        "ExplosionFallOff": 1,
+        "GrenadeShootPermissions": [],
+        "GrenadeShootBonus": [],
+        "DamageRadius": 4,
+        "HitEffect": "CardProjectileHitEffect",
+        "DieEffect": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoRevExpAltFire",
+        "DieSound": "/Lotus/Sounds/Warframes/Brysko/ExaltedRevolver/BryskoExaltedRevolverAltFireProjExplosion",
+        "Toughness": 1,
+        "MaxLife": 1,
+        "IgnoreFriendlyAvatars": 1,
+        "VerticalImpulse": 200,
+        "HorizontalImpulse": 800,
+        "AllowPuncture": 0,
+        "KinematicMovement": 1,
+        "KinematicInitialSpeed": 60,
+        "KinematicMaxSpeed": 60,
+        "OnProjectileStartScript": {
+            "Script": "/Lotus/Scripts/WeaponAttachments/CrpShotgun.lua",
+            "Function": "Update"
+        },
+        "ApplyColorCustomization": 1,
+        "RiftStasisWeight": 10,
+        "InitialWidth": 0.02,
+        "InitialRadius": 0.02,
+        "AllowNormalContactBehavior": 1,
+        "ProjectileResizes": [
+            {
+                "Time": 0.25,
+                "ResizeWidth": 1.5,
+                "ResizeRadius": 1.5
+            }
+        ],
+        "DestroyOnContactTypes": [
+            "/Lotus/Types/Enemies/Corpus/Spaceman/AIWeek/NullifyShieldDecoCollision",
+            "/Lotus/Powersuits/Frost/IceShieldDeco",
+            "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcIceShieldDeco"
+        ]
+    }
+}

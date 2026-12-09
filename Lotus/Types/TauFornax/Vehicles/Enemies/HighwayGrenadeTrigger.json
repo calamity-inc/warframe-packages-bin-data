@@ -1,0 +1,51 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/Sphere1.fbx",
+        "OverrideMaterial": [
+            "/EE/Materials/InvisMat"
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTriggerIgnoreCamera",
+        "Dimensions": [
+            15,
+            15,
+            40
+        ],
+        "Radius": 10,
+        "DebugColor": [
+            246,
+            20,
+            20,
+            255
+        ],
+        "DebugDraw": 1,
+        "AcceptType": "/Lotus/Types/TauFornax/Vehicles/Player/TauHighwayVehicleAvatar",
+        "AllowReentrant": 0,
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "HighwayGrenadeAbility.lua",
+                    "Function": "DetonateGrenade",
+                    "_driveAheadDistance": 50,
+                    "_fakeGrenadeDeco": "",
+                    "_grenadeProjType": "",
+                    "_triggerHorizontal": "",
+                    "_triggerVertical": "",
+                    "_explosionSound": "/Lotus/Sounds/Vehicles/TauHighwayVehicle/Gameplay/TauHighwayMineTrapExplosion",
+                    "_windupTime": 2,
+                    "_teamCooldown": 5,
+                    "_triggerRadius": 10,
+                    "_warmupTime": 4,
+                    "_closeDistance": 10,
+                    "_grenadeDetonateFx": "HighwayGrenadeDetonationFx",
+                    "_explosionCount": 3,
+                    "_shockwaveFxType": "HighwayGrenadeShockwaveExplosion",
+                    "_detonatePlayerAttach": "GrenadeDetonatePlayerAttach",
+                    "_beamType": "",
+                    "_shellType": ""
+                }
+            }
+        ]
+    }
+}

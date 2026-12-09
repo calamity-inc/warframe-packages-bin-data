@@ -1,0 +1,90 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/Weapons/Corpus/CrpAirPistol/AirPistolProjMesh.fbx",
+        "OverrideMaterial": [
+            "/EE/Materials/Hidden"
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "LobalystProjAHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscLobalyst/TscLobalystBoxDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "ScriptInstance": {
+            "Script": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauFornax/TscLobalystBoxThrowing.lua",
+            "Function": "ImpostorDecoMonitor",
+            "_minThrowDistance": 0,
+            "_maxThrowDistance": 35,
+            "_projectileList": [],
+            "_projectileImpostorList": [],
+            "_rareProjectilePct": 0,
+            "_rareProjectileList": [],
+            "_rareProjectileImpostorList": [],
+            "_rareImpostorExplosionFX": [],
+            "_throwAnim": "",
+            "_anticipationEffect": "",
+            "_handEffect": "",
+            "_handContactEffect": "",
+            "_castEffect": "",
+            "_interruptAnim": "",
+            "_teamCooldown": 1
+        },
+        "Health": 125,
+        "AcceptCrits": 1,
+        "AllowClientSideDestruction": 1,
+        "SignalOnDestroy": 1,
+        "RemoveOnDestroy": 1,
+        "CreateOnDestroy": {
+            "Type": "/Lotus/Fx/Enemies/Sentients/SentientTakeOffBurst"
+        },
+        "IgnoreDamageFromCreatorFaction": 1,
+        "IgnoreDamageFromParentFaction": 1,
+        "IgnoreDamageFromFriendlyFactions": 1,
+        "MarkHostile": 1,
+        "CanBeTargetted": 0,
+        "MaterialSwapIndex": 1,
+        "MaterialForSwap": "/Lotus/Fx/Npc/BurnedBody"
+    }
+}

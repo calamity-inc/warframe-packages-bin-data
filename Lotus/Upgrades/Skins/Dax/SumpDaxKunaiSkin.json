@@ -1,0 +1,1479 @@
+{
+    "parent": "/Lotus/Types/Game/LotusWeaponCustomization",
+    "data": {
+        "PickUpText": "",
+        "Equipable": 0,
+        "PremiumPrice": 105,
+        "LocalizeTag": "/Lotus/Language/TauHighMoon/SumpKunaiName",
+        "LocalizeDescTag": "/Lotus/Language/TauHighMoon/SumpKunaiDesc",
+        "Icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/SecondaryWeapons/Skins/SumpDaxKunaiSkin.png",
+        "ExcludeFromCodex": 0,
+        "AvailableOnPvp": 1,
+        "Weapon": "/Lotus/Weapons/Tenno/Akimbo/LotusThrown",
+        "DataForEachHand": 1,
+        "GraphicsOverrides": {
+            "MAIN_HAND": {
+                "FIRST_PERSON_Attachment": {
+                    "WeaponPart": "PART_NONE",
+                    "ReplaceEntireWeaponAttachment": 0,
+                    "IsDeluxeSkin": 0,
+                    "OverrideGripOffset": 0,
+                    "UseGripOffset": 0,
+                    "GripPositionOffset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "GripRotationOffset": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "GripBone": "",
+                    "ClearAttachmentAnimations": 0,
+                    "ForceRemoveAutoChildren": 0,
+                    "DisableAmmoAttachments": 0,
+                    "AppliesToWeaponAttachment": 0,
+                    "UpgradeAutoChildrenOverrides": [],
+                    "UpgradeAutoChildren": [],
+                    "InitialAnimationOverride": "",
+                    "OnEnterOverrides": [],
+                    "OnExitOverrides": [],
+                    "OnAnimEventOverrides": [],
+                    "OnlyOverrideExistingSpecialResponses": 1,
+                    "OnFiringStartedOverrides": [],
+                    "OnFiringStoppedOverrides": [],
+                    "OnEnterFullyChargedFireOverrides": [],
+                    "OnExitFullyChargedFireOverrides": [],
+                    "OnEnterPartiallyChargedFireOverrides": [],
+                    "OnExitPartiallyChargedFireOverrides": [],
+                    "OnChargeCancelledOverrides": [],
+                    "OnModeSwitchSuccessOverrides": [],
+                    "OnModeSwitchCancelledOverrides": [],
+                    "OnEnterAimResponsesOverrides": [],
+                    "ClearWeaponStateAnimations": 0,
+                    "UpdateWeaponAttachment": 0
+                },
+                "FIRST_PERSON_MeshOverride": "",
+                "THIRD_PERSON_Attachment": {
+                    "WeaponPart": "PART_NONE",
+                    "ReplaceEntireWeaponAttachment": 0,
+                    "IsDeluxeSkin": 0,
+                    "OverrideGripOffset": 0,
+                    "UseGripOffset": 0,
+                    "GripPositionOffset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "GripRotationOffset": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "GripBone": "",
+                    "ClearAttachmentAnimations": 1,
+                    "ForceRemoveAutoChildren": 1,
+                    "DisableAmmoAttachments": 0,
+                    "AppliesToWeaponAttachment": 1,
+                    "UpgradeAutoChildrenOverrides": [],
+                    "UpgradeAutoChildren": [],
+                    "InitialAnimationOverride": "",
+                    "OnEnterOverrides": [
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnEnter": {
+                                "sound": "",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "animation": "/Lotus/Animations/Tenno/Movement/Throwing/U18ThrowingKnivesClosedWEP_anim.fbx",
+                                "state": "WS_RELOAD",
+                                "matchTransitionState": 0,
+                                "transitionState": "WS_READY",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "equippedHand": "ANY_HAND",
+                                "aimMode": "HIP_AND_AIM",
+                                "suitMode": "SUIT_ANY",
+                                "activeBehaviorIndexIgnoreList": [],
+                                "stateSignalAttachments": [],
+                                "effectsToCreate": [],
+                                "effectsToDestroy": [],
+                                "ammoStatus": "ALL_CASES",
+                                "condition": "RF_ALWAYS",
+                                "newBehaviorIndex": -1,
+                                "useOnSkin": 0,
+                                "upgradeType": "NONE",
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "overrideTag": "",
+                                "soundSequencerType": "",
+                                "responseScript": {
+                                    "Script": "/Lotus/Scripts/WeaponAttachments/ThrownWeapon.lua",
+                                    "Function": "OnReload",
+                                    "_isMainHand": 1,
+                                    "_fullscale": 1,
+                                    "_childrenToDestroy": []
+                                }
+                            }
+                        },
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnEnter": {
+                                "sound": "",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "animation": "/Lotus/Animations/Tenno/Movement/Throwing/U18ThrowingKnivesClosedToOpenedWEP_anim.fbx",
+                                "state": "WS_READY",
+                                "matchTransitionState": 0,
+                                "transitionState": "WS_READY",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "equippedHand": "ANY_HAND",
+                                "aimMode": "HIP_AND_AIM",
+                                "suitMode": "SUIT_ANY",
+                                "activeBehaviorIndexIgnoreList": [],
+                                "stateSignalAttachments": [],
+                                "effectsToCreate": [],
+                                "effectsToDestroy": [],
+                                "ammoStatus": "ALL_CASES",
+                                "condition": "RF_ALWAYS",
+                                "newBehaviorIndex": -1,
+                                "useOnSkin": 0,
+                                "upgradeType": "NONE",
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "overrideTag": "",
+                                "soundSequencerType": "",
+                                "responseScript": {
+                                    "Script": ""
+                                }
+                            }
+                        }
+                    ],
+                    "OnExitOverrides": [],
+                    "OnAnimEventOverrides": [
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnAnimEvent": {
+                                "sound": "",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "condition": "RF_ALWAYS",
+                                "animation": "",
+                                "name": "ThrowMainHand",
+                                "matchParam": 1,
+                                "param": 0,
+                                "hand": "ANY_HAND",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "suitMode": "SUIT_ANY",
+                                "weaponStates": [],
+                                "allowWhenDormant": 0,
+                                "useOnSkin": 0,
+                                "responseScript": {
+                                    "Script": "/Lotus/Scripts/WeaponAttachments/ThrownWeapon.lua",
+                                    "Function": "OnThrowMain",
+                                    "_isMainHand": 1,
+                                    "_fullscale": 1,
+                                    "_childrenToDestroy": []
+                                },
+                                "overrideTag": "",
+                                "attachEffect": ""
+                            }
+                        },
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnAnimEvent": {
+                                "sound": "",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "condition": "RF_ALWAYS",
+                                "animation": "",
+                                "name": "ThrowOffhand",
+                                "matchParam": 1,
+                                "param": 0,
+                                "hand": "ANY_HAND",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "suitMode": "SUIT_ANY",
+                                "weaponStates": [],
+                                "allowWhenDormant": 0,
+                                "useOnSkin": 0,
+                                "responseScript": {
+                                    "Script": "/Lotus/Scripts/WeaponAttachments/ThrownWeapon.lua",
+                                    "Function": "OnThrowOff",
+                                    "_isMainHand": 1,
+                                    "_fullscale": 1,
+                                    "_childrenToDestroy": []
+                                },
+                                "overrideTag": "",
+                                "attachEffect": ""
+                            }
+                        },
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnAnimEvent": {
+                                "sound": "/Lotus/Sounds/Weapons/ThrowingDagger/ThrowingDaggerIdleLightWhoosh",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "condition": "RF_NON_OWNER",
+                                "animation": "",
+                                "name": "SFXThrowingDaggerIdleLightWhoosh",
+                                "matchParam": 1,
+                                "param": 0,
+                                "hand": "ANY_HAND",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "suitMode": "SUIT_ANY",
+                                "weaponStates": [],
+                                "allowWhenDormant": 0,
+                                "useOnSkin": 0,
+                                "responseScript": {
+                                    "Script": ""
+                                },
+                                "overrideTag": "",
+                                "attachEffect": ""
+                            }
+                        },
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnAnimEvent": {
+                                "sound": "/Lotus/Sounds/Weapons/ThrowingDagger/ThrowingDaggerIdleThrowWhooshLocal",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "condition": "RF_OWNER",
+                                "animation": "",
+                                "name": "SFXThrowingDaggerIdleLightWhoosh",
+                                "matchParam": 1,
+                                "param": 0,
+                                "hand": "ANY_HAND",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "suitMode": "SUIT_ANY",
+                                "weaponStates": [],
+                                "allowWhenDormant": 0,
+                                "useOnSkin": 0,
+                                "responseScript": {
+                                    "Script": ""
+                                },
+                                "overrideTag": "",
+                                "attachEffect": ""
+                            }
+                        },
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnAnimEvent": {
+                                "sound": "/Lotus/Sounds/Weapons/ThrowingDagger/ThrowingDaggerIdleCatch",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "condition": "RF_NON_OWNER",
+                                "animation": "",
+                                "name": "SFXThrowingDaggerIdleCatch",
+                                "matchParam": 1,
+                                "param": 0,
+                                "hand": "ANY_HAND",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "suitMode": "SUIT_ANY",
+                                "weaponStates": [],
+                                "allowWhenDormant": 0,
+                                "useOnSkin": 0,
+                                "responseScript": {
+                                    "Script": ""
+                                },
+                                "overrideTag": "",
+                                "attachEffect": ""
+                            }
+                        },
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnAnimEvent": {
+                                "sound": "/Lotus/Sounds/Weapons/ThrowingDagger/ThrowingDaggerIdleCatchLocal",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "condition": "RF_OWNER",
+                                "animation": "",
+                                "name": "SFXThrowingDaggerIdleCatch",
+                                "matchParam": 1,
+                                "param": 0,
+                                "hand": "ANY_HAND",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "suitMode": "SUIT_ANY",
+                                "weaponStates": [],
+                                "allowWhenDormant": 0,
+                                "useOnSkin": 0,
+                                "responseScript": {
+                                    "Script": ""
+                                },
+                                "overrideTag": "",
+                                "attachEffect": ""
+                            }
+                        },
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnAnimEvent": {
+                                "sound": "/Lotus/Sounds/Weapons/ThrowingDagger/ThrowingDaggerIdleCatchWhoosh",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "condition": "RF_NON_OWNER",
+                                "animation": "",
+                                "name": "SFXThrowingDaggerIdleCatchWhoosh",
+                                "matchParam": 1,
+                                "param": 0,
+                                "hand": "ANY_HAND",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "suitMode": "SUIT_ANY",
+                                "weaponStates": [],
+                                "allowWhenDormant": 0,
+                                "useOnSkin": 0,
+                                "responseScript": {
+                                    "Script": ""
+                                },
+                                "overrideTag": "",
+                                "attachEffect": ""
+                            }
+                        },
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnAnimEvent": {
+                                "sound": "",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "condition": "RF_ALWAYS",
+                                "animation": "/Lotus/Animations/Tenno/Movement/Throwing/U18ThrowingKnivesClosedToOpenedWEP_anim.fbx",
+                                "name": "ThrowingDaggerMainHandWobble",
+                                "matchParam": 1,
+                                "param": 0,
+                                "hand": "ANY_HAND",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "suitMode": "SUIT_ANY",
+                                "weaponStates": [],
+                                "allowWhenDormant": 0,
+                                "useOnSkin": 0,
+                                "responseScript": {
+                                    "Script": ""
+                                },
+                                "overrideTag": "",
+                                "attachEffect": ""
+                            }
+                        },
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnAnimEvent": {
+                                "sound": "",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "condition": "RF_ALWAYS",
+                                "animation": "/Lotus/Animations/Tenno/Movement/Throwing/U18ThrowingKnivesOpenedWEP_anim.fbx",
+                                "name": "WeaponForceOpen",
+                                "matchParam": 1,
+                                "param": 0,
+                                "hand": "ANY_HAND",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "suitMode": "SUIT_ANY",
+                                "weaponStates": [],
+                                "allowWhenDormant": 0,
+                                "useOnSkin": 0,
+                                "responseScript": {
+                                    "Script": ""
+                                },
+                                "overrideTag": "",
+                                "attachEffect": ""
+                            }
+                        },
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnAnimEvent": {
+                                "sound": "",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "condition": "RF_ALWAYS",
+                                "animation": "/Lotus/Animations/Tenno/Movement/Throwing/U18ThrowingKnivesOpenedWEP_anim.fbx",
+                                "name": "ThrownForceOpen",
+                                "matchParam": 1,
+                                "param": 0,
+                                "hand": "ANY_HAND",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "suitMode": "SUIT_ANY",
+                                "weaponStates": [],
+                                "allowWhenDormant": 0,
+                                "useOnSkin": 0,
+                                "responseScript": {
+                                    "Script": ""
+                                },
+                                "overrideTag": "",
+                                "attachEffect": ""
+                            }
+                        }
+                    ],
+                    "OnlyOverrideExistingSpecialResponses": 1,
+                    "OnFiringStartedOverrides": [],
+                    "OnFiringStoppedOverrides": [],
+                    "OnEnterFullyChargedFireOverrides": [],
+                    "OnExitFullyChargedFireOverrides": [],
+                    "OnEnterPartiallyChargedFireOverrides": [],
+                    "OnExitPartiallyChargedFireOverrides": [],
+                    "OnChargeCancelledOverrides": [],
+                    "OnModeSwitchSuccessOverrides": [],
+                    "OnModeSwitchCancelledOverrides": [],
+                    "OnEnterAimResponsesOverrides": [],
+                    "ClearWeaponStateAnimations": 1,
+                    "UpdateWeaponAttachment": 1,
+                    "AttachmentPosition": [
+                        0.02,
+                        0.0049999999,
+                        0.015
+                    ],
+                    "AttachmentRotation": [
+                        -0.69427198,
+                        0.58256298,
+                        -0.323744,
+                        0.27165401
+                    ]
+                },
+                "THIRD_PERSON_MeshOverride": "/Lotus/Weapons/Tenno/ThrowingWeapons/DaxKunai/SumpDaxKunaiSkin/SumpDaxKunaiProjectile_skel.fbx",
+                "OverrideMeshScale": 1,
+                "MeshScale": 1,
+                "UpgradeSkinOverride": "SumpDaxKunaiWeaponSkin",
+                "FiringPositionOverrides": []
+            },
+            "OFF_HAND": {
+                "FIRST_PERSON_Attachment": {
+                    "WeaponPart": "PART_NONE",
+                    "ReplaceEntireWeaponAttachment": 0,
+                    "IsDeluxeSkin": 0,
+                    "OverrideGripOffset": 0,
+                    "UseGripOffset": 0,
+                    "GripPositionOffset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "GripRotationOffset": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "GripBone": "",
+                    "ClearAttachmentAnimations": 1,
+                    "ForceRemoveAutoChildren": 0,
+                    "DisableAmmoAttachments": 0,
+                    "AppliesToWeaponAttachment": 0,
+                    "UpgradeAutoChildrenOverrides": [],
+                    "UpgradeAutoChildren": [],
+                    "InitialAnimationOverride": "",
+                    "OnEnterOverrides": [],
+                    "OnExitOverrides": [],
+                    "OnAnimEventOverrides": [],
+                    "OnlyOverrideExistingSpecialResponses": 1,
+                    "OnFiringStartedOverrides": [],
+                    "OnFiringStoppedOverrides": [],
+                    "OnEnterFullyChargedFireOverrides": [],
+                    "OnExitFullyChargedFireOverrides": [],
+                    "OnEnterPartiallyChargedFireOverrides": [],
+                    "OnExitPartiallyChargedFireOverrides": [],
+                    "OnChargeCancelledOverrides": [],
+                    "OnModeSwitchSuccessOverrides": [],
+                    "OnModeSwitchCancelledOverrides": [],
+                    "OnEnterAimResponsesOverrides": [],
+                    "ClearWeaponStateAnimations": 1,
+                    "UpdateWeaponAttachment": 0
+                },
+                "FIRST_PERSON_MeshOverride": "",
+                "THIRD_PERSON_Attachment": {
+                    "WeaponPart": "PART_NONE",
+                    "ReplaceEntireWeaponAttachment": 0,
+                    "IsDeluxeSkin": 0,
+                    "OverrideGripOffset": 0,
+                    "UseGripOffset": 0,
+                    "GripPositionOffset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "GripRotationOffset": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "GripBone": "",
+                    "ClearAttachmentAnimations": 1,
+                    "ForceRemoveAutoChildren": 1,
+                    "DisableAmmoAttachments": 0,
+                    "AppliesToWeaponAttachment": 1,
+                    "UpgradeAutoChildrenOverrides": [],
+                    "UpgradeAutoChildren": [],
+                    "InitialAnimationOverride": "",
+                    "OnEnterOverrides": [
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnEnter": {
+                                "sound": "",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "animation": "/Lotus/Animations/Tenno/Movement/Throwing/U18ThrowingKnivesClosedWEP_anim.fbx",
+                                "state": "WS_RELOAD",
+                                "matchTransitionState": 0,
+                                "transitionState": "WS_READY",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "equippedHand": "ANY_HAND",
+                                "aimMode": "HIP_AND_AIM",
+                                "suitMode": "SUIT_ANY",
+                                "activeBehaviorIndexIgnoreList": [],
+                                "stateSignalAttachments": [],
+                                "effectsToCreate": [],
+                                "effectsToDestroy": [],
+                                "ammoStatus": "ALL_CASES",
+                                "condition": "RF_ALWAYS",
+                                "newBehaviorIndex": -1,
+                                "useOnSkin": 0,
+                                "upgradeType": "NONE",
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "overrideTag": "",
+                                "soundSequencerType": "",
+                                "responseScript": {
+                                    "Script": "/Lotus/Scripts/WeaponAttachments/ThrownWeapon.lua",
+                                    "Function": "OnReload",
+                                    "_isMainHand": 1,
+                                    "_fullscale": 1,
+                                    "_childrenToDestroy": []
+                                }
+                            }
+                        },
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnEnter": {
+                                "sound": "",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "animation": "/Lotus/Animations/Tenno/Movement/Throwing/U18ThrowingKnivesClosedToOpenedWEP_anim.fbx",
+                                "state": "WS_READY",
+                                "matchTransitionState": 0,
+                                "transitionState": "WS_READY",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "equippedHand": "ANY_HAND",
+                                "aimMode": "HIP_AND_AIM",
+                                "suitMode": "SUIT_ANY",
+                                "activeBehaviorIndexIgnoreList": [],
+                                "stateSignalAttachments": [],
+                                "effectsToCreate": [],
+                                "effectsToDestroy": [],
+                                "ammoStatus": "ALL_CASES",
+                                "condition": "RF_ALWAYS",
+                                "newBehaviorIndex": -1,
+                                "useOnSkin": 0,
+                                "upgradeType": "NONE",
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "overrideTag": "",
+                                "soundSequencerType": "",
+                                "responseScript": {
+                                    "Script": ""
+                                }
+                            }
+                        }
+                    ],
+                    "OnExitOverrides": [],
+                    "OnAnimEventOverrides": [
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnAnimEvent": {
+                                "sound": "",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "condition": "RF_ALWAYS",
+                                "animation": "",
+                                "name": "ThrowMainHand",
+                                "matchParam": 1,
+                                "param": 0,
+                                "hand": "ANY_HAND",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "suitMode": "SUIT_ANY",
+                                "weaponStates": [],
+                                "allowWhenDormant": 0,
+                                "useOnSkin": 0,
+                                "responseScript": {
+                                    "Script": "/Lotus/Scripts/WeaponAttachments/ThrownWeapon.lua",
+                                    "Function": "OnThrowMain",
+                                    "_isMainHand": 0,
+                                    "_fullscale": 1,
+                                    "_childrenToDestroy": []
+                                },
+                                "overrideTag": "",
+                                "attachEffect": ""
+                            }
+                        },
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnAnimEvent": {
+                                "sound": "",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "condition": "RF_ALWAYS",
+                                "animation": "",
+                                "name": "ThrowOffhand",
+                                "matchParam": 1,
+                                "param": 0,
+                                "hand": "ANY_HAND",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "suitMode": "SUIT_ANY",
+                                "weaponStates": [],
+                                "allowWhenDormant": 0,
+                                "useOnSkin": 0,
+                                "responseScript": {
+                                    "Script": "/Lotus/Scripts/WeaponAttachments/ThrownWeapon.lua",
+                                    "Function": "OnThrowOff",
+                                    "_isMainHand": 0,
+                                    "_fullscale": 1,
+                                    "_childrenToDestroy": []
+                                },
+                                "overrideTag": "",
+                                "attachEffect": ""
+                            }
+                        },
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnAnimEvent": {
+                                "sound": "",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "condition": "RF_ALWAYS",
+                                "animation": "/Lotus/Animations/Tenno/Movement/Throwing/U18ThrowingKnivesClosedToOpenedWEP_anim.fbx",
+                                "name": "ThrowingDaggerOffHandWobble",
+                                "matchParam": 1,
+                                "param": 0,
+                                "hand": "ANY_HAND",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "suitMode": "SUIT_ANY",
+                                "weaponStates": [],
+                                "allowWhenDormant": 0,
+                                "useOnSkin": 0,
+                                "responseScript": {
+                                    "Script": ""
+                                },
+                                "overrideTag": "",
+                                "attachEffect": ""
+                            }
+                        },
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnAnimEvent": {
+                                "sound": "",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "condition": "RF_ALWAYS",
+                                "animation": "/Lotus/Animations/Tenno/Movement/Throwing/U18ThrowingKnivesOpenedWEP_anim.fbx",
+                                "name": "WeaponForceOpen",
+                                "matchParam": 1,
+                                "param": 0,
+                                "hand": "ANY_HAND",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "suitMode": "SUIT_ANY",
+                                "weaponStates": [],
+                                "allowWhenDormant": 0,
+                                "useOnSkin": 0,
+                                "responseScript": {
+                                    "Script": ""
+                                },
+                                "overrideTag": "",
+                                "attachEffect": ""
+                            }
+                        },
+                        {
+                            "Index": -1,
+                            "Tag": "",
+                            "OverrideConditions": 0,
+                            "OnAnimEvent": {
+                                "sound": "",
+                                "playerType": "PT_ANY",
+                                "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                                "ammoInClipRangeLimit": [
+                                    0,
+                                    0
+                                ],
+                                "multiplyPitchByFireRateRatio": 0,
+                                "adjustPitchByChargeRatio": 0,
+                                "reverbCategory": "UNSPECIFIED",
+                                "fireRatePitchMultiplier": 1,
+                                "chargePitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "adjustPitchByAmmoInClip": 0,
+                                "ammoInClipPitchRange": [
+                                    0,
+                                    0
+                                ],
+                                "stopSoundOnExitState": 0,
+                                "stopSoundEventNames": [],
+                                "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                                "useRandomPitchSeed": 0,
+                                "randomPitchSeed": [
+                                    1,
+                                    1
+                                ],
+                                "forceFeedbackEffect": "",
+                                "continuousForceFeedback": 0,
+                                "condition": "RF_ALWAYS",
+                                "animation": "/Lotus/Animations/Tenno/Movement/Throwing/U18ThrowingKnivesOpenedWEP_anim.fbx",
+                                "name": "ThrownForceOpen",
+                                "matchParam": 1,
+                                "param": 0,
+                                "hand": "ANY_HAND",
+                                "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                                "suitMode": "SUIT_ANY",
+                                "weaponStates": [],
+                                "allowWhenDormant": 0,
+                                "useOnSkin": 0,
+                                "responseScript": {
+                                    "Script": ""
+                                },
+                                "overrideTag": "",
+                                "attachEffect": ""
+                            }
+                        }
+                    ],
+                    "OnlyOverrideExistingSpecialResponses": 1,
+                    "OnFiringStartedOverrides": [],
+                    "OnFiringStoppedOverrides": [],
+                    "OnEnterFullyChargedFireOverrides": [],
+                    "OnExitFullyChargedFireOverrides": [],
+                    "OnEnterPartiallyChargedFireOverrides": [],
+                    "OnExitPartiallyChargedFireOverrides": [],
+                    "OnChargeCancelledOverrides": [],
+                    "OnModeSwitchSuccessOverrides": [],
+                    "OnModeSwitchCancelledOverrides": [],
+                    "OnEnterAimResponsesOverrides": [],
+                    "ClearWeaponStateAnimations": 1,
+                    "UpdateWeaponAttachment": 1,
+                    "AttachmentPosition": [
+                        0.0099999998,
+                        0,
+                        0.015
+                    ],
+                    "AttachmentRotation": [
+                        -0.52654099,
+                        0.62750697,
+                        -0.36868799,
+                        0.439385
+                    ]
+                },
+                "THIRD_PERSON_MeshOverride": "/Lotus/Weapons/Tenno/ThrowingWeapons/DaxKunai/SumpDaxKunaiSkin/SumpDaxKunaiProjectile_skel.fbx",
+                "OverrideMeshScale": 1,
+                "MeshScale": 1,
+                "UpgradeSkinOverride": "SumpDaxKunaiWeaponSkin",
+                "FiringPositionOverrides": []
+            },
+            "EXTRA1": {
+                "FIRST_PERSON_Attachment": {
+                    "WeaponPart": "PART_NONE",
+                    "ReplaceEntireWeaponAttachment": 0,
+                    "IsDeluxeSkin": 0,
+                    "OverrideGripOffset": 0,
+                    "UseGripOffset": 0,
+                    "GripPositionOffset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "GripRotationOffset": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "GripBone": "",
+                    "ClearAttachmentAnimations": 0,
+                    "ForceRemoveAutoChildren": 0,
+                    "DisableAmmoAttachments": 0,
+                    "AppliesToWeaponAttachment": 0,
+                    "UpgradeAutoChildrenOverrides": [],
+                    "UpgradeAutoChildren": [],
+                    "InitialAnimationOverride": "",
+                    "OnEnterOverrides": [],
+                    "OnExitOverrides": [],
+                    "OnAnimEventOverrides": [],
+                    "OnlyOverrideExistingSpecialResponses": 1,
+                    "OnFiringStartedOverrides": [],
+                    "OnFiringStoppedOverrides": [],
+                    "OnEnterFullyChargedFireOverrides": [],
+                    "OnExitFullyChargedFireOverrides": [],
+                    "OnEnterPartiallyChargedFireOverrides": [],
+                    "OnExitPartiallyChargedFireOverrides": [],
+                    "OnChargeCancelledOverrides": [],
+                    "OnModeSwitchSuccessOverrides": [],
+                    "OnModeSwitchCancelledOverrides": [],
+                    "OnEnterAimResponsesOverrides": [],
+                    "ClearWeaponStateAnimations": 0,
+                    "UpdateWeaponAttachment": 0
+                },
+                "FIRST_PERSON_MeshOverride": "",
+                "THIRD_PERSON_Attachment": {
+                    "WeaponPart": "PART_NONE",
+                    "ReplaceEntireWeaponAttachment": 0,
+                    "IsDeluxeSkin": 0,
+                    "OverrideGripOffset": 0,
+                    "UseGripOffset": 0,
+                    "GripPositionOffset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "GripRotationOffset": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "GripBone": "",
+                    "ClearAttachmentAnimations": 1,
+                    "ForceRemoveAutoChildren": 0,
+                    "DisableAmmoAttachments": 0,
+                    "AppliesToWeaponAttachment": 0,
+                    "UpgradeAutoChildrenOverrides": [],
+                    "UpgradeAutoChildren": [],
+                    "InitialAnimationOverride": "",
+                    "OnEnterOverrides": [],
+                    "OnExitOverrides": [],
+                    "OnAnimEventOverrides": [],
+                    "OnlyOverrideExistingSpecialResponses": 1,
+                    "OnFiringStartedOverrides": [],
+                    "OnFiringStoppedOverrides": [],
+                    "OnEnterFullyChargedFireOverrides": [],
+                    "OnExitFullyChargedFireOverrides": [],
+                    "OnEnterPartiallyChargedFireOverrides": [],
+                    "OnExitPartiallyChargedFireOverrides": [],
+                    "OnChargeCancelledOverrides": [],
+                    "OnModeSwitchSuccessOverrides": [],
+                    "OnModeSwitchCancelledOverrides": [],
+                    "OnEnterAimResponsesOverrides": [],
+                    "ClearWeaponStateAnimations": 1,
+                    "UpdateWeaponAttachment": 0
+                },
+                "THIRD_PERSON_MeshOverride": "",
+                "OverrideMeshScale": 0,
+                "MeshScale": 1,
+                "UpgradeSkinOverride": "",
+                "FiringPositionOverrides": []
+            },
+            "EXTRA2": {
+                "FIRST_PERSON_Attachment": {
+                    "WeaponPart": "PART_NONE",
+                    "ReplaceEntireWeaponAttachment": 0,
+                    "IsDeluxeSkin": 0,
+                    "OverrideGripOffset": 0,
+                    "UseGripOffset": 0,
+                    "GripPositionOffset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "GripRotationOffset": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "GripBone": "",
+                    "ClearAttachmentAnimations": 0,
+                    "ForceRemoveAutoChildren": 0,
+                    "DisableAmmoAttachments": 0,
+                    "AppliesToWeaponAttachment": 0,
+                    "UpgradeAutoChildrenOverrides": [],
+                    "UpgradeAutoChildren": [],
+                    "InitialAnimationOverride": "",
+                    "OnEnterOverrides": [],
+                    "OnExitOverrides": [],
+                    "OnAnimEventOverrides": [],
+                    "OnlyOverrideExistingSpecialResponses": 1,
+                    "OnFiringStartedOverrides": [],
+                    "OnFiringStoppedOverrides": [],
+                    "OnEnterFullyChargedFireOverrides": [],
+                    "OnExitFullyChargedFireOverrides": [],
+                    "OnEnterPartiallyChargedFireOverrides": [],
+                    "OnExitPartiallyChargedFireOverrides": [],
+                    "OnChargeCancelledOverrides": [],
+                    "OnModeSwitchSuccessOverrides": [],
+                    "OnModeSwitchCancelledOverrides": [],
+                    "OnEnterAimResponsesOverrides": [],
+                    "ClearWeaponStateAnimations": 0,
+                    "UpdateWeaponAttachment": 0
+                },
+                "FIRST_PERSON_MeshOverride": "",
+                "THIRD_PERSON_Attachment": {
+                    "WeaponPart": "PART_NONE",
+                    "ReplaceEntireWeaponAttachment": 0,
+                    "IsDeluxeSkin": 0,
+                    "OverrideGripOffset": 0,
+                    "UseGripOffset": 0,
+                    "GripPositionOffset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "GripRotationOffset": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "GripBone": "",
+                    "ClearAttachmentAnimations": 1,
+                    "ForceRemoveAutoChildren": 0,
+                    "DisableAmmoAttachments": 0,
+                    "AppliesToWeaponAttachment": 0,
+                    "UpgradeAutoChildrenOverrides": [],
+                    "UpgradeAutoChildren": [],
+                    "InitialAnimationOverride": "",
+                    "OnEnterOverrides": [],
+                    "OnExitOverrides": [],
+                    "OnAnimEventOverrides": [],
+                    "OnlyOverrideExistingSpecialResponses": 1,
+                    "OnFiringStartedOverrides": [],
+                    "OnFiringStoppedOverrides": [],
+                    "OnEnterFullyChargedFireOverrides": [],
+                    "OnExitFullyChargedFireOverrides": [],
+                    "OnEnterPartiallyChargedFireOverrides": [],
+                    "OnExitPartiallyChargedFireOverrides": [],
+                    "OnChargeCancelledOverrides": [],
+                    "OnModeSwitchSuccessOverrides": [],
+                    "OnModeSwitchCancelledOverrides": [],
+                    "OnEnterAimResponsesOverrides": [],
+                    "ClearWeaponStateAnimations": 1,
+                    "UpdateWeaponAttachment": 0
+                },
+                "THIRD_PERSON_MeshOverride": "",
+                "OverrideMeshScale": 0,
+                "MeshScale": 1,
+                "UpgradeSkinOverride": "",
+                "FiringPositionOverrides": []
+            }
+        },
+        "ApplyEnergyColor": 1,
+        "DefaultEnergyColor": [
+            207,
+            91,
+            14,
+            255
+        ],
+        "DefaultEnergyColor1": [
+            216,
+            88,
+            19,
+            255
+        ]
+    }
+}

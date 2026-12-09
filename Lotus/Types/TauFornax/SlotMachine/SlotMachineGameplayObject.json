@@ -1,0 +1,114 @@
+{
+    "parent": "/Lotus/Types/Game/GameplayObject",
+    "data": {
+        "ScriptInstance": {
+            "Script": "SentSlotMachine.lua",
+            "Function": "InitSlotState",
+            "_baseSpeed": [
+                8,
+                10,
+                14
+            ],
+            "_slotRampUpTimes": [
+                1.5,
+                1.8,
+                2.2
+            ],
+            "_slotDistanceSlowDownThreshold": 100,
+            "_rewardPortTag": "PRT_Jackpot",
+            "_completePortTag": "PRT_SlotMachine",
+            "_pickupCoinsSound": "",
+            "_rewardSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineWin",
+            "_loseSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineLose",
+            "_initializeSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineStart",
+            "_initializeWhooshSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineStartWhoosh",
+            "_interactSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineInteract",
+            "_winAnimSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineWinReact",
+            "_winAnimEndSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineWinReactEnd",
+            "_wakeUpSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineWakeUp",
+            "_prizeCreateSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachinePrizeMaterialize",
+            "_prizeDestroySound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachinePrizeDematerialize",
+            "_exitWhooshSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineExitWhoosh",
+            "_slotLoopSeq": "",
+            "_spinLoopSeq": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineSpinningLoopSeq",
+            "_jingleLoopSeq": "",
+            "_inactiveLoopSeq": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineInactiveLoopSeq",
+            "_landSounds": [
+                "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineRowLandA",
+                "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineRowLandB",
+                "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineRowLandC"
+            ],
+            "_loseAnimSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineLoseReact",
+            "_slotWakeAnim": "",
+            "_slotIdleAnim": "/Lotus/Animations/Tau/Sentients/SlotMachine/Idle_anim.fbx",
+            "_slotReactAnim": "/Lotus/Animations/Tau/Sentients/SlotMachine/Shake_anim.fbx",
+            "_slotLoseAnim": "/Lotus/Animations/Tau/Sentients/SlotMachine/Lose_anim.fbx",
+            "_slotWinStartAnim": "/Lotus/Animations/Tau/Sentients/SlotMachine/WinStart_anim.fbx",
+            "_slotWinIdleAnim": "/Lotus/Animations/Tau/Sentients/SlotMachine/WinIdle_anim.fbx",
+            "_slotWinEndAnim": "/Lotus/Animations/Tau/Sentients/SlotMachine/WinEnd_anim.fbx",
+            "_userStartAnim": "",
+            "_userLoopAnim": "",
+            "_userInteractAnim": "/Lotus/Animations/Tau/Contextual/BryskoSlots_anim.fbx",
+            "_userEndAnim": "",
+            "_hackPosOffset": [
+                0,
+                -1.15,
+                0.5
+            ],
+            "_hubNpcTypes": [],
+            "_hubNpcIdleAnim": "",
+            "_hubNpcButtonPressAnimLength": 0.40000001,
+            "_pickupAnim": "",
+            "_weaponPickups": [],
+            "_weaponOffsets": [
+                [
+                    0,
+                    0,
+                    0
+                ]
+            ],
+            "_rewardWeaponOverride": 0,
+            "_inventoryAmmoAmount": 0,
+            "_agentType": "",
+            "_coinsEntityType": "",
+            "_coinsDeco": "",
+            "_coinsAmount": 10,
+            "_buttonPushEffect": "/Lotus/Fx/Levels/Tau/SentientCity/Games/SlotMachineButtonPress",
+            "_slowSpeed": [
+                1,
+                1.5,
+                2
+            ],
+            "_increasedWeaponOdds": [
+                0.175,
+                0.30000001,
+                0.175,
+                0.175,
+                0.175
+            ],
+            "_increasedWeaponOddsUpgradeSym": "SentSlotIncreasedWeaponOddsUpgrade",
+            "_healthManaComboUpgradeSym": "SentSlotHealthManaComboUpgrade",
+            "_moreAmmoMult": 2,
+            "_moreAmmoUpgradeSym": "SentSlotWeaponAmmoUpgrade",
+            "_isDebug": 0,
+            "_rewardOverride": 0,
+            "_operationMode": 1
+        },
+        "ReplicaRunScriptInstance": 1,
+        "ReplicationOverride": "RO_ALWAYS",
+        "SurvivesMigration": 1,
+        "TestRotateMode": "TRM_AUTONOMOUS",
+        "ReplicaPositionNoise": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "ReplicaRotationNoise": [
+            0,
+            0,
+            0,
+            0
+        ]
+    }
+}

@@ -1,0 +1,111 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    1,
+                    0.68000001,
+                    0.52999997,
+                    1
+                ]
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 200
+            }
+        ],
+        "DistortionEffect": 1,
+        "VisibleDistortion": 1,
+        "DetailLevel": "PQ_MEDIUM",
+        "CanNano": 0,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "LifeSpan": 0,
+        "Life": [
+            0.5,
+            1.5
+        ],
+        "Size": [
+            4,
+            8
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.048549298
+                },
+                {
+                    "Time": 0.15154099,
+                    "Value": 0.56150901
+                },
+                {
+                    "Time": 0.54069,
+                    "Value": 0.90038699
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "InitialCount": [
+            3,
+            3
+        ],
+        "Shape": "SH_PLANE",
+        "Material": "/Lotus/Fx/Common/RadialBlurMat",
+        "ColorMin": [
+            255,
+            64,
+            109,
+            255
+        ],
+        "ColorMax": [
+            255,
+            50,
+            59,
+            255
+        ],
+        "RandOrientation": 1,
+        "FadeInOut": [
+            0.17921101,
+            0.72759902
+        ],
+        "FadeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.255117,
+                    "Value": 0.82843298
+                },
+                {
+                    "Time": 0.54364997,
+                    "Value": 0.187814
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "DrawRelative": 1,
+        "Nozzle": "SPHERE",
+        "NozzleBox": [
+            0,
+            0,
+            0.2
+        ]
+    }
+}

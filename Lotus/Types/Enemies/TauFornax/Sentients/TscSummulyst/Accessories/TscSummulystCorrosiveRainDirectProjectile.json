@@ -1,0 +1,210 @@
+{
+    "parent": "/EE/Types/Engine/Projectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/Cube1m.fbx",
+        "OverrideMaterial": [
+            "/EE/Materials/Hidden"
+        ],
+        "GridZoningExpansion": 5,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "TscSummulystRainProjectileDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSummulyst/TscSummulystRainProjectileAuraDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    -0.40000001,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSummulyst/TscSummulystRainProjectileTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSummulyst/TscSummulystRainProjectileFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSummulyst/TscSummulystRainProjectileMuzzleFlash",
+                "Chance": 204,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSummulyst/TscSummulystRainProjectileMuzzleFlashSparks",
+                "Chance": 204,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "TscSummulystRainCaltropDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicAvatarsWalkThroughIgnoreCamera",
+        "ReplicationOverride": "RO_ALWAYS",
+        "AttackData": {
+            "Type": "DT_CORROSIVE",
+            "Amount": 3,
+            "ProcChance": 0.050000001
+        },
+        "DealDamageThroughImpactBehavior": 1,
+        "ExplosiveAttack": {
+            "Type": "DT_CORROSIVE",
+            "Amount": 2,
+            "ProcChance": 0.025
+        },
+        "ExplosionIgnoreSource": 1,
+        "ExplodeEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSummulyst/TscSummulystRainProjectileExplosion",
+        "PostFireInvulnDuration": 0.15000001,
+        "DamageRadius": 3,
+        "DieEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSummulyst/TscSummulystRainProjectileExplosion",
+        "DieSound": "/Lotus/Sounds/Enemies/TauCitySentients/Summulyst/Abilities/TscSummulystRainProjectileExplosion",
+        "DieEffectOffset": [
+            0,
+            0,
+            0
+        ],
+        "IgnoreCollisionsWithSameType": 1,
+        "MaxLife": 20,
+        "BounceOnAvatars": 0,
+        "WhizzBySound": "/Lotus/Sounds/Enemies/TauCitySentients/Summulyst/Abilities/TscSummulystRainProjectileProjBy",
+        "WhizzByRadius": 5,
+        "ReuseMoveQuery": 1,
+        "VerticalImpulse": 300,
+        "HorizontalImpulse": 300,
+        "Health": 50,
+        "CanBeReflected": 0,
+        "CanBeAttracted": 0,
+        "KinematicMovement": 1,
+        "KinematicAccel": 10,
+        "KinematicInitialSpeed": 12,
+        "KinematicMaxSpeed": 20,
+        "KinematicGravityMultiplier": 0,
+        "KinematicBulletRaycast": 0,
+        "SweepRadius": 0.25,
+        "ProjectileReplication": "REPLICATED",
+        "FaceVelocity": 1
+    }
+}

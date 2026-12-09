@@ -1,0 +1,89 @@
+{
+    "parent": "/EE/Types/Effects/SkeletalClothEx",
+    "data": {
+        "Mesh": "PrimeKullervoCapeBotCloth_skel.fbx",
+        "Attached": 1,
+        "AttachBone": "GAME_C1_SPINE5",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/TC2025Scarf.lua",
+            "Function": "ScarfUpdate",
+            "_idleAnim": "",
+            "_previewIdleDelay": 5,
+            "_emoteAnim": "",
+            "_startEffect": "",
+            "_swapEffect": "",
+            "_scarfTypeNormal": "",
+            "_scarfTypeEvolved": ""
+        },
+        "ReplicaRunScriptInstance": 1,
+        "CollisionDebugVis": "CDV_ALL",
+        "ControlData": "PrimeKullervoCapeBotSkelClothData",
+        "Collision": "/Lotus/Powersuits/All/DefaultPowerSuitSimCollision",
+        "Attribs": {
+            "dampeningRange": [
+                0.082000002,
+                0.1
+            ],
+            "collidingDampeningRange": [
+                0.028999999,
+                0.070900001
+            ],
+            "massRange": [
+                0.58999997,
+                0.89999998
+            ],
+            "distConstraintRange": [
+                0.001,
+                2
+            ],
+            "backstopConstraintRange": [
+                0.050000001,
+                0.28999999
+            ],
+            "reduceStretchExponent": 0.28999999,
+            "shearingStiffness": 0.58999997,
+            "worldVelocityAtten": [
+                1,
+                1,
+                1
+            ],
+            "worldVelocitySmooth": 0,
+            "windStrength": [
+                -0.28999999,
+                0.28999999
+            ],
+            "noiseSpeed": 0.19,
+            "windVolume": "/EE/Types/GraphicsRes/DefaultFlowVolumeB",
+            "windVolumeStrength": [
+                0.19,
+                0.19,
+                0.19
+            ],
+            "windVolumeScale": [
+                0.19,
+                0.19,
+                0.19
+            ],
+            "windVolumeOffsetRate": [
+                1,
+                1,
+                1
+            ],
+            "floorPlaneHeight": 0.13500001,
+            "dividingPlane": [
+                0,
+                0,
+                -1,
+                0
+            ],
+            "collisionExemptions": [
+                "hoodPrimeKullervoPeer"
+            ],
+            "orientationBasis": "NEG_X_Y",
+            "simulateCollisionLast": 0
+        },
+        "DefaultBoneConfig": {
+            "distContraint": 0.5
+        }
+    }
+}

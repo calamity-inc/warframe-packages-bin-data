@@ -1,0 +1,79 @@
+{
+    "parent": "/EE/Types/Sound/SoundStateContainer",
+    "data": {
+        "States": [
+            {
+                "name": "Death",
+                "eventName": "SndEvt_Avatar_Death",
+                "actionType": "AT_UNREGISTER",
+                "onActionSound": "",
+                "actionDelay": [
+                    0,
+                    0
+                ],
+                "additiveRadius": 15,
+                "onEnterSound": "Death",
+                "onExitSound": ""
+            },
+            {
+                "name": "Idle",
+                "eventName": "SndEvt_Awareness_Idle",
+                "actionType": "AT_PLAY_SOUND",
+                "onActionSound": "Idle",
+                "actionDelay": [
+                    3,
+                    8
+                ],
+                "additiveRadius": 15,
+                "onEnterSound": "",
+                "onExitSound": ""
+            },
+            {
+                "name": "Alert",
+                "eventName": "SndEvt_Awareness_Alert",
+                "actionType": "AT_PLAY_SOUND",
+                "onActionSound": "Idle",
+                "actionDelay": [
+                    3,
+                    8
+                ],
+                "additiveRadius": 0,
+                "onEnterSound": "",
+                "onExitSound": ""
+            },
+            {
+                "name": "Combat",
+                "eventName": "SndEvt_Awareness_Combat",
+                "actionType": "AT_PLAY_SOUND",
+                "onActionSound": "Attack",
+                "actionDelay": [
+                    5,
+                    10
+                ],
+                "additiveRadius": 0,
+                "onEnterSound": "EnemySpotted",
+                "onExitSound": ""
+            }
+        ],
+        "EventHandlers": [
+            {
+                "eventName": "SndEvt_Avatar_Pain",
+                "sound": "Pain",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "UsingAbilityA",
+                "sound": "UsingAbilityA",
+                "additiveRadius": 0
+            },
+            {
+                "eventName": "DeactivateAbility",
+                "sound": "Idle",
+                "additiveRadius": 0
+            }
+        ],
+        "Radius": 20,
+        "InitialState": "Idle",
+        "IsSpeech": 0
+    }
+}

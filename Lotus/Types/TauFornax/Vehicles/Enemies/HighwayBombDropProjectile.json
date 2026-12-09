@@ -1,0 +1,60 @@
+{
+    "parent": "/EE/Types/Engine/Projectile",
+    "data": {
+        "Mesh": "/Lotus/Weapons/Grineer/LongGuns/GrnCannon/GrnCannonClipA.fbx",
+        "MeshScale": 20,
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+        "ScriptInstance": {
+            "Script": "HighwayBombDropAbility.lua",
+            "Function": "BombProjectile",
+            "_fakeGrenadeDeco": "",
+            "_grenadeProjType": "",
+            "_windupTime": 2,
+            "_teamCooldown": 5,
+            "_triggerRadius": 1,
+            "_numBombs": 3,
+            "_timeBetweenBombs": [
+                0.33000001,
+                0.66000003
+            ],
+            "_highwayDistanceOffset": 3,
+            "_highwayDistanceAttackRange": 20,
+            "_warmupTime": 4,
+            "_closeDistance": 10,
+            "_grenadeDetonateFx": "",
+            "_conjureGrenadeFx": "",
+            "_beamType": "",
+            "_shellType": "HighwayGrenadeAreaShellDeco"
+        },
+        "ExplosionIgnoreSource": 1,
+        "IgnoreCollisionsWithSameType": 1,
+        "KinematicMovement": 1,
+        "KinematicGravity": 1,
+        "KinematicIgnoredTypes": [
+            "TauHighwayBomberNpcAvatar",
+            "TauHighwayBomberHitProxy"
+        ],
+        "OnProjectileContactScript": {
+            "Script": "HighwayBombDropAbility.lua",
+            "Function": "DetonateGrenade",
+            "_fakeGrenadeDeco": "",
+            "_grenadeProjType": "",
+            "_windupTime": 2,
+            "_teamCooldown": 5,
+            "_triggerRadius": 2,
+            "_numBombs": 3,
+            "_timeBetweenBombs": [
+                0.33000001,
+                0.66000003
+            ],
+            "_highwayDistanceOffset": 3,
+            "_highwayDistanceAttackRange": 20,
+            "_warmupTime": 4,
+            "_closeDistance": 10,
+            "_grenadeDetonateFx": "HighwayGrenadeDetonationFx",
+            "_conjureGrenadeFx": "",
+            "_beamType": "",
+            "_shellType": ""
+        }
+    }
+}

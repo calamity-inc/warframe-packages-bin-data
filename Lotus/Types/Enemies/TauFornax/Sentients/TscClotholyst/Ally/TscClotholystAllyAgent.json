@@ -1,0 +1,23 @@
+{
+    "parent": "/Lotus/Types/Enemies/TauFornax/Sentients/TscClotholyst/TscClotholystAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "TscClotholystAllyAvatar"
+        },
+        "NewAdditionalInventory": [
+            {
+                "item": "/Lotus/Weapons/TauFornax/Sentients/TscClotholystAllyMeleeWeapon",
+                "forceEquip": 1,
+                "hand": "MAIN_HAND"
+            },
+            {
+                "item": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauFornax/TscClotholystAllyPowerSuit",
+                "forceEquip": 0,
+                "hand": "MAIN_HAND"
+            }
+        ],
+        "LogicGraphAction": {
+            "GraphRes": "TscClotholystAllyLogicGraph"
+        }
+    }
+}

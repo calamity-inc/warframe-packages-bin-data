@@ -132,6 +132,8 @@
         "DisarmAction": "DA_REACTION_ANIM_ONLY",
         "ReactionAnims": "/Lotus/Types/Game/ReactionAnims/KubrowReactionAnims",
         "EnhancementLocTag": "/Lotus/Language/EnemyLeaders/KubrowLeaderName",
+        "CanSelfRespawn": 1,
+        "BaseSelfRespawnTime": 60,
         "SentinelOnReviveScript": {
             "Script": "/Lotus/Types/Sentinels/SentinelAbilities/SentinelOnRevive.lua",
             "Function": "OnReviveFromPredeath",
@@ -140,8 +142,6 @@
             "_reviveProj": "/Lotus/Fx/Sentinels/Precepts/Mod/ReviveCompanionProj",
             "_reviveEffectBone": "GAME_C1_SPINE2"
         },
-        "OnOwnerDeath": "MDS_REMOVE",
-        "CanSelfRespawn": 1,
-        "BaseSelfRespawnTime": 60
+        "OnOwnerDeath": "MDS_REMOVE"
     }
 }

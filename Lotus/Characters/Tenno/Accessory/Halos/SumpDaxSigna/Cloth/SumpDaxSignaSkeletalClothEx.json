@@ -1,0 +1,43 @@
+{
+    "parent": "/EE/Types/Effects/SkeletalClothEx",
+    "data": {
+        "Mesh": "SumpDaxSigna_skel.fbx",
+        "MaterialParams": [
+            {
+                "name": "PreserveDefaultTints",
+                "type": "Float",
+                "slot": -1,
+                "value": 0
+            }
+        ],
+        "Attached": 1,
+        "ReplicaRunScriptInstance": 1,
+        "CollisionDebugVis": "CDV_ALL",
+        "ControlData": "SumpDaxSignaClothData",
+        "Collision": "SumpDaxSignaSimCollision",
+        "Attribs": {
+            "dampeningRange": [
+                0.1,
+                0.1
+            ],
+            "massRange": [
+                0.5,
+                0.89999998
+            ],
+            "distConstraintRange": [
+                0.001,
+                0.5
+            ],
+            "reduceStretchExponent": 1,
+            "shearingStiffness": 0.1,
+            "compressibility": 0.0099999998,
+            "usePeerCollision": 0,
+            "addFloorPlaneCollision": 0
+        },
+        "DefaultBoneConfig": {
+            "distContraint": 0.5
+        },
+        "UseDynamicCollision": 0,
+        "UseClothCollision": 1
+    }
+}

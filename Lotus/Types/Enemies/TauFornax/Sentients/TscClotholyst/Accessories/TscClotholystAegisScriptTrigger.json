@@ -1,0 +1,46 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTriggerAvatarNoRagdolls",
+        "IgnoreParentScale": 0,
+        "Dimensions": [
+            1,
+            2,
+            1
+        ],
+        "Radius": 0.80000001,
+        "DebugColor": [
+            255,
+            0,
+            245,
+            255
+        ],
+        "DisabledDebugColor": [
+            255,
+            0,
+            191,
+            0
+        ],
+        "AcceptType": "/Lotus/Types/Player/TennoAvatar",
+        "RunOnInstigator": 1,
+        "AllowReentrant": 0,
+        "Replication": "BOTH",
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "TscClotholystMeleeScript.lua",
+                    "Function": "ShieldPush",
+                    "_projType": "",
+                    "_fireBone": "GAME_R1_FORELEG4",
+                    "_pushSound": "",
+                    "_shieldDamage": 120,
+                    "_damageRankMod": 1.4,
+                    "_duration": 1,
+                    "_travelDistance": 10
+                }
+            }
+        ],
+        "StopOnMigration": 1
+    }
+}

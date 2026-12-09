@@ -1,0 +1,67 @@
+{
+    "parent": "/EE/Types/Engine/PostProcessVolume",
+    "data": {
+        "Tag": "InteriorPPvol",
+        "PostProcess": {
+            "targetExposure": 0.015,
+            "adaptationRateUp": 3,
+            "useExposureEVCurve": 1,
+            "exposureCurveAdjustClamp": [
+                -10,
+                10
+            ],
+            "exposureCurveBias": -0.31400001,
+            "toneMapType": "TM_ACES_REF",
+            "toneMapLUT": "/EE/Materials/PostFX/TriuneLUTs/District9LogC.cube",
+            "toneMapLUTBlend": 0.5,
+            "colorGrading": "/Lotus/Fx/ColorGradingData/TauSentientCitySlumsColorGrading",
+            "colorGradingData": {
+                "Global": {
+                    "Contrast": [
+                        1,
+                        1,
+                        1,
+                        1.2
+                    ],
+                    "Gamma": [
+                        1,
+                        1,
+                        1,
+                        0.94999999
+                    ]
+                }
+            },
+            "radialBlurScale": [
+                0.5,
+                0.5
+            ],
+            "fogColor": [
+                48,
+                52,
+                36,
+                240
+            ],
+            "distanceFogDensity": 0.27500001,
+            "fogTexture": "/Lotus/Objects/Natural/Skybox/FogTextures/EidolonMiddayFogTexture.png",
+            "postFXMaterial": "/Lotus/Types/ACESPost",
+            "dynamicObjectsTargetIntensity": 0.25,
+            "volumetricFog": {
+                "Enabled": 1,
+                "NearDistance": 0.1,
+                "Extinction": 0.5,
+                "Scattering": 0.64999998,
+                "ExtinctionConfusion": 0.40000001,
+                "GlobalFog": {
+                    "Density": 0.1,
+                    "G": 0.40000001
+                },
+                "ClumpyNoise": {
+                    "ClumpAmount": 0.5,
+                    "ClumpStart": 0.40000001,
+                    "ClumpEnd": 0.80000001,
+                    "NoiseScale": 0.2
+                }
+            }
+        }
+    }
+}

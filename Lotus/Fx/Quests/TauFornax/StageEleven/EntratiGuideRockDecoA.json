@@ -1,0 +1,54 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "ReceivesShadows": 1,
+        "ShadowLightmaps": 1,
+        "ShadowDynamics": 1,
+        "UseAmbient": 1,
+        "Mesh": "/Lotus/Fx/Explosions/GroundRockChunksMesh.fbx",
+        "OverrideMaterial": [
+            "EntratiGuideDecoRockMat"
+        ],
+        "MotionBlurred": 1,
+        "DissolveOverride": "/Lotus/Fx/Common/WrapTextureA_d.png",
+        "UseOcclusionQuery": 0,
+        "UseParentVisibility": 0,
+        "IgnoreParentRotation": 1,
+        "IgnoreParentScale": 1,
+        "TestRotate": 1,
+        "TestRotateMode": "TRM_AUTONOMOUS",
+        "TestRotateSpeed": [
+            80,
+            0,
+            0
+        ],
+        "BoundsExpansion": [
+            20,
+            20,
+            20
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 1.5,
+                "Multiplier": 1,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "UseDitherDissolve": 1
+    }
+}

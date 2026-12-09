@@ -1,0 +1,864 @@
+{
+    "parent": "/Lotus/Types/Game/LotusWeaponCustomization",
+    "data": {
+        "THIRD_PERSON_ATTACHMENT": {
+            "MAIN_HAND": {
+                "LocalPosition": [
+                    0,
+                    -0.028999999,
+                    0
+                ]
+            }
+        },
+        "PickUpText": "",
+        "Equipable": 0,
+        "PremiumPrice": 110,
+        "LocalizeTag": "/Lotus/Language/TauHighMoon/SumpLeverRifleName",
+        "LocalizeDescTag": "/Lotus/Language/TauHighMoon/SumpLeverRifleDesc",
+        "Icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/PrimaryWeapons/Skins/SumpDaxLeverRifleSkin.png",
+        "ExcludeFromCodex": 0,
+        "AvailableOnPvp": 1,
+        "Weapon": "/Lotus/Weapons/Tenno/Rifle/LotusAssaultStandardRifle",
+        "FIRST_PERSON_Attachment": {
+            "ClearAttachmentAnimations": 1,
+            "ClearWeaponStateAnimations": 1
+        },
+        "THIRD_PERSON_Attachment": {
+            "IsDeluxeSkin": 1,
+            "OverrideGripOffset": 1,
+            "UseGripOffset": 1,
+            "GripPositionOffset": [
+                -0.079999998,
+                -0.050000001,
+                0.2
+            ],
+            "GripRotationOffset": [
+                0,
+                0.70667601,
+                -0.70710677,
+                0.024677999
+            ],
+            "ClearAttachmentAnimations": 1,
+            "ForceRemoveAutoChildren": 1,
+            "AppliesToWeaponAttachment": 1,
+            "UpgradeAutoChildren": [
+                {
+                    "LocalPosition": [
+                        0,
+                        0.059999999,
+                        0.80000001
+                    ],
+                    "LocalRotation": [
+                        0,
+                        1,
+                        0,
+                        0
+                    ],
+                    "BoneName": "",
+                    "Type": "/Lotus/Fx/Weapons/Basic/Ballistic/Muzzle/BallisticMuzzleFlashA",
+                    "Chance": 255,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0,
+                    "Scale": 1
+                },
+                {
+                    "LocalPosition": [
+                        0.02,
+                        0.079999998,
+                        0.059999999
+                    ],
+                    "LocalRotation": [
+                        -0.061627999,
+                        0.70441598,
+                        0.061627999,
+                        0.70441598
+                    ],
+                    "BoneName": "",
+                    "Type": "/Lotus/Fx/Weapons/Tenno/LeverActionRifleShellA",
+                    "Chance": 255,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0,
+                    "Scale": 1
+                }
+            ],
+            "OnEnterOverrides": [
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "/Lotus/Animations/Tenno/Movement/Rifle/FireCockTnoLeverActionRifleWEP_anim.fbx",
+                        "state": "WS_FIRE",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [
+                            1
+                        ],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_OWNER",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "/Lotus/Sounds/Weapons/ForceFeedbackSettings/Rifles/ForceFeedbackRifleFireMedium",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "",
+                        "state": "WS_EMPTY",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "/Lotus/Animations/Tenno/Movement/Rifle/ReloadTnoLeverActionRifleWEP_anim.fbx",
+                        "state": "WS_RELOAD",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "",
+                        "state": "WS_EQUIP",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "",
+                        "state": "WS_READY",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "/Lotus/Animations/Tenno/Movement/Rifle/IdleTnoLeverActionRifle_anim.fbx",
+                        "state": "WS_DORMANT",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                }
+            ],
+            "OnAnimEventOverrides": [
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "/Lotus/Sounds/Weapons/Tenno/TennoLeverActionRifle/TennoLeverActionRifleReloadA",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 1,
+                        "exitState": "WS_RELOAD",
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "TLARifleReloadA",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "/Lotus/Sounds/Weapons/Tenno/TennoLeverActionRifle/TennoLeverActionRifleReloadB",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 1,
+                        "exitState": "WS_RELOAD",
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "TLARifleReloadB",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "/Lotus/Sounds/Weapons/Tenno/TennoLeverActionRifle/TennoLeverActionRifleReloadC",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 1,
+                        "exitState": "WS_RELOAD",
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "TLARifleReloadC",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "/Lotus/Sounds/Weapons/Tenno/TennoLeverActionRifle/TennoLeverActionRifleReloadD",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 1,
+                        "exitState": "WS_RELOAD",
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "TLARifleReloadD",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "/Lotus/Sounds/Weapons/Tenno/TennoLeverActionRifle/TennoLeverActionRifleCock",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "TLARifleCock",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "/Lotus/Animations/Tenno/Movement/Rifle/PerfectReloadTnoLeverActionRifleWEP",
+                        "name": "PERFECT_RELOAD",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                }
+            ],
+            "ClearWeaponStateAnimations": 1,
+            "UpdateWeaponAttachment": 1,
+            "AttachmentPosition": [
+                0,
+                0.0099999998,
+                0
+            ],
+            "AttachmentRotation": [
+                -0.00076099997,
+                0.017436,
+                -0.043613002,
+                0.998896
+            ]
+        },
+        "THIRD_PERSON_MeshOverride": "/Lotus/Weapons/Tenno/LongGuns/TnoLeverAction/SumpDaxSybarisSkin/SumpDaxSybaris_skel.fbx",
+        "UpgradeSkinOverride": "SumpDaxLeverRifleWeaponSkin",
+        "FiringPositionOverrides": [
+            {
+                "UseMultipleFirePositions": 0,
+                "FirePosition": {
+                    "LocalPosition": [
+                        0,
+                        0.046,
+                        0.050000001
+                    ],
+                    "LocalRotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "BoneName": "",
+                    "Type": "",
+                    "Chance": 255,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0,
+                    "Scale": 1
+                },
+                "MoveEffectAttachmentsToFirePosition": 0,
+                "CreateFiringAutoChild": 0
+            }
+        ],
+        "OverrideFiringPositions": 1,
+        "StateAnimations": [
+            {
+                "state": "WS_FIRE",
+                "behaviorIndex": 0,
+                "animation": "/Lotus/Animations/Tenno/Movement/Rifle/FireCockTnoLeverActionRifle_anim.fbx",
+                "clearable": 1
+            },
+            {
+                "state": "WS_FIRE",
+                "behaviorIndex": 1,
+                "animation": "/Lotus/Animations/Tenno/Movement/Rifle/FireCockTnoLeverActionRifle_anim.fbx",
+                "clearable": 1
+            },
+            {
+                "state": "WS_REFIRE_WAIT",
+                "behaviorIndex": 0,
+                "animation": "/Lotus/Animations/Tenno/Movement/Rifle/FireCockTnoLeverActionRifle_anim.fbx",
+                "clearable": 1
+            },
+            {
+                "state": "WS_REFIRE_WAIT",
+                "behaviorIndex": 1,
+                "animation": "/Lotus/Animations/Tenno/Movement/Rifle/FireCockTnoLeverActionRifle_anim.fbx",
+                "clearable": 1
+            },
+            {
+                "state": "WS_RELOAD",
+                "behaviorIndex": 0,
+                "animation": "/Lotus/Animations/Tenno/Movement/Rifle/ReloadTnoLeverActionRifle_anim.fbx",
+                "clearable": 1
+            }
+        ],
+        "ApplyEnergyColor": 1,
+        "DefaultEnergyColor": [
+            207,
+            91,
+            14,
+            255
+        ],
+        "DefaultEnergyColor1": [
+            216,
+            88,
+            19,
+            255
+        ]
+    }
+}

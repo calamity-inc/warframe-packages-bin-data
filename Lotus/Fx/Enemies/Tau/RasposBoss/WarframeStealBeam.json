@@ -1,0 +1,136 @@
+{
+    "parent": "/Lotus/Types/Game/LotusBeam",
+    "data": {
+        "DeadParentInheritanceRule": "NONE",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/PowersuitAbilities/Berserker/GrappleHookStartPointLensflare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Gameplay/Tau/GrappleBeamSpawner",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Enemies/Teshin/Weapons/TeshinGrappleFlightWhooshSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/Enemies/TauFornax/Sentients/TscRaspos/Car/Abilities/TscRasposCarStealFrameQuest.lua",
+            "Function": "FrameStealBeam",
+            "_beamType": "",
+            "_weakPointHelperType": "",
+            "_rasposRideAnim": "/Lotus/Animations/Tau/Raspos/ShipIdle_anim.fbx",
+            "_bryskoDecoType": "",
+            "_frameStealReturnSound": "",
+            "_frameStealReturnStingerSound": "",
+            "_reviveAnim": "/Lotus/Animations/Tenno/Contextual/RevivePowerBoost_anim.fbx"
+        },
+        "ReplicaRunScriptInstance": 1,
+        "Material": "/Lotus/Fx/Enemies/Tau/VesselGiant/VesselGiantGrappleBeamMat",
+        "Tint": [
+            96,
+            75,
+            75,
+            255
+        ],
+        "TexturePanRateV": -1,
+        "TextureScaleV": 0.2,
+        "InheritVelocity": 1,
+        "Radius": 0.029999999,
+        "SectionLength": 0.050000001,
+        "SectionRotationMax": 90,
+        "MaxSections": 1000,
+        "Waves": [
+            {
+                "Frequency": 2,
+                "Amplitude": [
+                    0.050000001,
+                    0.050000001,
+                    0.050000001
+                ],
+                "RadiusAmplitude": 0.001,
+                "PhaseShift": 0.5
+            },
+            {
+                "Frequency": 1,
+                "Amplitude": [
+                    0.2,
+                    0.2,
+                    0.2
+                ],
+                "RadiusAmplitude": 0,
+                "PhaseShift": 0.2
+            },
+            {
+                "Frequency": 1,
+                "Amplitude": [
+                    -0.25,
+                    -0.25,
+                    -0.25
+                ],
+                "RadiusAmplitude": 0.001,
+                "PhaseShift": 1
+            }
+        ],
+        "WaveTaperDistance": 1,
+        "MaxLength": 5000,
+        "GrowthRate": 2000,
+        "ApplyColorCustomization": 1
+    }
+}

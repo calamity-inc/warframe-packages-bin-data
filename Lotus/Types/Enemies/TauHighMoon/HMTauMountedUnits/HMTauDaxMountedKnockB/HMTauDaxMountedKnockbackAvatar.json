@@ -1,0 +1,155 @@
+{
+    "parent": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DuviriAshigaruAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Dax/DaxHammerBrute/SumpDaxHammerBrute/SumpDaxHammerBruteBody_skel.fbx",
+        "MeshScale": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Dax/DaxHammerBrute/SumpDaxHammerBrute/SumpDaxHammerBruteHelmetDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HIP1",
+                "Type": "/Lotus/Characters/Dax/DaxHammerBrute/SumpDaxHammerBrute/Cloth/SumpDaxHammerBruteSashClothSkeletalCloth",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Dax/DaxHammerBrute/DaxHammerBruteHeadDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0.02,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HEAD1",
+                "Type": "/Lotus/Characters/Tenno/Accessory/Halos/SumpDaxSigna/SumpDaxSignaDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/TauHighMoon/Common/HorseLogic.lua",
+            "Function": "OnCreated",
+            "_buckAnimation": "",
+            "_preDeathSound": "",
+            "_checkDaxArrowsOnDeath": 0,
+            "_isAbductor": 0,
+            "_vehicleType": "HMTauDaxMountedKnockbackUnmannedHorseSpawnAgent",
+            "_vehicleBlackBoardVar": "MeleeRider",
+            "_hookToSymbol": "RiderBehaviors",
+            "_hookBehavior": "",
+            "_permanentChilledImmunity": 0,
+            "_ragdollForceMultiplier": 4,
+            "_ragdollUpForce": 2,
+            "_vipNavName": "",
+            "_mountedAnimController": ""
+        },
+        "Faction": "Dazannah",
+        "LocTag": "/Lotus/Language/TauHighMoon/MountedKnockbackName",
+        "ShortDesc": "/Lotus/Language/TauHighMoon/MountedKnockbackDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Perita/HMTauDaxMountedKnockback.png",
+        "VoiceBoxVariants": [],
+        "DropTable": "/Lotus/Types/DropTables/TauHighMoon/TauHMHorsepackEnemyDropTable",
+        "AnimControllerType": "/Lotus/Types/Enemies/Tau/Dax/TauDaxHeavyLustratus/TauDaxHeavyLustratusAnimController",
+        "DamageControllerType": "HMTauKnockbackScaledDamageController",
+        "OnDeathScript": {
+            "Script": "/Lotus/Scripts/TauHighMoon/Common/HorseLogic.lua",
+            "Function": "OnRiderDeath",
+            "_buckAnimation": "",
+            "_preDeathSound": "",
+            "_checkDaxArrowsOnDeath": 0,
+            "_isAbductor": 0,
+            "_vehicleType": "",
+            "_vehicleBlackBoardVar": "",
+            "_hookToSymbol": "",
+            "_hookBehavior": "",
+            "_permanentChilledImmunity": 0,
+            "_ragdollForceMultiplier": 4,
+            "_ragdollUpForce": 2,
+            "_vipNavName": "",
+            "_mountedAnimController": ""
+        },
+        "ExcludedFromSimulacrum": 1,
+        "FactionResistanceKeyword": "RK_DAZANNAH_FACTION",
+        "AvatarEnhancements": [
+            {
+                "EnhancementType": "/Lotus/Types/Enemies/Enhancements/EximusBaseEnhancement",
+                "AvatarOverrides": {
+                    "MaterialOverrides": [],
+                    "ChildMaterialOverrides": [],
+                    "WeaponOverride": "",
+                    "LocTagOverride": "",
+                    "ShortDescOverride": "",
+                    "MeshScale": 1
+                },
+                "Probability": 1
+            }
+        ]
+    }
+}

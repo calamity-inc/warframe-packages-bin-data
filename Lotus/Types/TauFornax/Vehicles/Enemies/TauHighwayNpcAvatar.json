@@ -1,0 +1,191 @@
+{
+    "parent": "/Lotus/Types/Game/HighwayNpcAvatar",
+    "data": {
+        "Mesh": "/Lotus/Objects/Sentient/Ships/MafiaLimo/SentMafiaLimo_skel.fbx",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Gameplay/TauSentientCity/Highways/Enemies/TauHighwayEnemyVehicleLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    -0.025,
+                    -0.37,
+                    1.1
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_R1_REARFX2",
+                "Type": "/Lotus/Fx/Levels/Tau/SentientCity/Quest/TauHighwaysEnemiesCarTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0.025,
+                    0.37,
+                    -1.1
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_L1_REARFX2",
+                "Type": "/Lotus/Fx/Levels/Tau/SentientCity/Quest/TauHighwaysEnemiesCarTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    -0.025,
+                    -0.37,
+                    1.1
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_R1_REARFX2",
+                "Type": "/Lotus/Fx/Levels/Tau/SentientCity/Quest/TauHighwaysEnemiesCarFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0.025,
+                    0.37,
+                    -1.1
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_L1_REARFX2",
+                "Type": "/Lotus/Fx/Levels/Tau/SentientCity/Quest/TauHighwaysEnemiesCarFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "TauHighwayNpcVehiclePhysics",
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/Vehicles/Highway/HighwayNpc.lua",
+            "Function": "HighwayNpc",
+            "_shouldMatchSpeed": 1,
+            "_aheadOffset": 0,
+            "_speedMatchAcceleration": 35,
+            "_speedMatchMinSpeed": 20,
+            "_matchErrorAhead": 5,
+            "_matchErrorBehind": 0,
+            "_initialSpeed": 40,
+            "_collisionHardSFX": "",
+            "_deathAttachType": "",
+            "_rewardPickup": "",
+            "_rewardPickupAmountOverride": 500
+        },
+        "AllowDynamicThrottling": 0,
+        "Faction": "TauSentient",
+        "MaxHealth": 10000,
+        "AnimControllerType": "TauHighwayNpcAnimController",
+        "CameraControllerType": "/Lotus/Types/TauFornax/Vehicles/Player/HighwayVehicleCameraController",
+        "DamageControllerType": "HighwayNpcDamageController",
+        "InputControllerType": "/Lotus/Types/Vehicles/Motorcycle/MotorcycleInputController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Sentients/SentientBaseInventory",
+        "MotionControllerType": "FlyingHighwayNpcMotionController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                0,
+                0
+            ],
+            "LocalRotation": [
+                0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "Type": "TauHighwayNpcHitProxy"
+        },
+        "CollisionProxy": {
+            "LocalRotation": [
+                0.70710677,
+                0,
+                0,
+                0.70710677
+            ],
+            "Type": "TauHighwayNpcHitProxy"
+        },
+        "OnDeathScript": {
+            "Script": "/Lotus/Types/Vehicles/Highway/HighwayNpc.lua",
+            "Function": "OnDeath",
+            "_shouldMatchSpeed": 1,
+            "_aheadOffset": 0,
+            "_speedMatchAcceleration": 8,
+            "_speedMatchMinSpeed": 30,
+            "_matchErrorAhead": 5,
+            "_matchErrorBehind": 2,
+            "_initialSpeed": 40,
+            "_collisionHardSFX": "",
+            "_deathAttachType": "/Lotus/Fx/Levels/Tau/SentientCity/Quest/TauHighwaysEnemiesSpinFx",
+            "_rewardPickup": "/Lotus/Types/TauFornax/Vehicles/Pickups/HighwayChipsPickup",
+            "_rewardPickupAmountOverride": 500
+        },
+        "FactionResistanceKeyword": "RK_SENTIENT_FACTION",
+        "ObstacleDistanceToLaneChange": [
+            20,
+            30
+        ],
+        "AmortizeNumLanesPerUpdate": 1,
+        "AdditionalSweepIgnoreTypes": [
+            "/Lotus/Types/TauFornax/Vehicles/Player/PlayerHighwayVehicleHitProxy",
+            "/Lotus/Types/Player/TennoAvatar"
+        ]
+    }
+}

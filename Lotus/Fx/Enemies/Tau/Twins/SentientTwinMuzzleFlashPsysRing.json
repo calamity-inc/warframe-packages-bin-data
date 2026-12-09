@@ -1,0 +1,96 @@
+{
+    "parent": "/Lotus/Types/Game/LotusParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 50
+            }
+        ],
+        "DistortionEffect": 1,
+        "DrawInTransparentPass": 1,
+        "VisibleDistortion": 1,
+        "IgnoreParentScale": 1,
+        "UseTeamEffectsSetting": 1,
+        "HasLifeSpan": 0,
+        "LifeSpan": 0,
+        "Life": [
+            0.5,
+            0.5
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0
+                },
+                {
+                    "Time": 1,
+                    "Value": 3
+                }
+            ]
+        },
+        "SpewCount": [
+            5,
+            5
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "TimeLength": 1,
+                "Multiplier": 2,
+                "FadeRange": [
+                    0.101504,
+                    0.36466199
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.25,
+                            "Value": 5
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0
+                        }
+                    ],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0
+            }
+        ],
+        "Material": "SentientTwinMuzzleFlashRingMat",
+        "ColorKeys": [
+            [
+                0,
+                58,
+                255,
+                255
+            ],
+            [
+                132,
+                21,
+                188,
+                255
+            ]
+        ],
+        "RandOrientation": 1,
+        "FadeInOut": [
+            0,
+            0.646586
+        ],
+        "NozzleBox": [
+            0,
+            0,
+            0.2
+        ]
+    }
+}

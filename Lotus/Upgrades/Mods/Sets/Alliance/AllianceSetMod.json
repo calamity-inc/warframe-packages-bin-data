@@ -1,0 +1,113 @@
+{
+    "parent": "/Lotus/Types/Game/LotusArtifactUpgrades/BaseArtifactUpgrade",
+    "data": {
+        "Rarity": "RARE",
+        "LocalizeTag": "/Lotus/Language/Items/EmptyArtifact",
+        "CodexSecret": 1,
+        "Upgrades": [
+            {
+                "UpgradeType": "NONE",
+                "OperationType": "STACKING_MULTIPLY",
+                "Value": 0,
+                "DamageType": "DT_ANY",
+                "AutoType": 0,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [
+                    "PT_BLEEDING"
+                ],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Mods/WarframeUmbraModSetDesc",
+                "LocKeyWordScript": {
+                    "Script": "/Lotus/Scripts/Mods/ModDescriptionStats.lua",
+                    "Function": "GetDescriptionInfo",
+                    "_displayAsPercent": [
+                        1
+                    ],
+                    "_absoluteValue": [
+                        0
+                    ],
+                    "_maxDecimals": [
+                        1,
+                        0
+                    ],
+                    "_addPlusses": [
+                        0
+                    ],
+                    "_multiplyDown": [
+                        0
+                    ]
+                },
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            },
+            {
+                "UpgradeType": "NONE",
+                "OperationType": "STACKING_MULTIPLY",
+                "Value": 0.5,
+                "DamageType": "DT_ANY",
+                "AutoType": 0,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 0,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            },
+            {
+                "UpgradeType": "NONE",
+                "OperationType": "STACKING_MULTIPLY",
+                "Value": 1,
+                "DamageType": "DT_ANY",
+                "AutoType": 0,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 0,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "FusionLimit": "QA_VERY_HIGH",
+        "ModSetIcon": "/Lotus/Interface/Cards/Images/Sets/Umbra/UmbraHeader.png",
+        "InstallSound": "/Lotus/Sounds/UI/NewUI/Common/UICommonAccent",
+        "InstallEffect": "/Lotus/Fx/Interface/ModSets/UmbraInstall",
+        "NumUpgradesInSet": 2,
+        "BuffSet": 1
+    }
+}

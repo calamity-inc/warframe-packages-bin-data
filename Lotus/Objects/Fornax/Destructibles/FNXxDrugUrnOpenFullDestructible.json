@@ -1,0 +1,16 @@
+{
+    "parent": "SentientCitySmallDestructibleTemplate",
+    "data": {
+        "Mesh": "/Lotus/Objects/Fornax/Props/Interior/Drugs/FNXxDrugUrnOpenFull.fbx",
+        "Tag": "Common",
+        "ContactDamageSelfVelocityReject": 1,
+        "ContactUseRelativeVelocity": 1,
+        "DamageOnContact": 1,
+        "ContactExplicitSelfDamage": 50,
+        "Health": 1,
+        "MasterCreateOnDestroy": {
+            "Type": "Spawners/FNXxDrugUrnOpenFullDestructionFX"
+        },
+        "PlayOnDestroy": "/Lotus/Sounds/Ambience/TauSentientCity/Gameplay/TauSentientCityDrugUrnOpenDestroy"
+    }
+}

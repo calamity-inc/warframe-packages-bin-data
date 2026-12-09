@@ -1,0 +1,87 @@
+{
+    "parent": "/EE/Types/Engine/LevelInfo",
+    "data": {
+        "PostProcessInfo": {
+            "targetExposure": 0.015,
+            "useExposureEVCurve": 1,
+            "exposureCurveBias": -0.25,
+            "toneMapType": "TM_ACES_REF",
+            "toneMapLUT": "/EE/Materials/PostFX/FilmLooks/Kodak2383Classic.cube",
+            "toneMapLUTBlend": 0.75,
+            "colorCorrectTint": [
+                0.88999999,
+                0.95999998,
+                1,
+                1
+            ],
+            "colorGrading": "/Lotus/Fx/ColorGradingData/TauSentientCityCasinoColorGrading",
+            "bloom": 1.5,
+            "radialBlurScale": [
+                0.5,
+                0.5
+            ],
+            "fogColor": [
+                166,
+                198,
+                213,
+                240
+            ],
+            "distanceFogDensity": 0,
+            "postFXMaterial": "/Lotus/Types/ACESPost",
+            "ssgiAttenuation": 0.64999998,
+            "volumetricFog": {
+                "Enabled": 1,
+                "Extinction": 0.25,
+                "GlobalFog": {
+                    "Density": 0.029999999,
+                    "G": 0.30000001,
+                    "NoiseScale": 0.15000001
+                }
+            }
+        },
+        "EnableGIVolumes": 1,
+        "LightingParams": {
+            "diffuseBoost": 1.1,
+            "diffuseGamma": 1.2,
+            "indirectRadiusBoost": 2.25,
+            "emissiveScale": 0,
+            "bakingOptions:Type": "/EE/Types/Darkitect/BakingOptions",
+            "bakingOptions:NovaBakeRadiosity": 1,
+            "bakingOptions:NovaSamplesPerPixel": 128,
+            "bakingOptions:ExportDiffuseTextures": "ET_256_PIXELS",
+            "bakingOptions:NovaApertureSamplesPerPixel": 144,
+            "bakingOptions:LegacyIndexLighting": 0,
+            "bakingOptions:UseHiddenLights": 0,
+            "bakingOptions:BakeMainLodLightmaps": 1,
+            "bakingOptions:BakeHlodLightmaps": 1,
+            "bakingOptions:RandomSeed": 0,
+            "bakingOptions:ParentLevel": "",
+            "bakingOptions:KeepUnchangedLightmaps": 1,
+            "bakingOptions:UnchangedSignalToNoiseRatio": 40,
+            "bakingOptions:ParentSignalToNoiseRatio": 30,
+            "bakingOptions:ChromaMipBias": 2,
+            "bakingOptions:DirectionMapMipBias": 1,
+            "bakingOptions:MaxObjectLightMapSize": "MLM_2048x2048",
+            "bakingOptions:ObjectLightMapSizeDownscale": 0,
+            "bakingOptions:MaxLightMapPageSize": "MLM_2048x2048",
+            "bakingOptions:AutoGenerateLightProbes": 0,
+            "bakingOptions:LightProbeMinMax": [
+                5,
+                15
+            ],
+            "bakingOptions:LightProbeHeight": 1,
+            "bakingOptions:LightProbeAdaptiveThreshold": 2,
+            "bakingOptions:ProbeLitObjectsAffectLightProbes": 0,
+            "bakingOptions:UseSpatialAtlasingVer": 3,
+            "bakingOptions:LightmapView": "LMV_LIGHT_MAP",
+            "bakingOptions:BakeDirectional": 1,
+            "bakingOptions:BakeIndexed": 1,
+            "bakingOptions:BakeLightProbes": 1,
+            "bakingOptions:BakeCubeMaps": 1,
+            "bakingOptions:BakeSkyProbe": 0,
+            "bakingOptions:EnableApertureLightmapsPreDilate": 0,
+            "bakingOptions:IndirectLightingFilterRadius": 5
+        },
+        "BakeFilesEnabled": 1
+    }
+}

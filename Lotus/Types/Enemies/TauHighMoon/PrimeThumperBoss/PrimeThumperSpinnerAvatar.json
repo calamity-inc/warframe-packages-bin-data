@@ -1,0 +1,26 @@
+{
+    "parent": "/Lotus/Types/Game/ThumperSpinnerAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Grineer/Thumper/ThumperBotSpinner_skel.fbx",
+        "OverrideMaterial": [
+            "/Lotus/Characters/Grineer/GrnSumpThumperBot/Textures/GrnSumpThumperBotBottomMat"
+        ],
+        "PhysicsBehavior": "/Lotus/Types/Enemies/Grineer/Thumper/ThumperAttachment",
+        "AllowDynamicThrottling": 0,
+        "Faction": "Dazannah",
+        "ForceNotTargetable": 1,
+        "AnimControllerType": "/Lotus/Types/Enemies/Grineer/Thumper/Animation/ThumperSpinnerAnimTreeController",
+        "DamageControllerType": "/Lotus/Types/Enemies/Grineer/Thumper/SpinnerDamageController",
+        "InventoryControllerType": "/EE/Types/Game/NullInventoryController",
+        "RaycastProxy": {
+            "Type": ""
+        },
+        "FactionResistanceKeyword": "RK_DAZANNAH_FACTION",
+        "SpinnerAnimEnabled": 1,
+        "DefaultSpawnInAnim": "/Lotus/Animations/Grineer/Thumper/SpawnstationarySpinner_anim.fbx",
+        "ThumpShakeRadius": 30,
+        "ThumpShakeStrength": 30,
+        "ThumpShakeEvent": "ThumpCameraShake",
+        "ThumpParticleSysType": "/Lotus/Fx/Enemies/Grineer/Thumper/ThumperGroundDustSingleSmall"
+    }
+}

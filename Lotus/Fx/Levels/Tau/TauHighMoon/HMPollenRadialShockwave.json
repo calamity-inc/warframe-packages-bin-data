@@ -1,0 +1,127 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "DistortionEffect": 1,
+        "DrawInTransparentPass": 1,
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/EnergyColorEffects.lua",
+            "Function": "ApplyEnergyColorParticles",
+            "_Param": "",
+            "_minScale": 1,
+            "_getParentFirst": 0,
+            "_isLightningParticle": 0,
+            "_swapMinMax": 0,
+            "_sleepFirst": 0,
+            "_applyToParentColor": 0,
+            "_applyToChildren": 0,
+            "_invertColor": 0,
+            "_isWeaponProjectile": 0,
+            "_isAttachedToWeapon": 0,
+            "_projectileParents": 0,
+            "_isHitEffect": 0,
+            "_isPrimaryWeapon": 0,
+            "_isMeleeWeapon": 0,
+            "_passCreatorThrough": 0,
+            "_isSentinelWeapon": 0,
+            "_isSecondaryWeapon": 0,
+            "_lensFlareAtten": 1,
+            "_applyLowHigh": 1,
+            "_useAltEnergyColor": 0,
+            "_useOperatorEyes": 0,
+            "_destroyIfIllusionAvatar": 0,
+            "_HueClamp": 0,
+            "_newSaturate": 0.5,
+            "_newBrightness": 1,
+            "_disableParticles": 0,
+            "_isArchwing": 0,
+            "_newEnergyColor": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_applyToWeaponsToo": 0,
+            "_isBaroDangle": 0,
+            "_getRootObjectColor": 0,
+            "_useBossBar": 0
+        },
+        "ReplicaRunScriptInstance": 1,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "LifeSpan": 0,
+        "Life": [
+            0.30000001,
+            0.30000001
+        ],
+        "Size": [
+            1,
+            1.4
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.25,
+                    "Value": 8
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 10
+                },
+                {
+                    "Time": 0.75,
+                    "Value": 12
+                },
+                {
+                    "Time": 1,
+                    "Value": 13
+                }
+            ]
+        },
+        "InitialCount": [
+            1,
+            1
+        ],
+        "Shape": "SH_PLANE",
+        "Material": "/Lotus/Fx/PowersuitAbilities/Decree/SonicEQShockwaveMat",
+        "ColorMin": [
+            47,
+            175,
+            209,
+            255
+        ],
+        "ColorMax": [
+            47,
+            175,
+            209,
+            255
+        ],
+        "ColorKeys": [
+            [
+                47,
+                175,
+                209,
+                255
+            ],
+            [
+                47,
+                175,
+                209,
+                255
+            ]
+        ],
+        "RandOrientation": 1,
+        "FadeInOut": [
+            0.050000001,
+            0.1
+        ],
+        "NozzleBox": [
+            0,
+            0,
+            0.2
+        ]
+    }
+}

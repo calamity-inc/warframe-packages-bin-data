@@ -1,0 +1,651 @@
+{
+    "parent": "/Lotus/Types/Game/LotusWeaponCustomization",
+    "data": {
+        "PickUpText": "",
+        "Equipable": 0,
+        "PremiumPrice": 75,
+        "LocalizeTag": "/Lotus/Language/TauHighMoon/SumpMageStaffName",
+        "LocalizeDescTag": "/Lotus/Language/TauHighMoon/SumpMageStaffDesc",
+        "Icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/SumpDaxMageStaffSkin.png",
+        "ExcludeFromCodex": 0,
+        "AvailableOnPvp": 1,
+        "Weapon": "/Lotus/Weapons/Tenno/Melee/LotusStaff",
+        "THIRD_PERSON_Attachment": {
+            "ForceRemoveAutoChildren": 1,
+            "AppliesToWeaponAttachment": 1,
+            "UpgradeAutoChildren": [
+                {
+                    "LocalPosition": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "LocalRotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "BoneName": "GAME_C1_ROOT",
+                    "Type": "/Lotus/Weapons/Tenno/Melee/Staff/DaxMageStaff/SumpDaxMageStaffSkin/Cloth/SumpDaxMageStaffClothSkeletalCloth",
+                    "Chance": 255,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0,
+                    "Scale": 1
+                }
+            ],
+            "InitialAnimationOverride": "/Lotus/Animations/Tenno/Movement/MeleeWeapon/Staff/DaxMageStaff/DaxMageStaffIdleWEP_anim.fbx",
+            "OnEnterOverrides": [
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "",
+                        "state": "WS_EQUIP",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": "/Lotus/Scripts/WeaponAttachments/PlayAnimation.lua",
+                            "Function": "PlayAnimation",
+                            "_animation": "/Lotus/Animations/Tenno/Movement/MeleeWeapon/Staff/DaxMageStaff/DaxMageStaffIdleWEP_anim.fbx",
+                            "_animations": [],
+                            "_attachmentType": "",
+                            "_loop": 1,
+                            "_rateOverride": 1,
+                            "_animBlendLayer": 0,
+                            "_avatarTypes": [],
+                            "_ignoreAvatarTypes": 0,
+                            "_numBurstShots": 0,
+                            "_spinRate": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "_stopSpinStates": [
+                                "WS_DORMANT"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "",
+                        "state": "WS_UNEQUIP",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": "/Lotus/Scripts/WeaponAttachments/PlayAnimation.lua",
+                            "Function": "PlayAnimation",
+                            "_animation": "/Lotus/Animations/Tenno/Movement/MeleeWeapon/Staff/DaxMageStaff/DaxMageStaffIdleWEP_anim.fbx",
+                            "_animations": [],
+                            "_attachmentType": "",
+                            "_loop": 1,
+                            "_rateOverride": -1,
+                            "_animBlendLayer": 0,
+                            "_avatarTypes": [],
+                            "_ignoreAvatarTypes": 0,
+                            "_numBurstShots": 0,
+                            "_spinRate": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "_stopSpinStates": [
+                                "WS_DORMANT"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "",
+                        "state": "WS_DORMANT",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": "/Lotus/Scripts/WeaponAttachments/PlayAnimation.lua",
+                            "Function": "PlayAnimation",
+                            "_animation": "/Lotus/Animations/Tenno/Movement/MeleeWeapon/Staff/DaxMageStaff/DaxMageStaffIdleWEP_anim.fbx",
+                            "_animations": [],
+                            "_attachmentType": "",
+                            "_loop": 1,
+                            "_rateOverride": -1,
+                            "_animBlendLayer": 0,
+                            "_avatarTypes": [],
+                            "_ignoreAvatarTypes": 0,
+                            "_numBurstShots": 0,
+                            "_spinRate": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "_stopSpinStates": [
+                                "WS_DORMANT"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnEnter": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "animation": "",
+                        "state": "WS_READY",
+                        "matchTransitionState": 0,
+                        "transitionState": "WS_READY",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "equippedHand": "ANY_HAND",
+                        "aimMode": "HIP_AND_AIM",
+                        "suitMode": "SUIT_ANY",
+                        "activeBehaviorIndexIgnoreList": [],
+                        "stateSignalAttachments": [],
+                        "effectsToCreate": [],
+                        "effectsToDestroy": [],
+                        "ammoStatus": "ALL_CASES",
+                        "condition": "RF_ALWAYS",
+                        "newBehaviorIndex": -1,
+                        "useOnSkin": 0,
+                        "upgradeType": "NONE",
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "overrideTag": "",
+                        "soundSequencerType": "",
+                        "responseScript": {
+                            "Script": ""
+                        }
+                    }
+                }
+            ],
+            "OnAnimEventOverrides": [
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "HeavyLiftHit",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": "/Lotus/Fx/Weapons/Melee/Clean/Channeling/MeleeHeavySuspendFX"
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "HeavyLiftCharge",
+                        "matchParam": 1,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": ""
+                        },
+                        "overrideTag": "",
+                        "attachEffect": "/Lotus/Fx/Weapons/Melee/Clean/Channeling/MeleeChargeSuspendFX"
+                    }
+                },
+                {
+                    "Index": -1,
+                    "Tag": "",
+                    "OverrideConditions": 0,
+                    "OnAnimEvent": {
+                        "sound": "",
+                        "playerType": "PT_ANY",
+                        "ignoreSoundIfAmmoClipRatioIsOutsideRange": 0,
+                        "ammoInClipRangeLimit": [
+                            0,
+                            0
+                        ],
+                        "multiplyPitchByFireRateRatio": 0,
+                        "adjustPitchByChargeRatio": 0,
+                        "reverbCategory": "UNSPECIFIED",
+                        "fireRatePitchMultiplier": 1,
+                        "chargePitchRange": [
+                            0,
+                            0
+                        ],
+                        "adjustPitchByAmmoInClip": 0,
+                        "ammoInClipPitchRange": [
+                            0,
+                            0
+                        ],
+                        "stopSoundOnExitState": 0,
+                        "stopSoundEventNames": [],
+                        "multiplyGainByModFireRateRatio": "RO_DEFAULT",
+                        "useRandomPitchSeed": 0,
+                        "randomPitchSeed": [
+                            1,
+                            1
+                        ],
+                        "forceFeedbackEffect": "",
+                        "continuousForceFeedback": 0,
+                        "condition": "RF_ALWAYS",
+                        "animation": "",
+                        "name": "StartMeleeSweep",
+                        "matchParam": 0,
+                        "param": 0,
+                        "hand": "ANY_HAND",
+                        "weaponsWielded": "SINGLE_AND_DUAL_WIELD",
+                        "suitMode": "SUIT_ANY",
+                        "weaponStates": [],
+                        "allowWhenDormant": 0,
+                        "useOnSkin": 0,
+                        "responseScript": {
+                            "Script": "/Lotus/Scripts/WeaponAttachments/PlayAnimation.lua",
+                            "Function": "PlayAnimation",
+                            "_animation": "/Lotus/Animations/Tenno/Movement/MeleeWeapon/Staff/DaxMageStaff/DaxMageStaffIdleWEP_anim.fbx",
+                            "_animations": [],
+                            "_attachmentType": "",
+                            "_loop": 1,
+                            "_rateOverride": 1,
+                            "_animBlendLayer": 0,
+                            "_avatarTypes": [],
+                            "_ignoreAvatarTypes": 0,
+                            "_numBurstShots": 0,
+                            "_spinRate": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "_stopSpinStates": [
+                                "WS_DORMANT"
+                            ]
+                        },
+                        "overrideTag": "",
+                        "attachEffect": ""
+                    }
+                }
+            ],
+            "UpdateWeaponAttachment": 1,
+            "AttachmentPosition": [
+                0,
+                0,
+                0
+            ],
+            "AttachmentRotation": [
+                0,
+                -0.70710677,
+                0,
+                0.70710677
+            ]
+        },
+        "THIRD_PERSON_MeshOverride": "/Lotus/Weapons/Tenno/Melee/Staff/DaxMageStaff/SumpDaxMageStaffSkin/SumpDaxMageStaff_skel.fbx",
+        "OverrideMeshScale": 1,
+        "UpgradeSkinOverride": "SumpDaxMageStaffWeaponSkin",
+        "ElementalAttachments": [
+            {
+                "AttachBone": "GAME_C1_RING2",
+                "EmitterMesh": "/Lotus/Weapons/Tenno/Melee/Staff/DaxMageStaff/DaxMageStaffParticleEmit.fbx",
+                "PointsMap": "/Lotus/Weapons/Tenno/Melee/Staff/DaxMageStaff/DaxMageStaffParticleEmit_p.png",
+                "EmissionScale": 0.25
+            },
+            {
+                "AttachBone": "GAME_C1_RING1",
+                "EmitterMesh": "/Lotus/Weapons/Tenno/Melee/Staff/DaxMageStaff/DaxMageStaffParticleEmit2.fbx",
+                "PointsMap": "/Lotus/Weapons/Tenno/Melee/Staff/DaxMageStaff/DaxMageStaffParticleEmit2_p.png",
+                "EmissionScale": 0.25
+            },
+            {
+                "AttachBone": "GAME_C1_RING3",
+                "EmitterMesh": "/Lotus/Weapons/Tenno/Melee/Staff/DaxMageStaff/DaxMageStaffParticleEmit3.fbx",
+                "PointsMap": "/Lotus/Weapons/Tenno/Melee/Staff/DaxMageStaff/DaxMageStaffParticleEmit3_p.png",
+                "EmissionScale": 0.25
+            }
+        ],
+        "ApplyEnergyColor": 1,
+        "OverrideAttachedFx": 1,
+        "AttachedFxOverrides": [],
+        "DefaultEnergyColor": [
+            207,
+            91,
+            14,
+            255
+        ],
+        "DefaultEnergyColor1": [
+            216,
+            88,
+            19,
+            255
+        ],
+        "DefaultCustomizationOverrides": {
+            "Neckwear": {
+                "MAIN_HAND": [
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            0.0040000002,
+                            0,
+                            0.02
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0.5,
+                            -0.5,
+                            0.5,
+                            0.5
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 1,
+                        "Scale": 1
+                    },
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            0.026000001,
+                            -0.15000001,
+                            0
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0.5,
+                            -0.5,
+                            0.5,
+                            0.5
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 1,
+                        "Scale": 1
+                    },
+                    {
+                        "BoneOverride": "INVALID",
+                        "PosOffset": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 1,
+                        "Scale": 1
+                    }
+                ]
+            }
+        }
+    }
+}

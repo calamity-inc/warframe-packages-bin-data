@@ -1,0 +1,66 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "ReceivesShadows": 1,
+        "ShadowLightmaps": 1,
+        "ShadowDynamics": 1,
+        "UseAmbient": 1,
+        "UseParentSH": 0,
+        "Mesh": "DrippingGooTendrilA.fbx",
+        "OverrideMaterial": [
+            "DrippingGooTendrilNoShadMat"
+        ],
+        "MaterialParams": [
+            {
+                "name": "vScales",
+                "type": "Float4",
+                "slot": -1,
+                "value": 1,
+                "value1": 1,
+                "value2": 1,
+                "value3": 1
+            }
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    -0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "BoneName": "",
+                "Type": "DrippingGooTendrilSplash",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "RandomMaterialParameters": [
+            {
+                "Parameter": "UvOffset",
+                "RandomLow": [
+                    0,
+                    0,
+                    1,
+                    1
+                ],
+                "RandomHigh": [
+                    0,
+                    5,
+                    1,
+                    1
+                ]
+            }
+        ]
+    }
+}

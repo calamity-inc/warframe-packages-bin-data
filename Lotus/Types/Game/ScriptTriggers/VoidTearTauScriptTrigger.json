@@ -1,0 +1,25 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "PhysicsBehavior": "",
+        "ReplicationOverride": "RO_ALWAYS",
+        "SurvivesMigration": 1,
+        "AcceptType": "/Lotus/Types/Player/TennoAvatar",
+        "AllowReentrant": 0,
+        "Replication": "BOTH",
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Scripts/Gameplay/VoidTear.lua",
+                    "Function": "VoidTear",
+                    "_sealerDropTable": "/Lotus/Types/DropTables/VoidTearSealerDropTable",
+                    "_voidProjectionRewardMovie": "/Lotus/Interface/ProjectionRewardChoice.swf",
+                    "_voidProjectionSelectionMovie": "/Lotus/Interface/ThemedProjectionManager.swf",
+                    "_reactantPickupType": "/Lotus/Types/PickUps/VoidTearSealerPickup",
+                    "_corruptedEnemySpecRes": "/Lotus/Types/Game/EnemySpecs/VoidTearTauEnemySpec"
+                }
+            }
+        ]
+    }
+}

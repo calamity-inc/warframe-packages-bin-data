@@ -1,0 +1,175 @@
+{
+    "parent": "/Lotus/Types/Game/LotusWarframeCustomization",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/Primes/KullervoPrimeDefaultSkinName",
+        "LocalizeDescTag": "/Lotus/Language/Primes/KullervoPrimeDefaultSkinDesc",
+        "Icon": "/Lotus/Interface/Icons/StoreIcons/Primes/KullervoPrime.png",
+        "AlwaysAvailable": 1,
+        "AvailableOnPvp": 1,
+        "Weapon": "/Lotus/Powersuits/PaxDuviricus/KullervoPrime",
+        "UpgradeSkinOverride": "KullervoPrimeWeaponSkin",
+        "CompatibleSlots": [
+            "BodySkin"
+        ],
+        "ApplyEnergyColor": 1,
+        "OverrideAttachedFx": 1,
+        "AttachedFxOverrides": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_R1_WEAPON1",
+                "Type": "/Lotus/Fx/PowersuitAbilities/PaxDuviricus/PaxCastTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_L1_WEAPON1",
+                "Type": "/Lotus/Fx/PowersuitAbilities/PaxDuviricus/PaxCastTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Tenno/PaxDuviricus/KullervoPrime/KullervoPrimeBodyExtDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "DefaultCustomizationOverrides": {
+            "CustomEmblem": {
+                "MAIN_HAND": [
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            0.02,
+                            0,
+                            -0.15000001
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0.045437001,
+                            0.041636001,
+                            0.041636001,
+                            0.99722999
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 0,
+                        "Scale": 1
+                    }
+                ]
+            },
+            "EventEmblem": {
+                "OFF_HAND": [
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            -0.0099999998,
+                            -0.0049999999,
+                            0.15000001
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0.045437001,
+                            0.041636001,
+                            0.041636001,
+                            0.99722999
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 0,
+                        "Scale": 1
+                    }
+                ]
+            }
+        },
+        "ResourceOverrides": [
+            {
+                "Tag": "HopliteSpearDeco",
+                "Resource": "/Lotus/Characters/Tenno/Styanax/ExaltedWeapons/StyanaxExaltedSpearDeco"
+            },
+            {
+                "Tag": "HopliteShieldDeco",
+                "Resource": "/Lotus/Characters/Tenno/Styanax/ExaltedWeapons/StyanaxExaltedShieldDeco"
+            },
+            {
+                "Tag": "HopliteShieldDecoGhost",
+                "Resource": "/Lotus/Fx/PowersuitAbilities/Hoplite/BashShieldDecoGhost"
+            },
+            {
+                "Tag": "HopliteShieldMovingDeco",
+                "Resource": "/Lotus/Fx/PowersuitAbilities/Hoplite/BashShieldDeco"
+            },
+            {
+                "Tag": "HopliteArmySpearDeco",
+                "Resource": "/Lotus/Characters/Tenno/Styanax/ExaltedWeapons/StyanaxExaltedArmySpearDeco"
+            },
+            {
+                "Tag": "HopliteArmyGhostSpearDeco",
+                "Resource": "/Lotus/Characters/Tenno/Styanax/ExaltedWeapons/StyanaxExaltedArmyGhostSpearDeco"
+            }
+        ]
+    }
+}

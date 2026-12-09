@@ -1,0 +1,93 @@
+{
+    "parent": "/Lotus/Types/Game/LotusArtifactUpgrades/BaseArtifactUpgrade",
+    "data": {
+        "Rarity": "UNCOMMON",
+        "MarketMode": "MM_HIDDEN",
+        "LocalizeTag": "/Lotus/Language/Mods/WarframeParkourArmorRegenMod",
+        "StatusDescTag": "/Lotus/Language/Upgrades/WarframeParkourArmorRegenModBuffDesc",
+        "Icon": "/Lotus/Interface/Cards/Images/Parkour/AvatarParkourArmorRegenMod.png",
+        "ExcludeFromCodex": 0,
+        "Upgrades": [
+            {
+                "UpgradeType": "AVATAR_ARMOUR",
+                "OperationType": "ADD",
+                "Value": 75,
+                "DamageType": "DT_ANY",
+                "AutoType": 0,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Upgrades/WarframeParkourArmorRegenModDesc",
+                "LocKeyWordScript": {
+                    "Script": "/Lotus/Scripts/Mods/ModDescriptionStats.lua",
+                    "Function": "GetDescriptionInfo",
+                    "_displayAsPercent": [
+                        0
+                    ],
+                    "_absoluteValue": [
+                        0
+                    ],
+                    "_maxDecimals": [
+                        -1
+                    ],
+                    "_addPlusses": [
+                        0
+                    ],
+                    "_multiplyDown": [
+                        0
+                    ]
+                },
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            },
+            {
+                "UpgradeType": "AVATAR_HEAL_RATE",
+                "OperationType": "ADD",
+                "Value": 5,
+                "DamageType": "DT_ANY",
+                "AutoType": 0,
+                "ValidType": "/Lotus/Types/Player/TennoAvatar",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 0,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ApplyUpgradesByDefault": 0,
+        "ArtifactPolarity": "AP_DEFENSE",
+        "ItemCompatibility": "/Lotus/Types/Game/PowerSuits/PlayerPowerSuit",
+        "UpgradeChance": 1,
+        "UpgradeDuration": 5,
+        "DurationScalesWithRank": 0,
+        "ConditionalUpgrades": [
+            "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OnBulletJumpCondition",
+            "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OnRollCondition",
+            "/Lotus/Upgrades/CosmeticEnhancers/Utility/AfterWallLatchCondition",
+            "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OnDoubleJumpCondition"
+        ],
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/TauFornax/EssenceRecovery.png"
+    }
+}

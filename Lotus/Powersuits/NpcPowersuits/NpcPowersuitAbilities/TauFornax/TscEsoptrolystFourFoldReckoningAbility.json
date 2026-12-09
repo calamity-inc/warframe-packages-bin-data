@@ -1,0 +1,50 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscEsoptrolystFourFoldReckoningAbility.lua",
+            "Function": "ActivateAbility",
+            "_swingAAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Sword/SwordSwingCloseA_anim.fbx",
+            "_attackRangeMin": 0,
+            "_attackRangeMax": 4,
+            "_attackBaseDamage": 75,
+            "_attackDamageType": "DT_SLASH",
+            "_attackHitEffect": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystMeleeSwingHitEffect",
+            "_attackWhooshSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystMeleeSwing",
+            "_attackWhooshAccentSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystMeleeSwingSwt",
+            "_bladeLength": 3,
+            "_bladeRadius": 0.64999998,
+            "_shouldDebugDraw": 0,
+            "_shouldDebugDrawMeleeRange": 0,
+            "_castSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystMeleeCast",
+            "_barkSoundTag": "MeleeCloseStartBark"
+        },
+        "CooldownDuration": 1,
+        "NpcCooldownDuration": 0,
+        "ActivationXP": 0,
+        "EvaluateScript": 0,
+        "ParticleEvents": [
+            {
+                "EventName": "VFXSwordStomp",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/TscEsoptrolystCSwordStompFX",
+                "Attached": 1,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "",
+                "LocalPosition": [
+                    0,
+                    0,
+                    8
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ]
+    }
+}

@@ -1,0 +1,178 @@
+{
+    "parent": "/EE/Types/Engine/DeferredDecalProjector",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten*",
+                "type": "Float",
+                "slot": -1,
+                "value": 1
+            },
+            {
+                "name": "EmissiveAttenuation*",
+                "type": "Float",
+                "slot": -1,
+                "value": 0
+            }
+        ],
+        "Attached": 1,
+        "AttachParent": "Decoration0",
+        "LocalPosition": [
+            -20.269806,
+            4.3243866,
+            29.035446
+        ],
+        "LocalRotation": [
+            0.74050057,
+            0.13550253,
+            0.65667492,
+            0.045563653
+        ],
+        "IsStatic": 0,
+        "Material": "LushDecalDeferredDBufferLarge",
+        "Width": 0.80000001,
+        "Height": 0.80000001,
+        "DiscardAngle": 180,
+        "MaterialFade": [
+            {
+                "Parameter": "RadialRadius",
+                "TimeLength": 3,
+                "Multiplier": 0.60000002,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.107801,
+                            "Value": 0.59722197
+                        },
+                        {
+                            "Time": 0.362405,
+                            "Value": 0.93194401
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0.99583298
+                        }
+                    ],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 1
+            },
+            {
+                "Parameter": "AlphaOverride",
+                "TimeLength": 3,
+                "Multiplier": 2,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.62676102,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0.99997002
+                        }
+                    ],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 0
+            }
+        ],
+        "TriggeredFade": [
+            {
+                "Parameter": "EmissiveAttenuation*",
+                "TimeLength": 10,
+                "Multiplier": 30,
+                "FadeRange": [
+                    0.050000001,
+                    0.30000001
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 0
+            },
+            {
+                "Parameter": "AlphaOverride*",
+                "TimeLength": 3,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0.99997002
+                        }
+                    ],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 1
+            },
+            {
+                "Parameter": "RadialRadius",
+                "TimeLength": 3,
+                "Multiplier": 0.5,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0.99444401
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0
+                        }
+                    ],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 1
+            }
+        ]
+    }
+}

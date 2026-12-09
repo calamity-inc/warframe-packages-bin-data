@@ -1,0 +1,94 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 15
+            }
+        ],
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/CustomEffects.lua",
+            "Function": "SetParticleColor",
+            "_TintColor0": "HighColor",
+            "_TintColor1": "LowColor",
+            "_TintColor2": "TintColor_1",
+            "_TintColor3": "SecondaryTintColor_1",
+            "_EmissiveTintColor0": "EmissiveTintColorHi",
+            "_EmissiveTintColor1": "EmissiveTintColorLo",
+            "_Desaturation": 0,
+            "_AlphaStrength": 1,
+            "_Spawner": "",
+            "_Delay": 0.0099999998,
+            "_UnlitAtten": 0,
+            "_CustomDitherDissolve": 1,
+            "_invulnDamageProj": "",
+            "_invulnDamageEffect": "",
+            "_ParamToSampleHigh": "HighColor",
+            "_ParamToSampleLow": "LowColor"
+        },
+        "CanNano": 0,
+        "HasLifeSpan": 0,
+        "Life": [
+            0.5,
+            1.25
+        ],
+        "Size": [
+            0.029999999,
+            0.045000002
+        ],
+        "SpewCount": [
+            150,
+            150
+        ],
+        "Material": "/Lotus/Fx/HitEffects/MuzzleFlareMat",
+        "ColorMin": [
+            103,
+            143,
+            255,
+            255
+        ],
+        "ColorMax": [
+            46,
+            86,
+            197,
+            255
+        ],
+        "RandOrientation": 1,
+        "Spin": [
+            -0.0099999998,
+            0.0099999998
+        ],
+        "FadeInOut": [
+            0.1,
+            0.5
+        ],
+        "Nozzle": "PLANE",
+        "NozzleDev": 0.25,
+        "NozzleBox": [
+            0.2,
+            0.2,
+            0.2
+        ],
+        "Speed": [
+            2,
+            6
+        ],
+        "Drag": 1,
+        "Mass": [
+            -0.5,
+            0.2
+        ],
+        "PushVector": [
+            4,
+            0,
+            0
+        ],
+        "PushMass": [
+            -0.5,
+            1
+        ]
+    }
+}

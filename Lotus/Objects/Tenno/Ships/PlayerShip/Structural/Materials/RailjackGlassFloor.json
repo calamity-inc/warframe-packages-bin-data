@@ -3,8 +3,11 @@
     "data": {
         "Blend": "BLEND_ALPHA",
         "CUBEMAP": "ZONE_MAP",
-        "REFRACTION": "REFRACT_ZONE",
         "CUSTOM_COLOR": "CUSTOM_TINT3",
+        "DIFFUSE_MAP": 0,
+        "DISABLE_FOG": 1,
+        "PACK_MAP": 1,
+        "EXPOSURE_SCALED_REFLECTION": 1,
         "PS:EnviroAtten": 1,
         "PS:SpecularColor": [
             1,
@@ -19,25 +22,23 @@
             1,
             1
         ],
-        "PS:AlphaAtten": 0.5,
         "PS:TintColor3": [
-            1,
+            0.89999998,
             1,
             1,
             1
         ],
         "PS:CustomAmbientAtten": 0,
+        "PS:FresnelPower": 0.25,
         "PS:BaseColor": [
-            0.17,
-            0.17,
-            0.17,
+            0.015,
+            0.022,
+            0.024,
             0
         ],
         "PS:NormalAttenuation": 0.5,
-        "PS:RefractionStrength": 1,
-        "PS:IndexOfRefraction": 1.4400001,
-        "TX:DiffuseMap": "RailjackGlassFloor_d.png",
-        "TX:NormalMap": "/EE/Materials/Defaults/Textures/Blank_n.png",
+        "TX:NormalMap": "RailjackGlassFloor_n.png",
+        "TX:PackMap": "/Lotus/Objects/Zariman/Materials/ZARxGlassPackMap",
         "FrontFaceShadow": 0
     }
 }

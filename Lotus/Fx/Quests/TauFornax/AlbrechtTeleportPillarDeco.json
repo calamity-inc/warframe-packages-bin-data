@@ -1,0 +1,63 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "ReceivesShadows": 1,
+        "UseAmbient": 1,
+        "Mesh": "/Lotus/Fx/Gameplay/Duviri/DuviriPillarBeamHelix.fbx",
+        "MeshScale": 8,
+        "OverrideMaterial": [
+            "Cinematics/MemoriesPillarSwirlMat"
+        ],
+        "DepthSortBias": 20,
+        "TestRotate": 1,
+        "TestRotateMode": "TRM_AUTONOMOUS",
+        "TestRotateSpeed": [
+            -270,
+            0,
+            0
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "Dissolve",
+                "Slot": -1,
+                "TimeLength": 1,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0.1,
+                    0.69999999
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "Size",
+                "Slot": -1,
+                "TimeLength": 1,
+                "Multiplier": 3,
+                "FadeRange": [
+                    0.60000002,
+                    0.80000001
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "CARDINAL_SPLINE"
+                },
+                "BaseValue": 3,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 1,
+                "IsRepeating": 0
+            }
+        ],
+        "UseDitherDissolve": 1
+    }
+}

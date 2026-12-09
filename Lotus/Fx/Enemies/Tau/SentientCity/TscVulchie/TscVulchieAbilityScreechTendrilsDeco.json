@@ -1,0 +1,113 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "UseLightMap": 1,
+        "BakeShadowsOnLightMaps": 1,
+        "LightMap": [
+            "",
+            ""
+        ],
+        "LightMapCoords": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "LightMapNormalize": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "LightMapNormalize1": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "IndexedLightMaps": [],
+        "Mesh": "/Lotus/Fx/PowersuitAbilities/TurbulentMesh.fbx",
+        "OverrideMaterial": [
+            "TscVulchieAbilityScreechTendrilsMat"
+        ],
+        "DissolveOverride": "/Lotus/Fx/Common/WorleyDistortNoise_d.png",
+        "UseOcclusionQuery": 0,
+        "IgnoreParentRotation": 1,
+        "TestRotateSpeed": [
+            100,
+            100,
+            100
+        ],
+        "ReplicaRotationNoise": [
+            20,
+            20,
+            20,
+            0.1
+        ],
+        "RandomMeshScale": [
+            0.5,
+            0.5
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "Dissolve",
+                "Slot": -1,
+                "TimeLength": 3,
+                "Multiplier": 1,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0.5
+                        },
+                        {
+                            "Time": 0.30000001,
+                            "Value": 1
+                        },
+                        {
+                            "Time": 0.80000001,
+                            "Value": 0.80000001
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0.60000002
+                        }
+                    ],
+                    "SplineType": "BEZIER_SPLINE"
+                },
+                "BaseValue": 0.5,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "TriggeredMaterialFade": [
+            {
+                "Parameter": "Dissolve",
+                "Slot": -1,
+                "TimeLength": 0.5,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ]
+    }
+}

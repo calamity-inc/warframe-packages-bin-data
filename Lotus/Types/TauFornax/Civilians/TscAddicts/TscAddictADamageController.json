@@ -1,0 +1,148 @@
+{
+    "parent": "/Lotus/Types/Enemies/Sentients/SentientBaseDamageController",
+    "data": {
+        "HitProxies": [
+            {
+                "LocalPosition": [
+                    0,
+                    -0.34999999,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HIP1",
+                "Type": "HitProxies/TscAddictTorso",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    -0.050000001,
+                    -0.050000001,
+                    0
+                ],
+                "LocalRotation": [
+                    0.5,
+                    0.5,
+                    -0.5,
+                    0.5
+                ],
+                "BoneName": "GAME_C1_HEAD1",
+                "Type": "HitProxies/TscAddictAHead",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    -0.050000001,
+                    -0.15000001
+                ],
+                "LocalRotation": [
+                    0.38268301,
+                    0,
+                    0,
+                    0.92387998
+                ],
+                "BoneName": "GAME_R1_ARM1",
+                "Type": "HitProxies/TscAddictShoulderR",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0.050000001,
+                    0.15000001
+                ],
+                "LocalRotation": [
+                    0.38268301,
+                    0,
+                    0,
+                    0.92387998
+                ],
+                "BoneName": "GAME_L1_ARM1",
+                "Type": "HitProxies/TscAddictShoulderL",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "HideOnExplodeDeath": 1,
+        "ExplodeOnDeathDamageEffects": [],
+        "ReplicaCreatedOnDeath": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE2",
+                "Type": "/Lotus/Fx/Enemies/Sentients/SentientDeathFXNoSound",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "GloryKillEffect": {
+            "Type": "/Lotus/Fx/Enemies/Sentients/SentientDeathFXNoSound"
+        },
+        "RagdollScene": "/Lotus/Types/Enemies/TauFornax/Sentients/TscVulchie/TscVulchieRagdoll",
+        "UnconsciousRagdollSceneOverride": "/Lotus/Types/Enemies/TauFornax/Sentients/TscVulchie/TscVulchieRagdoll",
+        "InjuryHandlersEx": {
+            "PT_IMMOLATION": "/Lotus/Types/Enemies/TauFornax/Sentients/TscVulchie/TscVulchieFireDamageProc",
+            "PT_RAGDOLL": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerKnockdownInjuryHandler"
+        },
+        "ShieldRechargeDelay": 3,
+        "ShieldRechargePercent": 0.25,
+        "ShieldBurnRate": 100,
+        "ArmourRating": 75,
+        "ZeroDamageEffect": {
+            "Type": ""
+        },
+        "FinisherTargetPostures": [],
+        "TrackedDamageTypes": [],
+        "ResistanceChangedScript": {
+            "Script": ""
+        },
+        "DeathBaseSparkDamage": 150,
+        "SparkPickupType": "/Lotus/Types/Enemies/Sentients/Sparks/SparkPickUp",
+        "SparkDurationOnDeath": 7,
+        "LinkResistanceDamageScale": 0.60000002,
+        "ResitanceWarnTransmission": "/Lotus/Sounds/Dialog/GenericMissions/SentientDamageReminder/DSentientDamageLotus",
+        "WarnPlayerPercent": 0.5
+    }
+}

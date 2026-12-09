@@ -1,0 +1,33 @@
+{
+    "parent": "/EE/Types/Engine/GenericChallenge",
+    "data": {
+        "HideChallenge": 1,
+        "ProgressIndicatorFreq": 0,
+        "ShowProgressOnFirstCount": 0,
+        "Recurring": 1,
+        "Script": {
+            "Script": "/Lotus/Scripts/Challenges/ShotgunMultiPelletHit.lua",
+            "Function": "MatchTagEvent",
+            "_requiredHitStreak": 5,
+            "_hitStreakByRank": [
+                8,
+                7,
+                6,
+                5,
+                4,
+                3
+            ],
+            "_upgradeRankForHitStreak": "ShotgunBuffWeakpointHit",
+            "_requireNonWeakpoint": 0,
+            "_resetCounterOnHitStreak": 0,
+            "_resetCounterOnTag": "FIRE_WEAPON"
+        },
+        "Injury": "ANY",
+        "IsWeakpoint": 1,
+        "WeakpointWeaknessValue": 0.5,
+        "DamageType": "DT_ANY",
+        "DamageSourceObjects": [
+            "/Lotus/Weapons/Tenno/Shotgun/LotusShotgun"
+        ]
+    }
+}

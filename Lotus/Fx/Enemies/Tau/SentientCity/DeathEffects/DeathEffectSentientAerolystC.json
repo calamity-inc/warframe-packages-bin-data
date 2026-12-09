@@ -1,0 +1,28 @@
+{
+    "parent": "/EE/Types/Engine/DeathEffect",
+    "data": {
+        "OnDeathScript": {
+            "Script": "SentientDeath.lua",
+            "Function": "SentientDeath",
+            "_cloneDeco": "FornaxSentientDeathCloneDeco",
+            "_chunkDeco": "SentientDeathDebrisDeco",
+            "_chunkMeshes": [
+                "Chunks/AerolystCChunk0.fbx",
+                "Chunks/AerolystCChunk1.fbx",
+                "Chunks/AerolystCChunk2.fbx",
+                "Chunks/AerolystCChunk4.fbx",
+                "Chunks/AerolystCChunk5.fbx"
+            ],
+            "_chunkOffset": [
+                0,
+                0.80000001,
+                0
+            ],
+            "_attachEffect": "/Lotus/Types/Enemies/TauFornax/Sentients/TscAerolyst/TscAerolystDeathFX"
+        },
+        "DoDissolve": 1,
+        "UseDitherDissolve": 0,
+        "DissolveDelay": 0.1,
+        "DissolveTimeLength": 0.25
+    }
+}

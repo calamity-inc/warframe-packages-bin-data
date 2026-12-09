@@ -1,0 +1,71 @@
+{
+    "parent": "/EE/Types/Game/DamageTrigger",
+    "data": {
+        "DeadParentInheritanceRule": "NONE",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/AILeaders/AuraHudScramble",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "Dimensions": [
+            41,
+            1,
+            1
+        ],
+        "Shape": "VES_SPHERE",
+        "Radius": 1.5,
+        "DebugColor": [
+            255,
+            1,
+            1,
+            255
+        ],
+        "IgnoredTypes": [
+            "/Lotus/Types/Enemies/Infested/AiWeek/Crawlers/CrawlerAvatar",
+            "/Lotus/Types/Enemies/Infested/AiWeek/InfestedDrones/PoisonDroneAvatar",
+            "/Lotus/Types/Enemies/Infested/InfestedAvatars/ZombieAvatar",
+            "/Lotus/Types/Enemies/Infested/AiWeek/Quadrupeds/QuadrupedAvatarBase",
+            "/Lotus/Types/Enemies/Infested/AiWeek/InfestedMoas/SlowBombBipedAvatar",
+            "/Lotus/Types/Enemies/Infested/AiWeek/InfestedMoas/NaniteCloudBipedAvatar",
+            "/Lotus/Types/Enemies/Infested/AiWeek/Runners/RunnerAvatar"
+        ],
+        "RiftStatus": "RS_OUT_RIFT",
+        "AttackData": {
+            "Type": "DT_IMPACT",
+            "Amount": 25,
+            "ProcChance": 0,
+            "ForcedProcs": [
+                "PT_KNOCKED_DOWN"
+            ],
+            "HitType": "DHT_MELEE"
+        },
+        "DamageOnEnter": 1,
+        "AvatarOnEnterEffectAttachment": {
+            "Type": "/Lotus/Fx/Enemies/Zombies/Ancients/AncientTank/AncientTankSlingshotHitEffect"
+        },
+        "DamageSource": "ATTACHED_PARENT",
+        "DamageAttachedParent": 0,
+        "ScaleDamageByDifficulty": 1,
+        "Faction": "TauSentient"
+    }
+}

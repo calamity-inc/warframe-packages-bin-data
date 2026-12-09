@@ -1,0 +1,30 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "Shape": "VES_SPHERE",
+        "Radius": 4.8000002,
+        "DebugColor": [
+            255,
+            0,
+            0,
+            255
+        ],
+        "AcceptType": "/Lotus/Types/Player/TennoAvatar",
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "BowlingBallAbility.lua",
+                    "Function": "OnEnter",
+                    "_activateAnim": "",
+                    "_castSound": "/Lotus/Sounds/Enemies/Zariman/VoidAngel/Abilities/EtherealVoidAngelTeleportBuildUp",
+                    "_shieldType": "",
+                    "_scriptTriggerType": "",
+                    "_shockWaveType": "BowlingBallShockwave",
+                    "_impactVelocity": 250
+                }
+            }
+        ]
+    }
+}

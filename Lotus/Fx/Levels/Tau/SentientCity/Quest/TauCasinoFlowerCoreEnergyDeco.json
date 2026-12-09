@@ -1,0 +1,72 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "UseLightProbes": 0,
+        "Mesh": "/Lotus/Fx/Common/Sphere10.fbx",
+        "MeshScale": 0.30000001,
+        "OverrideMaterial": [
+            "/Lotus/Fx/Levels/Tau/SentientCity/CasinoFlowerCoreEnergy"
+        ],
+        "CullDistance": 25,
+        "CullDissolveRatio": 0.69999999,
+        "MaterialParams": [
+            {
+                "name": "FadeParams",
+                "type": "Float",
+                "slot": -1,
+                "value": 0
+            },
+            {
+                "name": "DistortAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 1.25
+            },
+            {
+                "name": "TintColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.0041,
+                    0.2,
+                    1,
+                    1
+                ]
+            },
+            {
+                "name": "LowColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.00019000001,
+                    0.035,
+                    0.2,
+                    1
+                ]
+            },
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.18000001,
+                    0.43000001,
+                    0.97000003,
+                    1
+                ]
+            }
+        ],
+        "DistortionEffect": 1,
+        "DrawInTransparentPass": 1,
+        "MirrorDraw": "MF_CULL_FROM_MIRRORS",
+        "IgnoreParentRotation": 1,
+        "IgnoreParentScale": 1,
+        "TestRotate": 1,
+        "TestRotateMode": "TRM_AUTONOMOUS",
+        "TestRotateSpeed": [
+            1.263,
+            -1.63,
+            2.7
+        ]
+    }
+}

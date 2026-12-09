@@ -1,0 +1,86 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "Script": {
+            "Script": "SentientTwinSavageLeap.lua",
+            "Function": "NpcEvaluateAbility",
+            "_jumpAnim": "/Lotus/Animations/Tau/Twins/Combined/BlackRainJumpToPillarForward_anim.fbx",
+            "_jumpAccrossAnim": "/Lotus/Animations/Tau/Twins/Combined/BlackRainPillerToPillarJump_anim.fbx",
+            "_jumpDownAnim": "/Lotus/Animations/Tau/Twins/Combined/BlackRainPillerSlam_anim.fbx",
+            "_fallAnim": "/Lotus/Animations/Tau/Twins/Combined/BlackRainPillarDownedStart_anim.fbx",
+            "_idleAnim": "/Lotus/Animations/Tau/Twins/Combined/BlackRainPillarIdle_anim.fbx",
+            "_projectileType": "SentientTwinSavageLeapProjectile",
+            "_homingProjectileType": "SentientTwinCombinedProjectileTracking",
+            "_laserStunDeco": "SentientTwinLeapDeco",
+            "_stunDuration": 3,
+            "_numLeaps": 5,
+            "_beamType": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinSavageLeapBeam",
+            "_tracerBeamType": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinTracerBeam",
+            "_beamDamageTrig": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinSavageLeapBeamTrig",
+            "_beamEndType": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinSavageLeapEndPoint",
+            "_chargeLaserSound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainPillarBeamCharge",
+            "_chargeTime": 1,
+            "_fireLaserSound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainPillarBeamCast",
+            "_beamDamage": 20,
+            "_beamDuration": 6,
+            "_beamSpeed": 30,
+            "_sweepCount": 15,
+            "_explodeTelegraphEffect": "",
+            "_explodeEffect": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinSavageLeapExplosionFXSpawner",
+            "_explodeShockwave": "SentientTwinSavageLeapShockwave",
+            "_explosionDamage": 500,
+            "_explosionRange": 8,
+            "_explosionDT": "DT_EXPLOSION",
+            "_explosionProcType": "PT_STAGGERED",
+            "_explosionSound": "",
+            "_shieldTypes": [
+                "/Lotus/Powersuits/Frost/IceShieldDeco",
+                "/Lotus/Powersuits/Brawler/BarrierHitProxy"
+            ],
+            "_AbilitySubTypes": [
+                "BLACK_RAIN",
+                "LASER_OVERLOAD"
+            ],
+            "_healthThresholdCheck": 0.99000001,
+            "_healthThresholdCheckBeam": 0.5
+        },
+        "CooldownDuration": 50,
+        "NpcCooldownDuration": 50,
+        "EnergyRequiredToActivate": 0,
+        "IsBlockable": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXTwinsPillarJump",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainPillarJump",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTwinsPillarToPillarJump",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainPillarToPillarJump",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTwinsPillarImpact",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainPillarImpact",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTwinsPillarImpactHeavy",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainPillarImpactHeavy",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
+    }
+}

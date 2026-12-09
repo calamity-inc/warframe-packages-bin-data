@@ -1,0 +1,78 @@
+{
+    "parent": "/EE/Types/Effects/SkeletalClothEx",
+    "data": {
+        "Mesh": "BryskoHoundWhiskersCloth_skel.fbx",
+        "Attached": 1,
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/SyndicateScarves.lua",
+            "Function": "SteelMeridianScarfUpdate",
+            "_attachedDecoType": "/Lotus/Characters/Tenno/Accessory/Scarves/SyndicateSteelMeridian/SteelMScarfJetsDeco",
+            "_extraAttachedDecoType": "/Lotus/Characters/Tenno/Accessory/Scarves/SyndicateSteelMeridian/SteelMScarfSmoke"
+        },
+        "ReplicaRunScriptInstance": 1,
+        "CollisionDebugVis": "CDV_ALL",
+        "ControlData": "BryskoHoundWhiskersSkelClothData",
+        "Collision": "/Lotus/Characters/Wildlife/Kubrow/KubrowSimCollision",
+        "Attribs": {
+            "dampeningRange": [
+                0.082000002,
+                0.091476001
+            ],
+            "collidingDampeningRange": [
+                0.050000001,
+                0.182
+            ],
+            "massRange": [
+                0.12,
+                0.5
+            ],
+            "distConstraintRange": [
+                0.000099999997,
+                0.059
+            ],
+            "reduceStretchExponent": 0.28999999,
+            "shearingStiffness": 0.5,
+            "worldVelocityAtten": [
+                1,
+                1,
+                1
+            ],
+            "worldVelocitySmooth": 0,
+            "windStrength": [
+                0,
+                0
+            ],
+            "noiseSpeed": 0,
+            "windVolume": "/EE/Types/GraphicsRes/DefaultFlowVolumeB",
+            "windVolumeStrength": [
+                0.5,
+                0.5,
+                0.5
+            ],
+            "windVolumeScale": [
+                0.1,
+                0.1,
+                0.1
+            ],
+            "windVolumeOffsetRate": [
+                0.1,
+                0.1,
+                0.1
+            ],
+            "orientationBasis": "X_Y",
+            "orientationBasisWeighDistance": 1,
+            "simulateCollisionLast": 0
+        },
+        "DefaultBoneConfig": {
+            "distContraint": 0.5
+        },
+        "ExplicitLinkage": [
+            {
+                "boneA": "",
+                "boneB": "",
+                "addHardConstraint": 0
+            }
+        ],
+        "ZoneWindScale": 2
+    }
+}

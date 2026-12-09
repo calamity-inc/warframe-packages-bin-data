@@ -1,0 +1,166 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/AuraBase.fbx",
+        "OverrideMaterial": [
+            "TscEsoptrolystStompCoreBurstDecoMat"
+        ],
+        "MaterialParams": [
+            {
+                "name": "DistortAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.07
+            }
+        ],
+        "DistortionEffect": 1,
+        "DrawInTransparentPass": 1,
+        "Tag": "BlackRainActive",
+        "ReplicationOverride": "RO_DEFAULT",
+        "TestRotate": 1,
+        "TestRotateMode": "TRM_AUTONOMOUS",
+        "TestRotateSpeed": [
+            -30,
+            0,
+            0
+        ],
+        "RandomMeshScale": [
+            0.60000002,
+            1
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 0.34999999,
+                "Multiplier": 50,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.176695,
+                            "Value": 0.979231
+                        },
+                        {
+                            "Time": 0.321702,
+                            "Value": 0.590339
+                        },
+                        {
+                            "Time": 0.55548698,
+                            "Value": 0.100624
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "MeshScale",
+                "Slot": -1,
+                "TimeLength": 0.34999999,
+                "Multiplier": 0.34999999,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0.0044487398
+                        },
+                        {
+                            "Time": 0.11455,
+                            "Value": 0.54061902
+                        },
+                        {
+                            "Time": 0.43711501,
+                            "Value": 0.91663402
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 1
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 1,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "vScalesFade",
+                "Slot": -1,
+                "TimeLength": 0.34999999,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": -0.0025145099
+                        },
+                        {
+                            "Time": 0.13378499,
+                            "Value": 0.53829801
+                        },
+                        {
+                            "Time": 0.403083,
+                            "Value": 0.90270799
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 1
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "RandomMaterialParameters": [
+            {
+                "Parameter": "TimeScalar",
+                "RandomLow": [
+                    0.69999999,
+                    0.69999999,
+                    0.69999999,
+                    0.69999999
+                ],
+                "RandomHigh": [
+                    1.25,
+                    1.25,
+                    1.25,
+                    1.25
+                ]
+            }
+        ]
+    }
+}

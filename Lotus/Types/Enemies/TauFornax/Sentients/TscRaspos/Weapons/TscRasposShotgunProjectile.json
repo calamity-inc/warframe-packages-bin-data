@@ -1,0 +1,151 @@
+{
+    "parent": "/Lotus/Types/Weapon/WaveProjectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Enemies/Tau/RasposBoss/FXProjectileHeadMesh.fbx",
+        "MeshScale": 1.5,
+        "OverrideMaterial": [
+            "/Lotus/Fx/Enemies/Tau/RasposBoss/TscRasposShotgunProjectileHeadMatA",
+            "/Lotus/Fx/Enemies/Tau/RasposBoss/TscRasposShotgunProjectileHeadMatB",
+            "/Lotus/Fx/Enemies/Tau/RasposBoss/TscRasposShotgunProjectileHeadMatC",
+            "/Lotus/Fx/Enemies/Tau/RasposBoss/TscRasposShotgunProjectileHeadMatD"
+        ],
+        "MaterialParams": [
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 5
+            }
+        ],
+        "DistortionEffect": 1,
+        "DrawInTransparentPass": 1,
+        "UseParentVisibility": 0,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/RasposBoss/TscRasposShotgunProjectileCastFX",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 0,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/RasposBoss/TscRasposShotgunProjectileLight",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/RasposBoss/TscRasposShotgunProjectileSparks",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/RasposBoss/TscRasposShotgunProjectileElecs",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+        "Tag": "RasposWeaponProjectile",
+        "AttackData": {
+            "Type": "DT_ELECTRICITY",
+            "Amount": 45,
+            "ProcChance": 0,
+            "HitType": "DHT_PROJECTILE"
+        },
+        "ExplosiveAttack": {
+            "Type": "DT_ELECTRICITY",
+            "ProcChance": 0
+        },
+        "GrenadeShootPermissions": [],
+        "GrenadeShootBonus": [],
+        "DamageRadius": 3,
+        "PassThroughEffect": "/Lotus/Fx/Enemies/Tau/RasposBoss/TscRasposShotgunImpactFX",
+        "Toughness": 1,
+        "MaxLife": 6,
+        "WhizzBySound": "/Lotus/Sounds/Enemies/TauCitySentients/Raspos/Weapons/TscRasposShotgunProjWhizBy",
+        "WhizzByRadius": 12,
+        "HorizontalImpulse": 500,
+        "KinematicMovement": 1,
+        "KinematicAccel": 10,
+        "KinematicInitialSpeed": 15,
+        "KinematicMaxSpeed": 30,
+        "ApplyColorCustomization": 1,
+        "RiftStasisWeight": 25,
+        "InitialWidth": 0.2,
+        "InitialRadius": 0.2,
+        "AllowNormalContactBehavior": 1,
+        "ProjectileResizes": [
+            {
+                "Time": 0.5,
+                "ResizeWidth": 1.5,
+                "ResizeRadius": 0.75
+            }
+        ]
+    }
+}

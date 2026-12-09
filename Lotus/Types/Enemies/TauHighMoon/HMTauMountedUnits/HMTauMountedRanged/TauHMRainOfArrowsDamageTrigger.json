@@ -1,0 +1,106 @@
+{
+    "parent": "/EE/Types/Game/DamageTrigger",
+    "data": {
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxArcher/Abilities/TauPeritaDaxArcherRainOfArrowsStartSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "ScriptInstance": {
+            "Script": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauHighMoon/MountedUnits/TauHMMountedRangedRainOfArrowsAbility.lua",
+            "Function": "TriggerEffects",
+            "_fireMountedAnimation": "",
+            "_fireDismountedAnimation": "",
+            "_weaponAnimation": "",
+            "_damageTriggerTypes": [],
+            "_chargeFxTypes": [],
+            "_fireFxTypes": [],
+            "_launchSound": "",
+            "_jumpSound": "",
+            "_targetingType": "/Lotus/Fx/Enemies/Duviri/RangedDaxRoATarget",
+            "_targetingBnWType": "/Lotus/Fx/Enemies/Duviri/RangedDaxRoATargetBnW",
+            "_progressRingFxType": "",
+            "_progressRingBnWFxType": "",
+            "_minRange": 5,
+            "_maxRange": 100,
+            "_arrowRainDelay": 1.5,
+            "_aimingSpeed": 125,
+            "_triggerDuration": 6.5999999,
+            "_arrowEffectType": "TauHMRainOfArrowsArrowDeco",
+            "_arrowTravelTime": 0.25,
+            "_arrowImpactType": "TauHMRainOfArrowsImpactElectric",
+            "_teamCooldown": 30,
+            "_happyLeechFxType": "",
+            "_happyLeechHealthAmount": 0.25,
+            "_happyLeechTime": 1.5,
+            "_shouldHappyLeech": 0
+        },
+        "ReplicaRunScriptInstance": 1,
+        "ReplicationOverride": "RO_NEVER",
+        "Dimensions": [
+            1.5,
+            3,
+            3
+        ],
+        "Shape": "VES_CAPSULE",
+        "Radius": 4,
+        "DebugColor": [
+            0,
+            254,
+            254,
+            255
+        ],
+        "RearmDelay": 0.1,
+        "AcceptType": "/Lotus/Types/Game/LotusAvatar",
+        "AllowRagdolls": 1,
+        "LiveRagdollsOnly": 1,
+        "AttackData": {
+            "UseNewFormat": 1,
+            "Type": "DT_PUNCTURE",
+            "DT_IMPACT": 0,
+            "DT_PUNCTURE": 20,
+            "DT_SLASH": 0,
+            "DT_FIRE": 0,
+            "DT_FREEZE": 0,
+            "DT_ELECTRICITY": 0,
+            "DT_POISON": 0,
+            "DT_EXPLOSION": 0,
+            "DT_RADIATION": 0,
+            "DT_GAS": 0,
+            "DT_MAGNETIC": 0,
+            "DT_VIRAL": 0,
+            "DT_CORROSIVE": 0,
+            "DT_RADIANT": 0,
+            "Amount": 20,
+            "HitType": "DHT_PROJECTILE",
+            "ProcExtraTime": -5
+        },
+        "DamageOnEnter": 1,
+        "AllowFriendlyFire": 1,
+        "AvatarOnEnterEffectAttachment": {
+            "FadeOutOnDestruction": 1
+        },
+        "DamageOverTimeInterval": 0.5,
+        "ScaleDamageByDifficulty": 1
+    }
+}

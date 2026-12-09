@@ -1,0 +1,99 @@
+{
+    "parent": "/EE/Types/Engine/ContextAction",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "ScriptInstance": {
+            "Script": "SentientTwinAvatarScript.lua",
+            "Function": "FollowBossAvatar",
+            "_steelPathBaseHealthIncrease": 440000,
+            "_healthMultipliersPerPlayer": [
+                1,
+                1.33,
+                1.66,
+                2
+            ],
+            "_healthMultipliersPerPlayerSteelPathOnly": [
+                1,
+                1.33,
+                1.66,
+                2
+            ],
+            "_dashDuration": 5,
+            "_topDashTrail": "",
+            "_bottomDashTrail": "",
+            "_splitHalfTopType": "",
+            "_splitHalfBottomType": "",
+            "_bossExecuteContextAction": "",
+            "_bossExecuteCinTag": "Phase2FinisherCin",
+            "_parazonFinisherAnim": "",
+            "_bossDefeatedSound": "",
+            "_parazonPropDeco": ""
+        },
+        "Dimensions": [
+            18,
+            8,
+            18
+        ],
+        "DebugColor": [
+            255,
+            0,
+            215,
+            255
+        ],
+        "ActiveEffect": {
+            "DestroyWithOwner": 0
+        },
+        "Action": "HIT_SWITCH",
+        "ActionPriority": "CA_PRIORITY_MEDIUM",
+        "ActionText": "/Lotus/Language/Railjack/ExecutePilot",
+        "ActionSound": "/Lotus/Sounds/Enemies/Lasrian/LasrianTank/Gameplay/LasrianTankFinisherContextAction",
+        "PlayerNpcUse": "PN_PLAYERS_ONLY",
+        "FacingAngle": 180,
+        "DisableOnUse": 1,
+        "IsBlockingAirAction": 0,
+        "ShowItemRequirement": 0,
+        "CompleteScript": {
+            "Script": "SentientTwinAvatarScript.lua",
+            "Function": "OnExecuteConextAction",
+            "_steelPathBaseHealthIncrease": 440000,
+            "_healthMultipliersPerPlayer": [
+                1,
+                1.33,
+                1.66,
+                2
+            ],
+            "_healthMultipliersPerPlayerSteelPathOnly": [
+                1,
+                1.33,
+                1.66,
+                2
+            ],
+            "_dashDuration": 5,
+            "_topDashTrail": "",
+            "_bottomDashTrail": "",
+            "_splitHalfTopType": "",
+            "_splitHalfBottomType": "",
+            "_bossExecuteContextAction": "",
+            "_bossExecuteCinTag": "Phase2FinisherCin",
+            "_parazonFinisherAnim": "/Lotus/Animations/RemasterCinematics/Tau/TwinsBossFinisherWEP_anim.fbx",
+            "_bossDefeatedSound": "",
+            "_parazonPropDeco": "/Lotus/Weapons/Tenno/HackingDevices/TnHackingDevice/TnHackingDeviceDeco"
+        },
+        "HudIndicatorDiegetic": 0,
+        "HudIndicatorOffset": [
+            1,
+            0,
+            1
+        ],
+        "HudIndicatorRotationOffset": [
+            0,
+            0,
+            180
+        ],
+        "HudIndicatorScale": [
+            2,
+            2,
+            2
+        ]
+    }
+}

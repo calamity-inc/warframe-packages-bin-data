@@ -1,0 +1,26 @@
+{
+    "parent": "/EE/Types/Engine/ContextAction",
+    "data": {
+        "ReplicaRunScriptInstance": 1,
+        "ReplicationOverride": "RO_ALWAYS",
+        "Shape": "VES_SPHERE",
+        "Radius": 2,
+        "AcceptType": "/Lotus/Types/Game/LotusAvatar",
+        "Action": "HIT_SWITCH",
+        "ActionPriority": "CA_PRIORITY_LOW",
+        "ActionText": "/Lotus/Language/Actions/DoormanlystTeleportAction",
+        "PlayerNpcUse": "PN_PLAYERS_ONLY",
+        "FacingAngle": 90,
+        "CompleteScript": {
+            "Script": "/Lotus/Scripts/Sentient/SentientDolicholystScript.lua",
+            "Function": "DoormanTeleportToExtraction",
+            "_abilityType": "",
+            "_abilityCooldownDelay": 0,
+            "_checkRain": 0,
+            "_rainCheckDelay": 1,
+            "_rainNetVarName": "IsRaining",
+            "_netVarValue": 1
+        },
+        "HudIndicatorBillboard": 1
+    }
+}

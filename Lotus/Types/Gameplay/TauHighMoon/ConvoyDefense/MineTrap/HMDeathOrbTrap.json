@@ -1,0 +1,211 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "BakeShadowsOnLightMaps": 0,
+        "Mesh": "/Lotus/Objects/Tau/SentientMoon/Orokin/Gameplay/STMxOroDeathOrbA.fbx",
+        "MeshScale": 1.0071163,
+        "OverrideMaterial": [
+            "/Lotus/Objects/Tau/SentientMoon/TauHighMoon/Gameplay/Convoy/HMxConvoyMinesA"
+        ],
+        "ServerChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Gameplay/Tau/TauBattleMission/MineDisarmObjective/DeathOrbDisarmHackAction",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Gameplay/Tau/TauBattleMission/MineDisarmObjective/DeathOrbDetonateTrigger",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Objects/Tau/SentientMoon/TauHighMoon/Gameplay/Convoy/HMxOroDeathOrbEggMineCapChild",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Gameplay/Tau/TauBattleMission/MineDisarmObjective/MineHostileGlowProj",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Objects/Tau/SentientMoon/Materials/TauHighMoon/HMxMossProjB",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "Tag": "DeathOrb",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Tau/EggMine.lua",
+            "Function": "Initialize",
+            "_ignorePets": 1,
+            "_detonationTime": 1,
+            "_ejectTime": 0.5,
+            "_smokeVFX": "/Lotus/Types/Gameplay/Tau/TauBattleMission/ConvoyObjective/WeakpointOpenSmokeFX",
+            "_launchEffect": "/Lotus/Objects/Tau/SentientMoon/Zariman/Gameplay/Destructibles/Spawners/STMxZarDeathOrbASpawner",
+            "_explodeEffect": "HMDeathOrbProjectile",
+            "_mineSalvo": "",
+            "_capOpenSound": "/Lotus/Sounds/Gameplay/Tau/TwelveMinuteWar/MineDisarm/TauMineCapOpen",
+            "_launchSound": "/Lotus/Sounds/Gameplay/Tau/TwelveMinuteWar/MineDisarm/TauMineLaunch",
+            "_capCloseSound": "/Lotus/Sounds/Gameplay/Tau/TwelveMinuteWar/MineDisarm/TauMineCapClose",
+            "_destroySound": "/Lotus/Sounds/Gameplay/Tau/TwelveMinuteWar/MineDisarm/TauMineDestroyed",
+            "_loopingSound": "",
+            "_capType": "/Lotus/Objects/Tau/SentientMoon/TauHighMoon/Gameplay/Convoy/HMxOroDeathOrbEggMineCapChild",
+            "_disarmTriggerType": "/Lotus/Types/Gameplay/Tau/TauBattleMission/MineDisarmObjective/DeathOrbDisarmHackAction",
+            "_detonateTriggerType": "/Lotus/Types/Gameplay/Tau/TauBattleMission/MineDisarmObjective/DeathOrbDetonateTrigger",
+            "_glowVFXType": "/Lotus/Types/Gameplay/Tau/TauBattleMission/MineDisarmObjective/MineHostileGlowProj",
+            "_flashingLightVFXType": "/Lotus/Types/Gameplay/Tau/TauBattleMission/MineDisarmObjective/DeathOrbExplodingMineArmedFX"
+        },
+        "ReplicaRunScriptInstance": 1,
+        "ReplicationOverride": "RO_ALWAYS",
+        "ReplicaPositionNoise": [
+            0,
+            0.1,
+            0,
+            0.1
+        ],
+        "ReplicaRotationNoise": [
+            3,
+            3,
+            3,
+            0.1
+        ],
+        "Health": 50,
+        "Invulnerable": 1,
+        "DestructionDelay": 1,
+        "RemoveOnDestroy": 1,
+        "CreateOnDestroy": {
+            "Type": "/Lotus/Fx/Levels/Tau/DeathOrbDestructionNoSound"
+        },
+        "MasterCreateOnDestroy": {
+            "Type": "/Lotus/Sounds/Gameplay/Tau/TwelveMinuteWar/MineDisarm/TauMineExplosionSeq"
+        },
+        "StateChangeScript": {
+            "Script": "/Lotus/Scripts/TauPrequel/TauPrequelDestructibles.lua",
+            "Function": "DestroyOrbs",
+            "_vacuumEffect": "",
+            "_vacuumTrigger": "",
+            "_launchEffect": "",
+            "_buriedEffect": "",
+            "_eggExplosion": "",
+            "_eggDeco": "",
+            "_mineArmSpeed": 3,
+            "_gravityMineInputFilter": "",
+            "_gravityEffect": "",
+            "_gravAnim": "",
+            "_orbOpenAnim": "",
+            "_orbIdleOpenAnim": "",
+            "_pulseEffect": "",
+            "_pulseTimer": 2,
+            "_mineSalvoNum": 6,
+            "_mineSalvo": "",
+            "_sandPileDeco": "",
+            "_sandSpraySpawner": "",
+            "_sandBagDeflateAnim": "",
+            "_ejectTimeMin": 0.5,
+            "_ejectTimeMax": 1.5,
+            "_jumpHeightMin": 3,
+            "_jumpHeightMax": 5,
+            "_capExtendSpeed": 1,
+            "_capExtendDistance": 1,
+            "_threatAttach": "",
+            "_threatSeq": "",
+            "_detonateTriggerType": "",
+            "_ejectTimeRange": [
+                0.5,
+                1.5
+            ],
+            "_ejectHeightRange": [
+                3,
+                5
+            ]
+        },
+        "NavMeshInfluence": "NMI_CUT_WITH_COLLISION_SHAPES"
+    }
+}

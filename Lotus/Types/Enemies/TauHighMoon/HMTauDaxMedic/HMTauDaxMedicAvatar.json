@@ -1,0 +1,134 @@
+{
+    "parent": "/Lotus/Types/Enemies/Tau/Dax/TauDaxMedic/AnarchTauDaxMedicAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Dax/DaxMageMale/SumpDaxMageMaleSkin/SumpDaxMageMaleBody_skel.fbx",
+        "OverrideMaterial": [],
+        "UseParentAnimState": 1,
+        "DeadParentInheritanceRule": "COPY",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE1",
+                "Type": "/Lotus/Characters/Dax/DaxMageMale/SumpDaxMageMaleSkin/Cloth/SumpDaxMageMaleFrontClothSkeletalClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_ROOT",
+                "Type": "/Lotus/Characters/Dax/DaxMageMale/SumpDaxMageMaleSkin/SumpDaxMageHelmetDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_ROOT",
+                "Type": "/Lotus/Characters/Dax/DaxMageMale/DaxMageFaceDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE1",
+                "Type": "/Lotus/Characters/Dax/DaxMageMale/SumpDaxMageMaleSkin/Cloth/SumpDaxMageRightStrapSkeletalClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE1",
+                "Type": "/Lotus/Characters/Dax/DaxMageMale/SumpDaxMageMaleSkin/Cloth/SumpDaxMageLeftStrapSkeletalClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "Faction": "Dazannah",
+        "LocTag": "/Lotus/Language/TauHighMoon/MedicName",
+        "ShortDesc": "/Lotus/Language/TauHighMoon/MedicDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Perita/HMTauDaxMedic.png",
+        "VoiceBox": "",
+        "DropTable": "/Lotus/Types/DropTables/TauHighMoon/TauHMRareEnemyDropTable",
+        "AnimControllerType": "HMTauDaxMedicAnimController",
+        "FactionResistanceKeyword": "RK_DAZANNAH_FACTION",
+        "Randomizer:RandomizationScript": {
+            "Script": ""
+        },
+        "SoundStateContainer": "/Lotus/Sounds/Dialog/PeritaEnemies/SumpDazannah/TauPeritaSumpDazannahSoundStateContainer",
+        "StateSound": "/Lotus/Sounds/Dialog/PeritaEnemies/SumpDazannah/TauPeritaSumpDazannahMasterB"
+    }
+}

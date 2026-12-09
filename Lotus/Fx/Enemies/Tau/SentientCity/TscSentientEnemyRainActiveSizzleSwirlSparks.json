@@ -1,0 +1,84 @@
+{
+    "parent": "/EE/Types/Effects/GPUParticleSys",
+    "data": {
+        "DetailLevel": "PQ_MEDIUM",
+        "SpawnRate": 125,
+        "SpawnCurve": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 5
+                },
+                {
+                    "Time": 0.30000001,
+                    "Value": 50
+                },
+                {
+                    "Time": 1,
+                    "Value": 5
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "InheritParentScale": 1,
+        "fireOnce": 0,
+        "useCollisions": 0,
+        "resilience": 0.25,
+        "drag": 2,
+        "mass": [
+            -0.40000001,
+            -0.18000001
+        ],
+        "life": [
+            0.25,
+            0.64999998
+        ],
+        "size": [
+            0.025,
+            0.035
+        ],
+        "spawnShape": "SP_PARENT_MESH",
+        "useForceFieldForSpawn": 1,
+        "spawnScale": [
+            1,
+            1,
+            1
+        ],
+        "spawnFlowForcePosScale": 0.1,
+        "flowScale": [
+            0.5,
+            0.5,
+            0.5
+        ],
+        "flowForce": [
+            8,
+            8,
+            8
+        ],
+        "flowForceEnd": [
+            2,
+            2,
+            2
+        ],
+        "flowScrolling": [
+            0,
+            -0.1,
+            0
+        ],
+        "forceField": "/Lotus/Fx/Common/PerlinVolume_v.png",
+        "drawingMaterial": "/Lotus/Fx/Common/GpuMats/FlowSparksEnergyColor",
+        "colorKeys[0]": [
+            3,
+            0.037999999,
+            0.037999999,
+            1
+        ],
+        "colorKeys[1]": [
+            3,
+            0.085000001,
+            0.037999999,
+            1
+        ],
+        "numColors": 2
+    }
+}

@@ -1,0 +1,109 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscEsoptrolystDShieldAbility.lua",
+            "Function": "ActivateAbility",
+            "_shieldDeco": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/ShieldDeco",
+            "_summonShieldAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Sniper/Ability1Shield_anim.fbx",
+            "_castSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystShieldActivate",
+            "_deactivateSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystShieldDeactivate",
+            "_barkSoundTag": "ShieldBark",
+            "_ORBIT_RADIUS": 2.5,
+            "_ORBIT_SPEED": 1.5707999,
+            "_ORBIT_HEIGHT": 2,
+            "_DURATION": 10
+        },
+        "SecondaryScripts": [
+            {
+                "tag": "MoveShields",
+                "executionMode": "EM_ALL",
+                "inheritPrimary": 0,
+                "functionName": "",
+                "scriptInstance": {
+                    "Script": "TscEsoptrolystDShieldAbility.lua",
+                    "Function": "MoveShields",
+                    "_shieldDeco": "",
+                    "_summonShieldAnim": "",
+                    "_castSound": "",
+                    "_deactivateSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystShieldDeactivate",
+                    "_barkSoundTag": "ShieldBark",
+                    "_ORBIT_RADIUS": 2,
+                    "_ORBIT_SPEED": 1.5707999,
+                    "_ORBIT_HEIGHT": 2,
+                    "_DURATION": 10
+                }
+            }
+        ],
+        "CooldownDuration": 15,
+        "NpcCooldownDuration": 15,
+        "ActivationXP": 0,
+        "Blocking": 0,
+        "EvaluateScript": 0,
+        "ParticleEvents": [
+            {
+                "EventName": "VFXShieldCast",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/TscEsoptrolystDShieldArmCastFX",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_R1_ARM2",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "VFXShieldCast",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/TscEsoptrolystDShieldArmCastFX",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_L1_ARM2",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "VFXShieldCast",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/TscEsoptrolystDShieldBodyCastFX",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ]
+    }
+}

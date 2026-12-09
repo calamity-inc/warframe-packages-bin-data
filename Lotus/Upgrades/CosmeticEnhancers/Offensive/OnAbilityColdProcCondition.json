@@ -1,0 +1,25 @@
+{
+    "parent": "/EE/Types/Engine/GenericChallenge",
+    "data": {
+        "HideChallenge": 1,
+        "ProgressIndicatorFreq": 0,
+        "ShowProgressOnFirstCount": 0,
+        "Recurring": 1,
+        "Script": {
+            "Script": "/Lotus/Upgrades/CosmeticEnhancers/Utility/OnAbilityDamageCondition.lua",
+            "Function": "MatchAttackEvent",
+            "_areSummonsValid": 0,
+            "_areExaltedWeaponValid": 1
+        },
+        "Injury": "ANY",
+        "IgnoreHitTypes": [
+            "DHT_LINK",
+            "DHT_DOT"
+        ],
+        "DamageRequired": 0,
+        "DamageType": "DT_ANY",
+        "ProcTypes": [
+            "PT_CHILLED"
+        ]
+    }
+}

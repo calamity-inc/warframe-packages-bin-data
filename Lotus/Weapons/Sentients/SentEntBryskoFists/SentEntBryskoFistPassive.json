@@ -1,0 +1,27 @@
+{
+    "parent": "/Lotus/Types/Game/LotusArtifactUpgrade",
+    "data": {
+        "LocalizeTag": "",
+        "LocalizeDescTag": "",
+        "Icon": "/Lotus/Interface/Icons/DrifterBoons/DrifterBoonIcon14.png",
+        "ApplyUpgradesByDefault": 0,
+        "Script": {
+            "Script": "BryskoKnuckles.lua",
+            "Function": "ApplyStun",
+            "_searchRadius": 5,
+            "_finisherDmg": 1.5,
+            "_requiredEnemies": 3,
+            "_upgradeType": "",
+            "_animation": "",
+            "_animRate": 1,
+            "_rateMultiplier": 3,
+            "_loop": 0,
+            "_animBlendLayer": 0
+        },
+        "UpgradeChance": 0.2,
+        "UpgradeChanceScalePerRank": 1,
+        "ConditionalUpgrades": [
+            "SentEntBryskoFistUpgradeCondition"
+        ]
+    }
+}

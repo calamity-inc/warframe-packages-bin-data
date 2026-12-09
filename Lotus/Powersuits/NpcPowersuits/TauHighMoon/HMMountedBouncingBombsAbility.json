@@ -1,0 +1,55 @@
+{
+    "parent": "/Lotus/Powersuits/PowersuitAbilities/PlayerPowerSuitAbility",
+    "data": {
+        "LocalizeTag": "[HC] HMMountedBouncingBombsAbility",
+        "LocalizeDescTag": "[HC] Give me a description",
+        "StatusDescTag": "/Lotus/Language/Suits/NokkoLaunchAbilityDesc",
+        "Icon": "/Lotus/Interface/Icons/Abilities/NokkoLaunch.png",
+        "UniquePowerIdentifier": "NOKKO_TOXIC_SHROOM",
+        "AdditionalPowerIdentifiers": [
+            "EFFECT_DAMAGE"
+        ],
+        "Script": {
+            "Script": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauHighMoon/PrimeThumperBoss/ThumperBossBouncingBombs.lua",
+            "Function": "ActivateAbility",
+            "_activateAnim": "/Lotus/Animations/TauHighMoon/Dax/Ersatz/GlaiveThrowLeft_anim.fbx",
+            "_damageHitEffect": "/EE/Types/FX/Cars/ExplosionSparks",
+            "_explosionEffect": "/Lotus/Types/Enemies/TauHighMoon/HMTauMountedUnits/HMTauMountedBomber/HMTauDaxBomberBouncingBombExplosion",
+            "_projectileType": "/Lotus/Types/Enemies/TauHighMoon/HMTauMountedUnits/HMTauMountedBomber/HMTauDaxMountedMiniBomberProjectile",
+            "_bounceSound": "",
+            "_baseRange": 5,
+            "_baseDamage": 175,
+            "_minThrowingSpeed": 10,
+            "_maxThrowingSpeed": 20,
+            "_MAX_PROJECTILES": 5,
+            "_MAX_BOUNCES": 4,
+            "_DAMAGE_ONLY_ON_FINAL_BOUNCE": 0,
+            "_BOUNCE_DAMAGE_MULT": 1,
+            "_BOUNCE_CRIT_MULT": 1,
+            "_BOUNCE_INITIAL_VELOCITY_MULT": 0.30000001,
+            "_CRIT_MULT": 0,
+            "_BASE_CRIT_CHANCE": 0,
+            "_THROW_TARGETING_RANGE": 50,
+            "_AIM_AT_TARGET": 0,
+            "_TARGET_BOUNCE_VELOCITY_MULTI": 1,
+            "_MaxRange": 50,
+            "_sLaunchBone": "GAME_C1_HEAD1",
+            "_isMountedUnit": 1
+        },
+        "NpcCooldownDuration": 10,
+        "EnergyRequiredToActivate": 0,
+        "AllowOnZipLines": 1,
+        "CastSound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Abilities/TauPeritaDaxMountedBombPrime",
+        "VideoTexture": "/Lotus/Interface/AbilityVideos/NokkoPower4_s.bk2",
+        "SoundEvents": [
+            {
+                "EventName": "SFXBombThrow",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Abilities/TauPeritaDaxMountedBombThrow",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
+    }
+}

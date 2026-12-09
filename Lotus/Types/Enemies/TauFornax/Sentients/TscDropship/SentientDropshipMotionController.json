@@ -1,0 +1,65 @@
+{
+    "parent": "/Lotus/Types/Enemies/Corpus/Dropship/DropshipMotionController",
+    "data": {
+        "Movements": [
+            {
+                "Type": "SentientDropshipHoverMovementType",
+                "AllowMovement": 1,
+                "DefaultPhysicsBehavior": "",
+                "CanTurnWhileNonAllowMovement": 0,
+                "MaxYaw": 180,
+                "MaxAccel": 128,
+                "MaxDecel": 32,
+                "StopOnPredictingVelReachingTarget": 1,
+                "KeepRotationOnPredictedStop": 1,
+                "AccelerationScalingDistanceRange": [
+                    0,
+                    0
+                ],
+                "AccelerationScalingRangePct": [
+                    0.30000001,
+                    1
+                ],
+                "DampenVelocityAfterCollisionFactor": 0.5,
+                "CollisionVelocityChangeMinThreshold": 6,
+                "MinCollisionVelocity": 5,
+                "FreeformPitchBank": 0,
+                "FlyForwards": 0,
+                "DistanceForNoPitchAndRoll": 18,
+                "MaxPitchRate": 30,
+                "MaxRollRate": 30,
+                "MaxPitchAccel": 60,
+                "MaxRollAccel": 50,
+                "VerticalMovementPitch": [
+                    -15,
+                    15
+                ],
+                "FullSpeedPitch": 10,
+                "SpeedForMaxPitch": 16,
+                "FullSpeedRoll": 10,
+                "SpeedForMaxRoll": 16,
+                "FullAccelPitchRange": [
+                    -35,
+                    40
+                ],
+                "FullAccelRollRange": [
+                    -40,
+                    40
+                ],
+                "FullTurnRoll": 0,
+                "FullTurnPitch": 0,
+                "FullTurnYawThresh": [
+                    180,
+                    180
+                ],
+                "YawAccel": 360,
+                "BankTurnSpeed": 1,
+                "TurningDampenZone": 10,
+                "HoverUtilityResource": "/Lotus/Types/Game/HoverUtilitys/DropshipHoverUtility",
+                "ModifyViewWhenBlocking": 1,
+                "AnimSteeringRate": 1.5,
+                "UseMaxAccelerationl": 1
+            }
+        ]
+    }
+}

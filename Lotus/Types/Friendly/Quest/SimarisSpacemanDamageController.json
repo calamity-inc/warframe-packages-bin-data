@@ -224,8 +224,8 @@
             }
         ],
         "HideOnExplodeDeath": 0,
-        "SelfDamageMultiplier": 0,
         "RejectSelfDamage": 1,
+        "SelfDamageMultiplier": 0,
         "DynamicDamageModifiers": [
             {
                 "sourceName": "",
@@ -234,7 +234,8 @@
                 "hitPart": "ANY_PART",
                 "hitType": "DHT_NONE",
                 "damageSourceObjectType": "",
-                "multiplier": 10
+                "multiplier": 10,
+                "showInHUD": 0
             }
         ],
         "AlwaysGib": 1,
@@ -364,6 +365,10 @@
             "PT_MAGNETIZED": "/Lotus/Types/Enemies/Corpus/InjuryHandlers/CorpusMagneticDamageProc",
             "PT_INFECTED": "/Lotus/Types/Enemies/Corpus/InjuryHandlers/CorpusViralDamageProc",
             "PT_CAUSTIC_BURN": "/Lotus/Types/Enemies/Corpus/InjuryHandlers/CorpusCorrosiveDamageProc",
+            "PT_SENTIENT": "/Lotus/Types/Enemies/BaseInjuryHandlers/BaseSentientDamageProc",
+            "PT_SENTIENT_IMPACT": "/Lotus/Types/Enemies/BaseInjuryHandlers/BaseBlackHoleProc",
+            "PT_SENTIENT_PUNCTURE": "/Lotus/Types/Enemies/BaseInjuryHandlers/BaseDamageLinkProc",
+            "PT_SENTIENT_SLASH": "/Lotus/Types/Enemies/BaseInjuryHandlers/BasePowerupProc",
             "PT_STAGGERED": "/Lotus/Types/Enemies/Corpus/InjuryHandlers/CorpusStaggeredInjuryHandler",
             "PT_STUNNED": "/Lotus/Types/Enemies/Corpus/InjuryHandlers/CorpusStunnedInjuryHandler",
             "PT_KNOCKED_DOWN": "/Lotus/Types/Enemies/Corpus/InjuryHandlers/CorpusKnockdownInjuryHandler",
@@ -378,15 +383,20 @@
                 "RemoveProcs": 0,
                 "Strength": 1,
                 "AllowCarryOverDamage": 1,
+                "ProtectedByOverguard": 0,
+                "ProtectedByShields": 1,
+                "PeakDamage": -1,
                 "Part": "HEAD",
                 "AttachmentTypes": [
                     "/Lotus/Characters/Guild/Spaceman/CorpusSpacemanHelmetTopDeco"
                 ],
+                "RestoreAttachments": 0,
                 "UseSpecificHitProxy": 0,
                 "HitProxySubId": 4294967295,
                 "DisableProxyOnDestroy": 0,
                 "LocTag": "",
                 "Tag": "",
+                "InvulSymbol": "",
                 "DestroyedEffect": {
                     "LocalPosition": [
                         0,
@@ -398,14 +408,6 @@
                         0,
                         0,
                         1
-                    ],
-                    "PositionDeviation": [
-                        0,
-                        0
-                    ],
-                    "RotationDeviation": [
-                        0,
-                        0
                     ],
                     "BoneName": "",
                     "Type": "/Lotus/Characters/Guild/Spaceman/HelmetSpawner",
@@ -419,12 +421,15 @@
                 },
                 "DisablePartOnDestroy": 0,
                 "DestroyedChallengeTag": "HELMET_DESTROYED",
+                "ApplyProcOnDestroyed": 0,
+                "ProcTypeOnDestroyed": "PT_STAGGERED",
                 "DamageProjectorType": "",
                 "ProjectorAttenuationRange": [
                     0.30000001,
                     1
                 ],
                 "MaxVisibilityHealthRatio": 0.85000002,
+                "NotifyWeaponOnDamaged": 1,
                 "OnDamagedScript": {
                     "Script": ""
                 }

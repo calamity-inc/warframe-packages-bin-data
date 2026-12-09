@@ -1,0 +1,88 @@
+{
+    "parent": "/Lotus/Types/TauFornax/Civilians/TauCivilian",
+    "data": {
+        "Mesh": "/Lotus/Objects/Sentient/Ships/SentientYoungJalopy/SentientYoungJalopyHead_skel.fbx",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    2,
+                    1.5
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_BODY",
+                "Type": "/Lotus/Objects/Sentient/Ships/SentientYoungJalopy/SentientYoungJalopyBodyDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    -0.5,
+                    -1
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_ROOT",
+                "Type": "LargeNpcPushVolumeCapsule",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    1,
+                    1.2
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_BODY",
+                "Type": "/Lotus/Objects/Sentient/Ships/SentientYoungJalopy/SentientYoungJalopyHeadVolumeCollisionDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1.75
+            }
+        ],
+        "Tag": "HelamekNPC",
+        "Dimensions": [
+            5,
+            3,
+            7
+        ],
+        "Shape": "VES_BOX",
+        "Radius": 6,
+        "InactiveAnims": [
+            ""
+        ],
+        "ActiveAnims": [
+            ""
+        ]
+    }
+}

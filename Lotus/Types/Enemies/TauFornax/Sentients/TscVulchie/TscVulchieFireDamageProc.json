@@ -1,0 +1,84 @@
+{
+    "parent": "/Lotus/Types/Enemies/Grineer/InjuryHandlers/GrineerFireDamageProc",
+    "data": {
+        "ProcEffects": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Gameplay/StatusEffects/ImmolatingNoSound",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1,
+                "AttachEffectAtHitPoint": 1,
+                "AttachToHeadBone": 0,
+                "ApplyRangeAsMeshScale": 0
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/Procs/Heat",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1,
+                "AttachEffectAtHitPoint": 1,
+                "AttachToHeadBone": 0,
+                "ApplyRangeAsMeshScale": 0
+            }
+        ],
+        "InstigatorSound": "",
+        "DestroyAvatar": 0,
+        "DestroyAvatarDelay": 0,
+        "OnDeathWithActiveProc": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "TscVulchieFireDeath",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ]
+    }
+}

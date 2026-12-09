@@ -1,0 +1,95 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    1,
+                    0.15000001,
+                    0.15000001,
+                    1
+                ]
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 8
+            }
+        ],
+        "DistortionEffect": 1,
+        "VisibleDistortion": 1,
+        "LifeSpan": 0,
+        "Life": [
+            0.69999999,
+            1.4
+        ],
+        "Size": [
+            15,
+            20
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0.0040247701,
+                    "Value": 0
+                },
+                {
+                    "Time": 0.377399,
+                    "Value": 0.71333301
+                },
+                {
+                    "Time": 1,
+                    "Value": 0.99333298
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "GrowthRate": [
+            15,
+            25
+        ],
+        "EmissionTime": [
+            3,
+            3
+        ],
+        "DecayRegenByEmission": 1,
+        "InitialCount": [
+            1,
+            1
+        ],
+        "SpewCount": [
+            30,
+            30
+        ],
+        "Shape": "SH_PLANE",
+        "Material": "/Lotus/Fx/Common/RadialBlurMat",
+        "ColorMin": [
+            255,
+            120,
+            0,
+            255
+        ],
+        "ColorMax": [
+            255,
+            45,
+            4,
+            255
+        ],
+        "RandOrientation": 1,
+        "FadeInOut": [
+            0.17921101,
+            0.72759902
+        ],
+        "DrawRelative": 1,
+        "Nozzle": "SPHERE",
+        "NozzleBox": [
+            0,
+            0,
+            0.2
+        ]
+    }
+}

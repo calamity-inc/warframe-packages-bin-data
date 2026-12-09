@@ -1,0 +1,76 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "CameraRainMesh.fbx",
+        "OverrideMaterial": [
+            "BlackRainWeatherSimpleMat"
+        ],
+        "MaterialParams": [
+            {
+                "name": "FadeVectorAmount",
+                "type": "Float",
+                "slot": -1,
+                "value": 0
+            }
+        ],
+        "UseOcclusionQuery": 0,
+        "UseParentDissolve": 0,
+        "UseParentVisibility": 0,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    -1.5,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "BlackRainNearSplashes",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "IgnoreParentRotation": 1,
+        "IgnoreParentScale": 1,
+        "Tag": "CameraRain",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/TauBlackRain.lua",
+            "Function": "MonitorBlackRain",
+            "_rainInitialTimerRange": [
+                80,
+                160
+            ],
+            "_rainReOccuringTimerRange": [
+                200,
+                400
+            ],
+            "_rainDurationTimerRange": [
+                20,
+                45
+            ],
+            "_rainRampDuration": 15,
+            "_rayUpDistance": 60,
+            "_avatarRainProjector": "TauBlackRainAvatarProj",
+            "_avatarRainProjectorSpawn": "TauBlackAvatarProjSpawn",
+            "_triggerDelay": 0,
+            "_rainEnabledSound": "/Lotus/Sounds/Ambience/TauSentientCity/Gameplay/BlackRain/TauSentientCityBlackRainStinger",
+            "_rainDisabledSound": "/Lotus/Sounds/Ambience/TauSentientCity/Gameplay/BlackRain/TauSentientCityBlackRainStop",
+            "_stuckDetectionTypes": [
+                "/Lotus/Types/Gameplay/TauFornax/RainMadFarFromPlayerStuckDetection"
+            ]
+        },
+        "ReplicaRunScriptInstance": 1,
+        "SurvivesMigration": 1,
+        "StartHidden": 1
+    }
+}

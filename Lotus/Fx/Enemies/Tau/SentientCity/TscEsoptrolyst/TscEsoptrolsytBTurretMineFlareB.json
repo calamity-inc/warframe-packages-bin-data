@@ -1,0 +1,86 @@
+{
+    "parent": "/Lotus/Types/Weapons/BlasterFlare",
+    "data": {
+        "OverrideMaterial": [],
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 1
+            }
+        ],
+        "UseParentDissolve": 0,
+        "UseParentVisibility": 0,
+        "Size": 1,
+        "DepthCue": 1,
+        "QueryScale": 3,
+        "Material": "/Lotus/Fx/LensFlares/LensFlarePackADT",
+        "OpacityByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.40000001
+                },
+                {
+                    "Time": 1,
+                    "Value": 0.1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "SizeOverLifeX": {
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "SizeOverLifeY": {
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "Tint": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "NoiseBlend": 0.1,
+        "NoiseRate": 2,
+        "PulseStrength": 1,
+        "PulseBase": 0.80000001,
+        "PulseSharpness": 0.5,
+        "PulseSpeed": 3,
+        "PulseWaveRepetitions": 2,
+        "NoiseAffectsSizeAmount": 1,
+        "FlareParams": [
+            {
+                "GridX": 0,
+                "GridY": 2,
+                "GridSizeX": 2,
+                "GridSizeY": 2,
+                "Tile": 0,
+                "Distance": 0,
+                "Size": 5,
+                "Aspect": 1,
+                "Tint": [
+                    24,
+                    168,
+                    255,
+                    255
+                ],
+                "FlareTintMethod": "FTM_PRIMARY",
+                "Brightness": 0.5,
+                "Rotating": 0,
+                "Orientation": 0,
+                "SpinRate": 0,
+                "CenteringScale": 1,
+                "CenteringFade": 1,
+                "AxisConstraint": "AC_NONE",
+                "LensDirt": 0,
+                "LensDirtX": 0,
+                "LensDirtY": 0
+            }
+        ]
+    }
+}

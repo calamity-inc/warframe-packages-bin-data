@@ -1,0 +1,615 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuits/PlayerPowerSuit",
+    "data": {
+        "MarketMode": "MM_NONE",
+        "AdditionalItems": [
+            "/Lotus/Upgrades/Skins/Brysko/BryskoHelmet",
+            "BryskoRevolver"
+        ],
+        "LocalizeTag": "/Lotus/Language/TauMafia/BryskoName",
+        "LocalizeDescTag": "/Lotus/Language/TauMafia/BryskoDesc",
+        "Diorama": "/Lotus/Levels/Episodes/WarframesBrysko.level",
+        "SearchTags": [
+            "/Lotus/Language/Loadout/LoadoutCat_Control",
+            "/Lotus/Language/Loadout/LoadoutCat_Assassin"
+        ],
+        "OwnerSetScript": {
+            "Script": "BryskoPassive.lua",
+            "Function": "AddUpgrades",
+            "_houndAgentType": "Hound/BryskoHoundAgent",
+            "_houndSpawnAnim": "/Lotus/Animations/Creatures/KubrowTame/Spawn_anim.fbx",
+            "_houndReviveAnim": "/Lotus/Animations/Tenno/Powers/Brysko/BryskoCoreBreachReviveDog_anim.fbx",
+            "_houndSuitType": "Hound/BryskoHoundSuit",
+            "_controllableHoundAvatarType": "Hound/ControllableHoundAvatar",
+            "_controllableHoundSuitType": "Hound/ControllableHoundSuit",
+            "_customDC": "/Lotus/Powersuits/Sandman/SandmanDamageController",
+            "_predeathExitSubTree": "PreDeathSubTree.animtree",
+            "_revivePickupType": "Hound/BryskoHoundPickUp",
+            "_revivePickupDecoType": "",
+            "_revivePickupMarkerInfo": "Hound/BryskoHoundPickupMarkerInfo",
+            "_corelessMeshRes": "/Lotus/Characters/Tenno/Brysko/BryskoChCoreless/BryskoChimeraCorelessBody_skel.fbx",
+            "_guideAgentType": "HoundPickupGuideAgent",
+            "_guideAgentDecoType": "",
+            "_colorCorrection": "",
+            "_reviveCoreFx": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoReviveSpawner",
+            "_reviveHoundFx": "",
+            "_reviveEndFx": "",
+            "_reviveFlyerFx": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoReviveFlyer",
+            "_deathEffect": "/Lotus/Fx/PowersuitAbilities/Brysko/SummonHoundDespawn",
+            "_reviveFailedSound": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundReviveFailed",
+            "_reviveSuccessSound": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundReviveSuccess",
+            "_reviveStartSound": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundReviveStart",
+            "_reviveHowlSound": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundReviveHowl",
+            "_reviveInitiateSound": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundReviveInitiate",
+            "_reviveRiserSound": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundReviveRiser",
+            "_houndRespawnSound": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundRespawn",
+            "_houndRespawnBarkSound": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundCastWhistle",
+            "_houndRespawnWhistleSound": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundCastReviveBarkLocal",
+            "_houndSpawnBarkSound": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundVocalBarkSpawn",
+            "_allyVisionProjType": "",
+            "_endingSeqType": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundReviveCountdownRiserSeq",
+            "_movementSeqType": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundMovementSeq",
+            "_runeLoopSeqType": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundRuneLoopSeq"
+        },
+        "OnRemovedScript": {
+            "Script": "BryskoPassive.lua",
+            "Function": "RemoveUpgrades",
+            "_houndAgentType": "",
+            "_houndSpawnAnim": "",
+            "_houndReviveAnim": "",
+            "_houndSuitType": "",
+            "_controllableHoundAvatarType": "",
+            "_controllableHoundSuitType": "",
+            "_customDC": "",
+            "_predeathExitSubTree": "",
+            "_revivePickupType": "",
+            "_revivePickupDecoType": "",
+            "_revivePickupMarkerInfo": "",
+            "_corelessMeshRes": "",
+            "_guideAgentType": "",
+            "_guideAgentDecoType": "",
+            "_colorCorrection": "",
+            "_reviveCoreFx": "",
+            "_reviveHoundFx": "",
+            "_reviveEndFx": "",
+            "_reviveFlyerFx": "",
+            "_deathEffect": "",
+            "_reviveFailedSound": "",
+            "_reviveSuccessSound": "",
+            "_reviveStartSound": "",
+            "_reviveHowlSound": "",
+            "_reviveInitiateSound": "",
+            "_reviveRiserSound": "",
+            "_houndRespawnSound": "",
+            "_houndRespawnBarkSound": "",
+            "_houndRespawnWhistleSound": "",
+            "_houndSpawnBarkSound": "",
+            "_allyVisionProjType": "",
+            "_endingSeqType": "",
+            "_movementSeqType": "",
+            "_runeLoopSeqType": ""
+        },
+        "ArtifactSlots": [
+            "AP_UNIVERSAL",
+            "AP_UNIVERSAL",
+            "AP_ANY",
+            "AP_UNIVERSAL",
+            "AP_UNIVERSAL",
+            "AP_DEFENSE",
+            "AP_UNIVERSAL",
+            "AP_UNIVERSAL",
+            "AP_DEFENSE",
+            "AP_UNIVERSAL",
+            "AP_UNIVERSAL",
+            "AP_UNIVERSAL"
+        ],
+        "DefaultCustomization": {
+            "Helmet": {
+                "ItemType": "/Lotus/Upgrades/Skins/Brysko/BryskoHelmet"
+            },
+            "ArmLeft": {
+                "OFF_HAND": [
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 1,
+                        "Scale": 1
+                    }
+                ]
+            },
+            "LegLeft": {
+                "OFF_HAND": [
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 1,
+                        "Scale": 1
+                    }
+                ]
+            },
+            "CustomEmblem": {
+                "MAIN_HAND": [
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            0,
+                            0,
+                            -0.059999999
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0,
+                            -0.104528,
+                            0,
+                            0.99452198
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 1,
+                        "Scale": 1
+                    }
+                ]
+            },
+            "EventEmblem": {
+                "OFF_HAND": [
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            -0.1,
+                            0,
+                            0.059999999
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0,
+                            -0.104528,
+                            0,
+                            0.99452198
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 1,
+                        "Scale": 1
+                    }
+                ]
+            },
+            "AnimationSet": {
+                "ItemType": "/Lotus/Upgrades/Skins/Brysko/BryskoNobleAnims"
+            },
+            "BodySkin": {
+                "ItemType": "/Lotus/Upgrades/Skins/Brysko/BryskoSkin"
+            },
+            "Chest": {
+                "MAIN_HAND": [
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 1,
+                        "Scale": 1
+                    }
+                ]
+            },
+            "ArmRight": {
+                "MAIN_HAND": [
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 1,
+                        "Scale": 1
+                    }
+                ]
+            },
+            "LegRight": {
+                "MAIN_HAND": [
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 1,
+                        "Scale": 1
+                    }
+                ]
+            }
+        },
+        "DefaultEnergyColor": [
+            77,
+            176,
+            224,
+            255
+        ],
+        "DefaultEnergyColor1": [
+            54,
+            146,
+            190,
+            255
+        ],
+        "Mesh": "/Lotus/Characters/Tenno/Brysko/BryskoBody_skel.fbx",
+        "OverrideMaterials": [
+            "/Lotus/Characters/Tenno/Brysko/Textures/BryskoBody"
+        ],
+        "AbilityTypes": [
+            "Abilities/BryskoCardsAbility",
+            "Abilities/BryskoHoundAbility",
+            "Abilities/BryskoGritAbility",
+            "Abilities/BryskoRevolverAbility"
+        ],
+        "PassiveAbilityLocTag": "/Lotus/Language/TauMafia/BryskoPassiveDesc",
+        "MaxEnergy": 175,
+        "InitialEnergy": 100,
+        "MovementSpeedMultiplier": 1.1,
+        "MaxHealthOverride": 675,
+        "MaxShieldOverride": 200,
+        "ArmourRatingOverride": 600,
+        "NamedSubTrees": [
+            {
+                "name": "Kneel",
+                "tree": "/Lotus/Types/Friendly/Tenno/BryskoKneelSubTree.animtree"
+            }
+        ],
+        "SoundEvents": [
+            {
+                "EventName": "StepL",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Foley/BryskoGenericFootstep",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "StepR",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Foley/BryskoGenericFootstep",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXWarframeGenericFoley",
+                "Sound": "/Lotus/Sounds/Warframes/Frumentarius/Foley/FrumentariusGenericFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "JumpStart",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Foley/BryskoGenericMovementFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "LandSoft",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Foley/BryskoGenericMovementFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "LandHeavy",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Foley/BryskoGenericMovementFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXWarframeGenericFoley",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Foley/BryskoGenericMovementFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBryskoWaveAway",
+                "Sound": "/Lotus/Sounds/Quests/TauSentientCity/Stage05Casino/TauSentientCityBryskoWaveAwayFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBryskoIdleUnarmed",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Foley/BryskoUnarmedIdleFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBryskoIdleSmoking",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Foley/BryskoIdleSmoking",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": "SFXBryskoIdleSmokingStop"
+            },
+            {
+                "EventName": "SFXBryskoRevivePowerBoost",
+                "Sound": "/Lotus/Sounds/Warframes/Revive/TennoRevivePowerBoost",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "ScriptEvents": [
+            {
+                "EventName": "ReviveComplete",
+                "ExecuteScript": {
+                    "Script": "BryskoPassive.lua",
+                    "Function": "ReviveComplete",
+                    "_houndAgentType": "",
+                    "_houndSpawnAnim": "",
+                    "_houndReviveAnim": "",
+                    "_houndSuitType": "",
+                    "_controllableHoundAvatarType": "",
+                    "_controllableHoundSuitType": "",
+                    "_customDC": "",
+                    "_predeathExitSubTree": "",
+                    "_revivePickupType": "",
+                    "_revivePickupDecoType": "",
+                    "_revivePickupMarkerInfo": "",
+                    "_corelessMeshRes": "",
+                    "_guideAgentType": "",
+                    "_guideAgentDecoType": "",
+                    "_colorCorrection": "",
+                    "_reviveCoreFx": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoReviveSpawner",
+                    "_reviveHoundFx": "",
+                    "_reviveEndFx": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoReviveBurstSpawner",
+                    "_reviveFlyerFx": "",
+                    "_deathEffect": "",
+                    "_reviveFailedSound": "",
+                    "_reviveSuccessSound": "",
+                    "_reviveStartSound": "",
+                    "_reviveHowlSound": "",
+                    "_reviveInitiateSound": "",
+                    "_reviveRiserSound": "",
+                    "_houndRespawnSound": "",
+                    "_houndRespawnBarkSound": "",
+                    "_houndRespawnWhistleSound": "",
+                    "_houndSpawnBarkSound": "",
+                    "_allyVisionProjType": "",
+                    "_endingSeqType": "",
+                    "_movementSeqType": "",
+                    "_runeLoopSeqType": ""
+                }
+            },
+            {
+                "EventName": "ShowCigar",
+                "ExecuteScript": {
+                    "Script": "BryskoPassive.lua",
+                    "Function": "ShowCigar",
+                    "_houndAgentType": "",
+                    "_houndSpawnAnim": "",
+                    "_houndReviveAnim": "",
+                    "_houndSuitType": "",
+                    "_controllableHoundAvatarType": "",
+                    "_controllableHoundSuitType": "",
+                    "_customDC": "",
+                    "_predeathExitSubTree": "",
+                    "_revivePickupType": "",
+                    "_revivePickupDecoType": "",
+                    "_revivePickupMarkerInfo": "",
+                    "_corelessMeshRes": "",
+                    "_guideAgentType": "",
+                    "_guideAgentDecoType": "",
+                    "_colorCorrection": "",
+                    "_reviveCoreFx": "",
+                    "_reviveHoundFx": "",
+                    "_reviveEndFx": "",
+                    "_reviveFlyerFx": "",
+                    "_deathEffect": "",
+                    "_reviveFailedSound": "",
+                    "_reviveSuccessSound": "",
+                    "_reviveStartSound": "",
+                    "_reviveHowlSound": "",
+                    "_reviveInitiateSound": "",
+                    "_reviveRiserSound": "",
+                    "_houndRespawnSound": "",
+                    "_houndRespawnBarkSound": "",
+                    "_houndRespawnWhistleSound": "",
+                    "_houndSpawnBarkSound": "",
+                    "_allyVisionProjType": "",
+                    "_endingSeqType": "",
+                    "_movementSeqType": "",
+                    "_runeLoopSeqType": ""
+                }
+            },
+            {
+                "EventName": "HideCigar",
+                "ExecuteScript": {
+                    "Script": "BryskoPassive.lua",
+                    "Function": "HideCigar",
+                    "_houndAgentType": "",
+                    "_houndSpawnAnim": "",
+                    "_houndReviveAnim": "",
+                    "_houndSuitType": "",
+                    "_controllableHoundAvatarType": "",
+                    "_controllableHoundSuitType": "",
+                    "_customDC": "",
+                    "_predeathExitSubTree": "",
+                    "_revivePickupType": "",
+                    "_revivePickupDecoType": "",
+                    "_revivePickupMarkerInfo": "",
+                    "_corelessMeshRes": "",
+                    "_guideAgentType": "",
+                    "_guideAgentDecoType": "",
+                    "_colorCorrection": "",
+                    "_reviveCoreFx": "",
+                    "_reviveHoundFx": "",
+                    "_reviveEndFx": "",
+                    "_reviveFlyerFx": "",
+                    "_deathEffect": "",
+                    "_reviveFailedSound": "",
+                    "_reviveSuccessSound": "",
+                    "_reviveStartSound": "",
+                    "_reviveHowlSound": "",
+                    "_reviveInitiateSound": "",
+                    "_reviveRiserSound": "",
+                    "_houndRespawnSound": "",
+                    "_houndRespawnBarkSound": "",
+                    "_houndRespawnWhistleSound": "",
+                    "_houndSpawnBarkSound": "",
+                    "_allyVisionProjType": "",
+                    "_endingSeqType": "",
+                    "_movementSeqType": "",
+                    "_runeLoopSeqType": ""
+                }
+            }
+        ],
+        "SimCollision": "BryskoPowerSuitSimCollision",
+        "CustomHudMovie": "/Lotus/Interface/PowerSuitCustomHuds/BryskoCustomHud.swf",
+        "MiniMapIcon": "/Lotus/Interface/Icons/Markers/Powersuits/BryskoPortrait.png",
+        "MiniMapLargeIcon": "/Lotus/Interface/Icons/Markers/Powersuits/LargePortraits/BryskoLargePortrait.png",
+        "ExtraDependencies": [
+            "/Lotus/Upgrades/Skins/Brysko/BryskoHelmet",
+            "/Lotus/Upgrades/Skins/Brysko/BryskoSkin"
+        ],
+        "ResourceOverrides": [
+            {
+                "Tag": "StandToKneel",
+                "Resource": "/Lotus/Animations/Tenno/Menu/Idles/Brysko/KneelIdleSet/BryskoStandToKneel_anim.fbx"
+            },
+            {
+                "Tag": "KneelIdle",
+                "Resource": "/Lotus/Animations/Tenno/Menu/Idles/Brysko/KneelIdleSet/BryskoKneelIdle_anim.fbx"
+            },
+            {
+                "Tag": "KneelToStand",
+                "Resource": "/Lotus/Animations/Tenno/Menu/Idles/Brysko/KneelIdleSet/BryskoKneelIdleToStand_anim.fbx"
+            },
+            {
+                "Tag": "KneelToStandTurn",
+                "Resource": "/Lotus/Animations/Tenno/Menu/Idles/Brysko/KneelIdleSet/BryskoKneelToStandTurn_anim.fbx"
+            },
+            {
+                "Tag": "SummonHoundSpawn",
+                "Resource": "/Lotus/Fx/PowersuitAbilities/Brysko/SummonHoundSpawn"
+            }
+        ]
+    }
+}

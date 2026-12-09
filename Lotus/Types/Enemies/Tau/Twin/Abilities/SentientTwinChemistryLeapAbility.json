@@ -1,0 +1,32 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "SentientTwinChemistryLeap.lua",
+            "Function": "NpcEvaluateAbility",
+            "_jumpUpAnimBottom": "/Lotus/Animations/Tau/Twins/Lower/FloatingLowerChemistryLeapStart_anim.fbx",
+            "_chargeAnimBottom": "/Lotus/Animations/Tau/Twins/Lower/FloatingLowerChemistryLoop_anim.fbx",
+            "_chargeFxType": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinBeamChargingSpawner",
+            "_tracerBeamType": "SentientTwinChemistryTracerBeam",
+            "_attackBeamType": "SentientTwinChemistryAttackBeamB",
+            "_beamFireFxType": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinBeamMuzzleSpawner",
+            "_explodeFxType": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinExplosionSpawner",
+            "_beamDamage": 800,
+            "_beamExplodeRadius": 3,
+            "_beamFullRadius": 0.5,
+            "_beamTravelTime": 0.5,
+            "_collideFxType": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinExplosionSpawner",
+            "_splitHalfTopType": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinTopAvatar",
+            "_mainAvatarType": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinPackAvatar",
+            "_tornadoDamageTrigFire": "SentientTwinChemistryTornadoDamageTrigFire",
+            "_tornadoDamageTrigIce": "SentientTwinChemistryTornadoDamageTrigIce",
+            "_chargeDuration": 2,
+            "_stunTime": 5,
+            "_numLeaps": 3,
+            "_timeBetweenLeaps": 1,
+            "_ATTACH_BONE_BOTTOM": "GAME_C1_LSPINE2"
+        },
+        "ActivationXP": 0,
+        "EvaluateScript": 0
+    }
+}

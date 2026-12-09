@@ -1,0 +1,51 @@
+{
+    "parent": "/EE/Types/Engine/DeferredDecalProjector",
+    "data": {
+        "DissolveOverride": "/Lotus/Fx/Weapons/Melee/Clean/Slams/MeleeSlamDecalDissolve_d.png",
+        "Material": "/Lotus/Fx/Weapons/Melee/Clean/Slams/MeleeSlamDecalEnergyCracksMat",
+        "Width": 2.75,
+        "Height": 2.75,
+        "Length": 2,
+        "ScaleDeviation": [
+            0.80000001,
+            1.2
+        ],
+        "DiscardAngle": 80,
+        "MaterialFade": [
+            {
+                "Parameter": "",
+                "TimeLength": 5,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0.02,
+                    0.66949201
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 1,
+                "DestroyWhenComplete": 0
+            },
+            {
+                "Parameter": "EmissiveAttenuation",
+                "TimeLength": 3,
+                "Multiplier": 2,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 1
+            }
+        ]
+    }
+}

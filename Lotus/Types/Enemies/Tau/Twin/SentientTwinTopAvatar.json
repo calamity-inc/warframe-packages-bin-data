@@ -1,0 +1,291 @@
+{
+    "parent": "/Lotus/Types/Game/LotusNpcAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Docks/Twins/TauTwinsUpper_skel.fbx",
+        "MeshScale": 1.5,
+        "RootMotionChannel": "GAME_C1_ROOT",
+        "AnimateMaster": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_USPINE2",
+                "Type": "SentientTwinDecoDestroyTrigger",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Sentient/Tau/Docks/Twins/TauTwinsUpperDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Fx/SpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    -0.44999999,
+                    -0.44999999,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_USPINE1",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientSparkDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "TwinSplitHoverTop",
+        "Tag": "SentientTwinBossAvatarSplitTop",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/RtpcFunctions.lua",
+            "Function": "InitializeSpeedRtpc",
+            "_parameterName": "Speed",
+            "_speedThreshold": 0.1,
+            "_retrigerDelay": 0,
+            "_netVariableNames": []
+        },
+        "EyeOffset": [
+            0,
+            1.5,
+            0
+        ],
+        "HeadBone": "GAME_L1_EYE1",
+        "HeadRotation": [
+            0,
+            -7,
+            0
+        ],
+        "CrouchOffset": [
+            0,
+            1.1,
+            0
+        ],
+        "InputFilter": "/EE/Types/Input/HaydenInputFilter",
+        "Faction": "TauSentient",
+        "LocTag": "/Lotus/Language/TauMafia/SentientTwinTopName",
+        "ShortDesc": "/Lotus/Language/TauMafia/SentientTwinTopDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Infested/Deimos/SplitterAvatarTop.png",
+        "MaxHealth": 150000,
+        "AgentControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerAgentController",
+        "AnimControllerType": "TwinTopAnimTreeController",
+        "CameraControllerType": "/EE/Types/DefaultAvatar/DefaultCamera",
+        "WallSlideControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerWallSlideController",
+        "DamageControllerType": "SentientTwinTopDamageController",
+        "InputControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerInputController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Infested/InfestedAvatars/AncientEventInventory",
+        "MotionControllerType": "/Lotus/Types/Enemies/Sentients/SentientFlyingMotionController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0.2,
+                1.25,
+                0
+            ],
+            "BoneName": "GAME_C1_HIP1",
+            "Type": "Proxies/SentientTwinFullBody"
+        },
+        "OnDamageScript": {
+            "Script": "SentientTwinBossUtility.lua",
+            "Function": "OnTwinDamaged"
+        },
+        "OnPreDeathScript": {
+            "Script": "SentientTwinBossUtility.lua",
+            "Function": "OnTwinPreDeath"
+        },
+        "FacialMorphScript": {
+            "Script": "/Lotus/Scripts/NPC/FacialMorph.lua",
+            "Function": "OnMorphChangeRequested",
+            "_autoRemovePainMorph": 1
+        },
+        "FacialMorphHeadAttachmentType": "/Lotus/Characters/Grineer/Marine/GrineerHeadMorphsDeco",
+        "MorphName:ALERT": "Morphs.Alert",
+        "MorphName:RAGE": "Morphs.Rage",
+        "MorphName:FEAR": "Morphs.Fear",
+        "MorphName:DEAD": "Morphs.Dead",
+        "MorphName:SMUG": "Morphs.Smug",
+        "MorphName:PAIN": "Morphs.Pain",
+        "ParticleEvents": [
+            {
+                "EventName": "SFXTwinsChemistryTornadoStunLoop",
+                "CancelEventName": "EndChemistryTornadoStunLoop",
+                "ParticleSys": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsChemistryTornadoStunLoopSpawner",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_HEAD1",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "SFXTwinsChemistryTornadoStunEnd",
+                "CancelEventName": "EndChemistryTornadoStunEnd",
+                "ParticleSys": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsChemistryTornadoStunEndSpawner",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_C1_HEAD1",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ],
+        "ScriptEvents": [
+            {
+                "EventName": "ContinueAirdash",
+                "ExecuteScript": {
+                    "Script": "SentientTwinBossUtility.lua",
+                    "Function": "ContinueAirDash"
+                }
+            },
+            {
+                "EventName": "AddDashFX",
+                "ExecuteScript": {
+                    "Script": "SentientTwinAvatarScript.lua",
+                    "Function": "AddDashFX",
+                    "_steelPathBaseHealthIncrease": 440000,
+                    "_healthMultipliersPerPlayer": [
+                        1,
+                        1.33,
+                        1.66,
+                        2
+                    ],
+                    "_healthMultipliersPerPlayerSteelPathOnly": [
+                        1,
+                        1.33,
+                        1.66,
+                        2
+                    ],
+                    "_dashDuration": 2,
+                    "_topDashTrail": "/Lotus/Fx/Enemies/Tau/Twins/DashAttachTop",
+                    "_bottomDashTrail": "/Lotus/Fx/Enemies/Tau/Twins/DashAttachBottom",
+                    "_splitHalfTopType": "",
+                    "_splitHalfBottomType": "SentientTwinBottomAvatar",
+                    "_bossExecuteContextAction": "",
+                    "_bossExecuteCinTag": "Phase2FinisherCin",
+                    "_parazonFinisherAnim": "",
+                    "_bossDefeatedSound": "",
+                    "_parazonPropDeco": ""
+                }
+            },
+            {
+                "EventName": "RemoveDashFX",
+                "ExecuteScript": {
+                    "Script": "SentientTwinAvatarScript.lua",
+                    "Function": "RemoveDashFX",
+                    "_steelPathBaseHealthIncrease": 440000,
+                    "_healthMultipliersPerPlayer": [
+                        1,
+                        1.33,
+                        1.66,
+                        2
+                    ],
+                    "_healthMultipliersPerPlayerSteelPathOnly": [
+                        1,
+                        1.33,
+                        1.66,
+                        2
+                    ],
+                    "_dashDuration": 5,
+                    "_topDashTrail": "/Lotus/Fx/Enemies/Tau/Twins/DashAttachTop",
+                    "_bottomDashTrail": "/Lotus/Fx/Enemies/Tau/Twins/DashAttachBottom",
+                    "_splitHalfTopType": "",
+                    "_splitHalfBottomType": "SentientTwinBottomAvatar",
+                    "_bossExecuteContextAction": "",
+                    "_bossExecuteCinTag": "Phase2FinisherCin",
+                    "_parazonFinisherAnim": "",
+                    "_bossDefeatedSound": "",
+                    "_parazonPropDeco": ""
+                }
+            }
+        ],
+        "KillXPReward": 150,
+        "AiDirEncounterScore": 150,
+        "PartialFrozenWarmUpRate": 0.60000002,
+        "AbilityResistanceData": "/Lotus/Types/Game/LotusAbilityResistanceDatas/AbilityResistanceDataBossHardMode",
+        "FactionResistanceKeyword": "RK_TAU_SENTIENT_FACTION",
+        "DisarmAction": "DA_DAMAGE_ONLY",
+        "ReactionAnims": "/Lotus/Types/Enemies/Infested/InfestedMicroplanet/Splitter/SplitterTopReactionAnims",
+        "CanShowMainTargetStatus": 0,
+        "SoundStateContainer": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscTwins/TscTwinsSoundStateContainerShared",
+        "StateSound": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscTwins/TscTwinsJeldrinBarkMaster"
+    }
+}

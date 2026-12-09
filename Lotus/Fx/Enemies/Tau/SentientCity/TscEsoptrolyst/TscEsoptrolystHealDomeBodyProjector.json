@@ -1,0 +1,63 @@
+{
+    "parent": "/Lotus/Types/Game/LotusDynamicProjector",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "TintColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.0035000001,
+                    0.31,
+                    0.63999999,
+                    1
+                ]
+            }
+        ],
+        "DeadParentInheritanceRule": "NONE",
+        "ReplicationOverride": "RO_ALWAYS",
+        "Material": "TscEsoptrolystHealDomeBodyProjectorMat",
+        "Width": 5,
+        "Height": 5,
+        "UseAttachRoot": 0,
+        "ApplyProjectorToNewSiblings": 1,
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "TimeLength": 1,
+                "Multiplier": 50,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.105672,
+                            "Value": 0.99787199
+                        },
+                        {
+                            "Time": 0.53033298,
+                            "Value": 0.28065801
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 0,
+                "IsWorldPosUpdate": 0,
+                "IsRepeating": 0
+            }
+        ]
+    }
+}

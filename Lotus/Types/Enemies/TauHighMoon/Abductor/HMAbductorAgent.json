@@ -1,0 +1,43 @@
+{
+    "parent": "/Lotus/Types/Enemies/Grineer/GrineerMarineRifle",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "HMAbductorAvatar"
+        },
+        "MinLevel": 8,
+        "BaseLevel": 8,
+        "NewAdditionalInventory": [
+            {
+                "item": "/Lotus/Weapons/TauHighMoon/Dax/HMTauDaxMedicStaff",
+                "forceEquip": 1,
+                "hand": "MAIN_HAND"
+            },
+            {
+                "item": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauHighMoon/Abductor/HMAbductorPowerSuit",
+                "forceEquip": 1,
+                "hand": "MAIN_HAND"
+            }
+        ],
+        "ShouldIgnoreGCS": 1,
+        "NeverPauseByAiDirector": 1,
+        "BehaviorDatabase": [
+            "/EE/Types/Npc/Logic/LogicGraphAction"
+        ],
+        "LogicGraphAction": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "GraphRes": "TauHMAbductorLogicGraph"
+        },
+        "PerceiverType": "/Lotus/Types/Enemies/GrineerChampions/GrineerChampionPerceiver",
+        "BaseHitChance": [
+            0.5,
+            1
+        ],
+        "IsCoverUseEnabled": 0
+    }
+}

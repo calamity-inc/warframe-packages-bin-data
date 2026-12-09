@@ -60,10 +60,6 @@
                                 ]
                             }
                         },
-                        "aimError": [
-                            4,
-                            10
-                        ],
                         "aimGraph": "/EE/Types/Npc/WeaponAimGraphs/StandardAimGraph",
                         "desiredAttackState": "AS_SHORT_RANGE",
                         "attackWeight": 1,
@@ -288,7 +284,9 @@
             "_sandCloneStartAnim": "/Lotus/Animations/Tenno/Powers/Mummy/PreDeathEnterSandClone_anim.fbx",
             "_sandCloneFistType": "SandCloneFist",
             "_customHud": "/Lotus/Interface/PowerSuitCustomHuds/SandmanResurrectMeter.swf",
-            "_seqType": "/Lotus/Sounds/Warframes/Mummy/MummyPassiveCloneLoopSeq"
+            "_seqType": "/Lotus/Sounds/Warframes/Mummy/MummyPassiveCloneLoopSeq",
+            "_healthDrainAbility": "",
+            "_meleeBuffAbility": ""
         },
         "OnRemovedScript": {
             "Script": "SandmanPassive.lua",
@@ -306,7 +304,9 @@
             "_sandCloneStartAnim": "",
             "_sandCloneFistType": "",
             "_customHud": "",
-            "_seqType": "/Lotus/Sounds/Warframes/Mummy/MummyPassiveCloneLoopSeq"
+            "_seqType": "/Lotus/Sounds/Warframes/Mummy/MummyPassiveCloneLoopSeq",
+            "_healthDrainAbility": "HealthDrainHudBuff",
+            "_meleeBuffAbility": "MeleeDamageHudBuff"
         },
         "LevelUpgrades": [
             {

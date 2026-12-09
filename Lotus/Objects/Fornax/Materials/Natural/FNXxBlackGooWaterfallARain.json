@@ -1,0 +1,58 @@
+{
+    "parent": "/EE/Materials/Defaults/EffectsPBR",
+    "data": {
+        "VERTEX_EFFECT": "VERTEX_NORMAL_OFFSET",
+        "PIXEL_EFFECT": "FLOW_MAP",
+        "ONE_C_ALPHA_MASK": 1,
+        "VS:Pan": [
+            0.0099999998,
+            -1
+        ],
+        "PS:AlphaMaskClip": 0.75,
+        "PS:AlphaMaskUvSelect": 0,
+        "PS:AlphaMaskRedInfluence": 1,
+        "PS:AlphaMaskFlowInfluence": 0,
+        "PS:FlowUvScaleX": 1,
+        "PS:FlowUvScaleY": 2,
+        "PS:FlowAmount": 0.1,
+        "PS:FlowSpeed": 1,
+        "PS:FlowUvPan": [
+            0.2,
+            0.1
+        ],
+        "PS:TintColor": [
+            0.082000002,
+            0.082000002,
+            0.082000002,
+            1
+        ],
+        "PS:SecondaryTintSwitches": [
+            1,
+            0,
+            0,
+            0
+        ],
+        "PS:UvScale": [
+            3,
+            0.5,
+            1,
+            1
+        ],
+        "TX:PackMap": "/Lotus/Fx/Gameplay/Muse/InkDrip_PackMap",
+        "TX:NormalMap": "/Lotus/Fx/Gameplay/Muse/InkBubbling_n.png",
+        "TX:AlphaMask": "/Lotus/Fx/Common/SmoothBillow_d.png",
+        "TX:FlowMap": "/Lotus/Fx/Gameplay/Muse/InkDripFlow_d.png",
+        "VS:NormalOffsetScale": [
+            0.15000001,
+            0.1,
+            0.1
+        ],
+        "VS:NormalOffsetFade": 1,
+        "VS:OffsetPulseSize": 0.0099999998,
+        "VS:OffsetPulseScale": 0.40000001,
+        "VS:OffsetPulseSpeed": 4,
+        "AlphaTest": 1,
+        "DepthBias": -0.0000099999997,
+        "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/FerroFluid"
+    }
+}

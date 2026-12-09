@@ -1,0 +1,29 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "Script": {
+            "Script": "ThumperBossTargetedMineAbility.lua",
+            "Function": "ActivateAbility",
+            "_minDistance": 0,
+            "_maxDistance": 0,
+            "_targetItself": 1,
+            "_projectile": "HMThumperTargetedMineProjectile",
+            "_projectileCountPlayers": [
+                12,
+                16,
+                20,
+                24
+            ],
+            "_sleepBetweenShoots": 0.1,
+            "_projectileApexHeight": 20,
+            "_projectileMinSpread": 30,
+            "_projectileMaxSpread": 50,
+            "_shootSound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaThumperBoss/Abilities/TauPeritaThumperMineLaunch",
+            "_activationSound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaThumperBoss/Abilities/TauPeritaThumperMineCircleCast",
+            "_activateAnim": "/Lotus/Animations/Grineer/Thumper/EMPStage03Core_anim.fbx"
+        },
+        "CooldownDuration": 3,
+        "NpcCooldownDuration": 30,
+        "EnergyRequiredToActivate": 0
+    }
+}

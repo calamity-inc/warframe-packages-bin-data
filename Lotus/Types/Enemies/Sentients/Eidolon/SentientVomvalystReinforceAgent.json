@@ -1,0 +1,46 @@
+{
+    "parent": "/Lotus/Types/Enemies/Sentients/Troopers/SentientBaseTrooperAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "SentientVomvalystAvatar"
+        },
+        "NewAdditionalInventory": [
+            {
+                "item": "/Lotus/Powersuits/NpcPowersuits/SentientSpectralPowerSuit",
+                "forceEquip": 0,
+                "hand": "MAIN_HAND"
+            },
+            {
+                "item": "VomSwarmCannon",
+                "forceEquip": 1,
+                "hand": "MAIN_HAND"
+            }
+        ],
+        "ShouldIgnoreGCS": 0,
+        "IgnoredByGroupCoordinators": 1,
+        "BehaviorDatabase": [
+            "/EE/Types/Npc/Logic/LogicGraphAction"
+        ],
+        "LogicGraphAction": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "GraphRes": "SentientVomvalystReinforceAgentLogicGraph"
+        },
+        "LocomotionController:PathingPreferences": {
+            "preferredHeight": 1.2
+        },
+        "ShootingController:DefaultFiringPrefs": {
+            "controlAim": 1,
+            "continuousAim": 1,
+            "onlyFireWithinRangeMultiplier": 1.5
+        },
+        "AccuracyModsType": "/EE/Types/Npc/WeaponAimGraphs/NpcPerfectAccuracyMods",
+        "IsCoverUseEnabled": 0,
+        "TargetEvaluatorType": "VomvalystTargetEvaluator"
+    }
+}

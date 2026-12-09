@@ -1,0 +1,82 @@
+{
+    "parent": "SentientDolicholystAvatar",
+    "data": {
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    -0.025,
+                    -0.80000001,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HEAD",
+                "Type": "/Lotus/Fx/Enemies/Sentients/SentientSparkDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "SentientDoormanlystScriptTrigger",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ServerChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    1,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "SentientDoormanTeleportAction",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ScriptInstance": {
+            "Function": "DoormanlystAvatarScript",
+            "_exitMarkerInfo": "/Lotus/Types/Game/MarkerInfos/DoormanlystExitMarkerInfo"
+        },
+        "Faction": "TENNO",
+        "LocTag": "/Lotus/Language/Enemies/SentientDoormanlystName",
+        "InventoryControllerType": "SentientDoormanlystInventoryController"
+    }
+}

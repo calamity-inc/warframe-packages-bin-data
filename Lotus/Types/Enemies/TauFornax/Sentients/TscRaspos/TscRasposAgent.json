@@ -1,0 +1,80 @@
+{
+    "parent": "/EE/Types/Npc/NpcAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "TscRasposAvatar"
+        },
+        "NewAdditionalInventory": [
+            {
+                "item": "Weapons/TscRasposLastShotShotgun",
+                "forceEquip": 0,
+                "hand": "MAIN_HAND"
+            },
+            {
+                "item": "Weapons/TscRasposShotgun",
+                "forceEquip": 1,
+                "hand": "MAIN_HAND"
+            },
+            {
+                "item": "TscRasposSuit",
+                "forceEquip": 0,
+                "hand": "EXTRA2"
+            }
+        ],
+        "IgnoredByAiDirector": 1,
+        "NeverPauseByAiDirector": 1,
+        "AllowTeleportedByAiDirector": 0,
+        "SuicideOffNavAndHidden": 0,
+        "AggroController:AggroEntryVisible": {
+            "IncreaseTimeLength": 4,
+            "DecayTimeLength": 2
+        },
+        "BehaviorDatabase": [
+            "/EE/Types/Npc/Logic/LogicGraphAction"
+        ],
+        "LogicGraphAction": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "GraphRes": "TscRasposLogicGraph"
+        },
+        "CustomShootBehavior": "/EE/Types/Npc/ScriptedShootBehavior",
+        "LocomotionController:DynamicPathFollowerGround": {
+            "StopWhenTurningAngle": 120,
+            "MinReducedSpeed": 0.25
+        },
+        "LocomotionController:limitToNav": 1,
+        "LocomotionController:PathingPreferences": {
+            "coverBias": 3,
+            "maxHeight": 4,
+            "useAvoidance": 0
+        },
+        "ViewIdleFov": 360,
+        "IdleVerticalFov": 90,
+        "ViewIdleDistance": 200,
+        "ViewIdleFovSphereRadius": 100,
+        "ViewFov": 360,
+        "ViewDistance": 200,
+        "ViewAlertFovSphereRadius": 100,
+        "DarkVisionSensitivity": [
+            1,
+            1
+        ],
+        "TargetLostTime": 120,
+        "TargetLowHealthPercent": 0.30000001,
+        "SuperAlertDecayTime": 20,
+        "ReactionControllerType": "/Lotus/Types/Enemies/Grineer/GrineerReactionControllerImpl",
+        "PerceiverType": "/Lotus/Types/Enemies/Sentients/Troopers/SentientPerceiver",
+        "SightReactionProbability": 0.80000001,
+        "BaseHitChance": [
+            0.69999999,
+            1
+        ],
+        "CoverEvaluatorType": "/Lotus/Types/Enemies/Grineer/GrineerShotgunAdvancingCoverEvaluator",
+        "TargetEvaluatorType": "/Lotus/Types/Enemies/MeleeTargetEvaluator"
+    }
+}

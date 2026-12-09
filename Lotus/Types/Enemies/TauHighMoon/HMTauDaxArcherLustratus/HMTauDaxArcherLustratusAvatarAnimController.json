@@ -1,0 +1,74 @@
+{
+    "parent": "/Lotus/Types/Enemies/Tau/Dax/TauDaxArcherLustratus/TauDaxArcherLustratusAnimController",
+    "data": {
+        "ForceFeedbackEffectEvents": [],
+        "SurfaceSensitiveEffects": [
+            {
+                "AnimEventSymbols": [
+                    "StepL"
+                ],
+                "RaycasterBoneName": "GAME_L1_LEG4",
+                "HitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavySteps",
+                "OverridePostures": [
+                    {
+                        "Posture": "RUN",
+                        "OverrideHitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavyRun"
+                    },
+                    {
+                        "Posture": "WALLRUNNING_LEFT",
+                        "OverrideHitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavyRun"
+                    },
+                    {
+                        "Posture": "WALLRUNNING_RIGHT",
+                        "OverrideHitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavyRun"
+                    },
+                    {
+                        "Posture": "WALLRUNNING_UP",
+                        "OverrideHitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavyRun"
+                    }
+                ],
+                "ExclusiveFxDuration": 1,
+                "AnimTreeVarsToSet": [
+                    {
+                        "Type": "IV_FOOT_FALL",
+                        "Value": 0,
+                        "Style": "ATVU_NORMAL"
+                    }
+                ]
+            },
+            {
+                "AnimEventSymbols": [
+                    "StepR"
+                ],
+                "RaycasterBoneName": "GAME_R1_LEG4",
+                "HitEffect": "/Lotus/Sounds/Characters/FriendlyNPC/Footsteps/FriendlyNPCStepHitEffect",
+                "OverridePostures": [
+                    {
+                        "Posture": "RUN",
+                        "OverrideHitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavyRun"
+                    },
+                    {
+                        "Posture": "WALLRUNNING_LEFT",
+                        "OverrideHitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavyRun"
+                    },
+                    {
+                        "Posture": "WALLRUNNING_RIGHT",
+                        "OverrideHitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavyRun"
+                    },
+                    {
+                        "Posture": "WALLRUNNING_UP",
+                        "OverrideHitEffect": "/Lotus/Sounds/Enemies/TauPeritaMoon/Common/Foley/TauPeritaDaxHeavyRun"
+                    }
+                ],
+                "ExclusiveFxDuration": 1,
+                "AnimTreeVarsToSet": [
+                    {
+                        "Type": "IV_FOOT_FALL",
+                        "Value": 1,
+                        "Style": "ATVU_NORMAL"
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "parent": "TauFornaxTalkActionBase",
+    "data": {
+        "Tag": "LaryndeTalkAction",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Eidolon/TownNpcs/JobNpc.lua",
+            "Function": "JobNpc",
+            "_townSyndicate": "/Lotus/Syndicates/TauFornax/TauFornaxSyndicate",
+            "_townJobManifest": "/Lotus/Types/TauFornax/Jobs/TauCasinoJobManifest",
+            "_jobManifestTag": "Casino",
+            "_jobChurn": 15,
+            "_nokkoSteelpathRewards": [],
+            "_goalTagsSupported": [],
+            "_unlockJobBoardNodes": [],
+            "_leaveTownLoc": "",
+            "_inTown": 1,
+            "_allowContinuousJobs": 0,
+            "_uiLoopingSound": "",
+            "_uiOpenSound": "",
+            "_uiCloseSound": "",
+            "_heistJobs": [],
+            "_ruinsBountyType": "/Lotus/Types/Gameplay/InfestedMicroplanet/Jobs/RuinsBounty",
+            "_syndicateMovieRes": "/Lotus/Interface/ThemedSyndicates.swf",
+            "_doorPortalPortForwarderTag": "LaryndeToTunnelPortForwarder",
+            "_questJob": "",
+            "_minEnemyLevel": 0,
+            "_maxEnemyLevel": 0,
+            "_sharedHub": 0,
+            "_encounterSuccess": 1,
+            "_defaultLocTag": ""
+        },
+        "ActionText": "/Lotus/Language/TauMafia/BellaChromeName",
+        "CompleteScript": {
+            "_speakerName": "/Lotus/Language/TauMafia/BellaChromeName",
+            "_dialogTags": [],
+            "_onInitFunction": "OnCasinoVendorConversationStarted",
+            "_introTransFunction": "CasinoVendorIntroTransFunction",
+            "_onEndFunction": "OnLaryndeVendorConversationEnded",
+            "_exitTransFunction": "CasinoVendorExitTransFunction",
+            "_npcAvatarTag": "LaryndeNPC",
+            "_transmissionSet": "/Lotus/Sounds/Dialog/TauVendors/Larynde/LaryndeVendorTransmissionSet"
+        },
+        "HudIndicatorOffset": [
+            0,
+            0,
+            0
+        ],
+        "HudIndicatorRotationOffset": [
+            0,
+            0,
+            0
+        ],
+        "DialogueToPlay": "LaryndeVendor"
+    }
+}

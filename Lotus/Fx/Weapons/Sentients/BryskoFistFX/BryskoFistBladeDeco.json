@@ -1,0 +1,81 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "SentEntBryskoFistsBlade.fbx",
+        "OverrideMaterial": [
+            "BryskoFistBladeDecoMat"
+        ],
+        "MotionBlurred": 1,
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/AttachFX.lua",
+            "Function": "KillIfAttachedToIllusionAvatar",
+            "_typeToKill": "",
+            "_typesToKill": [],
+            "_typeToAttach": "",
+            "_attachToThis": "",
+            "_attachToArray": [],
+            "_isAttachedToThis": "",
+            "_isAttachedToThisArray": [],
+            "_attachPos": [
+                0,
+                0,
+                0
+            ],
+            "_attachRot": [
+                0,
+                0,
+                0
+            ],
+            "_delay": 0,
+            "_attachmentType": "",
+            "_isEnable": 1,
+            "_bone": "",
+            "_newMesh": "",
+            "_masterOnly": 1,
+            "_stopSpewing": 0,
+            "_destrySelfIfNotLocal": 0,
+            "_positionBoneOffset": 0,
+            "_positionBonelessOffset": 0,
+            "_beamAttachBones": [],
+            "_beamEndBones": []
+        },
+        "TestRotateMode": "TRM_AUTONOMOUS",
+        "TestRotateSpeed": [
+            0,
+            0,
+            0
+        ],
+        "ReplicaPositionNoise": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "ReplicaRotationNoise": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "CopyAnimStateToClone": 0,
+        "CloneWeaponAttachments": 0,
+        "RandomMaterialParameters": [
+            {
+                "Parameter": "CustomTime",
+                "RandomLow": [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "RandomHigh": [
+                    20,
+                    0,
+                    0,
+                    0
+                ]
+            }
+        ],
+        "ApplyColorCustomization": 1
+    }
+}

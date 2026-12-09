@@ -1,0 +1,105 @@
+{
+    "parent": "/Lotus/Types/Game/LotusWeaponCustomization",
+    "data": {
+        "PickUpText": "",
+        "Equipable": 0,
+        "PremiumPrice": 75,
+        "LocalizeTag": "/Lotus/Language/TauHighMoon/SumpDaxHammerName",
+        "LocalizeDescTag": "/Lotus/Language/TauHighMoon/SumpDaxHammerDesc",
+        "Icon": "/Lotus/Interface/Icons/StoreIcons/Weapons/MeleeWeapons/Skins/SumpDaxHammerSkin.png",
+        "ExcludeFromCodex": 0,
+        "AvailableOnPvp": 1,
+        "Weapon": "/Lotus/Weapons/Tenno/Melee/LotusHeavyHammer",
+        "THIRD_PERSON_Attachment": {
+            "ForceRemoveAutoChildren": 1,
+            "AppliesToWeaponAttachment": 1,
+            "UpdateWeaponAttachment": 1,
+            "AttachmentPosition": [
+                0,
+                0,
+                0
+            ],
+            "AttachmentRotation": [
+                0,
+                0,
+                0,
+                1
+            ]
+        },
+        "THIRD_PERSON_MeshOverride": "/Lotus/Weapons/Tenno/Melee/Hammer/DaxHammer/SumpDaxHammerSkin/SumpDaxHammer_skel.fbx",
+        "OverrideMeshScale": 1,
+        "UpgradeSkinOverride": "SumpDaxHammerWeaponSkin",
+        "ElementalAttachments": [
+            {
+                "AttachBone": "GAME_L1_OVAL1",
+                "EmitterMesh": "/Lotus/Weapons/Tenno/Melee/Hammer/DaxHammer/DaxHammerParticleEmit1.fbx",
+                "PointsMap": "/Lotus/Weapons/Tenno/Melee/Hammer/DaxHammer/DaxHammerParticleEmit1_p.png",
+                "EmissionScale": 1
+            },
+            {
+                "AttachBone": "GAME_R1_OVAL1",
+                "EmitterMesh": "/Lotus/Weapons/Tenno/Melee/Hammer/DaxHammer/DaxHammerParticleEmit2.fbx",
+                "PointsMap": "/Lotus/Weapons/Tenno/Melee/Hammer/DaxHammer/DaxHammerParticleEmit1_p.png",
+                "EmissionScale": 1
+            },
+            {
+                "AttachBone": "GAME_R1_OVAL2",
+                "EmitterMesh": "/Lotus/Weapons/Tenno/Melee/Hammer/DaxHammer/DaxHammerParticleEmit3.fbx",
+                "PointsMap": "/Lotus/Weapons/Tenno/Melee/Hammer/DaxHammer/DaxHammerParticleEmit3_p.png",
+                "EmissionScale": 1
+            },
+            {
+                "AttachBone": "GAME_L1_OVAL2",
+                "EmitterMesh": "/Lotus/Weapons/Tenno/Melee/Hammer/DaxHammer/DaxHammerParticleEmit4.fbx",
+                "PointsMap": "/Lotus/Weapons/Tenno/Melee/Hammer/DaxHammer/DaxHammerParticleEmit4_p.png",
+                "EmissionScale": 1
+            }
+        ],
+        "ApplyEnergyColor": 1,
+        "DefaultEnergyColor": [
+            207,
+            91,
+            14,
+            255
+        ],
+        "DefaultEnergyColor1": [
+            216,
+            88,
+            19,
+            255
+        ],
+        "DefaultCustomizationOverrides": {
+            "Neckwear": {
+                "MAIN_HAND": [
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            0,
+                            -0.185,
+                            0
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 1,
+                        "Scale": 1
+                    }
+                ]
+            }
+        }
+    }
+}

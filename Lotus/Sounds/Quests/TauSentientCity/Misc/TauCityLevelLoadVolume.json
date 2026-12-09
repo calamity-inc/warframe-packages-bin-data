@@ -1,0 +1,36 @@
+{
+    "parent": "/EE/Types/Engine/SoundSysVolume",
+    "data": {
+        "Tag": "SFXLevelLoadDucking",
+        "Enabled": 0,
+        "Radius": 12,
+        "SoundData": {
+            "mixEffectSetup": "MES_OVERRIDE",
+            "mixEffects": [
+                {
+                    "mixEffect": "SnapshotQuestLevelLoadDucking",
+                    "overrideDuckingEnvelope": 1,
+                    "duckingEnvelope": {
+                        "StartDelayTime": 0,
+                        "AttackTime": 0,
+                        "SustainTime": 0,
+                        "DecayTime": 4,
+                        "EarlyDecayTime": 0,
+                        "AttackCurve": {
+                            "Type": "FC_LINEAR",
+                            "K": -1.5
+                        },
+                        "ReleaseCurve": {
+                            "Type": "FC_LINEAR",
+                            "K": -1.5
+                        },
+                        "UseAmplitudeEnvelope": 0,
+                        "AmplitudeMultiplier": 1,
+                        "AmplitudeOffset": 0
+                    }
+                }
+            ],
+            "volumeBoundType": "VBT_REGION_BOUND"
+        }
+    }
+}

@@ -1,0 +1,171 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscEsoptrolystDashAbility.lua",
+            "Function": "ActivateAbility",
+            "_minTargetDistance": 8,
+            "_maxTargetDistance": 35,
+            "_maxDashDistance": 40,
+            "_dashDamageTriggerType": "/Lotus/Types/Enemies/Tau/Sentient/Esoptrolyst/EsoptrolystDashTrigger",
+            "_dashStartAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Turret/ChargeStart_anim.fbx",
+            "_dashLoopAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Turret/ChargeLoop_anim.fbx",
+            "_dashEndAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Turret/ChargeEnd_anim.fbx",
+            "_dashSpeed": 25,
+            "_chargeEndEvent": "ChargeEnd",
+            "_telegraphVfxLength": 3,
+            "_chargeTelegraphFX": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/EsoptrolystChargeTelegraphDeco",
+            "_chargeTelegraphRainFX": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/EsoptrolystChargeTelegraphRainFX",
+            "_stopDistance": 2,
+            "_castSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystDashCast",
+            "_dashStartSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystDashLeap",
+            "_dashLoopSoundSeq": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystDashLoopSeq",
+            "_dashEndSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystDashEnd",
+            "_barkStartSoundTag": "DashStartBark",
+            "_barkLeapSoundTag": "DashLeapBark",
+            "_attackFov": 40,
+            "_dashLookAhead": 4
+        },
+        "CooldownDuration": 10,
+        "ActivationXP": 0,
+        "EvaluateScript": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXJuggernautDashStep",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystDashStep",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "ParticleEvents": [
+            {
+                "EventName": "VFXChargeStart",
+                "CancelEventName": "ChargeEnd",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/EsoptrolystChargeFX",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "VFXImpactHandL",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/EsoptrolystDustImpactSmall",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_L1_HAND1END",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "VFXImpactHandR",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/EsoptrolystDustImpactSmall",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_R1_HAND1END",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    -0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "VFXImpactLegL",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/EsoptrolystDustImpactSmall",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_L1_LEG6",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "VFXImpactLegR",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/EsoptrolystDustImpactSmall",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_R1_LEG6",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            },
+            {
+                "EventName": "VFXAnticipation",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Tau/SentientCity/TscEsoptrolyst/TscEsoptrolystChargeAnticipationAttachedFX",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_R1_LEG6",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ]
+    }
+}

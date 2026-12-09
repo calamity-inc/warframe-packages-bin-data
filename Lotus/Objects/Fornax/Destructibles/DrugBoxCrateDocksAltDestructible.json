@@ -1,0 +1,17 @@
+{
+    "parent": "SentientCityDynamicDestructibleTemplate",
+    "data": {
+        "Mesh": "/Lotus/Objects/Fornax/Gameplay/SentientDrugCrate/FNXxSentientDrugCrateDocksAlt.fbx",
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "Tag": "Uncommon",
+        "ContactImpactEffect": "",
+        "ContactUseRelativeVelocity": 1,
+        "Health": 10000,
+        "DestructionDelay": 0.050000001,
+        "MasterCreateOnDestroy": {
+            "Type": "Spawners/DrugBoxCrateDocksAltDestructibleSpawner",
+            "Attach": 1
+        },
+        "TrackDamage": 1
+    }
+}

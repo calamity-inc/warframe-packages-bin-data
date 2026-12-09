@@ -1,0 +1,57 @@
+{
+    "parent": "/Lotus/Types/Game/LongGunCosmeticEnhancer",
+    "data": {
+        "Rarity": "RARE",
+        "LocalizeTag": "/Lotus/Language/Arcanes/ShotgunCrossBuffWeakpoint",
+        "LocalizeDescTag": "",
+        "StatusDescTag": "/Lotus/Language/Buffs/ShotgunCrossBuffHudWeakpointDesc",
+        "Icon": "/Lotus/Interface/Graphics/PH.png",
+        "ExcludeFromCodex": 0,
+        "ApplyUpgradesByDefault": 0,
+        "FusionLimit": "QA_HIGH",
+        "ItemCompatibility": "/Lotus/Weapons/Tenno/LotusLongGun",
+        "Script": {
+            "Script": "UpgradeOnMultiHitThreshold.lua",
+            "Function": "ApplyUpgrade",
+            "_upgradeType": "WEAPON_DAMAGE_WEAKPOINT",
+            "_operationType": "ADD",
+            "_baseValue": 2,
+            "_rankValue": 0,
+            "_isPercent": 0,
+            "_duration": 4,
+            "_thresholdByRank": [
+                8,
+                7,
+                6,
+                5,
+                4,
+                3
+            ]
+        },
+        "EnhancementTag": "/Lotus/Language/Arcanes/ShotgunCrossBuffWeakpointDesc",
+        "EnhancementTagLocScript": {
+            "Script": "UpgradeOnMultiHitThreshold.lua",
+            "Function": "GetDescriptionInfo",
+            "_upgradeType": "WEAPON_DAMAGE_WEAKPOINT",
+            "_operationType": "STACKING_MULTIPLY",
+            "_baseValue": 2,
+            "_rankValue": 0,
+            "_isPercent": 1,
+            "_duration": 666,
+            "_thresholdByRank": [
+                8,
+                7,
+                6,
+                5,
+                4,
+                3
+            ]
+        },
+        "UpgradeChance": 1,
+        "ConditionalUpgrades": [
+            "OnShotgunMultiTorsoConditionRanked"
+        ],
+        "ConditionTag": "/Lotus/Language/Upgrades/OnHitCondition_Description",
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/ArcaneBuffs/ShotgunCrossBodyshotBuff.png"
+    }
+}

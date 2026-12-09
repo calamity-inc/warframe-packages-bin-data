@@ -1,0 +1,89 @@
+{
+    "parent": "/Lotus/Characters/Wildlife/Catbrow/InfestedKavats/Cloth/InfestedKavatsTailSkeletalCloth",
+    "data": {
+        "Mesh": "DaxHorseHelmetCloth_skel.fbx",
+        "Attached": 1,
+        "DeadParentInheritanceRule": "COPY",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/MaterialFade.lua",
+            "Function": "DissolveFade",
+            "_OriginalValue": 1,
+            "_NewValue": 0,
+            "_OriginalValueB": 0,
+            "_NewValueB": 0,
+            "_OriginalValueC": 0,
+            "_NewValueC": 0,
+            "_OriginalValueD": 0,
+            "_NewValueD": 0,
+            "_TimeLength": 0.5,
+            "_OriginalScale": 0.1,
+            "_NewScale": 1,
+            "_Peak": 0.5,
+            "_PeakEnd": 0.80000001,
+            "_PeakValue": 1,
+            "_ValleyValue": 0,
+            "_ValleyEndValue": 0,
+            "_Param": "",
+            "_TargetDeco": [],
+            "_Delay": -1,
+            "_OriginalValueTwo": 1,
+            "_NewValueTwo": 2,
+            "_ParamTwo": "",
+            "_destroyAtEnd": 0,
+            "_showAtStart": 0,
+            "_hideAtEnd": 0,
+            "_meshScaleValley": 0.1,
+            "_meshScalePeak": 1,
+            "_applyEnergyColor": 0,
+            "_energyColorParam": "TintColor",
+            "_getParentFirst": 0,
+            "_applyToParent": 0,
+            "_applyToChildren": 0,
+            "_checkInstigator": 0,
+            "_instigatorDuration": [
+                0,
+                0
+            ],
+            "_instigatorPower": 1,
+            "_isMeleeWeapon": 0,
+            "_isWeapon": 0,
+            "_alphaMult": 1,
+            "_getCastingSpeed": 0,
+            "_gcsGetCreator": 0,
+            "_applyLowHigh": 1,
+            "_scaleForExplosionMod": 0,
+            "_isArchwing": 0,
+            "_powScale": 0,
+            "_invertPowScale": 0,
+            "_powerAmount": 3,
+            "_isRandomMeshScale": 0,
+            "_checkKilled": 0,
+            "_materialSlot": -1,
+            "_ditherDissolve": 0,
+            "_invulnerableFade": 0,
+            "_lifeSpanInheritsProjectileEmbedTime": 0,
+            "_childType": ""
+        },
+        "ReplicaRunScriptInstance": 1,
+        "DebugVis": "CV_JOINTS",
+        "CollisionDebugVis": "CDV_ALL",
+        "ControlData": "DaxHorseHelmetClothData",
+        "Collision": "/Lotus/Characters/Wildlife/Ersatz/Cloth/ErsatzSimCollision",
+        "Attribs": {
+            "dampeningRange": [
+                0.059999999,
+                0.1
+            ],
+            "distConstraintRange": [
+                0,
+                3
+            ],
+            "reduceStretchExponent": 1,
+            "shearingStiffness": 0.2
+        },
+        "DefaultBoneConfig": {
+            "distContraint": 0.5
+        },
+        "ZoneWindScale": 1
+    }
+}

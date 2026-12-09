@@ -1,0 +1,67 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "UseLightProbes": 1,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            1,
+            1.25
+        ],
+        "Size": [
+            1,
+            1.5
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.125,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.85000002,
+                    "Value": 0
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ]
+        },
+        "InitialCount": [
+            5,
+            10
+        ],
+        "BurstCount": [
+            5,
+            10
+        ],
+        "MaxParticlesInSystem": 500,
+        "Shape": "SH_MESH",
+        "Material": "/Lotus/Objects/Tau/SentientMoon/Materials/Natural/Vegetation/STMxLiquidMetalLotusBloomCard",
+        "RandOrientation": 1,
+        "MeshFullRotation": 1,
+        "ParticleMeshes": [
+            "/Lotus/Objects/Tau/SentientMoon/Natural/Foliage/STMxLiquidMetalLotusBloomCardTop.fbx",
+            "/Lotus/Objects/Tau/SentientMoon/Natural/Foliage/STMxLiquidMetalLotusBloomCardSide.fbx"
+        ],
+        "AllowDeferredMeshParticles": 1,
+        "Spin": [
+            -1,
+            1
+        ],
+        "Nozzle": "SPHERE",
+        "Speed": [
+            7,
+            14
+        ],
+        "Mass": [
+            1,
+            1
+        ]
+    }
+}

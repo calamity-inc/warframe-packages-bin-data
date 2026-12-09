@@ -1,0 +1,75 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscEsoptrolystFourfoldInvocationAbility.lua",
+            "Function": "ActivateAbility",
+            "_castAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Mage/Ability2Throws_anim.fbx",
+            "_projectileType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/WaveProjectileFourFoldInvocation",
+            "_startAbilityVariable": "FourfoldInvocation",
+            "_endAbilityVariable": "FourfoldInvocationEnd",
+            "_minRange": 5,
+            "_maxRange": 35,
+            "_delayedBy": 0.2,
+            "_maxFacingAngle": 80,
+            "_launchSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystInvocationLaunch",
+            "_animationEvents": [
+                "ThrowProjectile1",
+                "ThrowProjectile2",
+                "ThrowProjectile3",
+                "ThrowProjectile4"
+            ],
+            "_launchBones": [
+                "GAME_R1_WEAPON1",
+                "GAME_L1_WEAPON1",
+                "GAME_R1_WEAPON2",
+                "GAME_L1_WEAPON2"
+            ]
+        },
+        "SecondaryScripts": [
+            {
+                "tag": "MaintainInvocation",
+                "executionMode": "EM_ALL",
+                "inheritPrimary": 0,
+                "functionName": "MaintainInvocation",
+                "scriptInstance": {
+                    "Script": "TscEsoptrolystFourfoldInvocationAbility.lua",
+                    "Function": "MaintainInvocation",
+                    "_castAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Mage/Ability2Throws_anim.fbx",
+                    "_projectileType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/WaveProjectileFourFoldInvocation",
+                    "_startAbilityVariable": "FourfoldInvocation",
+                    "_endAbilityVariable": "FourfoldInvocationEnd",
+                    "_minRange": 5,
+                    "_maxRange": 35,
+                    "_delayedBy": 0.2,
+                    "_maxFacingAngle": 80,
+                    "_launchSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystInvocationLaunch",
+                    "_animationEvents": [
+                        "ThrowProjectile1",
+                        "ThrowProjectile2",
+                        "ThrowProjectile3",
+                        "ThrowProjectile4"
+                    ],
+                    "_launchBones": [
+                        "GAME_R1_WEAPON1",
+                        "GAME_L1_WEAPON1",
+                        "GAME_R1_WEAPON2",
+                        "GAME_L1_WEAPON2"
+                    ]
+                }
+            }
+        ],
+        "ActivationXP": 0,
+        "EvaluateScript": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXJuggernautInvocatonPreSwing",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystInvocationSwing",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
+    }
+}

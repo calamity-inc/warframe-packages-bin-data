@@ -1,0 +1,31 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "UniquePowerIdentifier": "ALKONOST_TELEPORT_SHOT",
+        "Script": {
+            "Script": "TscAlkonostRainTeleportAbility.lua",
+            "Function": "ActivateAbility",
+            "_minTeleportDist": 8,
+            "_maxTeleportDist": 25,
+            "_minDistFromTarget": 6,
+            "_maxDistFromTarget": 20,
+            "_maxTargetDistance": 32,
+            "_blinkOutAnim": "/Lotus/Animations/Amalgam/Override/TeleportStart_anim.fbx",
+            "_atkAnim": "/Lotus/Animations/Amalgam/Override/QuickFiring_anim.fbx",
+            "_blinkInAnim": "/Lotus/Animations/Amalgam/Override/TeleportEnd_anim.fbx",
+            "_projectilesToShoot": 5,
+            "_projectileRes": "/Lotus/Weapons/TauFornax/Sentients/TscAlkonostWeaponProjectile",
+            "_delayBetweenShots": 0.69999999,
+            "_blinkOutFX": "/Lotus/Fx/Enemies/Zombies/1999Undazoa/UndazoaBlinkOutFX",
+            "_blinkInFX": "/Lotus/Fx/Enemies/Zombies/1999Undazoa/UndazoaBlinkInFX",
+            "_teleportBeamType": "/Lotus/Fx/Enemies/Zombies/1999Undazoa/UndazoaBlinkBeamB",
+            "_evaluateActivationDistance": 30,
+            "_projectileFireSound": "/Lotus/Sounds/Enemies/TauCitySentients/Alkonost/Abilities/TscAlkonostProjectileFire",
+            "_teleportStartSound": "/Lotus/Sounds/Enemies/TauCitySentients/Alkonost/Abilities/TscAlkonostRainTeleportEnter",
+            "_teleportEndSound": "/Lotus/Sounds/Enemies/TauCitySentients/Alkonost/Abilities/TscAlkonostRainTeleportExit"
+        },
+        "CooldownDuration": 8,
+        "EnergyRequiredToActivate": 0,
+        "EvaluateScript": 0
+    }
+}

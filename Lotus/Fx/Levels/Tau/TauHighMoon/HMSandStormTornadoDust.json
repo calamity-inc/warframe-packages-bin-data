@@ -1,0 +1,95 @@
+{
+    "parent": "/Lotus/Types/Game/LotusParticleSys",
+    "data": {
+        "UseLightProbes": 1,
+        "MaterialParams": [
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 1.25
+            },
+            {
+                "name": "LightingAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 1
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 1
+            }
+        ],
+        "CompositedEffect": 1,
+        "IgnoreParentScale": 1,
+        "DetailLevel": "PQ_MEDIUM",
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "AlwaysRespectParentVisibility": 1,
+        "Life": [
+            0.80000001,
+            1.4
+        ],
+        "Size": [
+            1.5,
+            2
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 1,
+                    "Value": 2
+                }
+            ]
+        },
+        "SpewCount": [
+            64,
+            64
+        ],
+        "Material": "/Lotus/Fx/Levels/Grineer/Settlement/BlowingSandGrainy",
+        "AnimateTiles": 1,
+        "AnimateRate": 2,
+        "ColorMin": [
+            165,
+            153,
+            132,
+            120
+        ],
+        "ColorMax": [
+            144,
+            136,
+            125,
+            180
+        ],
+        "RandOrientation": 1,
+        "FadeInOut": [
+            0.40000001,
+            0.40000001
+        ],
+        "EyeFadeDist": 1.5,
+        "Nozzle": "MESH",
+        "UseRootForParent": 0,
+        "NozzleMesh": "HMSandStormTornadoFXMeshA.fbx",
+        "NozzleMeshScale": [
+            0.25,
+            0.25,
+            0.25
+        ],
+        "NozzleDev": 1,
+        "Speed": [
+            0,
+            2
+        ],
+        "Drag": 5,
+        "Mass": [
+            -0.30000001,
+            0.80000001
+        ]
+    }
+}

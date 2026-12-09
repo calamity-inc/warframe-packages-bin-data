@@ -1,0 +1,95 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/Weapons/Ballistic/PistolShell.fbx",
+        "OverrideMaterial": [
+            "/EE/Materials/Hidden"
+        ],
+        "NearCullDistance": 0.5,
+        "CullDissolveRatio": 0.80000001,
+        "DissolveOverride": "/Lotus/Fx/Common/Noise_n.png",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0.2,
+                    0.69999999
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Tenno/Koumei/KoumeiDeluxe/KoumeiDeluxeOmamori/KoumeiDeluxeOmamoriDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 0.60000002
+            }
+        ],
+        "TestRotateSpeed": [
+            -10,
+            0,
+            0
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "",
+                "Slot": -1,
+                "TimeLength": 0.15000001,
+                "Multiplier": 1,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "TriggeredMaterialFade": [
+            {
+                "Parameter": "",
+                "Slot": -1,
+                "TimeLength": 0.5,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "TriggeredFadeChild": {
+            "LocalPosition": [
+                0,
+                0,
+                0.69999999
+            ],
+            "Type": "BlockDecoDestroy"
+        },
+        "ApplyColorCustomization": 1,
+        "InheritCreatorColors": 1
+    }
+}

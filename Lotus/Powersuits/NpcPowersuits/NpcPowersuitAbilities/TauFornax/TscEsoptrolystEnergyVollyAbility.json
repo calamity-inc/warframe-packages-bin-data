@@ -1,0 +1,68 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscEsoptrolystEnergyVollyAbility.lua",
+            "Function": "ActivateAbility",
+            "_castAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/Mage/VollyEnergy_anim.fbx",
+            "_projectileType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/TscBloomEnergyProjectile",
+            "_launchBone": "GAME_C1_HEAD2",
+            "_launchOffset": [
+                0,
+                0,
+                0
+            ],
+            "_minRange": 5,
+            "_maxRange": 45,
+            "_maxFacingAngle": 60,
+            "_launchDirections": [
+                [
+                    -0.60000002,
+                    1,
+                    0.34999999
+                ],
+                [
+                    0,
+                    1,
+                    0.5
+                ],
+                [
+                    0.60000002,
+                    1,
+                    0.34999999
+                ]
+            ],
+            "_trackingProjectileVelocity": 9,
+            "_trackingProjectileAcceleration": 0,
+            "_trackingProjectileLifetime": 8,
+            "_unguidedFlightTime": 0.30000001,
+            "_homingDuration": 1.5,
+            "_projectileRaiseHeight": 3,
+            "_projectileHoldTimeout": 30,
+            "_projectileSpawnOffsets": [
+                [
+                    -2,
+                    -2,
+                    2.5
+                ],
+                [
+                    0,
+                    -2,
+                    2.5
+                ],
+                [
+                    2,
+                    -2,
+                    2.5
+                ]
+            ],
+            "_castTelegraphSeq": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystVolleyCastSeq",
+            "_launchSeq": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystVolleyLaunchSeq",
+            "_projectileLoopSeq": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Abilities/TscEsoptrolystVolleyProjectileLoopSeq",
+            "_barkSoundTag": "VolleyBark"
+        },
+        "CooldownDuration": 3,
+        "ActivationXP": 0,
+        "EvaluateScript": 0
+    }
+}

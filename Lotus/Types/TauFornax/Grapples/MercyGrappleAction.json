@@ -1,0 +1,70 @@
+{
+    "parent": "/Lotus/Types/Gameplay/Tau/GrappleAction",
+    "data": {
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "MercyGrappleLookTrigger",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "Enabled": 0,
+        "CompleteScript": {
+            "Script": "LaunchActionClone.lua",
+            "_beamType": "/Lotus/Fx/Enemies/Tau/SentientCity/TscGrappleBeam",
+            "_grappleEndAnim": "/Lotus/Animations/Sentient/Aerolyst/GrappleFinisher/TennoGrappleHold_anim.fbx",
+            "_grappleClimbControllerType": "MercyGrappleActionClimbController",
+            "_leapAnim": "/Lotus/Animations/Sentient/Aerolyst/GrappleFinisher/TennoGrappleKick_anim.fbx",
+            "_leapEvent": "KickImpact",
+            "_parazonImpactFx": "/Lotus/Fx/Enemies/Tau/SentientCity/TscGrappleImpactBurst",
+            "_parazonImpactAttachBone": "GAME_C1_SPINE1",
+            "_pullInAttachFx": "/Lotus/Fx/Enemies/Tau/SentientCity/TscGrapplePullInAttachFX",
+            "_leapAttachFx": "",
+            "_cameraColorCorrection": "",
+            "_killAttachRootAvatar": 1,
+            "_leapForward": 0,
+            "_minimumPushVelocity2D": 10,
+            "_overridePushVelocityDecelerationScaler": 1.4,
+            "_targetDisplacementWeight": 0.40000001,
+            "_maxTargetDisplacement": 0,
+            "_earlyStartEndAnimDist": 0,
+            "_isMercy": 1,
+            "_mercyCountsTowardsMetaprogression": 1,
+            "_mercyFinisherType": "/Lotus/Weapons/Tenno/HackingDevices/TscAerialFinisher",
+            "_doThrow": 1,
+            "_throwProjectileType": "MercyGrappleAerolystCorpseProjectile",
+            "_throwBone": "GAME_C1_ROOT",
+            "_throwDeco": "MercyGrappleAerolystDeco",
+            "_throwDecoOffset": [
+                0,
+                -0.25,
+                0
+            ],
+            "_throwAvatarType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscAerolyst/TscAerolystAvatar",
+            "_startSound": "/Lotus/Sounds/Enemies/TauCitySentients/Common/TscParazonMercyGrappleStart",
+            "_leapSound": "/Lotus/Sounds/Enemies/TauCitySentients/Common/TscParazonMercyGrappleLeap",
+            "_frameImpactSound": "/Lotus/Sounds/Enemies/TauCitySentients/Common/TscParazonMercyGrappleImpact",
+            "_jumpSound": "/Lotus/Sounds/Enemies/TauCitySentients/Common/TscParazonMercyGrappleJump",
+            "_bonusAmmoTime": 0
+        },
+        "ShowInAlternateHud": 0,
+        "AlwaysAllowTeleport": 1
+    }
+}

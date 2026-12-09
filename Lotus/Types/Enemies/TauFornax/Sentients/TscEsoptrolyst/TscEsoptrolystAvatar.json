@@ -1,0 +1,287 @@
+{
+    "parent": "/Lotus/Types/Game/LotusNpcAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Mafia/Juggernaut/Juggernaut_skel.fbx",
+        "MeshScale": 0.44999999,
+        "RootMotionChannel": "GAME_C1_ROOT",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE2",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientSparkDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 10
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Fx/SpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE1",
+                "Type": "TscEsoptrolystEnemyMarkerInfo",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "EsoptrolystWalk",
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/Enemies/TauSentientCityEnemiesUtil.lua",
+            "Function": "EsoptrolystMonitor",
+            "_rainCheckDelay": 1,
+            "_rainNetVarName": "IsRaining",
+            "_netVarValue": 1,
+            "_rainEnemyEnhacement": "/Lotus/Types/Enemies/TauFornax/Sentients/SentientFornaxRainEnhancement",
+            "_zoneAttribsRainCovered": "/Lotus/Levels/TauFornax/Templates/TauFornaxInteriorZoneAttribs",
+            "_normalSoundState": "",
+            "_isRainingSoundState": "",
+            "_rainEnrageSound": "",
+            "_rainHeatMeleeWeapon": "",
+            "_decoAgentType": "",
+            "_rainEnrageAnimation": "",
+            "_rainEnrageVFX": "",
+            "_enrageAnimEventToWaitFor": "",
+            "_rainEnrageDowntime": 3,
+            "_needTriggeredAnimation": 1,
+            "_rainActiveDelay": [
+                0,
+                4
+            ],
+            "_recastRainCheck": 1,
+            "_decoSleepAnim": "",
+            "_decoSpawnAnim": "",
+            "_animEventToWaitFor": "",
+            "_spawnOffset": [
+                0,
+                0.050000001,
+                0
+            ],
+            "_needTrigger": 1,
+            "_triggerSearchRange": 10,
+            "_rainFaction": "RainMad",
+            "_abilityType": "",
+            "_abilityCooldownDelay": 0,
+            "_summulystRainRightWeapon": "",
+            "_summulystRainLeftWeapon": "",
+            "_esoptrolystSpawnAnim": "/Lotus/Animations/Tau/Sentients/Juggernaut/CharLocomotion/Entry_anim.fbx",
+            "_esoptrolystSpawnSound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/TscEsoptrolystSpawnLanding",
+            "_esoptrolystCrashTrailType": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientDropTrail",
+            "_esoptrolystCrashFxType": "TscEsoptrolystStompAbilityFX",
+            "_esoptrolystCrashAnimEvent": "EsoptrolystLand",
+            "_esoptrolystHealLoopSeq": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/TscEsoptrolystInvulnerableHealingLoopSeq",
+            "_useBossBar": 1
+        },
+        "ReplicaRunScriptInstance": 1,
+        "EyeOffset": [
+            0,
+            4,
+            2
+        ],
+        "HeadBone": "GAME_C1_HEAD1",
+        "HeadRotation": [
+            0,
+            90,
+            0
+        ],
+        "CrouchOffset": [
+            0,
+            1.1,
+            0
+        ],
+        "InputFilter": "/EE/Types/Input/HaydenInputFilter",
+        "Faction": "TauSentient",
+        "LocTag": "/Lotus/Language/TauMafia/TscEsoptrolystName",
+        "ShortDesc": "/Lotus/Language/TauMafia/TscEsoptrolystDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/EsoptrolystA.png",
+        "MaxHealth": 10000,
+        "DropTable": "/Lotus/Types/DropTables/EsoptrolystDropTable",
+        "AgentControllerType": "/Lotus/Types/Enemies/Sentients/Troopers/SentientTrooperAgentController",
+        "AnimControllerType": "TscEsoptrolystAnimTreeController",
+        "CameraControllerType": "/EE/Types/DefaultAvatar/DefaultCamera",
+        "WallSlideControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerWallSlideController",
+        "DamageControllerType": "TscEsoptrolystScaledADamageController",
+        "InputControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerInputController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Sentients/SentientBaseInventory",
+        "MotionControllerType": "/Lotus/Types/Enemies/Sentients/Clotholyst/SentientClotholysttMotionController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                7,
+                0
+            ],
+            "Type": "HitProxies/TscEsoptrolystFullbody"
+        },
+        "OnDeathScript": {
+            "Script": "/Lotus/Types/Enemies/TauSentientCityEnemiesUtil.lua",
+            "Function": "BroadcastEsoptrolystDeath",
+            "_rainCheckDelay": 1,
+            "_rainNetVarName": "IsRaining",
+            "_netVarValue": 1,
+            "_rainEnemyEnhacement": "/Lotus/Types/Enemies/TauFornax/Sentients/SentientFornaxRainEnhancement",
+            "_zoneAttribsRainCovered": "/Lotus/Levels/TauFornax/Templates/TauFornaxInteriorZoneAttribs",
+            "_normalSoundState": "",
+            "_isRainingSoundState": "",
+            "_rainEnrageSound": "",
+            "_rainHeatMeleeWeapon": "",
+            "_decoAgentType": "",
+            "_rainEnrageAnimation": "",
+            "_rainEnrageVFX": "",
+            "_enrageAnimEventToWaitFor": "",
+            "_rainEnrageDowntime": 3,
+            "_needTriggeredAnimation": 1,
+            "_rainActiveDelay": [
+                0,
+                4
+            ],
+            "_recastRainCheck": 1,
+            "_decoSleepAnim": "",
+            "_decoSpawnAnim": "",
+            "_animEventToWaitFor": "",
+            "_spawnOffset": [
+                0,
+                0.050000001,
+                0
+            ],
+            "_needTrigger": 1,
+            "_triggerSearchRange": 10,
+            "_rainFaction": "",
+            "_abilityType": "",
+            "_abilityCooldownDelay": 0,
+            "_summulystRainRightWeapon": "",
+            "_summulystRainLeftWeapon": "",
+            "_esoptrolystSpawnAnim": "",
+            "_esoptrolystSpawnSound": "",
+            "_esoptrolystCrashTrailType": "",
+            "_esoptrolystCrashFxType": "",
+            "_esoptrolystCrashAnimEvent": "",
+            "_esoptrolystHealLoopSeq": "",
+            "_useBossBar": 0
+        },
+        "FacialMorphScript": {
+            "Script": "/Lotus/Scripts/NPC/FacialMorph.lua",
+            "Function": "OnMorphChangeRequested",
+            "_autoRemovePainMorph": 1
+        },
+        "FacialMorphHeadAttachmentType": "/Lotus/Characters/Grineer/Marine/GrineerHeadMorphsDeco",
+        "MorphName:ALERT": "Morphs.Alert",
+        "MorphName:RAGE": "Morphs.Rage",
+        "MorphName:FEAR": "Morphs.Fear",
+        "MorphName:DEAD": "Morphs.Dead",
+        "MorphName:SMUG": "Morphs.Smug",
+        "MorphName:PAIN": "Morphs.Pain",
+        "SoundEvents": [
+            {
+                "EventName": "SFXJuggernautDeathKneel",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Foley/TscEsoptrolystDeathFallKneel",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXJuggernautDeathServo",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Foley/TscEsoptrolystDeathServo",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXJuggernautDeathBodyfall",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Foley/TscEsoptrolystDeathBodyfall",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXJuggernautJump",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Foley/TscEsoptrolystJump",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXJuggernautServo",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Foley/TscEsoptrolystServo",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXJuggernautHandPlant",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Esoptrolyst/Foley/TscEsoptrolystHandPlant",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "KillXPReward": 750,
+        "AiDirEncounterScore": 150,
+        "DynamicUIName": 1,
+        "UINameAttachOffset": [
+            0,
+            2,
+            0
+        ],
+        "CodexSecret": 1,
+        "ExcludedFromCodex": 1,
+        "PartialFrozenWarmUpRate": 0.60000002,
+        "AbilityResistanceData": "/Lotus/Types/Game/LotusAbilityResistanceDatas/AbilityResistanceDataBoss",
+        "FactionResistanceKeyword": "RK_TAU_SENTIENT_FACTION",
+        "DisarmAction": "DA_DAMAGE_ONLY",
+        "SoundStateContainer": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscEsoptrolyst/TscEsoptrolystSoundStateContainer",
+        "StateSound": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscEsoptrolyst/TscEsoptrolystRainMaster"
+    }
+}

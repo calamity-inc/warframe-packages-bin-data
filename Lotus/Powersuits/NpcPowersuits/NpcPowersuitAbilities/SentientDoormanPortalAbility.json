@@ -1,0 +1,37 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "LocalizeTag": "[HC] Dolicholyst Doorman Portal Ability",
+        "LocalizeDescTag": "[HC] Dolicholyst Doorman Portal Ability Desc",
+        "Icon": "/Lotus/Interface/Icons/Abilities/EmberFireBall.png",
+        "Script": {
+            "Script": "SentientPortalAbility.lua",
+            "Function": "ActivateDoormanPortalAbility",
+            "_portalDecoType": "/Lotus/Fx/Enemies/Tau/Summulyst/SummulystDoormanPortal",
+            "_portalOpenAnim": "/Lotus/Animations/Sentient/Dolicholyst/IdleToGateOpen_anim.fbx",
+            "_portalBlockingAnim": "/Lotus/Animations/Sentient/Dolicholyst/GateOpen_anim.fbx",
+            "_portalSound": "",
+            "_agentMax": [
+                3,
+                4,
+                5,
+                6
+            ],
+            "_agentMaxAtOnce": 3,
+            "_abilityMaxTime": 12,
+            "_spawnDelay": 2,
+            "_summonAgentMax": 6,
+            "_agentList": [],
+            "_spawnAnim": "/Lotus/Animations/Sentient/Trooper/SpawnFromDoli01_anim.fbx",
+            "_animEndEvent": "animEndEvent",
+            "_portalMaterial": "",
+            "_attachEffects": "",
+            "_isDoormanPortal": 1
+        },
+        "CooldownDuration": 20,
+        "EnergyRequiredToActivate": 0,
+        "ActivationXP": 0,
+        "Blocking": 0,
+        "EvaluateScript": 0
+    }
+}

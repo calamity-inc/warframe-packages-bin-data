@@ -1,0 +1,101 @@
+{
+    "parent": "/Lotus/Types/Vehicles/Motorcycle/MotorcycleInputController",
+    "data": {
+        "AllowDuringRunCodes": [
+            "ACTION",
+            "AIM_WEAPON",
+            "ATTACK",
+            "CROUCH",
+            "HOLD_CROUCH",
+            "JUMP",
+            "MELEE",
+            "MELEE_ACTION",
+            "MELEE_SWING",
+            "NEXT_INV",
+            "NEXT_INV_ALT",
+            "PICKUP",
+            "PICKUP_ALTERNATE",
+            "PREV_INV",
+            "PRE_ATTACK",
+            "PRE_CROUCH",
+            "RELOAD",
+            "RELOAD_ALTERNATE",
+            "SHOW_LEVEL_MAP",
+            "SWITCH_GUN",
+            "UBER_ATTACK"
+        ],
+        "EnableJump": 0,
+        "EnableMelee": 0,
+        "DemuxInputs": [
+            {
+                "InputCode": "PRE_RUN",
+                "TapInputCodes": [
+                    "ACTION"
+                ],
+                "HoldInputs": [
+                    {
+                        "inputCode": "ACTION",
+                        "inverted": 0
+                    }
+                ],
+                "BypassTapInputCodes": [],
+                "RequiredHoldTime": 0.2,
+                "SendHoldImmediately": 1,
+                "RunStopsInput": 0,
+                "NotifyHud": 1,
+                "ForceHoldWhenDirectionless": 0
+            },
+            {
+                "InputCode": "SWITCH_GUN",
+                "TapInputCodes": [
+                    "NEXT_INV_ALT"
+                ],
+                "HoldInputs": [
+                    {
+                        "inputCode": "PREV_INV",
+                        "inverted": 0
+                    }
+                ],
+                "BypassTapInputCodes": [],
+                "RequiredHoldTime": 0.2,
+                "SendHoldImmediately": 0,
+                "RunStopsInput": 1,
+                "NotifyHud": 0,
+                "ForceHoldWhenDirectionless": 0
+            },
+            {
+                "InputCode": "NEXT_INV",
+                "TapInputCodes": [
+                    "NEXT_INV_ALT"
+                ],
+                "HoldInputs": [
+                    {
+                        "inputCode": "PREV_INV",
+                        "inverted": 0
+                    }
+                ],
+                "BypassTapInputCodes": [],
+                "RequiredHoldTime": 0.2,
+                "SendHoldImmediately": 0,
+                "RunStopsInput": 1,
+                "NotifyHud": 0,
+                "ForceHoldWhenDirectionless": 0
+            },
+            {
+                "InputCode": "ACCEL_X",
+                "TapInputCodes": [],
+                "HoldInputs": [],
+                "BypassTapInputCodes": [],
+                "RequiredHoldTime": 1,
+                "SendHoldImmediately": 1,
+                "RunStopsInput": 1,
+                "NotifyHud": 0,
+                "ForceHoldWhenDirectionless": 0
+            }
+        ],
+        "DismountCodes": [],
+        "InstantDismountCodes": [],
+        "RedirectGearInputs": 0,
+        "PowerMenuInputFilter": ""
+    }
+}

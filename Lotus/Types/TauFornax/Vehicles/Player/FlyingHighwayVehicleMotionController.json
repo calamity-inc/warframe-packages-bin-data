@@ -1,0 +1,85 @@
+{
+    "parent": "/Lotus/Types/Game/HighwayVehicleMotionController",
+    "data": {
+        "OnlyYawRotation": 0,
+        "MotionType": "HMT_FLYING",
+        "Speed": 55,
+        "SteeringAcceleration": 5,
+        "SteeringSpeed": 20,
+        "RotationSpeed": [
+            45,
+            45,
+            0
+        ],
+        "PitchBankSpeed": [
+            2.5,
+            0,
+            2.5
+        ],
+        "MaxSteeringBank": 40,
+        "HitReactSteerScale": 1.5,
+        "MaxDistanceFromCenter": [
+            17,
+            14
+        ],
+        "SplineOffsetCorrectionAmount": 1,
+        "BoostTime": 0.30000001,
+        "PerceivedBoostTime": 0.40000001,
+        "ConsecutiveBoostTime": 0.30000001,
+        "BoostGateTime": 0.60000002,
+        "BoostAmount": [
+            3.5,
+            3.5
+        ],
+        "OnContactNotifyScript": {
+            "Script": "/Lotus/Types/Vehicles/Highway/HighwayVehicle.lua",
+            "Function": "OnCollision",
+            "_focusEntity": "",
+            "_slideFocusEndEntity": "",
+            "_slideStartTime": 0,
+            "_slideEndTime": 1,
+            "_focusDuration": 3,
+            "_cameraRotationSpeedMult": 0.1,
+            "_focusViewOffset": 8,
+            "_viewOffsetTime": 1,
+            "_easeInTime": 1,
+            "_easeOutTime": 1,
+            "_activeEffect": "",
+            "_collisionEffect": "",
+            "_collisionFlashProj": "",
+            "_vacuumUpgradeSym": "HighwayVacuumUpgrade",
+            "_vaccumRange": 1.5,
+            "_abilityCooldownReductionPerKill": 3
+        },
+        "SweepIgnoreTypes": [
+            "/EE/Types/Physics/FullBody",
+            "/EE/Types/Engine/SimpleBlockingVolume",
+            "/Lotus/Types/TauFornax/Vehicles/Enemies/TauHighwayNpcHitProxy",
+            "/Lotus/Types/TauFornax/Vehicles/Enemies/TauHighwayNpcAvatar"
+        ],
+        "OnBoostScript": {
+            "Script": "/Lotus/Types/Vehicles/Highway/HighwayVehicle.lua",
+            "Function": "OnBoost",
+            "_focusEntity": "",
+            "_slideFocusEndEntity": "",
+            "_slideStartTime": 0,
+            "_slideEndTime": 1,
+            "_focusDuration": 3,
+            "_cameraRotationSpeedMult": 0.1,
+            "_focusViewOffset": 8,
+            "_viewOffsetTime": 1,
+            "_easeInTime": 1,
+            "_easeOutTime": 1,
+            "_activeEffect": "",
+            "_collisionEffect": "",
+            "_collisionFlashProj": "",
+            "_vacuumUpgradeSym": "HighwayVacuumUpgrade",
+            "_vaccumRange": 1.5,
+            "_abilityCooldownReductionPerKill": 3
+        },
+        "AlignPct": [
+            0.80000001,
+            1
+        ]
+    }
+}

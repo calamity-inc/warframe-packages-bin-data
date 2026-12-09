@@ -1,0 +1,18 @@
+{
+    "parent": "SentientCityDynamicDestructibleTemplate",
+    "data": {
+        "PhysicsSleep": 0,
+        "Mesh": "/Lotus/Objects/Fornax/Props/Exterior/Cages/FNXxCageA.fbx",
+        "MotionBlurred": 1,
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "ExplicitMass": 100,
+        "Tag": "Uncommon",
+        "ContactImpactEffect": "",
+        "Health": 10000,
+        "MasterCreateOnDestroy": {
+            "Type": "Spawners/FNXxCageADestructibleSpawner"
+        },
+        "PlayOnDestroy": "/Lotus/Sounds/Ambience/TauSentientCity/Gameplay/TauSentientCityMetalCageDestroy",
+        "TrackDamage": 1
+    }
+}

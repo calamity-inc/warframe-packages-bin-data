@@ -1,0 +1,92 @@
+{
+    "parent": "/EE/Types/Effects/LaserBeam",
+    "data": {
+        "Position": [
+            0,
+            1,
+            0
+        ],
+        "UseParentVisibility": 0,
+        "Attached": 1,
+        "LocalPosition": [
+            0,
+            0,
+            1.1
+        ],
+        "SetChildrenVisibility": 1,
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "DedicatedServerRunScriptInstance": 0,
+        "FlareSize": 1,
+        "Tint": [
+            110,
+            196,
+            229,
+            255
+        ],
+        "NumPlanes": 2,
+        "Radius": 0.2,
+        "DynamicEndPoint": 1,
+        "IgnoreTypes": [
+            "/Lotus/Types/Game/Pets/PetAvatar",
+            "/Lotus/Types/Sentinels/SentinelAvatar",
+            "TscEsoptrolystAvatar",
+            "TscEsoptrolystDroneAvatar",
+            "/Lotus/Types/Friendly/Rescue/RescueAvatar",
+            "/Lotus/Powersuits/Wisp/LightAvatar"
+        ],
+        "TraceDist": 7.5,
+        "DotSize": 0.30000001,
+        "LockSize": 1,
+        "DotPushout": 0,
+        "DotDepthCue": 1,
+        "TimedOff": 0.1,
+        "OpacityRate": 10,
+        "HitEntityAttack": {
+            "Type": "DT_MAGNETIC",
+            "ProcChance": 1,
+            "ForcedProcs": [
+                "PT_MAGNETIZED"
+            ]
+        },
+        "AttackRadius": 0.5,
+        "HitEntityHitEffect": "/Lotus/Fx/OrokinDeathLaserHitEffect",
+        "HitEntityScript": {
+            "Script": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauFornax/TscEsoptrolystScanAbility.lua",
+            "Function": "ScanBeamHit",
+            "_evaluationFov": 30,
+            "_maxTargetDistance": 10,
+            "_scanAnim": "",
+            "_scanFxType": "",
+            "_scanWarningFxType": "",
+            "_beamType": "",
+            "_scanBone": "GAME_C1_HEAD1",
+            "_scanOriginPosOffset": [
+                0,
+                0,
+                0
+            ],
+            "_startScanEvent": "StartScan",
+            "_scanDuration": 2,
+            "_scanArc": 70,
+            "_scanFoV": 90,
+            "_numBeamsPerSide": 2,
+            "_beamRotationOffset": [
+                0,
+                90,
+                0
+            ],
+            "_scanRotationOffset": [
+                0,
+                90,
+                0
+            ],
+            "_castSound": "",
+            "_endSound": "",
+            "_scanLoopSeq": "",
+            "_scanBaseDamage": 50,
+            "_damageRankMod": 8
+        },
+        "AdjustEndPointByAim": 0,
+        "RiftStatus": "RS_OUT_RIFT"
+    }
+}

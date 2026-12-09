@@ -1,0 +1,100 @@
+{
+    "parent": "/Lotus/Fx/Explosions/Generic/ExplosionScifiAuraDecoMedium",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/OutwardEnergySphere.fbx",
+        "OverrideMaterial": [
+            "TscSoldatoOverheatDecoMat"
+        ],
+        "IsHighlightEnabled": 0,
+        "IgnoreParentRotation": 0,
+        "TestRotateSpeed": [
+            15,
+            -20,
+            10
+        ],
+        "ReplicaPositionNoise": [
+            0,
+            0,
+            0,
+            0.1
+        ],
+        "ReplicaRotationNoise": [
+            10,
+            5,
+            7,
+            0.1
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 2,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0.89999998,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0.88267303
+                        },
+                        {
+                            "Time": 0.791641,
+                            "Value": 0.357934
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "MeshScale",
+                "Slot": -1,
+                "TimeLength": 2,
+                "Multiplier": 0.039999999,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0.0368625
+                        },
+                        {
+                            "Time": 0.0114303,
+                            "Value": 1.193769
+                        },
+                        {
+                            "Time": 0.45282301,
+                            "Value": 1.100952
+                        },
+                        {
+                            "Time": 0.99783301,
+                            "Value": 0.98154902
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 1,
+                "IsRepeating": 0
+            }
+        ]
+    }
+}

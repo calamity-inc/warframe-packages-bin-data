@@ -1,0 +1,53 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "Dimensions": [
+            10,
+            34,
+            46
+        ],
+        "DebugColor": [
+            89,
+            220,
+            255,
+            255
+        ],
+        "AcceptType": "/Lotus/Types/Game/HighwayVehicleAvatar",
+        "AllowReentrant": 0,
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Types/Vehicles/Highway/HighwayNpcSpawn.lua",
+                    "Function": "SpawnNpc",
+                    "_neutralAgents": [
+                        "Neutral/TauHighwayNeutralNpcEdiacAssaultAgent",
+                        "Neutral/TauHighwayNeutralNpcEdiacLongnoseAgent",
+                        "Neutral/TauHighwayNeutralNpcEdiacCoilAgent"
+                    ],
+                    "_neutralAnims": [],
+                    "_spawnOffRoad": 0,
+                    "_spawnInLane": 0,
+                    "_mover": "Mover0",
+                    "_waypoint": "",
+                    "_reverseDirection": 0,
+                    "_useSpecifiedCell": 0,
+                    "_specifiedCell": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "_delaySpawn": 0,
+                    "_useDelaySpawnRange": 0,
+                    "_delaySpawnRangeMin": 2,
+                    "_delaySpawnRangeMax": 9,
+                    "_scaleOnMoverDelta": 0,
+                    "_scaleUpMoverDeltaThreshold": 0.2,
+                    "_scaleDownMoverDeltaThreshold": 0.60000002,
+                    "_recreateMeshOnLoop": 0
+                }
+            }
+        ],
+        "DisableWhenScriptsFinished": 1
+    }
+}

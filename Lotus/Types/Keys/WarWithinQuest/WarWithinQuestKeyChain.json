@@ -1337,38 +1337,10 @@
                 "ApartmentScripts": [],
                 "MissionScripts": [],
                 "GlobalGameplayScripts": [],
-                "ItemsToGiveWhenTriggered": [],
-                "MessageToSendWhenTriggered": {
-                    "sub": "/Lotus/Language/PersonalQuarters/BlueprintMailTitle",
-                    "sndr": "/Lotus/Language/Bosses/Ordis",
-                    "msg": "/Lotus/Language/PersonalQuarters/BlueprintMailBody",
-                    "contextInfo": "",
-                    "icon": "/Lotus/Interface/Icons/Npcs/Ordis.png",
-                    "att": [
-                        "/Lotus/Types/Items/ShipFeatureItems/PersonalQuartersFeatureBlueprint"
-                    ],
-                    "modPacks": [],
-                    "countedAtt": [],
-                    "attSpecial": [],
-                    "transmission": "/Lotus/Sounds/Dialog/PersonalQuarters/DPQuarterAnnounce0010Ordis",
-                    "ordisReactionTransmission": "",
-                    "arg": [],
-                    "acceptAction": "NONE",
-                    "declineAction": "NONE",
-                    "highPriority": 0,
-                    "teleportLoc": "TP_NONE",
-                    "RegularCredits": 0,
-                    "PremiumCredits": 0,
-                    "PrimeTokens": 0,
-                    "syndicateAttachment": [],
-                    "tutorialTag": "",
-                    "customData": "",
-                    "url": "",
-                    "urlButtonText": "",
-                    "cinematic": "",
-                    "museum": "",
-                    "requiredLevel": 0
-                },
+                "ItemsToGiveWhenTriggered": [
+                    "/Lotus/StoreItems/Types/Items/EmailItems/WarWithinPersonalQuartersEmailItem"
+                ],
+                "MessageToSendWhenTriggered": [],
                 "MarkedNodes": [],
                 "ShowFirstExistingMarkedNodeOnly": 0,
                 "ShowSaveProgressOnCompletion": 0,
@@ -1427,7 +1399,9 @@
                 "ApartmentScripts": [],
                 "MissionScripts": [],
                 "GlobalGameplayScripts": [],
-                "ItemsToGiveWhenTriggered": [],
+                "ItemsToGiveWhenTriggered": [
+                    "/Lotus/StoreItems/Types/Items/EmailItems/WarWithinPersonalQuartersEmailItem"
+                ],
                 "MessageToSendWhenTriggered": {
                     "sub": "/Lotus/Language/G1Quests/WarWithinFinalInboxSubject",
                     "sndr": "/Lotus/Language/Bosses/Teshin",

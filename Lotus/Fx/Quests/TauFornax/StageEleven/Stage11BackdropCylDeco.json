@@ -1,0 +1,34 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/Sphere10Invert.fbx",
+        "MeshScale": 1.5,
+        "OverrideMaterial": [
+            "Stage11BackdropDecoMat"
+        ],
+        "UseParentDissolve": 0,
+        "UseParentVisibility": 0,
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 4,
+                "Multiplier": 5,
+                "FadeRange": [
+                    0.40000001,
+                    0.40000001
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ]
+    }
+}

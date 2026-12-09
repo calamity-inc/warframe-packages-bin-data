@@ -1,0 +1,83 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "ReplicationOverride": "RO_NEVER",
+        "Dimensions": [
+            1,
+            2,
+            1
+        ],
+        "Shape": "VES_CAPSULE",
+        "DebugColor": [
+            255,
+            0,
+            0,
+            255
+        ],
+        "TouchSound": "/Lotus/Sounds/Ambience/Entrati/Gameplay/EntratiFibonacciPortalTouch",
+        "AcceptType": "/EE/Types/Engine/Entity",
+        "IgnoredTypes": [
+            "/EE/Types/Engine/Decoration"
+        ],
+        "RunOnInstigator": 1,
+        "Replication": "AUTONOMOUS",
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Scripts/TeleportAndFade.lua",
+                    "Function": "TeleportAndFade",
+                    "_teleportWaypoint": "",
+                    "_randomTeleportWaypoints": [],
+                    "_useRandomForNpcsOnly": 0,
+                    "_fadeToChangeTime": 0.25,
+                    "_fadeToFinalValue": 1,
+                    "_fullyFadedDuration": 0.1,
+                    "_fadeFromChangeTime": 0.75,
+                    "_fadeFromFinalValue": 0,
+                    "_initialDelay": 0,
+                    "_causeDamage": 0,
+                    "_damageRatio": 0.5,
+                    "_causeProc": 0,
+                    "_procType": "PT_KNOCKBACK",
+                    "_alwaysTeleportToWaypoint": 1,
+                    "_waypoints": [],
+                    "_useWaypointFacingAngle": 1,
+                    "_TeleportEffect": "",
+                    "_AvatarEffect": "",
+                    "_teleportSound": "/Lotus/Sounds/Ambience/Entrati/Gameplay/EntratiFibonacciPortalEnter",
+                    "_teleportStartSound": "",
+                    "_blockingAnim": "",
+                    "_postProcessVolumeToFade": "",
+                    "_closeDestinationTeleport": 0,
+                    "_tennoCloneAvatarType": "/Lotus/Fx/PowersuitAbilities/Operator/TennoCloneAvatar",
+                    "_tennoAvatarsOnly": 0,
+                    "_ignorePlayerAvatars": 0,
+                    "_onlyTeleportCurrentAvatar": 0,
+                    "_useTeleportWaypointTag": 1,
+                    "_teleportWaypointTag": "BountyPortalDestination",
+                    "_maxHorizontalDistance": 20,
+                    "_maxVerticalDistance": 10,
+                    "_disableTags": [],
+                    "_stopMovement": 0,
+                    "_useSpawnPoint": 0,
+                    "_adultHubCameraController": "",
+                    "_clearLandStyle": 1,
+                    "_suicideOnEnter": 0,
+                    "_suicideCamSpot": "",
+                    "_spectatorHudMovie": "",
+                    "_suicideIgnoreWeakRes": [],
+                    "_ejectPlayerToSpace": 0,
+                    "_inTrigger": 1,
+                    "_sound": "",
+                    "_trigger": "",
+                    "_toggleTrigger": "",
+                    "_selfTrigger": "",
+                    "_waypointRadiusRange": 1,
+                    "_teleportRagdolls": 0,
+                    "_forceDismountVehicles": 1
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,137 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/VolumetricLightMesh.fbx",
+        "MeshScale": 0.2,
+        "OverrideMaterial": [
+            "SentientTwinPoolVolleyHitAuraMat"
+        ],
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 20
+            }
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "SentientTwinPoolVolleyFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 4
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "SentientTwinPoolVolleyGlow",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 2.5
+            }
+        ],
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/SimpleDecoFuntions.lua",
+            "Function": "SetTestRotateOnDeco",
+            "_TimeLength": 1,
+            "_OffsetPosition": [
+                0,
+                0,
+                0
+            ],
+            "_Delay": 0,
+            "_TargetDeco": "",
+            "_DistortOn": 1,
+            "_DistortMat": "",
+            "_scaleStart": 0.1,
+            "_scaleFinish": 1,
+            "_newMesh": "",
+            "_applyToParent": 0,
+            "_applyToChildren": 0,
+            "_DoRandomRotationRange": 1,
+            "_newTestRotateSpeed": [
+                720,
+                720,
+                720
+            ],
+            "_TargetDecos": [],
+            "_isShowVisibility": 1,
+            "_newRotation": [
+                0,
+                0,
+                0
+            ],
+            "_enableNoise": 1,
+            "_noisePosition": [
+                0,
+                0,
+                0
+            ],
+            "_noisePositionSpeed": 0,
+            "_noiseRotation": [
+                0,
+                0,
+                0
+            ],
+            "_noiseRotationSpeed": 0,
+            "_noiseRampUp": 0,
+            "_noiseDecay": 0,
+            "_decoTag": "",
+            "_newMaterial": "",
+            "_materialSlot": 0,
+            "_newAnimDelta": 0.1
+        },
+        "ReplicaRunScriptInstance": 1,
+        "ReplicationOverride": "RO_DEFAULT",
+        "TestRotate": 1,
+        "TestRotateMode": "TRM_AUTONOMOUS",
+        "TestRotateSpeed": [
+            -200,
+            200,
+            200
+        ],
+        "ReplicaPositionNoise": [
+            10,
+            1,
+            0,
+            0.1
+        ],
+        "ReplicaRotationNoise": [
+            0,
+            5,
+            10,
+            0.1
+        ],
+        "ApplyColorCustomization": 1
+    }
+}

@@ -1,0 +1,113 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "UseLightProbes": 1,
+        "MaterialParams": [
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.64999998
+            },
+            {
+                "name": "LightingAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.73000002
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 1.25
+            }
+        ],
+        "LifeSpan": 3,
+        "InheritVelocity": [
+            0.025,
+            0.07
+        ],
+        "Life": [
+            0.5,
+            0.80000001
+        ],
+        "Size": [
+            0.050000001,
+            0.1
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.30000001
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 1
+                },
+                {
+                    "Time": 1,
+                    "Value": 0.89999998
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "EmissionTime": [
+            1,
+            1.25
+        ],
+        "InitialCount": [
+            5,
+            5
+        ],
+        "BurstCount": [
+            20,
+            20
+        ],
+        "SpewCount": [
+            35,
+            35
+        ],
+        "VelocityCount": [
+            60,
+            60
+        ],
+        "Material": "/Lotus/Fx/Levels/1999Warframe/InfestRedCystSmokeMat",
+        "AnimateTiles": 1,
+        "RandomStartFrame": 1,
+        "AnimateRate": 0.80000001,
+        "ColorMin": [
+            198,
+            198,
+            198,
+            40
+        ],
+        "ColorMax": [
+            184,
+            184,
+            184,
+            70
+        ],
+        "RandOrientation": 1,
+        "ConstrainY": 1,
+        "Spin": [
+            -0.0049999999,
+            0.0049999999
+        ],
+        "FadeInOut": [
+            0.050000001,
+            0.30000001
+        ],
+        "NozzleBox": [
+            1,
+            0,
+            1
+        ],
+        "Drag": 1.5,
+        "Mass": [
+            -0.02,
+            -0.02
+        ],
+        "VelocityStretch": 2
+    }
+}

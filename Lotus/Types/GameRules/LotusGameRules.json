@@ -71,7 +71,8 @@
             "/Lotus/Levels/TheWarWithinRemaster/TWWPassAndMirrorRedo.level",
             "/Lotus/Levels/TheWarWithinRemaster/TWWMountianPassReturnRedo.level",
             "/Lotus/Levels/TheWarWithinRemaster/TWWGoldenMawRedo.level",
-            "/Lotus/Levels/Proc/TheWarWithinRemaster/TWWMountianPassReturnRedo"
+            "/Lotus/Levels/Proc/TheWarWithinRemaster/TWWMountianPassReturnRedo",
+            "/Lotus/Levels/Proc/TauFornax/Quest/QuestStage01Railjack"
         ],
         "MessageDisplayScript": {
             "Script": "/Lotus/Scripts/DisplayMessage.lua",
@@ -172,6 +173,10 @@
             {
                 "FactionResistanceKeyword": "RK_OROKIN_EMPIRE_FACTION",
                 "difficultyTable": "OrokinLotusDifficultyTable"
+            },
+            {
+                "FactionResistanceKeyword": "RK_DAZANNAH_FACTION",
+                "difficultyTable": "OrokinLotusDifficultyTable"
             }
         ],
         "MaxMigrations": 3,
@@ -270,6 +275,9 @@
             "_teaseEffect": "/Lotus/Fx/Enemies/Stalker/StalkerTease",
             "_colorCorrection": "/Lotus/Fx/ColorGradingData/RedColorGrading",
             "_flickerSound": "/Lotus/Sounds/Warframes/StalkerAssassin/StalkerAssassinTease",
+            "_persistentEnemyTauntSound": "",
+            "_persistentEnemySpawnSound": "",
+            "_persistentEnemyDefeatedSound": "",
             "_CorpusHarvesterAgentType": "/Lotus/Types/Enemies/Corpus/AladVPet/ZanukaHunterAgent",
             "_CorpusHarvesterColorCorrection": "/Lotus/Fx/ColorGradingData/ContrastPurpleColorGrading",
             "_CorpusHarvesterTrasmissionBaited": "/Lotus/Sounds/Enemies/AladVPet/Harvester/CorpusHarvesterTauntIntro",
@@ -438,6 +446,9 @@
             "_teaseEffect": "",
             "_colorCorrection": "",
             "_flickerSound": "",
+            "_persistentEnemyTauntSound": "",
+            "_persistentEnemySpawnSound": "",
+            "_persistentEnemyDefeatedSound": "",
             "_CorpusHarvesterAgentType": "",
             "_CorpusHarvesterColorCorrection": "",
             "_CorpusHarvesterTrasmissionBaited": "",

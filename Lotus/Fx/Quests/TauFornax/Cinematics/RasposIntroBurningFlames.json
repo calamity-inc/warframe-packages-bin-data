@@ -1,0 +1,92 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "UseLightProbes": 1,
+        "MaterialParams": [
+            {
+                "name": "TemperatureAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 50
+            }
+        ],
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            1.25,
+            2.5
+        ],
+        "Size": [
+            2.75,
+            4
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.51325297
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.974635
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "SpawnDelay": [
+            0,
+            0.34999999
+        ],
+        "InitialCount": [
+            3,
+            3
+        ],
+        "SpewCount": [
+            8,
+            8
+        ],
+        "Material": "/Lotus/Fx/Quests/NewWar/PartOne/KahlSmokePillarFieryMat",
+        "AnimateTiles": 1,
+        "ColorMin": [
+            147,
+            84,
+            17,
+            255
+        ],
+        "ColorMax": [
+            216,
+            126,
+            32,
+            255
+        ],
+        "RandOrientation": 1,
+        "Spin": [
+            -0.0035000001,
+            0.0035000001
+        ],
+        "FadeInOut": [
+            0.1,
+            0.5
+        ],
+        "Nozzle": "SPHERE",
+        "NozzleDev": 1,
+        "Drag": 2,
+        "Mass": [
+            -0.5,
+            -0.1
+        ],
+        "PushVector": [
+            0,
+            2,
+            0
+        ],
+        "PushMass": [
+            0,
+            0.25
+        ]
+    }
+}

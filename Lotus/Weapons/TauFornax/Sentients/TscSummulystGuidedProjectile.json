@@ -1,0 +1,127 @@
+{
+    "parent": "/EE/Types/Engine/GuidedProjectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/SentientCaltrop.fbx",
+        "MeshScale": 0.18000001,
+        "OverrideMaterial": [
+            "/Lotus/Fx/Enemies/Tau/SentientCity/TscSummulyst/TscSummulystCaltropDistortionMat"
+        ],
+        "MaterialParams": [
+            {
+                "name": "DistortAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 2
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 25
+            }
+        ],
+        "DistortionEffect": 1,
+        "DrawInTransparentPass": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0.30000001
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Corpus/SuperDrone/RaptorProjectileLensFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0.5
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Sentients/Dolicholyst/DolicholystProjTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 0,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Sentients/Dolicholyst/DolicholystProjSparks",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 0,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+        "ReplicationOverride": "RO_NEVER",
+        "AttackData": {
+            "Type": "DT_SENTIENT",
+            "Amount": 3,
+            "ProcChance": 0
+        },
+        "ExplosiveAttack": {
+            "Type": "DT_SENTIENT",
+            "ProcChance": 0
+        },
+        "ExplosionIgnoreSource": 1,
+        "ExplosionIgnoreCover": 0,
+        "DamageRadius": 3,
+        "DieEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSummulyst/TscSummulystProjBurst",
+        "DieSound": "/Lotus/Sounds/Enemies/TauCitySentients/Summulyst/Abilities/TscSummulystProjExplosion",
+        "WhizzBySound": "/Lotus/Sounds/Enemies/TauCitySentients/Summulyst/Abilities/TscSummulystProjBy",
+        "WhizzByRadius": 12,
+        "KinematicMovement": 1,
+        "KinematicAccel": 5,
+        "KinematicMaxSpeed": 15,
+        "KinematicRestitution": 0,
+        "KinematicRestitutionParallel": 0,
+        "KinematicBulletRaycast": 0,
+        "ProjectileReplication": "REPLICATED",
+        "FaceVelocity": 1,
+        "ApplyColorCustomization": 1,
+        "ForwardVel": 40,
+        "MaxHomingSpeed": 15,
+        "AvatarTargetPart": "TORSO",
+        "AimRate": 60,
+        "ReducedAimRate": 30,
+        "SeekAllEntities": 1
+    }
+}

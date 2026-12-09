@@ -1,0 +1,113 @@
+{
+    "parent": "/EE/Types/Effects/GPUParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "HighColor",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.1
+            },
+            {
+                "name": "NearFadeRange",
+                "type": "Float4",
+                "slot": -1,
+                "value": 0,
+                "value1": 8,
+                "value2": 0,
+                "value3": 0
+            },
+            {
+                "name": "DistanceScaling",
+                "type": "Float4",
+                "slot": -1,
+                "value": 20,
+                "value1": 6,
+                "value2": 0,
+                "value3": 0
+            },
+            {
+                "name": "LifeFadeInOut",
+                "type": "Float4",
+                "slot": -1,
+                "value": 0.025,
+                "value1": 2,
+                "value2": 1,
+                "value3": 1
+            }
+        ],
+        "DetailLevel": "PQ_MEDIUM",
+        "MaximumParticles": 100000,
+        "SpawnRate": 2000,
+        "DisableVortexOnFadeOut": 1,
+        "fireOnce": 0,
+        "useCollisions": 0,
+        "resilience": 0.2,
+        "drag": 1,
+        "mass": [
+            -1,
+            0.1
+        ],
+        "life": [
+            0.1,
+            2
+        ],
+        "size": [
+            0.001,
+            0.15000001
+        ],
+        "velocity": [
+            5,
+            5
+        ],
+        "streaksFactor": 3,
+        "spawnShape": "SP_DISC",
+        "spawnScale": [
+            1,
+            1,
+            0
+        ],
+        "spawnFlowBlend": 0.41800001,
+        "flowForce": [
+            10,
+            10,
+            10
+        ],
+        "flowForceEnd": [
+            3,
+            3,
+            3
+        ],
+        "flowScrolling": [
+            0,
+            -3,
+            0
+        ],
+        "forceField": "/Lotus/Fx/Common/PerlinVolume_v.png",
+        "drawingMaterial": "/Lotus/Fx/PowersuitAbilities/Odalisk/AnchorAttachScreenMat",
+        "colorKeys[0]": [
+            0.14,
+            0.1,
+            0.07,
+            1
+        ],
+        "colorKeys[1]": [
+            0.22,
+            0.15000001,
+            0.090999998,
+            1
+        ],
+        "colorKeys[2]": [
+            0.89999998,
+            0.63,
+            0.34999999,
+            1
+        ],
+        "numColors": 3,
+        "simVortex": 1,
+        "vortexSpeed": 3,
+        "vortexDecay": 0.5,
+        "vortexRadialForce": 1,
+        "vortexAlongFullAxis": 1
+    }
+}

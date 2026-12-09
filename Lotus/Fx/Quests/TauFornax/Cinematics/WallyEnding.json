@@ -1,0 +1,265 @@
+{
+    "parent": "/EE/Types/Effects/Spawner",
+    "data": {
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Quests/TauFornax/TauQuestEffects.lua",
+            "Function": "MeltWally",
+            "_adisSparkDeco": "",
+            "_adisBodyDeco": "",
+            "_flareColorA": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_flareColorB": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_emissiveParams": [
+                "EmissiveMapAtten"
+            ],
+            "_emissiveMin": [
+                1
+            ],
+            "_emissiveMax": [
+                10
+            ],
+            "_twinsTopAttachments": [],
+            "_twinsBottomAttachments": [],
+            "_eyeWitnessTransmission": "",
+            "_time": 1,
+            "_color": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_materialParams": [],
+            "_revertTime": 2,
+            "_talkTime": 1.35,
+            "_wallyProj": "WallyMeltingProj",
+            "_wallyFlare": "WallyMeltingFlare",
+            "_elderLightColor": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_elderRedColor": [
+                255,
+                255,
+                255,
+                255
+            ]
+        },
+        "ReplicaRunScriptInstance": 1,
+        "CreatedTypes": [
+            {
+                "Type": "WallyEndingGlowSpawn",
+                "Sound": "",
+                "AttachSound": 1,
+                "Attach": "SELF",
+                "InheritAttachBone": 1,
+                "InheritAttachPosRot": 1,
+                "AttachBone": "",
+                "WorldRotation": 0,
+                "Delay": [
+                    0,
+                    0
+                ],
+                "AutoDestroy": 0,
+                "LifeSpan": [
+                    30,
+                    60
+                ],
+                "Chance": 255,
+                "Force": [
+                    0,
+                    0
+                ],
+                "Torque": [
+                    0,
+                    0
+                ],
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "UseFullRandomRotation": 0,
+                "InheritVelocity": 0,
+                "InheritCreator": 0
+            },
+            {
+                "Type": "",
+                "Sound": "",
+                "AttachSound": 1,
+                "Attach": "ROOT",
+                "InheritAttachBone": 0,
+                "InheritAttachPosRot": 0,
+                "AttachBone": "",
+                "WorldRotation": 0,
+                "Delay": [
+                    4,
+                    4
+                ],
+                "AutoDestroy": 0,
+                "LifeSpan": [
+                    30,
+                    60
+                ],
+                "Chance": 255,
+                "Force": [
+                    0,
+                    0
+                ],
+                "Torque": [
+                    0,
+                    0
+                ],
+                "LocalPosition": [
+                    -0.079999998,
+                    -0.029999999,
+                    0.045000002
+                ],
+                "LocalRotation": [
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "UseFullRandomRotation": 0,
+                "InheritVelocity": 0,
+                "InheritCreator": 0
+            },
+            {
+                "Type": "WallyEndingSand",
+                "Sound": "",
+                "AttachSound": 1,
+                "Attach": "SELF",
+                "InheritAttachBone": 0,
+                "InheritAttachPosRot": 0,
+                "AttachBone": "GAME_C1_HEAD1",
+                "WorldRotation": 0,
+                "Delay": [
+                    3,
+                    3
+                ],
+                "AutoDestroy": 0,
+                "LifeSpan": [
+                    30,
+                    60
+                ],
+                "Chance": 255,
+                "Force": [
+                    0,
+                    0
+                ],
+                "Torque": [
+                    0,
+                    0
+                ],
+                "LocalPosition": [
+                    -0.15000001,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "UseFullRandomRotation": 0,
+                "InheritVelocity": 0,
+                "InheritCreator": 0
+            },
+            {
+                "Type": "",
+                "Sound": "",
+                "AttachSound": 1,
+                "Attach": "SELF",
+                "InheritAttachBone": 1,
+                "InheritAttachPosRot": 1,
+                "AttachBone": "",
+                "WorldRotation": 0,
+                "Delay": [
+                    0,
+                    0
+                ],
+                "AutoDestroy": 0,
+                "LifeSpan": [
+                    30,
+                    60
+                ],
+                "Chance": 255,
+                "Force": [
+                    0,
+                    0
+                ],
+                "Torque": [
+                    0,
+                    0
+                ],
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "PositionDeviation": [
+                    0,
+                    0
+                ],
+                "RotationDeviation": [
+                    0,
+                    0
+                ],
+                "UseFullRandomRotation": 0,
+                "InheritVelocity": 0,
+                "InheritCreator": 0
+            }
+        ],
+        "OwnChildren": 1,
+        "Mode": "ONE_SHOT",
+        "OverrideLifeSpan": 20
+    }
+}

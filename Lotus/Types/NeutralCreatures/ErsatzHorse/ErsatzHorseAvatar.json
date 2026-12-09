@@ -75,7 +75,6 @@
         "ScriptInstance": {
             "Script": "ErsatzWings.lua",
             "Function": "UpdateWings",
-            "_wingsIdleAnim": "/Lotus/Animations/Creatures/ErstazHorse/Flying/IdleCustomizationScreen_anim.fbx",
             "_playerInAirSummonVehicleAnim": "/Lotus/Animations/Creatures/ErstazHorse/Flying/BulletJumpMount",
             "_playerSummonVehicleAnim": "",
             "_innerRadius": 5,
@@ -83,7 +82,8 @@
             "_intervalMin": 0.34999999,
             "_intervalMax": 0.75,
             "_orphanedHorseCheckInterval": 0.5,
-            "_horseAvatarFadeInTimeMultiplier": 0.5
+            "_horseAvatarFadeInTimeMultiplier": 0.5,
+            "_dissolveTime": 4
         },
         "ReplicaRunScriptInstance": 1,
         "LocTag": "[HC] Kaithe",
@@ -411,7 +411,6 @@
                 "ExecuteScript": {
                     "Script": "ErsatzWings.lua",
                     "Function": "JumpMountImpulse",
-                    "_wingsIdleAnim": "/Lotus/Animations/Creatures/ErstazHorse/Flying/IdleCustomizationScreen_anim.fbx",
                     "_playerInAirSummonVehicleAnim": "",
                     "_playerSummonVehicleAnim": "/Lotus/Animations/Creatures/ErstazHorse/MountRear02_anim.fbx",
                     "_innerRadius": 5,
@@ -419,7 +418,8 @@
                     "_intervalMin": 0.34999999,
                     "_intervalMax": 0.75,
                     "_orphanedHorseCheckInterval": 0.5,
-                    "_horseAvatarFadeInTimeMultiplier": 0.5
+                    "_horseAvatarFadeInTimeMultiplier": 0.5,
+                    "_dissolveTime": 4
                 }
             }
         ],
@@ -477,7 +477,6 @@
         "SetupMountAnimScript": {
             "Script": "ErsatzWings.lua",
             "Function": "SetupMountAnimation",
-            "_wingsIdleAnim": "/Lotus/Animations/Creatures/ErstazHorse/Flying/IdleCustomizationScreen_anim.fbx",
             "_playerInAirSummonVehicleAnim": "/Lotus/Animations/Creatures/ErstazHorse/Flying/BulletJumpMount",
             "_playerSummonVehicleAnim": "/Lotus/Animations/Creatures/ErstazHorse/MountRear02_anim.fbx",
             "_innerRadius": 5,
@@ -485,7 +484,8 @@
             "_intervalMin": 0.34999999,
             "_intervalMax": 0.75,
             "_orphanedHorseCheckInterval": 0.5,
-            "_horseAvatarFadeInTimeMultiplier": 0.5
+            "_horseAvatarFadeInTimeMultiplier": 0.5,
+            "_dissolveTime": 4
         },
         "CheckRiderForTriggerAdditionalAvatar": 1,
         "MinBulletJumpAngle": 76,

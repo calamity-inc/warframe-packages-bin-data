@@ -1,0 +1,124 @@
+{
+    "parent": "/Lotus/Weapons/Operator/VoidBubbleWeaponBeam",
+    "data": {
+        "MeshScale": 0.34999999,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0.1
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "VoidFingerBeamLight",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0.025,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "VoidFingerBitsGPU",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ScriptInstance": {
+            "Script": "/Lotus/Weapons/Operator/OperatorVoidFinger/VoidFingerWeapon.lua",
+            "Function": "BeamEffects",
+            "_rageColor": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_loveColor": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_defaultDeformerPos": [
+                0.51099998,
+                0.82300001,
+                0.068999998
+            ],
+            "_defaultDeformerRot": [
+                -15.41,
+                -17.799999,
+                100.18
+            ],
+            "_defaultDeformerSize": [
+                0.039999999,
+                0.022,
+                0.017000001
+            ],
+            "_avatarBeam": "",
+            "_avatarProj": "",
+            "_beamFlyerEffect": "VoidFingerFlyerDeco",
+            "_debugDrawDeformer": 0,
+            "_sleeveMeshes": [],
+            "_offsets": [
+                [
+                    0,
+                    0,
+                    0
+                ]
+            ],
+            "_rotations": [
+                [
+                    0,
+                    0,
+                    0
+                ]
+            ],
+            "_scales": [
+                1
+            ]
+        },
+        "Material": "VoidFingerMainBeamMat",
+        "Tint": [
+            60,
+            127,
+            241,
+            255
+        ],
+        "TextureScaleV": 1,
+        "NumPlanes": 3,
+        "EyeAligned": 0,
+        "Radius": 0.5,
+        "FollowPlayerAutoChild": {
+            "Type": "/Lotus/Sounds/Quests/TauSentientCity/Stage11PeritaOne/Gameplay/TauCityOperatorBeamLoopSeq"
+        },
+        "FadeBetweenPoints": [
+            0.2,
+            0.94999999
+        ],
+        "MaterialFade": []
+    }
+}

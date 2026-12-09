@@ -1,0 +1,39 @@
+{
+    "parent": "/EE/Types/Game/DamageTrigger",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "Dimensions": [
+            6,
+            6,
+            6
+        ],
+        "DebugColor": [
+            255,
+            0,
+            0,
+            255
+        ],
+        "DisabledDebugColor": [
+            255,
+            0,
+            0,
+            0
+        ],
+        "AcceptType": "",
+        "AttackData": {
+            "Type": "DT_MAGNETIC",
+            "Amount": 20,
+            "ProcChance": 0,
+            "ForcedProcs": [
+                "PT_MAGNETIZED"
+            ],
+            "HitType": "DHT_RADIAL"
+        },
+        "DamageOnEnter": 1,
+        "AvatarsOnly": 0,
+        "DamageOverTimeInterval": 1,
+        "DamageSource": "ATTACHED_PARENT",
+        "DamageAttachedParent": 0,
+        "Faction": "TauSentient"
+    }
+}

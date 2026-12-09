@@ -1,0 +1,127 @@
+{
+    "parent": "/EE/Types/Engine/GuidedProjectile",
+    "data": {
+        "Mesh": "/EE/Editor/Darkitect/Objects/sphere.lwo",
+        "OverrideMaterial": [
+            "/EE/Materials/Hidden"
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscRaknolyst/TscRaknolystHealProjHeadCDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscRaknolyst/TscRaknolystHealProjHeadDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            }
+        ],
+        "ScriptInstance": {
+            "Script": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauFornax/TscRaknolystHealingDrops.lua",
+            "Function": "AdjustProjectile",
+            "_healingRange": 40,
+            "_anticipationVfx": "",
+            "_anticipationBone": "GAME_C1_TOP",
+            "_anticipationOffset": [
+                0,
+                1,
+                0
+            ],
+            "_castFx": "",
+            "_castAnim": "",
+            "_chargeSound": "",
+            "_castSound": "",
+            "_projectileHealSound": "",
+            "_projectileMissSound": "",
+            "_healingProjectile": "",
+            "_numProjectiles": 5,
+            "_vipAvatarList": [],
+            "_vipHealingPct": 0.050000001,
+            "_healingPct": 20,
+            "_healProjectorVFX": "",
+            "_ignoredAvatarTypes": []
+        },
+        "ReplicationOverride": "RO_ALWAYS",
+        "DieEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscRaknolyst/TscRaknolystHealProjHit",
+        "IgnoreCollisionsWithSameType": 1,
+        "MaxLife": 15,
+        "WhizzBySound": "/Lotus/Sounds/Enemies/TauCitySentients/Raknolyst/Abilities/TscRaknolystHealProjBy",
+        "WhizzByRadius": 30,
+        "CanBeReflected": 0,
+        "CanBeAttracted": 0,
+        "KinematicMovement": 1,
+        "KinematicAccel": 10,
+        "KinematicInitialSpeed": 4,
+        "KinematicMaxSpeed": 14,
+        "KinematicRestitution": 0,
+        "KinematicRestitutionParallel": 0,
+        "OnProjectileContactScript": {
+            "Script": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauFornax/TscRaknolystHealingDrops.lua",
+            "Function": "OnHit",
+            "_healingRange": 40,
+            "_anticipationVfx": "",
+            "_anticipationBone": "GAME_C1_TOP",
+            "_anticipationOffset": [
+                0,
+                1,
+                0
+            ],
+            "_castFx": "",
+            "_castAnim": "",
+            "_chargeSound": "",
+            "_castSound": "",
+            "_projectileHealSound": "/Lotus/Sounds/Enemies/TauCitySentients/Raknolyst/Abilities/TscRaknolystHealProjConnect",
+            "_projectileMissSound": "/Lotus/Sounds/Enemies/TauCitySentients/Raknolyst/Abilities/TscRaknolystHealProjMiss",
+            "_healingProjectile": "",
+            "_numProjectiles": 5,
+            "_vipAvatarList": [
+                "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/TscEsoptrolystAvatar",
+                "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/TscEsoptrolystDroneAvatar"
+            ],
+            "_vipHealingPct": 0.0099999998,
+            "_healingPct": 0.15000001,
+            "_healProjectorVFX": "/Lotus/Fx/Enemies/Tau/SentientCity/TscRaknolyst/TscRaknolystHealAuraProj",
+            "_ignoredAvatarTypes": []
+        },
+        "ForwardVel": 50,
+        "MaxHomingSpeed": 50,
+        "AvatarTargetPart": "TORSO",
+        "UnguidedFlightTime": 0.30000001,
+        "AimRate": 360
+    }
+}

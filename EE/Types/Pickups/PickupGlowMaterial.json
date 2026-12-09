@@ -4,21 +4,41 @@
         "Blend": "BLEND_ADD",
         "Shader0": "/EE/Shaders/Glint.hlsl",
         "DISTANCE_FADE": 0,
+        "LUT_REMAP": 0,
+        "FRESNEL_GRADIENT_MAPPING": 0,
         "ALPHA_BLOOM": 1,
+        "ONE_COMPONENT": 0,
         "VS:Pan": [
             0,
             0,
-            0.30000001
+            0.25
+        ],
+        "VS:UvScale": [
+            1,
+            0.25
+        ],
+        "VS:UvPan": [
+            0,
+            0.050000001
         ],
         "PS:TintColor": [
-            0.36000001,
-            0.41999999,
-            0.94,
+            0.49000001,
+            0.54000002,
+            0.92000002,
             1
         ],
-        "PS:UnlitAtten": 5,
+        "PS:UnlitAtten": 1.5,
         "PS:FresnelPower": 5,
         "PS:RimFresnelPower": 2,
+        "PS:SmoothGradient": [
+            0.60000002,
+            0.89999998,
+            1
+        ],
+        "PS:GlintAddMultStrength": [
+            0.2,
+            0.5
+        ],
         "TX:GlintMap": "/Lotus/Interface/Interlace_d.png",
         "DepthBias": -0.0000099999997,
         "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Default",

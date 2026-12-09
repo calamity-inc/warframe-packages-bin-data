@@ -1,0 +1,342 @@
+{
+    "parent": "/Lotus/Types/Game/LotusDamageController",
+    "data": {
+        "HitProxies": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_BODY",
+                "Type": "HMTauDroneBodyHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0.25600001,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_BODY",
+                "Type": "HMTauDroneAntennaHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    -0.191,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_BODY",
+                "Type": "HMTauDroneSphereHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0.352,
+                    -0.25,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_BODY",
+                "Type": "HMTauDroneLowerLeftHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    -0.352,
+                    -0.25,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_BODY",
+                "Type": "HMTauDroneLowerRightHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ExplodeOnDeathDamageEffects": [
+            {
+                "damageType": "DT_ANY",
+                "damageEffect": {
+                    "LocalPosition": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "LocalRotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "BoneName": "",
+                    "Type": "/Lotus/Fx/Weapons/UniqueMods/BeamExplodeOnDeath",
+                    "Chance": 255,
+                    "RelativeToBounds": 1,
+                    "Attach": 0,
+                    "DestroyWithOwner": 0,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0,
+                    "Scale": 1
+                },
+                "minDamageAmount": 0
+            },
+            {
+                "damageType": "DT_CORROSIVE",
+                "damageEffect": {
+                    "LocalPosition": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "LocalRotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "BoneName": "",
+                    "Type": "/Lotus/Fx/Weapons/UniqueMods/PoisonExplodeOnDeath",
+                    "Chance": 255,
+                    "RelativeToBounds": 1,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0,
+                    "Scale": 1
+                },
+                "minDamageAmount": 0
+            }
+        ],
+        "DamageEffects": [
+            {
+                "damageType": "DT_ELECTRICITY",
+                "damageEffect": {
+                    "LocalPosition": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "LocalRotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "BoneName": "GAME_C1_ROOT",
+                    "Type": "/Lotus/Fx/Electrical/SkeletalElectricitySpawner",
+                    "Chance": 255,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0,
+                    "Scale": 1
+                },
+                "minDamageAmount": 1
+            },
+            {
+                "damageType": "DT_FIRE",
+                "damageEffect": {
+                    "LocalPosition": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "LocalRotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "BoneName": "GAME_C1_ROOT",
+                    "Type": "/Lotus/Fx/Fire/SkeletalFire",
+                    "Chance": 255,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0,
+                    "Scale": 1
+                },
+                "minDamageAmount": 1
+            },
+            {
+                "damageType": "DT_POISON",
+                "damageEffect": {
+                    "LocalPosition": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "LocalRotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "BoneName": "GAME_C1_ROOT",
+                    "Type": "/Lotus/Fx/Projectors/Poisoned",
+                    "Chance": 255,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0,
+                    "Scale": 1
+                },
+                "minDamageAmount": 1
+            }
+        ],
+        "HeadShotSounds": [
+            {
+                "HitFilter": "DSHF_HIT_MATCH",
+                "HitType": "DHT_TRACE",
+                "FinisherFilter": "DSFF_ANY",
+                "Sound": "/Lotus/Sounds/Weapons/BulletImpacts/HeadShotMetal/HeadShotMetal"
+            },
+            {
+                "HitFilter": "DSHF_HIT_MATCH",
+                "HitType": "DHT_PROJECTILE",
+                "FinisherFilter": "DSFF_ANY",
+                "Sound": "/Lotus/Sounds/Weapons/BulletImpacts/HeadShotMetal/HeadShotMetal"
+            }
+        ],
+        "DeathSounds": [],
+        "ReplicaCreatedOnDeath": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_BODY",
+                "Type": "/Lotus/Fx/Enemies/Drones/DroneExplosion",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 0,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "CreateOnDestroy": {
+            "DestroyWithOwner": 0
+        },
+        "DestroyCorpseTime": 0.1,
+        "CanSlice": 0,
+        "BoneHead": "GAME_C1_ROOT",
+        "BoneNeck": "DaxDroneSides_R",
+        "BoneSpine": "DaxDroneSides_L",
+        "BonePelvis": "DaxDroneTop_C",
+        "BoneArmL": "DaxDroneAntenna_R",
+        "BoneWristL": "DaxDroneAntenna_L",
+        "BoneThighL": "DaxDroneEyeJnt",
+        "BoneShinL": "DaxDroneTop_low",
+        "BoneArmR": "DaxDroneEye_low",
+        "BoneWristR": "DaxDroneSides_low",
+        "BoneThighR": "DaxDrone_low",
+        "BoneShinR": "DaxDroneHooks_low",
+        "InjuryHandlersEx": {
+            "PT_FRAILTY": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DaxPunctureDamageProc",
+            "PT_BLEEDING": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DaxSlashDamageProc",
+            "PT_IMMOLATION": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DaxFireDamageProc",
+            "PT_CHILLED": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DaxFreezeDamageProc",
+            "PT_ELECTROCUTION": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DaxElectricityDamageProc",
+            "PT_POISONED": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DaxPoisonDamageProc",
+            "PT_FLASHBANG": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DaxExplosionDamageProc",
+            "PT_RAD_TOX": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DaxRadiationDamageProc",
+            "PT_ASPHYXIATION": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DaxGasDamageProc",
+            "PT_MAGNETIZED": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DaxMagneticDamageProc",
+            "PT_INFECTED": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DaxViralDamageProc",
+            "PT_CAUSTIC_BURN": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DaxCorrosiveDamageProc",
+            "PT_SENTIENT": "/Lotus/Types/Enemies/BaseInjuryHandlers/BaseSentientDamageProc",
+            "PT_SENTIENT_IMPACT": "/Lotus/Types/Enemies/BaseInjuryHandlers/BaseBlackHoleProc",
+            "PT_SENTIENT_PUNCTURE": "/Lotus/Types/Enemies/BaseInjuryHandlers/BaseDamageLinkProc",
+            "PT_SENTIENT_SLASH": "/Lotus/Types/Enemies/BaseInjuryHandlers/BasePowerupProc",
+            "PT_LIFT_HIT": ""
+        },
+        "DynamicAbilityDamageModifiers": [
+            {
+                "sourceName": "",
+                "damageType": "DT_ANY",
+                "applyToOtherDamageTypes": 0,
+                "hitPart": "ANY_PART",
+                "hitType": "DHT_NONE",
+                "damageSourceObjectType": "",
+                "multiplier": 0.2,
+                "showInHUD": 0
+            }
+        ],
+        "HealthResistanceKeyword": "RK_ROBOTIC",
+        "MaxShield": 0,
+        "ShieldRechargeDelay": 0,
+        "ShieldRechargeRate": 0
+    }
+}

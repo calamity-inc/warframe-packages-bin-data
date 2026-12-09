@@ -1,0 +1,35 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "Script": {
+            "Script": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/MoaLeapAbility.lua",
+            "Function": "ActivateAbility",
+            "_jumpAnims": [
+                "/Lotus/Animations/Corpus/HeavyDualMelee/MeleeSlamAttack_anim.fbx"
+            ],
+            "_minEvalDist": 8,
+            "_maxEvalDist": 60,
+            "_maxJumpDistance": 60,
+            "_maxOffsetDistance": 5,
+            "_predictionTime": 1.5,
+            "_shockwaveEntity": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxHammerLeap/TauHMPlungeShockwaveNoSound",
+            "_launchEffect": "/Lotus/Fx/Enemies/Tau/Ninja/NinjaJumpActivateFx",
+            "_landingEffect": "",
+            "_shockwaveSound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxJetpack/Abilities/TauPeritaDaxJetpackLeapImpact",
+            "_launchSound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxJetpack/Abilities/TauPeritaDaxJetpackLeap"
+        },
+        "CooldownDuration": 5,
+        "EnergyRequiredToActivate": 0,
+        "EvaluateScript": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXPreLandWhoosh",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxJetpack/Abilities/TauPeritaDaxJetpackLeapPreWhoosh",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
+    }
+}

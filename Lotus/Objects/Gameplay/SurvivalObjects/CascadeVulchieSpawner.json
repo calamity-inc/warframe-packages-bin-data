@@ -1,0 +1,66 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "PhysicsBehavior": "",
+        "Tag": "DuviriWraithSpawner",
+        "Dimensions": [
+            0,
+            0,
+            0
+        ],
+        "DebugColor": [
+            31,
+            228,
+            34,
+            255
+        ],
+        "AcceptType": "",
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Scripts/Modes/ZarimanSurvivalWraithSpawner.lua",
+                    "Function": "Start",
+                    "_duviriWraithAgentTypes": [
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscVulchie/TscSuperVulchieAgent"
+                    ],
+                    "_killMarkerType": "/Lotus/Types/Game/MarkerInfos/BossKillMarker",
+                    "_corruptBehaviorScript": "/Lotus/Scripts/Modes/ZarimanSurvivalCorruptionBehavior.lua",
+                    "_antiWarframeMonitorTrigger": "AntiWarframeMonitor",
+                    "_wraithSpawnFXType": "/Lotus/Fx/Gameplay/ZarimanSurvival/WraithSpawner",
+                    "_duviriWraithBaseType": "/Lotus/Types/Enemies/Duviri/Avatars/BaseDuviriAvatar",
+                    "_antiWarframeAuraType": "/Lotus/Types/Enemies/Sentients/Condrix/CondrixAntiWarframeArea",
+                    "_antiWarframeFxType": "/Lotus/Fx/Gameplay/MechEvent/AntiWarframeRangeDeco",
+                    "_corruptedExplosionFxType": "",
+                    "_corruptionAuraFxType": "",
+                    "_knockDownAnimRes": "/Lotus/Animations/Tenno/HitReacts/KnockDown_anim.fbx",
+                    "_auraFxColor": [
+                        255,
+                        255,
+                        255,
+                        255
+                    ],
+                    "_tauAuraFxColor": [
+                        255,
+                        0,
+                        0,
+                        255
+                    ],
+                    "_cleansedPillarMeshRes": "",
+                    "_cleansedPillarMatRes": "",
+                    "_cleansedOuterDiscMeshRes": "",
+                    "_cleansedPillarFxType": "",
+                    "_cleansedAuraFxType": "",
+                    "_cleanseExplosionFxType": "",
+                    "_corruptedPillarMeshRes": "",
+                    "_corruptedPillarMatRes": "",
+                    "_corruptedOuterDiscMeshRes": "",
+                    "_pillarDiscCenterWRes": "",
+                    "_pillarOuterDiscWRes": "",
+                    "_pillarVoidEnergyWRes": "",
+                    "_pillarVoidFractalWRes": ""
+                }
+            }
+        ]
+    }
+}

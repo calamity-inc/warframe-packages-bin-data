@@ -1,0 +1,170 @@
+{
+    "parent": "/Lotus/Weapons/Tenno/Grenades/GrenadeProjectile",
+    "data": {
+        "Mesh": "/Lotus/Weapons/Grineer/LongGuns/GrnGrenadeLauncher/GrnGrenadeLauncherBullet.fbx",
+        "MeshScale": 2,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/Grineer/GrnGrenadeLauncher/GrnGrenadeLauncherTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 0,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/Grineer/GrnGrenadeLauncher/GrnGrenadeLauncherTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/Grineer/GrnGrenadeLauncher/GrnGrenadeLauncherTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/Grineer/GrnGrenadeLauncher/GrnGrenadeLauncherProjLensflare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+        "AttackData": {
+            "Type": "DT_IMPACT",
+            "ForcedProcs": [
+                "PT_CHILLED"
+            ],
+            "ForcedDeathProcs": [
+                "PT_RAGDOLL"
+            ]
+        },
+        "CriticalChance": 0.1,
+        "CriticalMultiplier": 1.75,
+        "ForcedSourceProcs": [
+            "PT_BIG_STAGGER"
+        ],
+        "ExplosionIgnoreSource": 1,
+        "ExplosionIgnoreCover": 0,
+        "ExplosionFallOff": 0.69999999,
+        "GrenadeShootPermissions": [],
+        "GrenadeShootBonus": [],
+        "DamageRadius": 7,
+        "HitEffect": "/Lotus/Fx/PowersuitAbilities/Frost/IceProjectileHitEffectNoSound",
+        "DieEffectOffset": [
+            0,
+            0,
+            0
+        ],
+        "Toughness": 10000,
+        "MaxLife": 3,
+        "WhizzByRadius": 0,
+        "HorizontalImpulse": 150,
+        "CanStick": 1,
+        "Embed": 1,
+        "EmbedAttack": {
+            "Type": "DT_FREEZE",
+            "Amount": 20,
+            "ProcChance": 0.30000001
+        },
+        "EmbedDamageRadius": 1.5,
+        "EmbedFallOff": 0.69999999,
+        "EmbedTime": [
+            5,
+            5
+        ],
+        "EmbedEffect": "HMTauDaxEngineerDroneProjectileEmbed",
+        "KinematicMovement": 1,
+        "KinematicInitialSpeed": 20,
+        "KinematicMaxSpeed": 40,
+        "KinematicGravity": 1,
+        "KinematicRestitution": 0,
+        "KinematicBulletRaycast": 0,
+        "KinematicSpinRate": [
+            0,
+            0,
+            20
+        ],
+        "ProjectileReplication": "SYNCED_AUTONOMOUS",
+        "KinematicIgnoredTypes": [
+            "/Lotus/Types/Game/PickUps/LotusPickUp"
+        ],
+        "OnProjectileStoppedScript": {
+            "Script": "/Lotus/Scripts/WeaponAttachments/BioGrenade.lua",
+            "Function": "OnContact",
+            "_animation": "/Lotus/Weapons/Infested/InfestedGrenade/InfestedGrenade_anim.fbx",
+            "_fastAnimRate": 0.33000001,
+            "_slowAnimRate": 0,
+            "_hideProjectile": 1
+        },
+        "ApplyColorCustomization": 1,
+        "ArmingDistance": 7,
+        "DisableLensFlaresUntilArmed": 1,
+        "SkipHitEffectWhenArmed": 1,
+        "RiftStasisWeight": 10
+    }
+}

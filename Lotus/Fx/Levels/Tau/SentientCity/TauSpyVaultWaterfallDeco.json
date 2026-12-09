@@ -1,0 +1,60 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "ReceivesShadows": 1,
+        "ShadowLightmaps": 1,
+        "ShadowDynamics": 1,
+        "UseAmbient": 1,
+        "UseParentSH": 0,
+        "Mesh": "/Lotus/Objects/Fornax/Natural/Goo/FNXxGooFalls40mA.fbx",
+        "MeshScale": 1.6,
+        "OverrideMaterial": [
+            "/Lotus/Objects/Fornax/Materials/Natural/FNXxBlackGooWaterfallA"
+        ],
+        "MaterialParams": [
+            {
+                "name": "UvScale",
+                "type": "Float4",
+                "slot": -1,
+                "value": 1,
+                "value1": 0.40000001,
+                "value2": 1,
+                "value3": 1
+            },
+            {
+                "name": "Pan",
+                "type": "Float4",
+                "slot": -1,
+                "value": 0,
+                "value1": 0.17,
+                "value2": 0,
+                "value3": 0
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/StaticNoCameraClip",
+        "Health": 100,
+        "Invulnerable": 1,
+        "TriggeredMaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 4,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ]
+    }
+}

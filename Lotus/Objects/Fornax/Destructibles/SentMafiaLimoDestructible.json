@@ -1,0 +1,150 @@
+{
+    "parent": "SentientCityDynamicDestructibleTemplate",
+    "data": {
+        "Mesh": "/Lotus/Objects/Sentient/Ships/MafiaLimo/SentMafiaLimo.fbx",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    1.45,
+                    0,
+                    -0.2
+                ],
+                "LocalRotation": [
+                    0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "BoneName": "",
+                "Type": "SentMafiaLimoArmsHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    -1.4,
+                    0,
+                    -0.2
+                ],
+                "LocalRotation": [
+                    0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "BoneName": "",
+                "Type": "SentMafiaLimoArmsHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    2.2
+                ],
+                "LocalRotation": [
+                    0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "BoneName": "",
+                "Type": "SentMafiaLimoBodyHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    1,
+                    -4
+                ],
+                "LocalRotation": [
+                    0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "BoneName": "",
+                "Type": "SentMafiaLimoHeadHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "Tag": "Rare",
+        "EnableReplicaMoveNoise": 1,
+        "CancelNoiseOnDestroy": 1,
+        "ReplicaPositionNoise": [
+            0,
+            2,
+            0,
+            0.1
+        ],
+        "Health": 20000,
+        "DestructionDelay": 0.050000001,
+        "MasterCreateOnDestroy": {
+            "Type": "Spawners/SentMafiaLimoDestructibleSpawner",
+            "Attach": 1
+        },
+        "PlayOnDestroy": "/Lotus/Sounds/Ambience/TauSentientCity/Gameplay/TauSentientCityMafiaLimoDestroy",
+        "ModifyDamageScript": {
+            "Script": "/Lotus/Scripts/Modes/MayhemMission.lua",
+            "Function": "ModifyDamage",
+            "_killMarkerType": "",
+            "_leadingMarkerType": "",
+            "_destroyMarkerType": "",
+            "_destroyRareMarkerType": "",
+            "_commonTypes": [],
+            "_uncommonTypes": [],
+            "_overlayMovie": "",
+            "_limoDestructibleType": "",
+            "_crateDestructibleType": "",
+            "_cageDestructibleType": "",
+            "_cageStandDestructibleType": "",
+            "_cagePhysicsSwap": "",
+            "_alertIcons": [],
+            "_mayhemBacker": "",
+            "_destructibleProjectorType": "",
+            "_dropshipSpawner": "",
+            "_musicSequencer": "",
+            "_notorietyIncreaseSound": "",
+            "_nextAreaSound": "",
+            "_maxLevelSound": "",
+            "_highValueDestroyedSound": "",
+            "_hardModeGlyphRewards": [],
+            "_hardModeGlyphSuitTypes": [],
+            "_hardModeReward": "",
+            "_survivalRewardsMovie": "",
+            "_stuckDetectionTypes": [
+                "/Lotus/Types/Gameplay/TauFornax/TauSentientFarFromPlayerStuckDetection",
+                "/EE/Types/Npc/PausedStuckDetection",
+                "/EE/Types/Npc/PathFollowStuckDetection"
+            ],
+            "_cageJointType": "",
+            "_cageType": ""
+        },
+        "TrackDamage": 1
+    }
+}

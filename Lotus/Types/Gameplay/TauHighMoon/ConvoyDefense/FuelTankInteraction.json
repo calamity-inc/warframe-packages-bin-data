@@ -1,0 +1,47 @@
+{
+    "parent": "/EE/Types/Actions/HitSwitch",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "Tag": "FuelTank",
+        "ReplicationOverride": "RO_ALWAYS",
+        "Enabled": 0,
+        "Dimensions": [
+            2,
+            2,
+            2
+        ],
+        "Radius": 2,
+        "ActionText": "/Lotus/Language/TauHighMoon/ConvoyDefenseRefuelAction",
+        "PlayerNpcUse": "PN_PLAYERS_ONLY",
+        "FacingAngle": 180,
+        "MoveToLaunchPosition": 0,
+        "ClientCanExecute": 1,
+        "RequiredItem": "FuelPickup/FuelPickupItem",
+        "RequiredItemEquipped": 1,
+        "RequiredItemHand": "OFF_HAND",
+        "ConsumeRequiredItem": 1,
+        "CompleteScript": {
+            "Script": "/Lotus/Scripts/TauHighMoon/ConvoyDefense/ConvoyDefense.lua",
+            "Function": "RefuelVehicle",
+            "_convoyAgentType": "",
+            "_healthGrenadeType": "",
+            "_fuelPickupType": "",
+            "_scannerAgentType": "",
+            "_mineType": "",
+            "_startScannerEncounterStingerSound": "",
+            "_startFuelTankStingerSound": "",
+            "_healthPickupChance": 0.2,
+            "_abandonedDistance": 100,
+            "_mineOffsetBase": 2,
+            "_mineOffsetMin": 1,
+            "_mineOffsetMax": 4,
+            "_noEncounter": 1,
+            "_mineEncounter": 1,
+            "_fuelEncounter": 1,
+            "_scanEncounter": 1,
+            "_enemyEncounter": 0,
+            "_forwards": 1,
+            "_backwards": 1
+        }
+    }
+}

@@ -1,0 +1,100 @@
+{
+    "parent": "/Lotus/Types/Game/LotusWarframeCustomization",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/Cosmetics/BryskoAgileAnims",
+        "LocalizeDescTag": "/Lotus/Language/Cosmetics/BryskoAgileAnimsDesc",
+        "Icon": "/Lotus/Interface/Icons/StoreIcons/AnimationSets/BryskoAgile.png",
+        "AlwaysAvailable": 1,
+        "AvailableOnPvp": 1,
+        "Weapon": "/Lotus/Powersuits/Brysko/BryskoBaseSuit",
+        "CompatibleSlots": [
+            "AnimationSet"
+        ],
+        "AnimationSubTrees": {
+            "PRN_IDLE_OVERRIDE": "/Lotus/Types/Player/Animation/WarframeAnimTrees/BryskoAgileIdleSubTree.animtree"
+        },
+        "GenericCompatible": "/Lotus/Types/Game/PowerSuits/PlayerPowerSuit",
+        "GenericRequirement": "UnlockBryskoAgile",
+        "VoiceBoxEvents": [
+            {
+                "EventName": "",
+                "Phrase": "IDLE",
+                "Filter": "",
+                "Chance": 1
+            }
+        ],
+        "ParticleEvents": [
+            {
+                "EventName": "FXBryskoExhale",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoCigarExhaleFX",
+                "Attached": 1,
+                "OwnedByAvatar": 0,
+                "UseOtherEntity": 0,
+                "Bone": "GAME_L1_JAW2",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ],
+        "AnimationEvents": [
+            {
+                "EventName": "",
+                "Animation": "",
+                "BlendIndex": 0,
+                "Rate": 1,
+                "Loop": 0,
+                "Queue": 0,
+                "Transition": 0,
+                "FreezeAtEnd": 0,
+                "PreserveDelta": 0,
+                "ChildrenOnly": 0
+            }
+        ],
+        "ScriptEvents": [
+            {
+                "EventName": "BryskoRifleIdle",
+                "ExecuteScript": {
+                    "Script": "/Lotus/Scripts/BoneDirector.lua",
+                    "Function": "IdleJitterRelativeToAnotherBone",
+                    "_bone": "GAME_R1_WEAPON1",
+                    "_boneForRelative": "GAME_L1_WEAPON1",
+                    "_rot": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "_idleTime": 5,
+                    "_idleAnim": "/Lotus/Animations/Tenno/Menu/Idles/Brysko/NobleIdleRifleVariant_anim.fbx",
+                    "_rotOffset": [
+                        0,
+                        0,
+                        0
+                    ]
+                }
+            },
+            {
+                "EventName": "BryskoAgileIdleGrimoireVariant",
+                "ExecuteScript": {
+                    "Script": "/Lotus/Scripts/Effects/BryskoIdles.lua",
+                    "Function": "SpawnIdleDeco",
+                    "_idleAnim": "/Lotus/Animations/Tenno/Menu/Idles/Brysko/AgileIdleGrimoireVariant_anim.fbx",
+                    "_idleDecoAnims": [
+                        "/Lotus/Animations/Tenno/Menu/Idles/Brysko/AgileIdleGrimoireVariantChair_anim.fbx"
+                    ],
+                    "_idleDecoType": "/Lotus/Powersuits/Brysko/BryskoChairDeco",
+                    "_moveIdlesWithAvatar": 1
+                }
+            }
+        ]
+    }
+}

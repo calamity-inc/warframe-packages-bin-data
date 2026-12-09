@@ -1,0 +1,80 @@
+{
+    "parent": "/EE/Types/Engine/SimpleAnimationAction",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "ScriptInstance": {
+            "Script": "BloomDroneUtil.lua",
+            "Function": "DisableSelf",
+            "_SpawnControlTag": "SpecialSpawnControl",
+            "_SpawnDecoTag": "EntratiDroneIris",
+            "_spawnerAttachBone": "",
+            "_spawnerOpenAnim": "",
+            "_spawnerCloseAnim": "",
+            "_spawnerOpenSound": "",
+            "_spawnerCloseSound": "",
+            "_droneRepairAnim": "/Lotus/Animations/Tau/Sentients/BloomDrone/FloatInteractA_anim.fbx",
+            "_droneIdleAnim": "/Lotus/Animations/Tau/Sentients/BloomDrone/FloatIdle_anim.fbx",
+            "_despawnTurnTime": 1,
+            "_spawnDelayTime": 4,
+            "_repairDecoActionType": "",
+            "_droneType": "",
+            "_projectorEffect": "",
+            "_projectorFlareEffect": "",
+            "_projectorWaitEffect": "",
+            "_waitEffectDeco": "",
+            "_boundsTrigger": "",
+            "_prepareTime": 5,
+            "_repairTime": 5,
+            "_missingDistance": 3
+        },
+        "Dimensions": [
+            6.5,
+            6,
+            4
+        ],
+        "DebugColor": [
+            255,
+            0,
+            0,
+            255
+        ],
+        "DisabledDebugColor": [
+            255,
+            0,
+            0,
+            0
+        ],
+        "AcceptType": "TscBloomDroneAvatar",
+        "Action": "HIT_SWITCH",
+        "PlayerNpcUse": "PN_NPCS_ONLY",
+        "MoveToLaunchPosition": 1,
+        "MaxUsageDistance": 0,
+        "CompleteScript": {
+            "Script": "BloomDroneUtil.lua",
+            "Function": "RepairDeco",
+            "_SpawnControlTag": "SpecialSpawnControl",
+            "_SpawnDecoTag": "EntratiDroneIris",
+            "_spawnerAttachBone": "",
+            "_spawnerOpenAnim": "",
+            "_spawnerCloseAnim": "",
+            "_spawnerOpenSound": "",
+            "_spawnerCloseSound": "",
+            "_droneRepairAnim": "/Lotus/Animations/Tau/Sentients/BloomDrone/FloatInteractA_anim.fbx",
+            "_droneIdleAnim": "/Lotus/Animations/Tau/Sentients/BloomDrone/FloatIdle_anim.fbx",
+            "_despawnTurnTime": 1,
+            "_spawnDelayTime": 4,
+            "_repairDecoActionType": "TauFornaxRepairDecoContextAction",
+            "_droneType": "TscBloomDroneAvatar",
+            "_projectorEffect": "/Lotus/Objects/Entrati/Lab/Gameplay/Destructible/EntratiLabRegenConeFXProjector",
+            "_projectorFlareEffect": "/Lotus/Objects/Entrati/Lab/Gameplay/Destructible/EntratiLabRegenHolographFlare",
+            "_projectorWaitEffect": "/Lotus/Objects/Entrati/Lab/Gameplay/Destructible/EntratiLabRegenConeWaitingFXProjector",
+            "_waitEffectDeco": "/Lotus/Objects/Entrati/Lab/Gameplay/Destructible/EntratiLabPropWaitingHolograph",
+            "_boundsTrigger": "BloomDroneContextActionBoundsTrigger",
+            "_prepareTime": 2.5,
+            "_repairTime": 5,
+            "_missingDistance": 10
+        },
+        "UsesAnimation": 0,
+        "SweepForLandPos": 0
+    }
+}

@@ -1,0 +1,137 @@
+{
+    "parent": "/EE/Types/Engine/GuidedProjectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Weapons/Corpus/CrpAirPistol/AirPistolProjMesh.fbx",
+        "OverrideMaterial": [
+            "/EE/Materials/Hidden"
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystVolleyDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystFeatherProjTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystChaosProjFireSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+        "ReplicationOverride": "RO_ALWAYS",
+        "ReplicateCreator": 1,
+        "AttackData": {
+            "Type": "DT_SENTIENT",
+            "Amount": 3
+        },
+        "DealDamageThroughImpactBehavior": 1,
+        "ExplosionIgnoreSource": 1,
+        "DamageMultAppliesToExplosiveRadius": 1,
+        "DieEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscAerolyst/TscAerolystVolleyProjectileHit",
+        "DieSound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystChaosProjExplosion",
+        "DieEffectOffset": [
+            0,
+            0,
+            0
+        ],
+        "PassThroughEffect": "/Lotus/Fx/Enemies/Sentients/Aerolyst/AerolystVolleyHitPassthruNoSound",
+        "IgnoreCollisionsWithSameType": 1,
+        "MaxLife": 6,
+        "BounceOnAvatars": 0,
+        "WhizzBySound": "/Lotus/Sounds/Enemies/TauCitySentients/Aerolyst/Abilities/TscAerolystChaosProjWhizBy",
+        "WhizzByRadius": 10,
+        "VerticalImpulse": 150,
+        "HorizontalImpulse": 150,
+        "Health": 1,
+        "ContactDelayTimer": 0.5,
+        "KinematicMovement": 1,
+        "KinematicMaxSpeed": 120,
+        "KinematicRestitution": 0,
+        "KinematicRestitutionParallel": 0,
+        "KinematicBulletRaycast": 0,
+        "ProjectileReplication": "REPLICATED",
+        "FaceVelocity": 1,
+        "ApplyColorCustomization": 1,
+        "ForwardVel": 18,
+        "AvatarTargetPart": "TORSO",
+        "UnguidedFlightTime": 0.2,
+        "AimRate": 360,
+        "ReducedAimRate": 360,
+        "SeekAllEntities": 1,
+        "OnSetTargetScript": {
+            "Script": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauFornax/TscAerolystProjVolley.lua",
+            "Function": "AdjustProjectile",
+            "_activateAnim": "",
+            "_animEventToWaitFor": "",
+            "_chargeSound": "",
+            "_castSound": "",
+            "_barkSoundTag": "UsingAbilityA",
+            "_chargeDuration": 2,
+            "_chargeDecoAttachDist": 0.5,
+            "_launchBone": "GAME_C1_SPINE1",
+            "_range": 50,
+            "_projectileCount": 10,
+            "_projSleepTime": 1,
+            "_projectileType": "",
+            "_muzzleFX": "",
+            "_leftBoneList": [],
+            "_rightBoneList": []
+        }
+    }
+}

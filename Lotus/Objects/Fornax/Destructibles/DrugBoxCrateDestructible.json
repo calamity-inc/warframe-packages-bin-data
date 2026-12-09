@@ -1,0 +1,57 @@
+{
+    "parent": "SentientCityDynamicDestructibleTemplate",
+    "data": {
+        "Mesh": "/Lotus/Objects/Fornax/Gameplay/SentientDrugCrate/FNXxSentientDrugCrate.fbx",
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "Tag": "Rare",
+        "ContactImpactEffect": "",
+        "ContactUseRelativeVelocity": 1,
+        "Health": 20000,
+        "DestructionDelay": 0.050000001,
+        "MasterCreateOnDestroy": {
+            "Type": "Spawners/DrugBoxCrateDestructibleSpawner",
+            "Attach": 1
+        },
+        "PlayOnDestroy": "/Lotus/Sounds/Ambience/TauSentientCity/Gameplay/TauSentientCityDrugCrateDestroy",
+        "ModifyDamageScript": {
+            "Script": "/Lotus/Scripts/Modes/MayhemMission.lua",
+            "Function": "ModifyDamage",
+            "_killMarkerType": "",
+            "_leadingMarkerType": "",
+            "_destroyMarkerType": "",
+            "_destroyRareMarkerType": "",
+            "_commonTypes": [],
+            "_uncommonTypes": [],
+            "_overlayMovie": "",
+            "_limoDestructibleType": "",
+            "_crateDestructibleType": "",
+            "_cageDestructibleType": "",
+            "_cageStandDestructibleType": "",
+            "_cagePhysicsSwap": "",
+            "_alertIcons": [],
+            "_mayhemBacker": "",
+            "_destructibleProjectorType": "",
+            "_dropshipSpawner": "",
+            "_musicSequencer": "",
+            "_notorietyIncreaseSound": "",
+            "_nextAreaSound": "",
+            "_maxLevelSound": "",
+            "_highValueDestroyedSound": "",
+            "_hardModeGlyphRewards": [],
+            "_hardModeGlyphSuitTypes": [],
+            "_hardModeReward": "",
+            "_survivalRewardsMovie": "",
+            "_stuckDetectionTypes": [
+                "/Lotus/Types/Gameplay/TauFornax/TauSentientFarFromPlayerStuckDetection",
+                "/EE/Types/Npc/PausedStuckDetection",
+                "/EE/Types/Npc/PathFollowStuckDetection"
+            ],
+            "_cageJointType": "",
+            "_cageType": ""
+        },
+        "IgnoreDamageFromSources": [
+            ""
+        ],
+        "TrackDamage": 1
+    }
+}

@@ -1,0 +1,61 @@
+{
+    "parent": "/EE/Types/Engine/Light",
+    "data": {
+        "Tag": "RasposSpotlight",
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/Enemies/TauFornax/Sentients/TscRaspos/TscRasposArena.lua",
+            "Function": "LookAtRaspos",
+            "_rasposAgentType": "",
+            "_rasposAvatarWeakRes": "",
+            "_carAgentType": "",
+            "_carAvatarWeakRes": "",
+            "_dropshipAgentType": "",
+            "_dropshipAvatarWeakRes": "",
+            "_dropshipPassengerType": "",
+            "_dropshipEliteTypes": [],
+            "_dropshipPassangerBones": [
+                "GAME_R1_PASSREARATTCH1",
+                "GAME_R1_PASSREARATTCH2",
+                "GAME_L1_PASSREARATTCH1",
+                "GAME_L1_PASSREARATTCH2"
+            ],
+            "_dropshipEliteBones": [
+                "GAME_L1_PASSATTCH1",
+                "GAME_L1_PASSATTCH2",
+                "GAME_R1_PASSATTCH1",
+                "GAME_R1_PASSATTCH2"
+            ],
+            "_dropshipDriverbone": "GAME_C1_DRIVERATTCH",
+            "_avatarIgnoreTypeList": [],
+            "_cardDeco": "",
+            "_debugDropshipAgents": []
+        },
+        "LightType": "SPOT_FILL",
+        "Color": [
+            190,
+            67,
+            45,
+            255
+        ],
+        "Brightness": 2.5,
+        "Lumens": 4000,
+        "FastDynamicLight": 1,
+        "Falloff": 0.99000001,
+        "PhysicalFalloff": 1,
+        "Length": 100,
+        "Angle": 10.1,
+        "Texture": "/EE/Materials/Projection/ForestCanopyBandW.png",
+        "Radius": 10,
+        "VolumetricFogSettings": {
+            "Attenuation": 0
+        },
+        "VolumetricLight": "VLM_EXCLUSIVE",
+        "VolumetricLightAttenuation": 5,
+        "VolumetricLightExtinction": 0.0278164,
+        "VolumetricLightNoiseSpeed": [
+            0.050000001,
+            0.050000001,
+            0.050000001
+        ]
+    }
+}

@@ -1,0 +1,297 @@
+{
+    "parent": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DuviriAshigaruAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Dax/DaxArcher/SumpDaxArcher/SumpDaxArcherFemaleBody_skel.fbx",
+        "MeshScale": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Dax/DaxArcher/DaxArcherFemaleHeadDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_L1_TWIST1",
+                "Type": "/Lotus/Characters/Dax/DaxArcher/SumpDaxArcher/Cloth/SumpDaxArcherFemaleBodyShoulderLClothSkeletalCloth",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_R1_TWIST1",
+                "Type": "/Lotus/Characters/Dax/DaxArcher/SumpDaxArcher/Cloth/SumpDaxArcherFemaleBodyShoulderRClothSkeletalCloth",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Dax/DaxArcher/SumpDaxArcher/SumpDaxArcherFemaleHelmetDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/Lotus/Types/Enemies/Duviri/Dax/Avatars/DaxWalk",
+        "Tag": "DaxAvatar",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/TauHighMoon/Common/HorseLogic.lua",
+            "Function": "OnCreated",
+            "_buckAnimation": "",
+            "_preDeathSound": "",
+            "_checkDaxArrowsOnDeath": 0,
+            "_isAbductor": 0,
+            "_vehicleType": "HMTauDaxMountedBomberHorseUnmannedSpawnAgent",
+            "_vehicleBlackBoardVar": "MeleeRider",
+            "_hookToSymbol": "RiderBehaviors",
+            "_hookBehavior": "",
+            "_permanentChilledImmunity": 0,
+            "_ragdollForceMultiplier": 4,
+            "_ragdollUpForce": 2,
+            "_vipNavName": "",
+            "_mountedAnimController": "/Lotus/Types/Enemies/TauHighMoon/HMTauMountedUnits/HMTauDaxMountedKnockB/HMTauDaxOnHorseAnimController"
+        },
+        "ReplicaRunScriptInstance": 1,
+        "Faction": "Dazannah",
+        "LocTag": "/Lotus/Language/TauHighMoon/MountedBomberName",
+        "ShortDesc": "/Lotus/Language/TauHighMoon/MountedBomberDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Perita/HMTauDaxMountedBomber.png",
+        "MaxHealth": 200,
+        "VoiceBoxVariants": [],
+        "DropTable": "/Lotus/Types/DropTables/TauHighMoon/TauHMHorsepackEnemyDropTable",
+        "AnimControllerType": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxNinja/HMTauDaxNinjaAnimTreeController",
+        "DamageControllerType": "HMTauBomberScaledDamageController",
+        "OnDamageScript": {
+            "Script": ""
+        },
+        "OnPreDeathScript": {
+            "Script": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/Duviri/DuviriDaxRangedAvatarScript.lua",
+            "Function": "OnDeath",
+            "_telegraphFx": "",
+            "_muzzleFx": "",
+            "_flashFx": "",
+            "_fadeTime": 0.30000001
+        },
+        "OnDeathScript": {
+            "Script": "/Lotus/Scripts/TauHighMoon/Common/HorseLogic.lua",
+            "Function": "OnRiderDeath",
+            "_buckAnimation": "",
+            "_preDeathSound": "",
+            "_checkDaxArrowsOnDeath": 1,
+            "_isAbductor": 0,
+            "_vehicleType": "",
+            "_vehicleBlackBoardVar": "",
+            "_hookToSymbol": "",
+            "_hookBehavior": "",
+            "_permanentChilledImmunity": 0,
+            "_ragdollForceMultiplier": 4,
+            "_ragdollUpForce": 2,
+            "_vipNavName": "",
+            "_mountedAnimController": ""
+        },
+        "SoundEvents": [
+            {
+                "EventName": "SFXDaxFinisherRagdoll",
+                "Sound": "/Lotus/Sounds/Enemies/Duviri/DuviriDax/Finishers/DuviriDaxFinisherDaxBodyFall",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXNinjaTeleportStart",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxNinja/Abilities/TauPeritaDaxNinjaTeleportStart",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXNinjaTeleportAttack",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxNinja/Abilities/TauPeritaDaxNinjaTeleportAttack",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXNinjaTeleportDisappear",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxNinja/Abilities/TauPeritaDaxNinjaTeleportDisappear",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXNinjaTeleportLand",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxNinja/Abilities/TauPeritaDaxNinjaTeleportEnd",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXNinjaStabAttack",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxNinja/Abilities/TauPeritaDaxNinjaStabAttack",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXNinjaJumpBackStart",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxNinja/Abilities/TauPeritaDaxNinjaDodgeStart",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXNinjaJumpBackJump",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxNinja/Abilities/TauPeritaDaxNinjaDodgeJump",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXNinjaJumpBackLand",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxNinja/Abilities/TauPeritaDaxNinjaDodgeLand",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXNinjaDodgeSide",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxNinja/Abilities/TauPeritaDaxNinjaDodgeSide",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXNinjaInvisbleCast",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxNinja/Abilities/TauPeritaDaxNinjaStabCloakCast",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXNinjaInvisbleEnter",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxNinja/Abilities/TauPeritaDaxNinjaStabCloakEnter",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "VoiceBoxEvents": [],
+        "ParticleEvents": [
+            {
+                "EventName": "DisengageJump",
+                "CancelEventName": "",
+                "ParticleSys": "/Lotus/Fx/Enemies/Duviri/RangedDaxDisengageLeap",
+                "Attached": 0,
+                "OwnedByAvatar": 1,
+                "UseOtherEntity": 0,
+                "Bone": "",
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "Context": "PEC_ALL"
+            }
+        ],
+        "ExcludedFromSimulacrum": 1,
+        "FactionResistanceKeyword": "RK_DAZANNAH_FACTION",
+        "Randomizer:RandomizationScript": {
+            "Script": "/Lotus/Types/Enemies/Tau/Dax/TauDaxSwordsman/TauDaxCapeRandomizer.lua",
+            "Function": "RandomizeAvatar",
+            "_noCapeChance": 0,
+            "_capeTable": [
+                "/Lotus/Characters/Tenno/Accessory/Scarves/SumpDaxHorseWarBanner/SumpDaxHorseWarBannerNpcDeco"
+            ],
+            "_accessoryLeft": [],
+            "_accessoryRight": [],
+            "_accessoryFrontLeft": [],
+            "_accessoryFrontRight": [],
+            "_attachBone": "GAME_C1_SPINE5",
+            "_attachBoneL": "GAME_L1_CLAV1",
+            "_attachBoneR": "GAME_R1_CLAV1",
+            "_attachBoneFL": "GAME_C1_SPINE5",
+            "_attachBoneFR": "GAME_C1_SPINE5"
+        },
+        "SoundStateContainer": "/Lotus/Sounds/Dialog/PeritaEnemies/SumpDazannah/TauPeritaSumpDazannahSoundStateContainer",
+        "StateSound": "/Lotus/Sounds/Dialog/PeritaEnemies/SumpDazannah/TauPeritaSumpDazannahMasterE"
+    }
+}

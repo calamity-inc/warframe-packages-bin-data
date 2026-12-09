@@ -1,0 +1,61 @@
+{
+    "parent": "/EE/Types/Game/DamageTrigger",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "IgnoreParentScale": 0,
+        "ScriptInstance": {
+            "Script": "SentientTwinPrimeDeliveryMain.lua",
+            "Function": "PoolTrigger",
+            "_splitHalfTopType": "",
+            "_splitHalfBottomType": "",
+            "_twinBossAvatar": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinAvatar",
+            "_kickAnimationUpper": "",
+            "_kickAnimationLower": "",
+            "_boxProjectileType": "",
+            "_boxDecoType": "",
+            "_poolType": "",
+            "_poolTriggerType": "",
+            "_explosionType": "",
+            "_returnRangeUpper": 5,
+            "_returnRangeLower": 15,
+            "_projectileDamage": 100,
+            "_targetPredictionTime": 1,
+            "_kickdelay": 0.60000002,
+            "_poolDuration": 60,
+            "_perAgentCooldown": 15
+        },
+        "ReplicationOverride": "RO_NEVER",
+        "Dimensions": [
+            3,
+            1,
+            3
+        ],
+        "Radius": 3,
+        "DebugColor": [
+            255,
+            0,
+            245,
+            255
+        ],
+        "RearmDelay": 0.1,
+        "AcceptType": "/Lotus/Types/Game/LotusAvatar",
+        "AllowRagdolls": 1,
+        "LiveRagdollsOnly": 1,
+        "IgnoredTypes": [
+            "/Lotus/Types/Enemies/Tau/Twin/SentientTwinAvatar",
+            ""
+        ],
+        "RiftStatus": "RS_OUT_RIFT",
+        "AttackData": {
+            "Type": "DT_FIRE",
+            "Amount": 3,
+            "ProcChance": 0
+        },
+        "DamageOnEnter": 1,
+        "DamageOverTimeInterval": 0.5,
+        "ContinueDOTAfterDurationEnds": 0,
+        "DamageAttachedParent": 0,
+        "ScaleDamageByDifficulty": 1,
+        "Faction": "RainMad"
+    }
+}

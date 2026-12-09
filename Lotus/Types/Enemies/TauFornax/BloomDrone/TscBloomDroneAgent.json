@@ -1,0 +1,47 @@
+{
+    "parent": "/Lotus/Types/Enemies/Corpus/CorpusShipRemastered/ShipOspreyMineAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "TscBloomDroneAvatar",
+            "EXIMUS": ""
+        },
+        "NewAdditionalInventory": [],
+        "IgnoredByAiDirector": 1,
+        "AllowTeleportedByAiDirector": 0,
+        "BehaviorDatabase": [
+            "/EE/Types/Npc/Logic/LogicGraphAction"
+        ],
+        "LogicGraphAction": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "GraphRes": "TscBloomDroneLogicGraph"
+        },
+        "LocomotionController:MoveModifierCollection": [
+            {
+                "moveModifiers": [
+                    "/EE/Types/Npc/LocomotionMoveModifierDodgeJumpBackToNav"
+                ],
+                "LocomotionMoveModifierDodgeJumpBackToNav": {
+                    "DodgeJumpSymbol": "DodgeJump",
+                    "OffNavTimeRequired": 2,
+                    "TotallyStuckTimeRequired": 4,
+                    "SkipPathOnStuck": 1,
+                    "MinTimeSinceLastSeenRequired": 10,
+                    "SkipFallingOrLaunchingAvatars": 0,
+                    "DistanceToInstantTeleport": 100
+                }
+            }
+        ],
+        "LocomotionController:PathingPreferences": {
+            "maxHeight": 6,
+            "preferredHeight": 3.5,
+            "nearbyNavSearchRadius": 10,
+            "offNavToleranceRadius": 0.5
+        }
+    }
+}

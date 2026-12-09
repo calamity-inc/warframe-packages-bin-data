@@ -1,0 +1,51 @@
+{
+    "parent": "TauFornaxTalkActionBase",
+    "data": {
+        "Tag": "MantanimaxTalkAction",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Eidolon/TownNpcs/JobNpc.lua",
+            "Function": "JobNpc",
+            "_townSyndicate": "/Lotus/Syndicates/TauFornax/TauFornaxSyndicate",
+            "_townJobManifest": "/Lotus/Types/TauFornax/Jobs/TauJunkyardJobManifest",
+            "_jobManifestTag": "Junkyard",
+            "_jobChurn": 30,
+            "_nokkoSteelpathRewards": [],
+            "_goalTagsSupported": [],
+            "_unlockJobBoardNodes": [],
+            "_leaveTownLoc": "",
+            "_inTown": 1,
+            "_allowContinuousJobs": 0,
+            "_uiLoopingSound": "",
+            "_uiOpenSound": "",
+            "_uiCloseSound": "",
+            "_heistJobs": [],
+            "_ruinsBountyType": "/Lotus/Types/Gameplay/InfestedMicroplanet/Jobs/RuinsBounty",
+            "_syndicateMovieRes": "/Lotus/Interface/ThemedSyndicates.swf",
+            "_doorPortalPortForwarderTag": "",
+            "_questJob": "",
+            "_minEnemyLevel": 0,
+            "_maxEnemyLevel": 0,
+            "_sharedHub": 0,
+            "_encounterSuccess": 1
+        },
+        "ActionText": "/Lotus/Language/TauMafia/MantanimaxName",
+        "CompleteScript": {
+            "_speakerName": "/Lotus/Language/TauMafia/MantanimaxName",
+            "_dialogTags": [],
+            "_introTransFunction": "SlumsVendorIntroTransFunction",
+            "_npcAvatarTag": "MantanimaxNPC",
+            "_transmissionSet": "/Lotus/Sounds/Dialog/TauVendors/Mantanimax/MantanimaxVendorTransmissionSet"
+        },
+        "HudIndicatorOffset": [
+            0,
+            0,
+            0
+        ],
+        "HudIndicatorRotationOffset": [
+            0,
+            0,
+            0
+        ],
+        "DialogueToPlay": "MantanimaxVendor"
+    }
+}

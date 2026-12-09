@@ -1,0 +1,132 @@
+{
+    "parent": "/Lotus/Weapons/Tenno/Grenades/GrenadeProjectile",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/Sphere1.fbx",
+        "MeshScale": 0.5,
+        "OverrideMaterial": [
+            "/Lotus/Fx/Weapons/Tenno/RevenantShotgun/RevenantShotgunOrbMat"
+        ],
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 120
+            }
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Enemies/TauCitySentients/Raspos/Gameplay/TscRasposLimoMortarLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Corpus/Venus/MoaMortarProjFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Corpus/Venus/MoaMortarProjTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicQuery",
+        "AttackData": {
+            "Type": "DT_IMPACT",
+            "Amount": 25
+        },
+        "DealDamageThroughImpactBehavior": 1,
+        "ExplosiveAttack": {
+            "Amount": 35
+        },
+        "DamageRadius": 6,
+        "HitEffect": "/Lotus/Fx/Weapons/Melee/Clean/HitEffects/MeleeHitEffectHammerDuviri",
+        "DieEffect": "/Lotus/Fx/Enemies/Duviri/Jackal/DuvJackalMortarExplode",
+        "DieSound": "/Lotus/Sounds/Enemies/TauCitySentients/Raspos/Gameplay/TscRasposLimoMortarExplosion",
+        "DieEffectOffset": [
+            0,
+            0,
+            0
+        ],
+        "IgnoreTypes": [
+            "/Lotus/Types/Enemies/Duviri/Jackal/DuviriJackalBarrier"
+        ],
+        "WhizzBySound": "/Lotus/Sounds/Enemies/Duviri/JackalUndercroft/DuviriUndercroftJackalArtilleryProjectileWhizby",
+        "WhizzByRadius": 10,
+        "VerticalImpulse": 500,
+        "HorizontalImpulse": 300,
+        "EmbedAttack": {
+            "Type": "DT_POISON",
+            "Amount": 20
+        },
+        "KinematicMovement": 1,
+        "KinematicInitialSpeed": 20,
+        "KinematicMaxSpeed": 100,
+        "KinematicGravity": 1,
+        "KinematicRestitution": 0,
+        "KinematicBulletRaycast": 0,
+        "KinematicSpinRate": [
+            0,
+            0.1,
+            0
+        ],
+        "ProjectileReplication": "SYNCED_AUTONOMOUS",
+        "KinematicIgnoredTypes": [
+            "/Lotus/Types/Game/PickUps/LotusPickUp",
+            "/Lotus/Types/Enemies/Duviri/Jackal/DuviriJackalBarrier"
+        ],
+        "ApplyColorCustomization": 1
+    }
+}

@@ -1,0 +1,79 @@
+{
+    "parent": "/Lotus/Types/Game/LotusNpcAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/Doctor/Doctor_skel.fbx",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Fx/SpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_NECK1",
+                "Type": "/Lotus/Fx/Enemies/Sentients/TauSentientSparkDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "CivilianWalk",
+        "Tag": "SentientCivilian",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Quests/TauFornax/CasinoSentients.lua",
+            "Function": "SentientCivilianUpdate",
+            "_sourceEntity": "",
+            "_startOrder": "Start",
+            "_startDelay": -1,
+            "_speedMultplier": 1,
+            "_animOverride": "",
+            "_walkAnimOverride": ""
+        },
+        "HeadBone": "GAME_C1_HEAD1",
+        "UseHeadBoneForEyePosition": 1,
+        "Faction": "TENNO",
+        "AnimControllerType": "CivilianAnimController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Sentients/SentientBaseInventory",
+        "MotionControllerType": "CivilianMotionController",
+        "MorphName:ALERT": "Morphs.Alert",
+        "MorphName:RAGE": "Morphs.Rage",
+        "MorphName:FEAR": "Morphs.Fear",
+        "MorphName:DEAD": "Morphs.Dead",
+        "MorphName:SMUG": "Morphs.Smug",
+        "MorphName:PAIN": "Morphs.Pain",
+        "ShowMiniMapMarker": 0,
+        "ShowLevelInHud": 0,
+        "ShowHealthInHud": 0
+    }
+}

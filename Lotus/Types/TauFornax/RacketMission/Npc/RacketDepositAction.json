@@ -1,0 +1,78 @@
+{
+    "parent": "/EE/Types/Engine/SimpleAnimationAction",
+    "data": {
+        "MeshScale": 1.5,
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "IsCenterBaseOriented": 1,
+        "Dimensions": [
+            6,
+            6,
+            6
+        ],
+        "OnlyCountPlayerControlledAvatars": 1,
+        "RiftStatus": "RS_OUT_RIFT",
+        "ConditionalScript": {
+            "Script": "/Lotus/Scripts/Modes/TauRacketDepositAvatar.lua",
+            "Function": "EvaluateDepositAction",
+            "_maxDepositTime": [],
+            "_depositRadius": 5,
+            "_progressMarkerBoneName": "GAME_C1_SPINE1",
+            "_progressMarkerTypes": [],
+            "_depositBeam": "",
+            "_depositAnimStart": "",
+            "_depositAnimLoop": "",
+            "_moveOnSound": "",
+            "_kinHelpCompleteNotPosSound": "",
+            "_kinHelpCompletePosSound": "",
+            "_fleeAnimLoop": "",
+            "_spawnOutAnim": "",
+            "_spawnOutEffectStart": "",
+            "_spawnOutEffectEnd": "",
+            "_rainShieldType": ""
+        },
+        "Action": "HIT_SWITCH",
+        "ActionPriority": "CA_PRIORITY_LOW",
+        "ActionText": "/Lotus/Language/TauMafia/RacketDepositContextAction",
+        "ActionSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxRacketActionStart",
+        "PlayerNpcUse": "PN_PLAYERS_ONLY",
+        "FacingAngle": 180,
+        "CanPerformDuringCinematics": 0,
+        "UseTeleport": 0,
+        "MaxUsageDistance": 3,
+        "OverrideEyePosition": 0,
+        "NeedMasterEvaluate": 1,
+        "CompleteScript": {
+            "Script": "/Lotus/Scripts/Modes/TauRacketDepositAvatar.lua",
+            "Function": "OnDepositActionExecute",
+            "_maxDepositTime": [
+                1.5,
+                1.5,
+                1.5,
+                1.5
+            ],
+            "_depositRadius": 5,
+            "_progressMarkerBoneName": "GAME_C1_SPINE1",
+            "_progressMarkerTypes": [],
+            "_depositBeam": "",
+            "_depositAnimStart": "",
+            "_depositAnimLoop": "",
+            "_moveOnSound": "",
+            "_kinHelpCompleteNotPosSound": "",
+            "_kinHelpCompletePosSound": "",
+            "_fleeAnimLoop": "",
+            "_spawnOutAnim": "",
+            "_spawnOutEffectStart": "",
+            "_spawnOutEffectEnd": "",
+            "_rainShieldType": ""
+        },
+        "EnablePrePress": 0,
+        "HudIndicatorOffset": [
+            0,
+            1.35,
+            0
+        ],
+        "HudIndicatorBillboard": 1,
+        "UsesAnimation": 0,
+        "SweepForLandPos": 0
+    }
+}

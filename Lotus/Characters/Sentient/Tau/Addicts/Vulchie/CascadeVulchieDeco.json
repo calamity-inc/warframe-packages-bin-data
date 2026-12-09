@@ -1,0 +1,138 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "UseLightMap": 0,
+        "Mesh": "Vulchie_skel.fbx",
+        "MeshScale": 1.6,
+        "OverrideMaterial": [
+            "Textures/CascadeVulchieGhostTrailMat",
+            "Textures/CascadeVulchieGhostTrailMat",
+            "Textures/CascadeVulchieGhostTrailMat"
+        ],
+        "AnimationName": "Ethereal",
+        "UseParentAnimState": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HIP1",
+                "Type": "CascadeVulchieFxSkirtSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0.5,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Gameplay/ZarimanSurvival/TauWraithConnectingDecoC",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ServerChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    2,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Objects/Gameplay/SurvivalObjects/ZarimanSurvivalGhostHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicNonCollidable",
+        "IgnoreParentScale": 1,
+        "Tag": "WraithGhost",
+        "SurvivesMigration": 1,
+        "LocTag": "/Lotus/Language/Zariman/VoidCascadeMissionPillarGhost",
+        "TestRotate": 1,
+        "Health": 7500,
+        "AcceptedDamageTypes": [
+            "DT_RADIANT"
+        ],
+        "ExclusiveDamageSourceType": "/Lotus/Types/Player/LotusOperatorAvatar",
+        "OnDamageScript": {
+            "Script": "/Lotus/Scripts/Modes/ZarimanSurvivalMission.lua",
+            "Function": "OnDamaged",
+            "_transmissionSet": "",
+            "_survivalRewardsMovie": "",
+            "_survivalArtifactType": "",
+            "_supportDepletedSound": "",
+            "_loadingScreen": "",
+            "_survivalPillarMarkerType": "",
+            "_corruptedPillarMarkerType": "",
+            "_isCircle": 0,
+            "_isTau": 0,
+            "_dropshipAgent": "",
+            "_dropInterval": 30,
+            "_disableSafeLayerCheck": 0,
+            "_spawnZoneTags": [
+                "Intermediate",
+                "Boss"
+            ],
+            "_tauMarkerIcon": "/Lotus/Interface/Icons/GameModes/VoidCascadePillarIconTau.png",
+            "_stuckDetectionTypes": [
+                "/EE/Types/Npc/PathFollowStuckDetection",
+                "/EE/Types/Npc/PausedStuckDetection"
+            ],
+            "_duviriWraithSpawnerType": "",
+            "_wraithOrbType": "",
+            "_wraithOrbTeleportVFXType": "",
+            "_killMarkerType": "",
+            "_corruptedBeamType": "",
+            "_invulnerablePillarFxType": "",
+            "_corruptedPillarGhostType": "",
+            "_removingPillarFxType": "",
+            "_transitionToEtherealAnimRes": "",
+            "_newCorruptedPillarSound": "",
+            "_orbsDestroyedSound": "",
+            "_ghostOnDamagedSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxCascadeWraithHit",
+            "_impactMessageTextures": [],
+            "_soulFx": "",
+            "_soulFxSpawn": "",
+            "_soulFxAbsorbed": "",
+            "_soulTarget": ""
+        }
+    }
+}

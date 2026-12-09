@@ -1,0 +1,91 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "SentientTwinGooMeshAbilityCore.fbx",
+        "OverrideMaterial": [
+            "SentientTwinGooAbilityCoreFIXMat"
+        ],
+        "CompositedEffect": 1,
+        "UseParentDissolve": 0,
+        "UseParentVisibility": 0,
+        "TestRotate": 1,
+        "TestRotateSpeed": [
+            400,
+            400,
+            400
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "Scale",
+                "Slot": -1,
+                "TimeLength": 1,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0.5
+                        },
+                        {
+                            "Time": 0.25,
+                            "Value": 1.5
+                        },
+                        {
+                            "Time": 0.75,
+                            "Value": 1.5
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0.5
+                        }
+                    ],
+                    "SplineType": "CARDINAL_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 1,
+                "IsRepeating": 1
+            },
+            {
+                "Parameter": "AlphaAtten",
+                "Slot": -1,
+                "TimeLength": 1,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.5,
+                            "Value": 3
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0
+                        }
+                    ],
+                    "SplineType": "CARDINAL_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 1
+            }
+        ],
+        "DetailLevel": "PQ_MEDIUM"
+    }
+}

@@ -1,0 +1,91 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "UseLightProbes": 1,
+        "DepthSortBias": -10,
+        "MaterialParams": [
+            {
+                "name": "TintColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.083999999,
+                    0.083999999,
+                    0.083999999,
+                    1
+                ]
+            }
+        ],
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            1.5,
+            1.5
+        ],
+        "Size": [
+            0.125,
+            0.40000001
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0
+                },
+                {
+                    "Time": 0.1,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.89999998,
+                    "Value": 1
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ]
+        },
+        "EmissionTime": [
+            2,
+            2
+        ],
+        "InitialCount": [
+            5,
+            8
+        ],
+        "SpewCount": [
+            10,
+            17
+        ],
+        "Shape": "SH_MESH",
+        "RibbonTextureScale": 1,
+        "RandOrientation": 1,
+        "MeshFullRotation": 1,
+        "ParticleMeshes": [
+            "/Lotus/Fx/Levels/Grineer/Forest/VanHekRm/MtRubbleRockA.fbx",
+            "/Lotus/Fx/Levels/Grineer/Forest/VanHekRm/MtRubbleRockB.fbx"
+        ],
+        "MeshUsesColor": 1,
+        "AllowDeferredMeshParticles": 1,
+        "Spin": [
+            -1,
+            1
+        ],
+        "Nozzle": "PLANE",
+        "NozzleBox": [
+            3.5,
+            0,
+            0
+        ],
+        "Speed": [
+            0.5,
+            2.5
+        ],
+        "Drag": 0.25,
+        "Mass": [
+            0.85000002,
+            1
+        ]
+    }
+}

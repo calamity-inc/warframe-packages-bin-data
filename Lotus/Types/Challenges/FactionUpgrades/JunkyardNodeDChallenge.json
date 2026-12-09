@@ -1,0 +1,19 @@
+{
+    "parent": "BaseFactionUpgradeChallenge",
+    "data": {
+        "RequiredCount": 2000,
+        "ProgressIndicatorFreq": 50,
+        "Script": {
+            "Script": "/Lotus/Scripts/Challenges/MatchBlackboardOrAvatar.lua",
+            "Function": "MatchAttackEvent",
+            "_avatarType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscVulchie/TscVulchieAvatar",
+            "_blackBoardBool": "TauRain"
+        },
+        "DamageType": "DT_ANY",
+        "DamageSourceObjects": [
+            "/Lotus/Types/Game/PowerSuits/PlayerPowerSuit",
+            "/Lotus/Types/Game/LotusWeapon",
+            "/Lotus/Types/Game/PowerSuitAbility"
+        ]
+    }
+}

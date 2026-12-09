@@ -1,0 +1,40 @@
+{
+    "parent": "/Lotus/Levels/Proc/CivilianHubs/LandscapeToTownTrigger",
+    "data": {
+        "Tag": "StreamTownDocks",
+        "Dimensions": [
+            34,
+            9.5,
+            16
+        ],
+        "OnFirstTouchedScript": {
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingLandmarkDocks/Scope",
+            "_hubNodeTag": "FornaxDocksHub1",
+            "_tagPostFix": "Docks",
+            "_requireCompletionToExtract": 1
+        },
+        "OnEmptiedScript": {
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingLandmarkDocks/Scope",
+            "_hubNodeTag": "FornaxDocksHub1",
+            "_tagPostFix": "Docks"
+        },
+        "OnFullScript": {
+            "_levelToStream": "/Lotus/Levels/Proc/TauFornax/DocksHub",
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingLandmarkDocks/Scope",
+            "_hubNodeTag": "FornaxDocksHub1",
+            "_tagPostFix": "Docks"
+        },
+        "ReplicatedScript": {
+            "_levelToStream": "/Lotus/Levels/Proc/TauFornax/DocksHub",
+            "_streamingOffset": [
+                0,
+                1,
+                0
+            ],
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingLandmarkDocks/Scope",
+            "_hubNodeTag": "FornaxDocksHub1",
+            "_tagPostFix": "Docks",
+            "_requireCompletionToExtract": 1
+        }
+    }
+}

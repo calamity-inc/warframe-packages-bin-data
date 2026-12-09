@@ -1,0 +1,90 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/Sphere10NoSeam.fbx",
+        "OverrideMaterial": [
+            "/Lotus/Fx/Scarves/TC2025EmoteBurstEnergyMat"
+        ],
+        "DeadParentInheritanceRule": "NONE",
+        "DrawOnTop": 1,
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/TC2025Scarf.lua",
+            "Function": "ApplyEnergyColor",
+            "_idleAnim": "",
+            "_previewIdleDelay": 5,
+            "_emoteAnim": "",
+            "_startEffect": "",
+            "_swapEffect": "",
+            "_scarfTypeNormal": "",
+            "_scarfTypeEvolved": ""
+        },
+        "ReplicaRunScriptInstance": 1,
+        "TestRotate": 1,
+        "TestRotateMode": "TRM_AUTONOMOUS",
+        "TestRotateSpeed": [
+            20,
+            20,
+            20
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 0.80000001,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 350
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0
+                        }
+                    ],
+                    "SplineType": "CARDINAL_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "SCALE",
+                "Slot": -1,
+                "TimeLength": 1,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0.25
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 1,
+                "IsRepeating": 0
+            }
+        ]
+    }
+}

@@ -1,0 +1,97 @@
+{
+    "parent": "/Lotus/Types/Game/LotusBeam",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 60
+            }
+        ],
+        "UseParentDissolve": 0,
+        "UseParentVisibility": 0,
+        "Material": "VoidFingerAvatarBeamMat",
+        "Tint": [
+            60,
+            127,
+            241,
+            255
+        ],
+        "TexturePanRateV": -2,
+        "TextureScaleV": 0.050000001,
+        "NumPlanes": 1,
+        "Radius": 0.025,
+        "RadiusTaperDist": 1,
+        "SectionLength": 0.039999999,
+        "SectionRotationMax": 90,
+        "MaxSections": 60,
+        "Waves": [
+            {
+                "Frequency": 1,
+                "Amplitude": [
+                    0.25,
+                    0.25,
+                    0
+                ],
+                "RadiusAmplitude": 0,
+                "PhaseShift": 2
+            }
+        ],
+        "WaveTaperDistance": 0.40000001,
+        "WaveTaperExponent": 0.5,
+        "CurveControlPoints": [
+            [
+                0.30000001,
+                0.30000001,
+                0
+            ]
+        ],
+        "CurveTaperDistance": 0,
+        "CurvePointsAreRandom": 1,
+        "RaycastOffset": [
+            0,
+            8,
+            0
+        ],
+        "RaycastSpread": [
+            180,
+            180,
+            180
+        ],
+        "MaxLength": 500,
+        "GrowthRate": 4,
+        "RetractRate": 1,
+        "EndPointEffect": {
+            "FadeOutOnDestruction": 1
+        },
+        "FadeBetweenPoints": [
+            0.15000001,
+            0.2
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "PulseTime",
+                "TimeLength": 0.30000001,
+                "Multiplier": 1,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsRadius": 0,
+                "IsAmplitude": 0,
+                "IsOffsetCurveScale": 0,
+                "IsRepeating": 0,
+                "IsWorldPosUpdate": 0
+            }
+        ],
+        "Lifespan": [
+            0.25,
+            0.44999999
+        ],
+        "ApplyColorCustomization": 1
+    }
+}

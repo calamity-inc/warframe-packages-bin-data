@@ -1,0 +1,44 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuit",
+    "data": {
+        "LocalizeTag": "[HC] TscAlkonostSuit",
+        "DefaultEnergyColor": [
+            70,
+            155,
+            224,
+            255
+        ],
+        "AbilityTypes": [
+            "TscAlkonostRainIntangibilityAbility",
+            "TscAlkonostRainCheapShotAbility",
+            "TscAlkonostRainTeleportAbility",
+            "TscAlkonostSupportAbility"
+        ],
+        "ArmourRatingOverride": 0,
+        "AttachedFX": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0.30000001
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HIPOV1",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientSparkDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 2
+            }
+        ],
+        "ApplyEnergyColor": 1
+    }
+}

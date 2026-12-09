@@ -1,0 +1,129 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "DepthSortBias": 25,
+        "MaterialParams": [
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 1.5
+            }
+        ],
+        "ReplicaRunScriptInstance": 1,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "LifeSpan": 0,
+        "Life": [
+            1,
+            2
+        ],
+        "Size": [
+            0.5,
+            1
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 1,
+                    "Value": 5
+                }
+            ]
+        },
+        "InitialCount": [
+            8,
+            8
+        ],
+        "Material": "/Lotus/Fx/Smoke/SmokeFlipSPSoft",
+        "AnimateTiles": 1,
+        "ColorMin": [
+            50,
+            255,
+            0,
+            155
+        ],
+        "ColorMax": [
+            104,
+            222,
+            15,
+            160
+        ],
+        "ColorKeys": [
+            [
+                36,
+                37,
+                32,
+                225
+            ],
+            [
+                26,
+                26,
+                24,
+                200
+            ],
+            [
+                15,
+                16,
+                15,
+                150
+            ],
+            [
+                0,
+                0,
+                0,
+                0
+            ]
+        ],
+        "RandOrientation": 1,
+        "Pivot": [
+            0,
+            0.5,
+            0
+        ],
+        "Spin": [
+            -0.001,
+            0.001
+        ],
+        "OrbitOffset": 2,
+        "FadeInOut": [
+            0.18000001,
+            0.80000001
+        ],
+        "Nozzle": "SPHERE",
+        "NozzleDev": 0.5,
+        "NozzleBox": [
+            2,
+            8,
+            2
+        ],
+        "NozzleSize": 0.1,
+        "Speed": [
+            0,
+            5
+        ],
+        "Drag": 2,
+        "Mass": [
+            0,
+            0.5
+        ],
+        "PushVector": [
+            0,
+            1,
+            0
+        ],
+        "FlowVelocity": [
+            50,
+            10,
+            0
+        ],
+        "FlowVelocityEndLife": [
+            0,
+            -150,
+            0
+        ]
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "parent": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OnMeleeHitCondition",
+    "data": {
+        "Script": {
+            "Script": "BryskoKnuckles.lua",
+            "Function": "MatchAttackEvent",
+            "_searchRadius": 5,
+            "_finisherDmg": 1.5,
+            "_requiredEnemies": 3,
+            "_upgradeType": "",
+            "_animation": "",
+            "_animRate": 1,
+            "_rateMultiplier": 3,
+            "_loop": 0,
+            "_animBlendLayer": 0
+        },
+        "RequiredHitTypes": [
+            "DHT_MELEE"
+        ],
+        "IgnoreHitTypes": [
+            "DHT_SCRIPT",
+            "DHT_DOT"
+        ],
+        "DamageSourceObjects": [
+            "SentEntBryskoFistWeapon"
+        ]
+    }
+}

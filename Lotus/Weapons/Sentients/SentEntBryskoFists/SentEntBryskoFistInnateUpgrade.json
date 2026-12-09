@@ -1,0 +1,41 @@
+{
+    "parent": "/Lotus/Weapons/Syndicates/PerrinSequence/Melee/WeaponPassiveUpgrade",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/Loadout/WeaponPassive_Rain&ShinePassiveName",
+        "LocalizeDescTag": "/Lotus/Language/Loadout/WeaponPassive_Rain&ShinePassiveDesc",
+        "StatusDescTag": "/Lotus/Language/Buffs/Rain&ShineBuffDesc",
+        "RectangleIcon": 1,
+        "ArtifactPolarity": "AP_ATTACK",
+        "BaseDrain": "QA_MEDIUM",
+        "ItemCompatibility": "SentEntBryskoFistWeapon",
+        "Script": {
+            "Script": "BryskoKnuckles.lua",
+            "Function": "ApplyUpgrade",
+            "_searchRadius": 5,
+            "_finisherDmg": 1.5,
+            "_requiredEnemies": 3,
+            "_upgradeType": "SentEntBryskoFistPassive",
+            "_animation": "",
+            "_animRate": 1,
+            "_rateMultiplier": 3,
+            "_loop": 0,
+            "_animBlendLayer": 0
+        },
+        "UnappliedScript": {
+            "Script": "BryskoKnuckles.lua",
+            "Function": "UnapplyUpgrade",
+            "_searchRadius": 5,
+            "_finisherDmg": 1.5,
+            "_requiredEnemies": 3,
+            "_upgradeType": "SentEntBryskoFistPassive",
+            "_animation": "",
+            "_animRate": 1,
+            "_rateMultiplier": 3,
+            "_loop": 0,
+            "_animBlendLayer": 0
+        },
+        "UpgradeChance": 1,
+        "StackMode": "SM_GROUP",
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/Warframes/BryskoFistWeaponBuff.png"
+    }
+}

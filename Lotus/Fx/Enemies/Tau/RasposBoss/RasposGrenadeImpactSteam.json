@@ -1,0 +1,111 @@
+{
+    "parent": "/Lotus/Types/Game/LotusParticleSys",
+    "data": {
+        "UseLightProbes": 1,
+        "MaterialParams": [
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.25
+            },
+            {
+                "name": "Hardness",
+                "type": "Float",
+                "slot": -1,
+                "value": 2
+            },
+            {
+                "name": "LightingAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.64999998
+            }
+        ],
+        "SortAgainstFog": 1,
+        "UseParentDissolve": 0,
+        "UseParentVisibility": 0,
+        "DetailLevel": "PQ_MEDIUM",
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            1,
+            2
+        ],
+        "Size": [
+            2,
+            4.5
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.40000001
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.89999998
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "InitialCount": [
+            36,
+            36
+        ],
+        "Material": "/Lotus/Fx/Explosions/ExplosionFlipSmokeLoop",
+        "AnimateTiles": 1,
+        "AnimatePower": [
+            2,
+            2
+        ],
+        "ColorMin": [
+            161,
+            185,
+            239,
+            255
+        ],
+        "ColorMax": [
+            130,
+            174,
+            216,
+            255
+        ],
+        "RandOrientation": 1,
+        "Spin": [
+            -0.015,
+            0.015
+        ],
+        "FadeInOut": [
+            0.16949201,
+            0.372881
+        ],
+        "Nozzle": "DISC",
+        "NozzleMeshScale": [
+            0,
+            0,
+            0
+        ],
+        "NozzleDev": 1,
+        "NozzleBox": [
+            0.2,
+            0.2,
+            0
+        ],
+        "NozzleSize": 1,
+        "Speed": [
+            5,
+            25
+        ],
+        "Drag": 2,
+        "Mass": [
+            -0.25,
+            0
+        ],
+        "WindAffected": 1
+    }
+}

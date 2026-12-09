@@ -1,6 +1,12 @@
 {
     "parent": "/Lotus/Types/Enemies/Corpus/CorpusShipRemastered/Controllers/ShipCrewmanTechDamageController",
     "data": {
+        "InjuryHandlersEx": {
+            "PT_SENTIENT": "/Lotus/Types/Enemies/BaseInjuryHandlers/BaseSentientDamageProc",
+            "PT_SENTIENT_IMPACT": "/Lotus/Types/Enemies/BaseInjuryHandlers/BaseBlackHoleProc",
+            "PT_SENTIENT_PUNCTURE": "/Lotus/Types/Enemies/BaseInjuryHandlers/BaseDamageLinkProc",
+            "PT_SENTIENT_SLASH": "/Lotus/Types/Enemies/BaseInjuryHandlers/BasePowerupProc"
+        },
         "Armour": [
             {
                 "Type": "/Lotus/Types/Game/ArmourGroup",
@@ -10,6 +16,7 @@
                 "Strength": 1,
                 "AllowCarryOverDamage": 1,
                 "ProtectedByOverguard": 0,
+                "ProtectedByShields": 1,
                 "PeakDamage": -1,
                 "Part": "HEAD",
                 "AttachmentTypes": [

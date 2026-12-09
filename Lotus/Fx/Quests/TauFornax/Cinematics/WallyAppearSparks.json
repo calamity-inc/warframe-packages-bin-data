@@ -1,0 +1,103 @@
+{
+    "parent": "/EE/Types/Effects/GPUParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.17,
+                    0.33000001,
+                    0.38999999,
+                    1
+                ]
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 6
+            }
+        ],
+        "MaximumParticles": 100000,
+        "SpawnRate": 3000,
+        "EmissionTime": 1.5,
+        "fireOnce": 0,
+        "affectedByWind": 1,
+        "resilience": 0,
+        "drag": 1,
+        "mass": [
+            -0.1,
+            0.1
+        ],
+        "life": [
+            0.1,
+            0.5
+        ],
+        "size": [
+            0.0040000002,
+            0.0099999998
+        ],
+        "velocity": [
+            0,
+            0
+        ],
+        "windAttenuation": [
+            0.2,
+            1
+        ],
+        "velocityDeviation": [
+            0,
+            0.30000001
+        ],
+        "useForceFieldForSpawn": 1,
+        "spawnScale": [
+            1.2,
+            2,
+            1.2
+        ],
+        "spawnDelay": 0.1,
+        "flowScale": [
+            0.40000001,
+            0.40000001,
+            0.40000001
+        ],
+        "flowForce": [
+            8,
+            8,
+            8
+        ],
+        "flowForceEnd": [
+            0,
+            0,
+            0
+        ],
+        "flowScrolling": [
+            0,
+            -0.5,
+            0
+        ],
+        "forceField": "/Lotus/Fx/Common/PerlinVolume_v.png",
+        "drawingMaterial": "/Lotus/Fx/Common/GpuMats/FlowSparksEnergyColor",
+        "colorKeys[0]": [
+            0.059999999,
+            0.79000002,
+            1,
+            1
+        ],
+        "colorKeys[1]": [
+            0,
+            0.44999999,
+            1,
+            1
+        ],
+        "colorKeys[2]": [
+            0.0041,
+            0.28999999,
+            1,
+            1
+        ],
+        "numColors": 3
+    }
+}

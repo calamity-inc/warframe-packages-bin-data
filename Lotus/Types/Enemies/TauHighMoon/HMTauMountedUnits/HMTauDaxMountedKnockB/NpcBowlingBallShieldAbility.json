@@ -1,0 +1,22 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "LocalizeTag": "[HC] NpcBowlingBallShieldAbility",
+        "LocalizeDescTag": "[HC] Give me a description",
+        "Icon": "/Lotus/Interface/Icons/Abilities/FrostSnowGlobe.png",
+        "Script": {
+            "Script": "BowlingBallAbility.lua",
+            "Function": "ActivateAbility",
+            "_activateAnim": "/Lotus/Animations/Creatures/ErstazHorse/GlaiveThrow_anim.fbx",
+            "_castSound": "/Lotus/Sounds/Enemies/Eximus/Guardian/EximusGuardianShieldActivate",
+            "_shieldType": "BowlingBallDeco",
+            "_scriptTriggerType": "BowlingBallScriptTrigger",
+            "_shockWaveType": "",
+            "_impactVelocity": 100
+        },
+        "CooldownDuration": 30,
+        "NpcCooldownDuration": 30,
+        "EnergyRequiredToActivate": 0,
+        "EvaluateScript": 0
+    }
+}

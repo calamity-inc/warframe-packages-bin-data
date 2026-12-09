@@ -2,20 +2,42 @@
     "parent": "/EE/Types/Effects/SkeletalClothEx",
     "data": {
         "Mesh": "AshGeminiOperatorBraidHair_skel.fbx",
+        "MaterialParams": [
+            {
+                "name": "FacialAccessory",
+                "type": "Float",
+                "slot": -1,
+                "value": 0
+            }
+        ],
         "DebugVis": "CV_JOINTS",
         "CollisionDebugVis": "CDV_ALL",
         "ControlData": "AshGeminiOperatorBraidHairData",
         "Attribs": {
+            "dampeningRange": [
+                0.068493001,
+                0.102861
+            ],
+            "collidingDampeningRange": [
+                0.063927002,
+                0.091339
+            ],
+            "massRange": [
+                0.31506801,
+                0.464232
+            ],
             "distConstraintRange": [
                 0,
                 2
             ],
-            "shearingStiffness": 0.15000001,
+            "reduceStretchExponent": 1,
+            "shearingStiffness": 0.30000001,
             "worldVelocityAtten": [
                 1,
                 1,
                 1
-            ]
+            ],
+            "orientationBasis": "X_Y"
         },
         "ZoneWindScale": 1,
         "VolumetricWindScale": 1

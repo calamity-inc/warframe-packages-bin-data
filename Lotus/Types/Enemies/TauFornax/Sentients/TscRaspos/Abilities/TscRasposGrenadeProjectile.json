@@ -1,0 +1,190 @@
+{
+    "parent": "/Lotus/Weapons/Tenno/Grenades/GrenadeProjectile",
+    "data": {
+        "UseAmbient": 1,
+        "Mesh": "/Lotus/Weapons/Grineer/LongGuns/GrnCannon/GrnCannonClipA.fbx",
+        "MeshScale": 2,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Weapons/ClanTech/EnergyRifle/EnergyRifleProjectileFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Enemies/TauCitySentients/Raspos/Abilities/TscRasposGrenadeCountdownSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Game/MarkerInfos/GrenadeMarkerInfo",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/PowersuitAbilities/Duelist/RiposteFlyingDecoTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 0,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0.1,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/PowersuitAbilities/Frost/IceProjSparkTrail",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "Tag": "RasposGrenade",
+        "AttackData": {
+            "Type": "DT_EXPLOSION",
+            "Amount": 0
+        },
+        "ExplosiveAttack": {
+            "Amount": 5
+        },
+        "ExplosionIgnoreCover": 0,
+        "GrenadeShootPermissions": [],
+        "DamageRadius": 5,
+        "HitEffect": "TscRasposGrenadeProjectileHitEffect",
+        "DieEffect": "TscRasposGrenadeZone",
+        "DieEffectOffset": [
+            0.1,
+            0.1,
+            0.1
+        ],
+        "IgnoreTypes": [
+            "/Lotus/Types/Enemies/TauFornax/Sentients/TscRaspos/TscRasposAvatar",
+            "TscRasposGrenadeProjectile"
+        ],
+        "Toughness": 100,
+        "MaxLife": 3,
+        "MaxBounces": 200,
+        "SetLifeOnImpact": 1,
+        "VerticalImpulse": 150,
+        "HorizontalImpulse": 300,
+        "Health": 1,
+        "AngleSpeed": [
+            0.5,
+            2
+        ],
+        "EmbedEffect": "/Lotus/Fx/Enemies/Tau/RasposBoss/RasposGrenadeImpactFX",
+        "EmbedDeathEffect": "/Lotus/Fx/Enemies/Tau/RasposBoss/RasposGrenadeImpactFX",
+        "KinematicMovement": 1,
+        "KinematicInitialSpeed": 15,
+        "KinematicMaxSpeed": 15,
+        "KinematicGravity": 1,
+        "KinematicRestitution": 0.5,
+        "KinematicRestitutionParallel": 0.30000001,
+        "KinematicAngleSpeed": [
+            15,
+            20
+        ],
+        "KinematicBulletRaycast": 0,
+        "KinematicSpinRate": [
+            0,
+            90,
+            0
+        ],
+        "ProjectileReplication": "SYNCED_AUTONOMOUS",
+        "KinematicIgnoredTypes": [
+            "/Lotus/Types/Game/PickUps/LotusPickUp",
+            "/Lotus/Weapons/Tenno/Grenades/GrineerNPCIceLineGrenadeProjectile",
+            "/Lotus/Weapons/Tenno/Grenades/GrineerNPCIceLineGrenadeProjectileNoSound"
+        ],
+        "OnProjectileStoppedScript": {
+            "Script": "/Lotus/Scripts/GrineerGrenade.lua",
+            "Function": "AttachRangeDeco",
+            "_rangeType": "/Lotus/Fx/Enemies/Tau/RasposBoss/RasposGrenadeRangeDeco"
+        },
+        "OnProjectileDeathScript": {
+            "Script": "/Lotus/Scripts/WeaponAttachments/GrenadeMarker.lua",
+            "Function": "OnDeathPassSequencer",
+            "_ampThreshold": 0.60000002,
+            "_pulseEffectType": "",
+            "_postCameraUpdateHud": "",
+            "_mirrorGrenadeType": "/Lotus/Weapons/Tenno/Grenades/GrineerNPCIceLineGrenadeProjectileNoSound"
+        }
+    }
+}

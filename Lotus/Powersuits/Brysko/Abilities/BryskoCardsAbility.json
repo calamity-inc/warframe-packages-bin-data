@@ -1,0 +1,68 @@
+{
+    "parent": "/Lotus/Powersuits/PowersuitAbilities/PlayerPowerSuitAbility",
+    "data": {
+        "MarketMode": "MM_HIDDEN",
+        "LocalizeTag": "/Lotus/Language/TauMafia/BryskoCardsAbilityName",
+        "LocalizeDescTag": "/Lotus/Language/TauMafia/BryskoCardsAbilityDesc",
+        "Icon": "/Lotus/Interface/Icons/Abilities/BryskoDeadmansHand.png",
+        "UniquePowerIdentifier": "BRYSKO_CARDS",
+        "AdditionalPowerIdentifiers": [
+            "EFFECT_DAMAGE"
+        ],
+        "Script": {
+            "Script": "BryskoCards.lua",
+            "Function": "ActivateAbility",
+            "_activateAnimStart": "/Lotus/Animations/Tenno/Powers/Brysko/Ability1Start_anim.fbx",
+            "_activateAnimEnd": "/Lotus/Animations/Tenno/Powers/Brysko/Ability1End_anim.fbx",
+            "_cardFx": "/Lotus/Powersuits/Brysko/BryskoCardHandSpawner",
+            "_cardSpawnFx": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoCardCastA",
+            "_cardProjectileTypes": [
+                "/Lotus/Powersuits/Brysko/CardProjectile"
+            ],
+            "_bloomsCardMat": "/Lotus/Objects/Fornax/Gameplay/PlayingCardsMiniGame/FNXxPlayingCardsBloom",
+            "_rankOverride": 0
+        },
+        "NpcCooldownDuration": 12,
+        "EnergyRequiredToActivate": 15,
+        "PvpEnergyRequiredToActivate": 15,
+        "AllowOnZipLines": 1,
+        "ActivationXP": 25,
+        "CastSound": "/Lotus/Sounds/Warframes/Brysko/Cards/BryskoCardsCastSpark",
+        "VideoTexture": "/Lotus/Interface/AbilityVideos/BryskoPower1_s.bk2",
+        "SoundEvents": [
+            {
+                "EventName": "SFXBryskoCardsCast",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Cards/BryskoCardsCast",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBryskoCardsCastRaise",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Cards/BryskoCardsCastRaise",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBryskoCardsCastWhoosh",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Cards/BryskoCardsCastWhoosh",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBryskoCardsCastWhooshSynth",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Cards/BryskoCardsCastWhooshSynth",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "PvpDescription": "/Lotus/Language/Suits/GlaiveAbilityPvPDesc"
+    }
+}

@@ -1,0 +1,86 @@
+{
+    "parent": "/Lotus/Types/TauFornax/Vehicles/Enemies/HighwayGrenadeRangeBeam",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 20
+            },
+            {
+                "name": "AlphaScale",
+                "type": "Float",
+                "slot": -1,
+                "value": 2
+            },
+            {
+                "name": "LowColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    1,
+                    0.14,
+                    0,
+                    1
+                ]
+            }
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Grineer/Railjack/GrnFighterEngineGlow",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 0.69999999
+            }
+        ],
+        "Tint": [
+            243,
+            99,
+            3,
+            255
+        ],
+        "TexturePanRateV": 0,
+        "TextureScaleV": 0.015,
+        "TextureOffsetU": 5,
+        "TextureOffsetV": 6,
+        "NumPlanes": 5,
+        "Radius": 0.85000002,
+        "RadiusDistanceIncrease": 0,
+        "RadiusTaperDist": 3,
+        "Waves": [
+            {
+                "Frequency": 0.5,
+                "Amplitude": [
+                    0.13,
+                    0.13,
+                    0.13
+                ],
+                "RadiusAmplitude": 0.12,
+                "PhaseShift": -2.5
+            }
+        ],
+        "WaveTaperDistance": 5,
+        "ExtendLoopSound": "",
+        "FadeBetweenPoints": [
+            0.34999999,
+            0.34999999
+        ]
+    }
+}

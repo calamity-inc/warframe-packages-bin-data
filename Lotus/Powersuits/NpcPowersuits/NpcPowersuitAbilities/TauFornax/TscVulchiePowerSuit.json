@@ -1,0 +1,46 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuit",
+    "data": {
+        "LocalizeTag": "[HC] TscVulchiePowerSuit",
+        "DefaultCustomization": {
+            "BodySkin": {
+                "ItemType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscVulchie/TscVulchieAccessories/TscVulchieBaseSkin"
+            }
+        },
+        "DefaultEnergyColor": [
+            252,
+            51,
+            51,
+            255
+        ],
+        "AbilityTypes": [
+            "TscVulchieAuraScreechAbility"
+        ],
+        "ArmourRatingOverride": 0,
+        "AttachedFX": [
+            {
+                "LocalPosition": [
+                    0,
+                    0.050000001,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HIP1",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientSparkDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ApplyEnergyColor": 1
+    }
+}

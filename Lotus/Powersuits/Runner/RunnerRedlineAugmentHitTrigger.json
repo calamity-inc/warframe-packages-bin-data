@@ -1,0 +1,36 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "IsCenterBaseOriented": 1,
+        "Dimensions": [
+            2,
+            1,
+            2
+        ],
+        "Shape": "VES_SPHERE",
+        "Radius": 1.5,
+        "AcceptType": "/Lotus/Types/Game/LotusNpcAvatar",
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "Abilities/RunnerRedline.lua",
+                    "Function": "OnAgumentOneTriggerEnter",
+                    "_activateAnim": "",
+                    "_projectileType": "",
+                    "_projectileAugmentType": "",
+                    "_projectileLaunchSound": "",
+                    "_colorCorrection": "",
+                    "_deactivateSound": "",
+                    "_overloadSound": "",
+                    "_augmentOneCollisionTrigger": "",
+                    "_missileBuffAbility": "MissileCountHudBuff",
+                    "_augmentOneLaunchSound": "",
+                    "_augmentCollisionSound": "/Lotus/Sounds/Warframes/Runner/RunnerRedlineAugmentEnemyHit",
+                    "_augmentChargeDecoType": ""
+                }
+            }
+        ]
+    }
+}

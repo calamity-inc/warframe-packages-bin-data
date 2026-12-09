@@ -1,0 +1,98 @@
+{
+    "parent": "/Lotus/Types/Game/LotusParticleSys",
+    "data": {
+        "DepthSortBias": 25,
+        "MaterialParams": [
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.5
+            }
+        ],
+        "IgnoreParentRotation": 1,
+        "IgnoreParentScale": 1,
+        "UseTeamEffectsSetting": 1,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            1,
+            2
+        ],
+        "Size": [
+            1.5,
+            2
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 1,
+                    "Value": 2
+                }
+            ]
+        },
+        "GrowthRate": [
+            0,
+            1
+        ],
+        "InitialCount": [
+            15,
+            15
+        ],
+        "Material": "/Lotus/Fx/Explosions/Generic/ExplosionSmokeMat",
+        "AnimateTiles": 1,
+        "ColorMin": [
+            155,
+            150,
+            145,
+            80
+        ],
+        "ColorMax": [
+            221,
+            220,
+            217,
+            92
+        ],
+        "ColorKeys": [
+            [
+                155,
+                173,
+                178,
+                80
+            ],
+            [
+                155,
+                173,
+                178,
+                80
+            ]
+        ],
+        "RandOrientation": 1,
+        "Spin": [
+            -0.001,
+            0.00125
+        ],
+        "FadeInOut": [
+            0.1,
+            0.69999999
+        ],
+        "Nozzle": "SPHERE",
+        "Speed": [
+            15,
+            16
+        ],
+        "Drag": 6,
+        "Mass": [
+            -0.30000001,
+            -0.02
+        ],
+        "PushMass": [
+            0.2,
+            1
+        ]
+    }
+}

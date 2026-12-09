@@ -1,0 +1,54 @@
+{
+    "parent": "/Lotus/Types/Game/LotusPistolCosmeticEnhancer",
+    "data": {
+        "Rarity": "RARE",
+        "MarketMode": "MM_HIDDEN",
+        "LocalizeTag": "/Lotus/Language/Arcanes/ConsumeOGtoIncreaseDamageName",
+        "LocalizeDescTag": "",
+        "Icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauD.png",
+        "ExcludeFromCodex": 0,
+        "FusionLimit": "QA_HIGH",
+        "ItemCompatibility": "/Lotus/Weapons/Tenno/Pistol/LotusPistol",
+        "ExtraItemCompatibility": [],
+        "Script": {
+            "Script": "ConsumeOGtoIncreaseDamage.lua",
+            "Function": "ApplyUpgrade",
+            "_overguardToConsume": [
+                3,
+                6,
+                9,
+                12,
+                15,
+                18
+            ],
+            "_conversionRate": 2,
+            "_upgradeType": "WEAPON_DAMAGE_AMOUNT",
+            "_operation": "ADD_BASE"
+        },
+        "SubUpgrades": [
+            "ConsumeOGtoIncreaseDamageSubMod"
+        ],
+        "EnhancementTag": "/Lotus/Language/Upgrades/ConsumeOGtoIncreaseDamageDesc",
+        "EnhancementTagLocScript": {
+            "Script": "ConsumeOGtoIncreaseDamage.lua",
+            "Function": "GetDescription",
+            "_overguardToConsume": [
+                3,
+                6,
+                9,
+                12,
+                15,
+                18
+            ],
+            "_conversionRate": 2,
+            "_upgradeType": "WEAPON_DAMAGE_AMOUNT",
+            "_operation": "ADD_BASE"
+        },
+        "UpgradeChance": 1,
+        "ConditionalUpgrades": [
+            "/Lotus/Upgrades/CosmeticEnhancers/Peculiars/OnPistolHitCondition"
+        ],
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/ArcaneBuffs/ArcaneTauDBuff.png",
+        "BaseDistillPointValue": 12
+    }
+}

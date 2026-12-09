@@ -1,0 +1,41 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "Tag": "DropZone",
+        "Enabled": 0,
+        "AcceptType": "/Lotus/Types/Player/TennoAvatar",
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Scripts/TauFornax/TauFornaxDropship.lua",
+                    "Function": "SpawnDropZone",
+                    "_rayDistance": 30,
+                    "_stopDistance": 1.5,
+                    "_flySearchDepth": 20,
+                    "_flySearchRadius": 10,
+                    "_flyDownOffset": 1.5,
+                    "_detachOffset": 2,
+                    "_dropshipInitialScale": 0.1,
+                    "_dropshipFinalScale": 1,
+                    "_dropshipScalePeriod": 2,
+                    "_nearDropDistance": 10,
+                    "_leaveDropDistance": 8,
+                    "_arrivalSound": "",
+                    "_dropZoneSearchRadius": 10,
+                    "_dropZoneMinAgents": 4,
+                    "_dropZoneMaxAgents": 8,
+                    "_dropZoneHeight": 40,
+                    "_dropZoneSpawnDelay": 0.5,
+                    "_dropZoneSpawnFaction": "TauSentient",
+                    "_dropZoneAllowedTypes": [
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscSoldato/TscSoldatoAgent",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscSummulyst/TscSummulystAgent",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscAlkonost/TscAlkonostAgent",
+                        "/Lotus/Types/Enemies/TauFornax/Sentients/TscClotholyst/TscClotholystAgent"
+                    ]
+                }
+            }
+        ]
+    }
+}

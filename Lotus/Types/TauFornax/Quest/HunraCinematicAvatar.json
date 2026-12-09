@@ -1,0 +1,161 @@
+{
+    "parent": "/Lotus/Types/Game/LotusNpcAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Mafia/TauDon/TauDonDef_skel.fbx",
+        "AnimationName": "TauDonDef",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HIP1",
+                "Type": "/Lotus/Characters/Sentient/Tau/Mafia/TauDon/Cloth/TauDonFXCoatBackEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_L1_COAT8",
+                "Type": "/Lotus/Characters/Sentient/Tau/Mafia/TauDon/Cloth/TauDonFXCoatLeftEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_R1_COAT8",
+                "Type": "/Lotus/Characters/Sentient/Tau/Mafia/TauDon/Cloth/TauDonFXCoatRightEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Fx/SpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0.38053599,
+                    -0.00196671,
+                    0.58505899
+                ],
+                "LocalRotation": [
+                    0.103694,
+                    -0.884884,
+                    -0.021546001,
+                    0.453612
+                ],
+                "BoneName": "GAME_C1_CHEST",
+                "Type": "HunraPortauLight",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/Lotus/Types/Player/TennoWalk",
+        "Tag": "HunraNPC",
+        "CrouchOffset": [
+            0,
+            1.1,
+            0
+        ],
+        "Faction": "TENNO",
+        "MaxHealth": 300,
+        "AgentControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerAgentController",
+        "AnimControllerType": "HunraCinematicAnimController",
+        "WallSlideControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerWallSlideController",
+        "DamageControllerType": "/Lotus/Types/Enemies/Sentients/SentientBaseDamageController",
+        "InputControllerType": "/Lotus/Types/Enemies/Grineer/GrineerAvatars/GrineerInputController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Sentients/SentientBaseInventory",
+        "MotionControllerType": "/EE/Types/Npc/Avatars/NpcMotionControl",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                1.7,
+                0
+            ],
+            "Type": "/Lotus/Types/Enemies/Sentients/Dolicholyst/DolicholystFullBody"
+        },
+        "CollisionProxy": {
+            "LocalPosition": [
+                0,
+                1.7,
+                0
+            ]
+        },
+        "EnableCameraCollisionCulling": 0,
+        "MorphName:ALERT": "Morphs.Alert",
+        "MorphName:RAGE": "Morphs.Rage",
+        "MorphName:FEAR": "Morphs.Fear",
+        "MorphName:DEAD": "Morphs.Dead",
+        "MorphName:SMUG": "Morphs.Smug",
+        "MorphName:PAIN": "Morphs.Pain",
+        "AppliesToKillStats": 0,
+        "ShowMiniMapMarker": 0,
+        "ShowLevelInHud": 0,
+        "ShowHealthInHud": 0
+    }
+}

@@ -6,6 +6,7 @@
             "/Lotus/Types/Recipes/AbilityOverrides/AtlasPetrifyBlueprint",
             "/Lotus/Types/Recipes/AbilityOverrides/BansheeSilenceBlueprint",
             "/Lotus/Types/Recipes/AbilityOverrides/BaruukLullBlueprint",
+            "/Lotus/Types/Recipes/AbilityOverrides/BryskoCardsBlueprint",
             "/Lotus/Types/Recipes/AbilityOverrides/ChoirEyesBlueprint",
             "/Lotus/Types/Recipes/AbilityOverrides/ChromaElementalWardBlueprint",
             "/Lotus/Types/Recipes/AbilityOverrides/ConcretePillarBlueprint",
@@ -370,7 +371,7 @@
             },
             {
                 "StoreItem": "/Lotus/StoreItems/Types/Gameplay/Zariman/Resources/ZarimanMiscItemB",
-                "Mesh": "/Lotus/Objects/Orokin/BaseSet/Props/ORKxDarkOrokinKey_skel.fbx",
+                "Mesh": "/Lotus/Types/Items/MitwGruzzling/MitwGruzzling/MitwGruzzlingBundleLanthorns.fbx",
                 "MeshScale": 1
             },
             {
@@ -772,6 +773,19 @@
                 }
             },
             {
+                "ItemType": "/Lotus/Powersuits/Brysko/Brysko",
+                "Colors": {
+                    "t0": -9477807,
+                    "t1": -13685973,
+                    "t2": -4871528,
+                    "t3": -6924205,
+                    "m0": -13275990,
+                    "m1": -12036444,
+                    "en": -11683104,
+                    "e1": -13208130
+                }
+            },
+            {
                 "ItemType": "/Lotus/Powersuits/Choir/Choir",
                 "Colors": {
                     "t0": -2448736,
@@ -1086,12 +1100,12 @@
             {
                 "ItemType": "/Lotus/Powersuits/Koumei/Koumei",
                 "Colors": {
-                    "t0": -4578015,
-                    "t1": -3095348,
-                    "t2": -12565693,
-                    "t3": -3381201,
-                    "m0": -1654263,
-                    "m1": -2348800,
+                    "t0": 0,
+                    "t1": 0,
+                    "t2": 0,
+                    "t3": 0,
+                    "m0": 0,
+                    "m1": 0,
                     "en": -2133631464,
                     "e1": 0
                 }
@@ -1742,6 +1756,14 @@
                 }
             },
             {
+                "key": "/Lotus/Powersuits/Choir/Abilities/ChoirEruptAbility",
+                "value": {
+                    "UpgradeTypes": [
+                        "/Lotus/Powersuits/Choir/ChoirEruptAugmentCard"
+                    ]
+                }
+            },
+            {
                 "key": "/Lotus/Powersuits/Choir/Abilities/ChoirPoolAbility",
                 "value": {
                     "UpgradeTypes": [
@@ -1802,6 +1824,14 @@
                 "value": {
                     "UpgradeTypes": [
                         "/Lotus/Powersuits/Dagath/DagathApparitionAugmentCard"
+                    ]
+                }
+            },
+            {
+                "key": "/Lotus/Powersuits/Dagath/Abilities/DagathHorseAbility",
+                "value": {
+                    "UpgradeTypes": [
+                        "/Lotus/Powersuits/Dagath/DagathHorseAugmentCard"
                     ]
                 }
             },
@@ -2765,6 +2795,14 @@
                 }
             },
             {
+                "key": "/Lotus/Powersuits/Runner/Abilities/RunnerRedlineAbility",
+                "value": {
+                    "UpgradeTypes": [
+                        "/Lotus/Powersuits/Runner/RunnerRedlineAugmentCard"
+                    ]
+                }
+            },
+            {
                 "key": "/Lotus/Powersuits/Runner/Abilities/RunnerRushAbility",
                 "value": {
                     "UpgradeTypes": [
@@ -3308,6 +3346,15 @@
                 }
             },
             {
+                "key": "/Lotus/Powersuits/Choir/ChoirEruptAugmentCard",
+                "value": {
+                    "SyndicateTypes": [
+                        "/Lotus/Syndicates/ArbitersSyndicate",
+                        "/Lotus/Syndicates/RedVeilSyndicate"
+                    ]
+                }
+            },
+            {
                 "key": "/Lotus/Powersuits/Choir/ChoirPoolAugmentCard",
                 "value": {
                     "SyndicateTypes": [
@@ -3373,6 +3420,15 @@
             },
             {
                 "key": "/Lotus/Powersuits/Dagath/DagathApparitionAugmentCard",
+                "value": {
+                    "SyndicateTypes": [
+                        "/Lotus/Syndicates/PerrinSyndicate",
+                        "/Lotus/Syndicates/RedVeilSyndicate"
+                    ]
+                }
+            },
+            {
+                "key": "/Lotus/Powersuits/Dagath/DagathHorseAugmentCard",
                 "value": {
                     "SyndicateTypes": [
                         "/Lotus/Syndicates/PerrinSyndicate",
@@ -4564,6 +4620,15 @@
                     "SyndicateTypes": [
                         "/Lotus/Syndicates/PerrinSyndicate",
                         "/Lotus/Syndicates/SteelMeridianSyndicate"
+                    ]
+                }
+            },
+            {
+                "key": "/Lotus/Powersuits/Runner/RunnerRedlineAugmentCard",
+                "value": {
+                    "SyndicateTypes": [
+                        "/Lotus/Syndicates/ArbitersSyndicate",
+                        "/Lotus/Syndicates/PerrinSyndicate"
                     ]
                 }
             },

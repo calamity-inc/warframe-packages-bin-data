@@ -1,0 +1,29 @@
+{
+    "parent": "TauFornaxBaseUpgrade",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauFornaxUpgrades/KnockbackOnWeakpointHitUpgradeName",
+        "LocalizeDescTag": "",
+        "Icon": "/Lotus/Interface/Icons/TauProgression/Docks/Pair3B.png",
+        "ApplyUpgradesByDefault": 0,
+        "Script": {
+            "Script": "KnockbackOnCondition.lua",
+            "Function": "ApplyUpgrade",
+            "_range": 10,
+            "_knockbackCooldown": 1,
+            "_knockbackIntensity": 10
+        },
+        "EnhancementTag": "/Lotus/Language/TauFornaxUpgrades/KnockbackOnWeakpointHitUpgradeDesc",
+        "EnhancementTagLocScript": {
+            "Script": "KnockbackOnCondition.lua",
+            "Function": "GetDescriptionInfo",
+            "_range": 10,
+            "_knockbackCooldown": 1,
+            "_knockbackIntensity": 10
+        },
+        "UpgradeChance": 1,
+        "ChanceScalesWithRank": 0,
+        "ConditionalUpgrades": [
+            "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OnWeakPointHitCondition"
+        ]
+    }
+}

@@ -1,0 +1,94 @@
+{
+    "parent": "/Lotus/Types/Player/TennoAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Wildlife/Kubrow/BryskoHound/BryskoHound_skel.fbx",
+        "MeshScale": 1.1,
+        "MotionBlurred": 0,
+        "AnimationName": "",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/PowersuitAbilities/Brysko/BryskoHoundControlledSpawner",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "BryskoHoundWalk",
+        "Tag": "ControllableHound",
+        "ReplicationOverride": "RO_ALWAYS",
+        "EyeOffset": [
+            0,
+            1.5,
+            0
+        ],
+        "VoiceBoxVariants": [],
+        "AnimControllerType": "BryskoHoundAnimController",
+        "CameraControllerType": "BryskoHoundCameraController",
+        "ClimbControllerType": "/Lotus/Types/Friendly/PlayerControllable/ControllableNpcClimbController",
+        "MotionControllerType": "BryskoHoundMotionController",
+        "NumBulletJumps": 0,
+        "NumAirDodges": 0,
+        "CancelAimWhenJump": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXBryskoHoundJumpStart",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundJump",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXBryskoHoundJumpStartVocal",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundVocalJump",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "LandSoft",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundVocalLand",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "LandHeavy",
+                "Sound": "/Lotus/Sounds/Warframes/Brysko/Hound/BryskoHoundVocalLand",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "VoiceBoxEvents": [],
+        "CanJumpInterrupt": 0,
+        "CanSlide": 0,
+        "CanSlideDuringHeavyAttack": 0,
+        "NeedSpawnDissolve": 0,
+        "AimGravityTime": 0,
+        "OperatorVoiceOverScript": {
+            "Script": ""
+        },
+        "CanBeRevived": 0,
+        "CanBeInspected": 0
+    }
+}

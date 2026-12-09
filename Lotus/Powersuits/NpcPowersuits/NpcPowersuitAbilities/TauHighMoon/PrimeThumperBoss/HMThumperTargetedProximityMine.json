@@ -1,0 +1,322 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "BakeShadowsOnLightMaps": 0,
+        "Mesh": "/Lotus/Objects/Tau/SentientMoon/Orokin/Gameplay/STMxOroDeathOrbA_skel.fbx",
+        "MeshScale": 0.30000001,
+        "OverrideMaterial": [
+            "/Lotus/Objects/Tau/SentientMoon/Materials/Orokin/Props/STMxOroDeathOrbMine"
+        ],
+        "CullDistance": 70,
+        "MaterialParams": [
+            {
+                "name": "PivotLayerTilingInfluence",
+                "type": "Float",
+                "slot": -1,
+                "value": 0
+            },
+            {
+                "name": "TintGradientPivotInfluence",
+                "type": "Float",
+                "slot": -1,
+                "value": 0
+            }
+        ],
+        "MotionBlurred": 1,
+        "UseParentVisibility": 0,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "HMThumperTargetedMineTargetingTrigger",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "HMThumperTargetedMineHitProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Levels/Tau/TauHighMoon/AssassinationMineBombFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0.5,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Game/MarkerInfos/ObjectiveMinimapOnlyMarkerInfo",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ServerChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Gameplay/Tau/TauBattleMission/TauProximityMineActivateTrigger",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0.5
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "HMThumperProximityMineCap",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Gameplay/Tau/TauBattleMission/MineDisarmObjective/MineHostileGlowProj",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Levels/Tau/TauHighMoon/AssassinationMineBombFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/Kinematic",
+        "ShowDamageNumbers": 0,
+        "Tag": "TauProximityMine",
+        "ScriptInstance": {
+            "Script": "ThumperBossTargetedMineProjectile.lua",
+            "Function": "InitialiseMine",
+            "_explosionDelay": 4,
+            "_lifeTimeMin": 8,
+            "_lifeTimeMax": 12,
+            "_capExtendTime": 0.25,
+            "_capExtendDistance": 0.5,
+            "_ejectTime": 0.5,
+            "_applyRotationOffsetDuringEject": 0,
+            "_smokeVFX": "/Lotus/Types/Gameplay/Tau/TauBattleMission/TauProximityMineSmokeFX",
+            "_destroyVFX": "/Lotus/Fx/Levels/Tau/TauHighMoon/THMThumperBossMineExplosionSpawner",
+            "_launchEffect": "/Lotus/Types/Gameplay/Tau/TauBattleMission/TauProximityMineActiveSpawner",
+            "_launchFinishedEffect": "",
+            "_capOpenSound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaThumperBoss/Abilities/TauPeritaThumperMineCapOpen",
+            "_launchSound": "",
+            "_capCloseSound": "/Lotus/Sounds/Gameplay/Tau/TwelveMinuteWar/MineDisarm/TauMineCapClose",
+            "_loopingSound": "",
+            "_mineHitSound": "",
+            "_capType": "HMThumperProximityMineCap",
+            "_activateTriggerType": "/Lotus/Types/Gameplay/Tau/TauBattleMission/TauProximityMineActivateTrigger",
+            "_targettingTriggerType": "HMThumperTargetedMineTargetingTrigger",
+            "_flashingLightVFXType": "/Lotus/Fx/Levels/Tau/TauHighMoon/HMThumperProximityMineArmedFX",
+            "_splineType": "",
+            "_mineType": "",
+            "_thumperBossAvatarType": "/Lotus/Types/Enemies/TauHighMoon/PrimeThumperBoss/HMPrimeThumperBossAvatar",
+            "_projectileType": "",
+            "_debugDraw": 0
+        },
+        "ReplicaRunScriptInstance": 1,
+        "ReplicationOverride": "RO_ALWAYS",
+        "ReplicaPositionNoise": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "ReplicaRotationNoise": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "Health": 99999,
+        "AcceptedDamageTypes": [],
+        "Redirector": 1,
+        "CanDie": 0,
+        "RemoveOnDestroy": 1,
+        "CreateHitEffectWhenDead": 0,
+        "ModifyDamageScript": {
+            "Script": "ThumperBossTargetedMineProjectile.lua",
+            "Function": "ModifyDamageData",
+            "_explosionDelay": 4,
+            "_lifeTimeMin": 8,
+            "_lifeTimeMax": 12,
+            "_capExtendTime": 0.25,
+            "_capExtendDistance": 0.5,
+            "_ejectTime": 0.5,
+            "_applyRotationOffsetDuringEject": 0,
+            "_smokeVFX": "",
+            "_destroyVFX": "",
+            "_launchEffect": "",
+            "_launchFinishedEffect": "",
+            "_capOpenSound": "",
+            "_launchSound": "",
+            "_capCloseSound": "",
+            "_loopingSound": "",
+            "_mineHitSound": "",
+            "_capType": "",
+            "_activateTriggerType": "",
+            "_targettingTriggerType": "",
+            "_flashingLightVFXType": "",
+            "_splineType": "",
+            "_mineType": "",
+            "_thumperBossAvatarType": "/Lotus/Types/Enemies/TauHighMoon/PrimeThumperBoss/HMPrimeThumperBossAvatar",
+            "_projectileType": "",
+            "_debugDraw": 1
+        },
+        "OnDamageScript": {
+            "Script": "ThumperBossTargetedMineProjectile.lua",
+            "Function": "OnDamaged",
+            "_explosionDelay": 4,
+            "_lifeTimeMin": 8,
+            "_lifeTimeMax": 12,
+            "_capExtendTime": 0.25,
+            "_capExtendDistance": 0.5,
+            "_ejectTime": 0.5,
+            "_applyRotationOffsetDuringEject": 0,
+            "_smokeVFX": "",
+            "_destroyVFX": "",
+            "_launchEffect": "",
+            "_launchFinishedEffect": "",
+            "_capOpenSound": "",
+            "_launchSound": "",
+            "_capCloseSound": "",
+            "_loopingSound": "",
+            "_mineHitSound": "",
+            "_capType": "",
+            "_activateTriggerType": "",
+            "_targettingTriggerType": "",
+            "_flashingLightVFXType": "",
+            "_splineType": "",
+            "_mineType": "",
+            "_thumperBossAvatarType": "/Lotus/Types/Enemies/TauHighMoon/PrimeThumperBoss/HMPrimeThumperBossAvatar",
+            "_projectileType": "HMThumperProximityMineProjectile",
+            "_debugDraw": 0
+        },
+        "DestroyDamage": 150,
+        "DestroyDamageRadius": 3,
+        "MarkHostile": 1,
+        "NavMeshInfluence": "NMI_CUT_WITH_COLLISION_SHAPES"
+    }
+}

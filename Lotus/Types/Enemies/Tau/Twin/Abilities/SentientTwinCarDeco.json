@@ -1,0 +1,65 @@
+{
+    "parent": "/Lotus/Objects/Fornax/Destructibles/SentientCityDynamicDestructibleTemplate",
+    "data": {
+        "PhysicsSleep": 0,
+        "Mesh": "/Lotus/Objects/Sentient/Ships/MafiaLimo/SentMafiaLimo_skel.fbx",
+        "CullDistance": 0,
+        "UseParentVisibility": 0,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "SentientTwinCarProjectileProxy",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "",
+        "ExplicitMass": -1,
+        "ScriptInstance": {
+            "Script": "SentientTwinTrafficJam.lua",
+            "Function": "DecoTracker",
+            "_activateAnim": "",
+            "_loopAnim": "",
+            "_endAnim": "",
+            "_animEventToWaitFor": "",
+            "_tentacleBeam": "",
+            "_carProjectileTypeA": "",
+            "_carProjectileTypeB": "",
+            "_carProjectileTypeC": "",
+            "_carProjectileTypeTruck": "",
+            "_carDecoTypeA": "",
+            "_carDecoTypeB": "",
+            "_carDecoTypeC": "",
+            "_carDecoTypeTruck": "",
+            "_carDecoExpType": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinVehicleExplosion",
+            "_beamTravelDuration": 1,
+            "_targetPredictionTime": 1,
+            "_healthThresholdCheck": 0.5
+        },
+        "LocTag": "/Lotus/Language/TauMafia/VehiculystGenericName",
+        "ContactSlideEffect": "/Lotus/Fx/Weapons/Melee/Clean/HitEffects/MeleeHitEffectElectricHammer",
+        "ContactImpactEffect": "/Lotus/Fx/Weapons/Melee/Clean/HitEffects/MeleeHitEffectElectricHammer",
+        "Health": 5000,
+        "AllowClientSideDestruction": 1,
+        "IgnoreDamageFromFriendlyFactions": 1,
+        "Faction": "TauSentient",
+        "CanBeTargetted": 0,
+        "NavMeshInfluence": "NMI_DEFAULT"
+    }
+}

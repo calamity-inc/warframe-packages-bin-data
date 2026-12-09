@@ -1,0 +1,192 @@
+{
+    "parent": "/Lotus/Types/PickUps/WeaponPickUp",
+    "data": {
+        "PhysicsSleep": 1,
+        "MeshScale": 0.80000001,
+        "PhysicsBehavior": "",
+        "ScriptInstance": {
+            "Script": "SentSlotMachine.lua",
+            "Function": "AttachWeaponPickupToMachine",
+            "_baseSpeed": [
+                70,
+                80.5,
+                100
+            ],
+            "_slotRampUpTimes": [
+                10.5,
+                20,
+                30
+            ],
+            "_slotDistanceSlowDownThreshold": 200,
+            "_rewardPortTag": "",
+            "_completePortTag": "",
+            "_pickupCoinsSound": "",
+            "_rewardSound": "",
+            "_loseSound": "",
+            "_initializeSound": "",
+            "_initializeWhooshSound": "",
+            "_interactSound": "",
+            "_winAnimSound": "",
+            "_winAnimEndSound": "",
+            "_wakeUpSound": "",
+            "_prizeCreateSound": "",
+            "_prizeDestroySound": "",
+            "_exitWhooshSound": "",
+            "_slotLoopSeq": "",
+            "_spinLoopSeq": "",
+            "_jingleLoopSeq": "",
+            "_inactiveLoopSeq": "",
+            "_landSounds": [],
+            "_loseAnimSound": "",
+            "_slotWakeAnim": "",
+            "_slotIdleAnim": "",
+            "_slotReactAnim": "",
+            "_slotLoseAnim": "",
+            "_slotWinStartAnim": "",
+            "_slotWinIdleAnim": "",
+            "_slotWinEndAnim": "",
+            "_userStartAnim": "",
+            "_userLoopAnim": "",
+            "_userInteractAnim": "",
+            "_userEndAnim": "",
+            "_hackPosOffset": [
+                0,
+                -1.15,
+                0.5
+            ],
+            "_hubNpcTypes": [],
+            "_hubNpcIdleAnim": "",
+            "_hubNpcButtonPressAnimLength": 0.40000001,
+            "_pickupAnim": "",
+            "_weaponPickups": [],
+            "_weaponOffsets": [
+                [
+                    0,
+                    0,
+                    0
+                ]
+            ],
+            "_rewardWeaponOverride": 0,
+            "_inventoryAmmoAmount": 0,
+            "_agentType": "",
+            "_coinsEntityType": "",
+            "_coinsDeco": "",
+            "_coinsAmount": 10,
+            "_buttonPushEffect": "",
+            "_slowSpeed": [
+                4,
+                5.5,
+                7
+            ],
+            "_increasedWeaponOdds": [
+                0.175,
+                0.30000001,
+                0.175,
+                0.175,
+                0.175
+            ],
+            "_increasedWeaponOddsUpgradeSym": "SentSlotIncreasedWeaponOddsUpgrade",
+            "_healthManaComboUpgradeSym": "SentSlotHealthManaComboUpgrade",
+            "_moreAmmoMult": 2,
+            "_moreAmmoUpgradeSym": "SentSlotWeaponAmmoUpgrade",
+            "_isDebug": 0,
+            "_rewardOverride": 0,
+            "_operationMode": 0
+        },
+        "StationaryPhysicsBehavior": "",
+        "DestroyWhenItemTaken": 0,
+        "CanBeSuckedUp": 0,
+        "CanBeSuckedUpByBlackhole": 0,
+        "PickUpScript": {
+            "Script": "SentSlotMachine.lua",
+            "Function": "PickupWeapon",
+            "_baseSpeed": [
+                70,
+                80.5,
+                100
+            ],
+            "_slotRampUpTimes": [
+                10.5,
+                20,
+                30
+            ],
+            "_slotDistanceSlowDownThreshold": 200,
+            "_rewardPortTag": "",
+            "_completePortTag": "",
+            "_pickupCoinsSound": "",
+            "_rewardSound": "",
+            "_loseSound": "",
+            "_initializeSound": "",
+            "_initializeWhooshSound": "",
+            "_interactSound": "",
+            "_winAnimSound": "",
+            "_winAnimEndSound": "",
+            "_wakeUpSound": "",
+            "_prizeCreateSound": "",
+            "_prizeDestroySound": "",
+            "_exitWhooshSound": "",
+            "_slotLoopSeq": "",
+            "_spinLoopSeq": "",
+            "_jingleLoopSeq": "",
+            "_inactiveLoopSeq": "",
+            "_landSounds": [],
+            "_loseAnimSound": "",
+            "_slotWakeAnim": "",
+            "_slotIdleAnim": "",
+            "_slotReactAnim": "",
+            "_slotLoseAnim": "",
+            "_slotWinStartAnim": "",
+            "_slotWinIdleAnim": "",
+            "_slotWinEndAnim": "",
+            "_userStartAnim": "",
+            "_userLoopAnim": "",
+            "_userInteractAnim": "",
+            "_userEndAnim": "",
+            "_hackPosOffset": [
+                0,
+                -1.15,
+                0.5
+            ],
+            "_hubNpcTypes": [],
+            "_hubNpcIdleAnim": "",
+            "_hubNpcButtonPressAnimLength": 0.40000001,
+            "_pickupAnim": "",
+            "_weaponPickups": [],
+            "_weaponOffsets": [
+                [
+                    0,
+                    0,
+                    0
+                ]
+            ],
+            "_rewardWeaponOverride": 0,
+            "_inventoryAmmoAmount": 0,
+            "_agentType": "",
+            "_coinsEntityType": "",
+            "_coinsDeco": "",
+            "_coinsAmount": 10,
+            "_buttonPushEffect": "",
+            "_slowSpeed": [
+                4,
+                5.5,
+                7
+            ],
+            "_increasedWeaponOdds": [
+                0.175,
+                0.30000001,
+                0.175,
+                0.175,
+                0.175
+            ],
+            "_increasedWeaponOddsUpgradeSym": "SentSlotIncreasedWeaponOddsUpgrade",
+            "_healthManaComboUpgradeSym": "SentSlotHealthManaComboUpgrade",
+            "_moreAmmoMult": 2,
+            "_moreAmmoUpgradeSym": "SentSlotWeaponAmmoUpgrade",
+            "_isDebug": 0,
+            "_rewardOverride": 0,
+            "_operationMode": 0
+        },
+        "AutonomousPickup": 1,
+        "PickUpActionType": "/Lotus/Types/Game/PickUpActions/GameplayObjectTauSlotMachinePickupAction"
+    }
+}

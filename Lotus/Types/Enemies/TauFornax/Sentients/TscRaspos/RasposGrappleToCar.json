@@ -1,0 +1,314 @@
+{
+    "parent": "/Lotus/Types/Game/LotusCinematic",
+    "data": {
+        "AnimationScene": "/Lotus/Animations/Tau/Raspos/RasposGrappleToCarCin_cin.fbx",
+        "AnimationName": "CinematicCamera",
+        "Tag": "FrameSteal_Cin",
+        "CinematicEvents": [
+            {
+                "AnimationName": "",
+                "Sounds": [
+                    {
+                        "EventId": "b97c5d6c5f9ccc69db9067e02957e32b",
+                        "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Raspos/Gameplay/TscRasposLimoFrameStealLocal",
+                        "RequiredAnimName": "",
+                        "Tag": "",
+                        "Keys": [
+                            [
+                                "RasposGrappleToCarCin_cin.fbx",
+                                0.824
+                            ]
+                        ]
+                    },
+                    {
+                        "EventId": "7e4b034b275bdb8a558ed36c313abcd2",
+                        "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Raspos/Cinematics/TscRasposFrameStealCinSFXA",
+                        "RequiredAnimName": "",
+                        "Tag": "",
+                        "Keys": [
+                            [
+                                "RasposGrappleToCarCin_cin.fbx",
+                                0
+                            ]
+                        ]
+                    }
+                ],
+                "Effects": [],
+                "Signals": [],
+                "MatParams": []
+            },
+            {
+                "AnimationName": "Operator",
+                "Sounds": [],
+                "Effects": [
+                    {
+                        "EventId": "ff1d6669f20f4422d00b9e3edb1a6dd0",
+                        "Key": [
+                            "RasposGrappleToCarCin_cin.fbx",
+                            0.83333302
+                        ],
+                        "Duration": 0,
+                        "InventorySlot": "SLOT_1",
+                        "UseInventorySlot": 0,
+                        "DestroyOnSkip": 0,
+                        "LocalPosition": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "LocalRotation": [
+                            -0.21201199,
+                            -0.55403203,
+                            -0.148453,
+                            0.79123998
+                        ],
+                        "BoneName": "GAME_C1_SPINE3",
+                        "Type": "",
+                        "Chance": 255,
+                        "RelativeToBounds": 0,
+                        "Attach": 1,
+                        "DestroyWithOwner": 1,
+                        "DestroyParentOnDeath": 0,
+                        "FadeOutOnDestruction": 1,
+                        "Scale": 1
+                    },
+                    {
+                        "EventId": "237cc8afcbcc5d94b1ba892cd86cdfb5",
+                        "Key": [
+                            "RasposGrappleToCarCin_cin.fbx",
+                            0.83333302
+                        ],
+                        "Duration": 0,
+                        "InventorySlot": "SLOT_1",
+                        "UseInventorySlot": 0,
+                        "DestroyOnSkip": 0,
+                        "LocalPosition": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "LocalRotation": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "BoneName": "GAME_C1_SPINE3",
+                        "Type": "/Lotus/Fx/Enemies/Tau/RasposBoss/WarframeStealOperatorBurstFX",
+                        "Chance": 255,
+                        "RelativeToBounds": 0,
+                        "Attach": 1,
+                        "DestroyWithOwner": 1,
+                        "DestroyParentOnDeath": 0,
+                        "FadeOutOnDestruction": 1,
+                        "Scale": 1
+                    }
+                ],
+                "Signals": [],
+                "MatParams": []
+            },
+            {
+                "AnimationName": "Tenno",
+                "Sounds": [],
+                "Effects": [
+                    {
+                        "EventId": "4e127188d1caa611f9479dfab4ede58c",
+                        "Key": [
+                            "RasposGrappleToCarCin_cin.fbx",
+                            0.81927699
+                        ],
+                        "Duration": 0,
+                        "InventorySlot": "SLOT_1",
+                        "UseInventorySlot": 0,
+                        "DestroyOnSkip": 0,
+                        "LocalPosition": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "LocalRotation": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "BoneName": "GAME_C1_SPINE2",
+                        "Type": "/Lotus/Fx/Enemies/Tau/RasposBoss/WarframeStealCineTennoTrailDeco",
+                        "Chance": 255,
+                        "RelativeToBounds": 0,
+                        "Attach": 1,
+                        "DestroyWithOwner": 1,
+                        "DestroyParentOnDeath": 0,
+                        "FadeOutOnDestruction": 1,
+                        "Scale": 1
+                    },
+                    {
+                        "EventId": "951722ca65a9f9c0b178c27ce3af1e6e",
+                        "Key": [
+                            "RasposGrappleToCarCin_cin.fbx",
+                            0.93373197
+                        ],
+                        "Duration": 0,
+                        "InventorySlot": "SLOT_1",
+                        "UseInventorySlot": 0,
+                        "DestroyOnSkip": 0,
+                        "LocalPosition": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "LocalRotation": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "BoneName": "GAME_R1_ARM3",
+                        "Type": "/Lotus/Fx/Enemies/Tau/RasposBoss/WarframeStealCineTennoTrailDeco",
+                        "Chance": 255,
+                        "RelativeToBounds": 0,
+                        "Attach": 1,
+                        "DestroyWithOwner": 1,
+                        "DestroyParentOnDeath": 0,
+                        "FadeOutOnDestruction": 1,
+                        "Scale": 1
+                    },
+                    {
+                        "EventId": "784e7014838834a36bec73e7e1c95150",
+                        "Key": [
+                            "RasposGrappleToCarCin_cin.fbx",
+                            0.93373197
+                        ],
+                        "Duration": 0,
+                        "InventorySlot": "SLOT_1",
+                        "UseInventorySlot": 0,
+                        "DestroyOnSkip": 0,
+                        "LocalPosition": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "LocalRotation": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "BoneName": "GAME_L1_ARM3",
+                        "Type": "/Lotus/Fx/Enemies/Tau/RasposBoss/WarframeStealCineTennoTrailDeco",
+                        "Chance": 255,
+                        "RelativeToBounds": 0,
+                        "Attach": 1,
+                        "DestroyWithOwner": 1,
+                        "DestroyParentOnDeath": 0,
+                        "FadeOutOnDestruction": 1,
+                        "Scale": 1
+                    }
+                ],
+                "Signals": [],
+                "MatParams": []
+            },
+            {
+                "AnimationName": "SentMafiaLimo",
+                "Sounds": [],
+                "Effects": [
+                    {
+                        "EventId": "cd2ac88b9c9207f130d55ab7bf8f3b22",
+                        "Key": [
+                            "RasposGrappleToCarCin_cin.fbx",
+                            0.70833302
+                        ],
+                        "Duration": 0,
+                        "InventorySlot": "SLOT_1",
+                        "UseInventorySlot": 0,
+                        "DestroyOnSkip": 0,
+                        "LocalPosition": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "LocalRotation": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "BoneName": "",
+                        "Type": "/Lotus/Fx/Enemies/Tau/RasposBoss/WarframeStealBeam",
+                        "Chance": 255,
+                        "RelativeToBounds": 0,
+                        "Attach": 1,
+                        "DestroyWithOwner": 1,
+                        "DestroyParentOnDeath": 0,
+                        "FadeOutOnDestruction": 0,
+                        "Scale": 1
+                    }
+                ],
+                "Signals": [],
+                "MatParams": []
+            },
+            {
+                "AnimationName": "RussianRoulette",
+                "Sounds": [],
+                "Effects": [
+                    {
+                        "EventId": "7aa3d23f65d1a155ecd5c97c634f08ba",
+                        "Key": [
+                            "RasposGrappleToCarCin_cin.fbx",
+                            0.18006
+                        ],
+                        "Duration": 0,
+                        "InventorySlot": "SLOT_1",
+                        "UseInventorySlot": 0,
+                        "DestroyOnSkip": 0,
+                        "LocalPosition": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "LocalRotation": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "BoneName": "GAME_L1_ARMGUN1",
+                        "Type": "/Lotus/Fx/Enemies/Tau/RasposBoss/RasposToCarBeam",
+                        "Chance": 255,
+                        "RelativeToBounds": 0,
+                        "Attach": 1,
+                        "DestroyWithOwner": 1,
+                        "DestroyParentOnDeath": 0,
+                        "FadeOutOnDestruction": 0,
+                        "Scale": 1
+                    }
+                ],
+                "Signals": [],
+                "MatParams": []
+            }
+        ],
+        "Scenes": [
+            "/Lotus/Animations/Tau/Raspos/RasposGrappleToCarCin_cin.fbx"
+        ],
+        "Skipable": 0,
+        "AllowAvatarsAsActors": 1,
+        "InterpolateToGameCamera": 1,
+        "InterpolateToGameCameraTime": 1,
+        "PreserveCameraEndView": 1,
+        "PrepareScript": {
+            "Script": "Car/Abilities/TscRasposCarStealFrameQuest.lua",
+            "Function": "PrepareRasposForCinematic",
+            "_beamType": "",
+            "_weakPointHelperType": "",
+            "_rasposRideAnim": "/Lotus/Animations/Tau/Raspos/ShipIdle_anim.fbx",
+            "_bryskoDecoType": "",
+            "_frameStealReturnSound": "",
+            "_frameStealReturnStingerSound": "",
+            "_reviveAnim": "/Lotus/Animations/Tenno/Contextual/RevivePowerBoost_anim.fbx"
+        },
+        "ValidBossAvatarTypes": [
+            "Car/TscRasposLimoAvatar",
+            "TscRasposAvatar"
+        ]
+    }
+}

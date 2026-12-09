@@ -1,0 +1,138 @@
+{
+    "parent": "/Lotus/Types/TauFornax/Civilians/TscAddicts/TscAddictAvatarA",
+    "data": {
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "CitizenShieldProj",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            }
+        ],
+        "ServerChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "RacketDepositAction",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE3",
+                "Type": "/Lotus/Fx/Enemies/Sentients/TauSentientSparkDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/Lotus/Types/Enemies/TennoReplicants/SyndicateAllies/ColonyRescueAllies/ColonistRescueWalk",
+        "Tag": "RacketDepositAvatarA",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Modes/TauRacketDepositAvatar.lua",
+            "Function": "DepositAllyEntityScript",
+            "_maxDepositTime": [],
+            "_depositRadius": 15,
+            "_progressMarkerBoneName": "GAME_C1_SPINE3",
+            "_progressMarkerTypes": [
+                "/Lotus/Types/Game/MarkerInfos/ProgressMarkerInfoACorruption",
+                "/Lotus/Types/Game/MarkerInfos/ProgressMarkerInfoBCorruption",
+                "/Lotus/Types/Game/MarkerInfos/ProgressMarkerInfoCCorruption",
+                "/Lotus/Types/Game/MarkerInfos/ProgressMarkerInfoDCorruption",
+                "/Lotus/Types/Game/MarkerInfos/ProgressMarkerInfoECorruption"
+            ],
+            "_depositBeam": "TauRacketDepositBeamFX",
+            "_depositAnimStart": "/Lotus/Animations/Tau/Addicts/MoneyReceivingIntro_anim.fbx",
+            "_depositAnimLoop": "/Lotus/Animations/Tau/Addicts/MoneyReceiving_anim.fbx",
+            "_moveOnSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxRacketMoveOn",
+            "_kinHelpCompleteNotPosSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxRacketKinHelpCompleteNotPos",
+            "_kinHelpCompletePosSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxRacketKinHelpCompletePos",
+            "_fleeAnimLoop": "",
+            "_spawnOutAnim": "/Lotus/Animations/Tau/Addicts/MoneyReceived_anim.fbx",
+            "_spawnOutEffectStart": "/Lotus/Fx/Enemies/CaptainVor/VorTutorialStrikePillar",
+            "_spawnOutEffectEnd": "/Lotus/Fx/Electrical/ElectricityTrapExplosion",
+            "_rainShieldType": "RacketDepositRainShieldDeco"
+        },
+        "ReplicaRunScriptInstance": 1,
+        "SurvivesMigration": 1,
+        "MaxHealth": 250,
+        "BlockInputInCameraSpot": 1,
+        "DamageControllerType": "RacketAddictADamageController",
+        "CreditsOwningPlayerAvatarForDamage": 0,
+        "ReviveTime": 2,
+        "KillXPReward": 200,
+        "ExcludedFromSimulacrum": 1,
+        "NaturalReviveInvulnTime": 5,
+        "PlayerAvatarType": 0,
+        "Randomizer:RandomizationScript": {
+            "Script": "/Lotus/Scripts/Modes/TauRacketDepositAvatar.lua",
+            "Function": "RandomizeAvatar",
+            "_maxDepositTime": [
+                3,
+                4,
+                5,
+                6
+            ],
+            "_depositRadius": 5,
+            "_progressMarkerBoneName": "GAME_C1_SPINE1",
+            "_progressMarkerTypes": [],
+            "_depositBeam": "",
+            "_depositAnimStart": "",
+            "_depositAnimLoop": "",
+            "_moveOnSound": "",
+            "_kinHelpCompleteNotPosSound": "",
+            "_kinHelpCompletePosSound": "",
+            "_fleeAnimLoop": "",
+            "_spawnOutAnim": "",
+            "_spawnOutEffectStart": "",
+            "_spawnOutEffectEnd": "",
+            "_rainShieldType": ""
+        },
+        "Randomizer:OverrideAvatarNameUsingScript": 1
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 50
+            }
+        ],
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Size": [
+            0.30000001,
+            0.5
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.30000001
+                },
+                {
+                    "Time": 0.30000001,
+                    "Value": 0.80000001
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ]
+        },
+        "InitialCount": [
+            1,
+            1
+        ],
+        "Material": "/Lotus/Fx/Common/DoubleGlowPMatA",
+        "ColorKeys": [
+            [
+                225,
+                254,
+                255,
+                255
+            ],
+            [
+                57,
+                180,
+                222,
+                255
+            ],
+            [
+                0,
+                1,
+                17,
+                255
+            ]
+        ],
+        "RandOrientation": 1,
+        "FadeInOut": [
+            0.050000001,
+            0.050000001
+        ]
+    }
+}

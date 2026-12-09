@@ -1,0 +1,85 @@
+{
+    "parent": "/EE/Types/Effects/LensFlare",
+    "data": {
+        "DepthSortBias": 0,
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 1.25
+            },
+            {
+                "name": "DirtMapAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0
+            }
+        ],
+        "UseParentVisibility": 0,
+        "IgnoreParentScale": 1,
+        "Range": 0,
+        "DepthCue": 1,
+        "OpacityByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.33000001,
+                    "Value": 0.83999997
+                },
+                {
+                    "Time": 0.66000003,
+                    "Value": 0.16
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "TileCount": 16,
+        "Tile": 15,
+        "Tint": [
+            0,
+            0,
+            0,
+            255
+        ],
+        "GridX": 6,
+        "GridY": 6,
+        "LifeSpan": 1,
+        "FlareParams": [
+            {
+                "GridX": 4,
+                "GridY": 0,
+                "GridSizeX": 2,
+                "GridSizeY": 2,
+                "Tile": 0,
+                "Distance": 0,
+                "Size": 50,
+                "Aspect": 1,
+                "Tint": [
+                    131,
+                    215,
+                    218,
+                    255
+                ],
+                "FlareTintMethod": "FTM_PRIMARY",
+                "Brightness": 1,
+                "Rotating": 0,
+                "Orientation": 0,
+                "SpinRate": 0,
+                "CenteringScale": 1,
+                "CenteringFade": 1,
+                "AxisConstraint": "AC_NONE",
+                "LensDirt": 0,
+                "LensDirtX": 0,
+                "LensDirtY": 0
+            }
+        ]
+    }
+}

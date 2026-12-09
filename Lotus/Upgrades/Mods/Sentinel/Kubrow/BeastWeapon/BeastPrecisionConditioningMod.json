@@ -6,6 +6,9 @@
         "LocalizeTag": "/Lotus/Language/Pets/BeastPrecisionConditioningModName",
         "Icon": "/Lotus/Interface/Cards/Images/Kubrow/BeastPrecisionConditionMod.png",
         "ExcludeFromCodex": 0,
+        "SearchTags": [
+            "/Lotus/Language/Game/DT_SENTIENT_SLASH_NoIcon"
+        ],
         "ExtraUpgrades": [
             {
                 "UpgradeType": "WEAPON_DAMAGE_CONVERSION",
@@ -14,6 +17,7 @@
                 "DamageType": "DT_PHYSICAL",
                 "AutoType": 1,
                 "ValidType": "",
+                "CheckTypeOnInstall": 0,
                 "SymbolFilter": "DT_SLASH",
                 "UpgradeObject": "",
                 "ValidPostures": [],
@@ -30,7 +34,8 @@
                 "ReverseValueSymbol": 0,
                 "SmallerIsBetter": 0,
                 "RoundTo": 0.1,
-                "RoundingMode": "RM_ROUND"
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
             }
         ]
     }

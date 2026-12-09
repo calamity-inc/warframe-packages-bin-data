@@ -1,0 +1,61 @@
+{
+    "parent": "/Lotus/Fx/ShaderDefaults/Snow",
+    "data": {
+        "BLEND_METHOD": "FLOW_MAP_BLEND",
+        "VERTEX_EFFECT": "VERTEX_NORMAL_OFFSET",
+        "PIXEL_EFFECT": "NONE",
+        "MACRO_NORMAL": 1,
+        "SKIN_BRDF": 0,
+        "SPECULARMAP_IS_METALMAP": 1,
+        "VS:NormalOffsetScale": [
+            0.30000001,
+            0.30000001,
+            0.30000001
+        ],
+        "VS:NormalOffsetFade": 1,
+        "VS:OffsetPulseSize": 100,
+        "VS:OffsetPulseScale": 0.30000001,
+        "VS:OffsetPulseSpeed": 1,
+        "VS:OffsetNormalShift": 0.40000001,
+        "PS:FlowAmount": 0.34999999,
+        "PS:FlowSpeed": 0.30000001,
+        "PS:FlowPanTiles": [
+            0,
+            0,
+            1,
+            1
+        ],
+        "PS:FlowSimTimeAdd": 0,
+        "PS:MacroNormalStrength": 1,
+        "PS:DiffuseColor": [
+            0.22,
+            0.2,
+            0.19,
+            0
+        ],
+        "PS:DiffuseColorTwo": [
+            0.22,
+            0.19,
+            0.16,
+            0
+        ],
+        "PS:SpecularColor": [
+            0.34999999,
+            0.34999999,
+            0.34999999,
+            0
+        ],
+        "PS:UvScale": [
+            4,
+            4,
+            1,
+            1
+        ],
+        "TX:PackMap": "/Lotus/Fx/Gameplay/Muse/InkBubblingPackMap",
+        "TX:NormalMap": "/Lotus/Fx/Gameplay/Muse/InkBubbling_n.png",
+        "TX:FlowNoise": "/Lotus/Fx/Common/WrapTextureA_d.png",
+        "TX:FlowMap": "/Lotus/Objects/Sentient/Devourer/Textures/SDBlackGooFloatingFlowMap_d.png",
+        "TX:MacroNormalMap": "/EE/Materials/Defaults/Textures/WaterWrap_n.png",
+        "DefaultPhysicsMaterial": "/EE/Types/Physics/Materials/Fluid"
+    }
+}

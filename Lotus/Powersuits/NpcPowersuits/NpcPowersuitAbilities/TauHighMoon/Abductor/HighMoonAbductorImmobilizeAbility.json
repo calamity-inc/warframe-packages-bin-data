@@ -1,0 +1,23 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "AbductorImmobilizeAbility.lua",
+            "Function": "ActivateAbility",
+            "_minRange": 0.5,
+            "_maxRange": 25,
+            "_spiderWebType": "AbductorImmobilizationDeco",
+            "_targetType": "/Lotus/Types/Friendly/TauHighMoon/Engineer/HMEngineerAvatar",
+            "_immobilizedAnim": "/Lotus/Animations/TauHighMoon/Dax/Engineer/Trapped_anim.fbx",
+            "_freedAnim": "/Lotus/Animations/TauHighMoon/Dax/Engineer/TrappedToIdle_anim.fbx",
+            "_abilityReactionAnimSymbol": "STASIS_LOOP",
+            "_abilityReactionEndAnimSymbol": "STASIS_END"
+        },
+        "CooldownDuration": 15,
+        "StartingNpcCooldownRange": [
+            0,
+            1
+        ],
+        "EvaluateScript": 0
+    }
+}

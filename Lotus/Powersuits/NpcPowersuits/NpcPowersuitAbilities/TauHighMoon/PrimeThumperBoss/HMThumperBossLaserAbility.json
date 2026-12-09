@@ -1,0 +1,32 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "ThumperBossLaserAbility.lua",
+            "Function": "ActivateAbility",
+            "_beamType": "/Lotus/Fx/Levels/Tau/TauHighMoon/AssassinationBurstLaser",
+            "_beamDamageTrig": "/Lotus/Types/Enemies/Corpus/Vip/Arachnoid/CamperLaserDamageTrigger",
+            "_beamLaunchFxType": "/Lotus/Fx/Enemies/Corpus/Nullifier/NullifierShieldBurstNoSound",
+            "_beamEndType": "/Lotus/Fx/Levels/Tau/TauHighMoon/HMThumperBossLaserEndPointSpawner",
+            "_launchBones": [
+                "GAME_C1_HEAD1"
+            ],
+            "_maxRange": 80,
+            "_minRange": 10,
+            "_beamDuration": 6,
+            "_closeRange": 20,
+            "_beamSpeed": 15,
+            "_maxBeamSpeed": 90,
+            "_beamDetectionAngle": 180,
+            "_beamDamage": 50,
+            "_minPitch": -10,
+            "_maxPitch": 30,
+            "_maxLaserDistance": 100,
+            "_maxAngle": 45,
+            "_maxHeadAngle": 360
+        },
+        "CooldownDuration": 20,
+        "ActivationXP": 0,
+        "EvaluateScript": 0
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "parent": "DaxHorseBaseAgent",
+    "data": {
+        "NewAdditionalInventory": [
+            {
+                "item": "/Lotus/Types/Enemies/Duviri/Mounted/DuviriUnmannedHorseMeleeWeapon",
+                "forceEquip": 1,
+                "hand": "MAIN_HAND"
+            },
+            {
+                "item": "HMTauMountedRanged/HMTauDaxMountedRangedHorseSuit",
+                "forceEquip": 0,
+                "hand": "MAIN_HAND"
+            }
+        ],
+        "LocomotionController:PathingPreferences": {
+            "avoidanceBias": 10,
+            "maxHeight": 1,
+            "offNavToleranceRadius": 2,
+            "useBoxAvoidance": 1,
+            "avoidanceRadius": 5,
+            "avoidSpeedMultiplier": 0.5,
+            "avoidanceExtraRange": 1,
+            "avoidanceFactor": 1,
+            "flightPathClearance": 1
+        }
+    }
+}

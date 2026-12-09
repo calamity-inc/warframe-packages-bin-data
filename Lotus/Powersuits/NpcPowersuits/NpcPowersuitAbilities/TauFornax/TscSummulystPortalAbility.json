@@ -1,0 +1,29 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/SentientPortalAbility",
+    "data": {
+        "LocalizeTag": "[HC] TscSummulystPortalAbility",
+        "LocalizeDescTag": "[HC] Give me a description",
+        "Script": {
+            "Script": "TscSummulystPortalAbility.lua",
+            "_portalDecoType": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSummulyst/TscSummulystBreachAttachSpawn",
+            "_portalOpenSound": "/Lotus/Sounds/Enemies/TauCitySentients/Summulyst/Abilities/TscSummulystPortalOpen",
+            "_portalCloseSound": "/Lotus/Sounds/Enemies/TauCitySentients/Summulyst/Abilities/TscSummulystPortalClose",
+            "_portalLoopSound": "/Lotus/Sounds/Enemies/TauCitySentients/Summulyst/Abilities/TscSummulystPortalLoop",
+            "_agentMax": [
+                3,
+                3,
+                3,
+                3
+            ],
+            "_playerSummonAgentMax": 3,
+            "_totalSummonAgentMax": 6,
+            "_agentList": [
+                "/Lotus/Types/Enemies/TauFornax/Sentients/TscBrachiolyst/TscBrachiolystAgent"
+            ],
+            "_spawnAnim": "/Lotus/Animations/Sentient/Brachiolyst/BracSummon_anim.fbx",
+            "_playBark": 0,
+            "_barkSoundTag": "UsingAbilityA",
+            "_humanSummonDuration": 60
+        }
+    }
+}

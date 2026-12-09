@@ -1,0 +1,287 @@
+{
+    "parent": "/Lotus/Types/Enemies/Tau/Dax/TauDaxSwordsman/AnarchTauDaxSwordsmanFemaleAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Tenno/Outcast/SumpDaxOutcastFemale/SumpDaxOutcastFemaleHelmet_skel.fbx",
+        "MeshScale": 1.3,
+        "OverrideMaterial": [],
+        "UseParentAnimState": 1,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Tenno/Outcast/SumpDaxOutcastFemale/SumpDaxFemaleHeadDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Tenno/Outcast/SumpDaxOutcastFemale/SumpDaxOutcastFemaleBodyDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "Faction": "Dazannah",
+        "LocTag": "/Lotus/Language/TauHighMoon/SwordsmanFName",
+        "ShortDesc": "/Lotus/Language/TauHighMoon/SwordsmanFDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Perita/HMTauDaxSwordsmanFemale.png",
+        "VoiceBox": "",
+        "DropTable": "/Lotus/Types/DropTables/TauHighMoon/TauHMCommonEnemyDropTable",
+        "AnimControllerType": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxSwordsman/HMTauDaxSwordsmanAnimTreeController",
+        "SoundEvents": [
+            {
+                "EventName": "SFXVocalIdleBreathe",
+                "Sound": "",
+                "Chance": 1,
+                "Period": 2,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXVocalIdleBreathePreDeath",
+                "Sound": "",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriFinisherDaxFoley",
+                "Sound": "/Lotus/Sounds/Enemies/Duviri/DuviriDax/Finishers/DuviriDaxFinisherDaxFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriFinisherDrifterFoley",
+                "Sound": "/Lotus/Sounds/Enemies/Duviri/DuviriDax/Finishers/DuviriDaxFinisherDrifterFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriFinisherDrifterVocals",
+                "Sound": "",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriFinisherSword",
+                "Sound": "/Lotus/Sounds/Enemies/Duviri/DuviriDax/Finishers/DuviriDaxFinisherSword",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriParryFinisherDrifterFoley",
+                "Sound": "/Lotus/Sounds/Enemies/Duviri/DuviriDax/Finishers/DuviriDaxParryFinisherDrifterFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriParryFinisherDrifterVocals",
+                "Sound": "",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriParryFinisherDaxFoley",
+                "Sound": "/Lotus/Sounds/Enemies/Duviri/DuviriDax/Finishers/DuviriDaxParryFinisherDaxFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriParryFinisherDaxFall",
+                "Sound": "/Lotus/Sounds/Enemies/Duviri/DuviriDax/Finishers/DuviriDaxParryFinisherDaxFall",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriDaxParryStun",
+                "Sound": "",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriStealthHitDaxFoley",
+                "Sound": "/Lotus/Sounds/Enemies/Duviri/DuviriDax/Finishers/DuviriDaxStealthHitDaxFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriStealthHitDrifterFoley",
+                "Sound": "/Lotus/Sounds/Enemies/Duviri/DuviriDax/Finishers/DuviriDaxStealthHitDrifterFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDaxFinisherRagdoll",
+                "Sound": "/Lotus/Sounds/Enemies/Duviri/DuviriDax/Finishers/DuviriDaxFinisherDaxBodyFall",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriDaxChargeCast",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxSword/Abilities/TauPeritaDaxSwordsmanChargeAbilityCast",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriDaxChargeRamp",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxSword/Abilities/TauPeritaDaxSwordsmanChargeAbilityChargeUp",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDaxVocalFinisherA",
+                "Sound": "",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDaxVocalDeathFinisher",
+                "Sound": "",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDaxSwordBlockBreak",
+                "Sound": "",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriRiposteFinisherDaxFoley",
+                "Sound": "/Lotus/Sounds/Enemies/Duviri/DuviriDax/Finishers/DuviriDaxRiposteFinisherDaxFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriRipostePolearmFinisherDaxFoley",
+                "Sound": "/Lotus/Sounds/Enemies/Duviri/DuviriDax/Finishers/DuviriDaxRipostePolearmFinisherDaxFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriRiposte2HNikanaFinisherDaxFoley",
+                "Sound": "/Lotus/Sounds/Enemies/Duviri/DuviriDax/Finishers/DuviriDaxRiposte2HNikanaFinisherDaxFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriRiposteNikanaFinisherDaxFoley",
+                "Sound": "/Lotus/Sounds/Enemies/Duviri/DuviriDax/Finishers/DuviriDaxRiposteNikanaFinisherDaxFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriDaxHitReact",
+                "Sound": "",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDaxPreDeathStart",
+                "Sound": "",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDaxPreDeathEnd",
+                "Sound": "",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDrifterFirstDeathDaxFoley",
+                "Sound": "/Lotus/Sounds/Enemies/Duviri/DuviriDax/Finishers/DuviriDaxFirstDeathDaxFoley",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "VoiceBoxEvents": [],
+        "FactionResistanceKeyword": "RK_DAZANNAH_FACTION",
+        "Randomizer:RandomizationScript": {
+            "Script": ""
+        },
+        "SoundStateContainer": "/Lotus/Sounds/Dialog/PeritaEnemies/SumpDazannah/TauPeritaSumpDazannahSoundStateContainer",
+        "StateSound": "/Lotus/Sounds/Dialog/PeritaEnemies/SumpDazannah/TauPeritaSumpDazannahMasterD"
+    }
+}

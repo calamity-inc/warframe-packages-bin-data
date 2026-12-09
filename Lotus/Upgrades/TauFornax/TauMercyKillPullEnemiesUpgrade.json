@@ -1,0 +1,45 @@
+{
+    "parent": "TauFornaxBaseUpgrade",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauFornaxUpgrades/TauMercyKillPullEnemiesUpgradeName",
+        "LocalizeDescTag": "",
+        "Icon": "/Lotus/Interface/Icons/TauProgression/Docks/Pair2B.png",
+        "Upgrades": [
+            {
+                "UpgradeType": "NONE",
+                "OperationType": "ADD",
+                "Value": 15,
+                "DamageType": "DT_ANY",
+                "AutoType": 0,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "TauMercyKillPullEnemiesUpgrade",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "EnhancementTag": "/Lotus/Language/TauFornaxUpgrades/TauMercyKillPullEnemiesUpgradeDesc",
+        "EnhancementTagLocScript": {
+            "Script": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeArcanePull.lua",
+            "Function": "GetDescriptionInfo",
+            "_chance": [
+                1
+            ],
+            "_ranges": [
+                15
+            ],
+            "_pullTriggerType": "",
+            "_duration": 1.5,
+            "_checkIfWeaponIsMeleeing": 1
+        },
+        "UpgradeChance": 1
+    }
+}

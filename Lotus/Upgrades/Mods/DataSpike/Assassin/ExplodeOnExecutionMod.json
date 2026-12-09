@@ -1,0 +1,31 @@
+{
+    "parent": "/Lotus/Upgrades/Mods/DataSpike/BaseDataSpikeMod",
+    "data": {
+        "MarketMode": "MM_HIDDEN",
+        "LocalizeTag": "/Lotus/Language/Mods/ParazonExplosionMod",
+        "Icon": "/Lotus/Interface/Cards/Images/DataSpike/ExplodeOnExecutionMod.png",
+        "ExcludeFromCodex": 0,
+        "ApplyUpgradesByDefault": 0,
+        "ItemCompatibility": "/Lotus/Weapons/Tenno/HackingDevices/TnHackingDevice/TnHackingDeviceWeapon",
+        "Script": {
+            "Script": "ExplodeOnExecution.lua",
+            "Function": "OnExecutionStart",
+            "_radius": 9,
+            "_percentHealthToConvertToDamage": 0.44999999,
+            "_explosionFX": "/Lotus/Types/Enemies/Corpus/Vip/AladV/AladPushShockwaveEntity"
+        },
+        "EnhancementTag": "/Lotus/Language/Upgrades/ParazonExplosionModDesc",
+        "EnhancementTagLocScript": {
+            "Script": "ExplodeOnExecution.lua",
+            "Function": "GetDescriptionInfo",
+            "_radius": 9,
+            "_percentHealthToConvertToDamage": 0.44999999,
+            "_explosionFX": ""
+        },
+        "UpgradeChance": 1,
+        "ChanceScalesWithRank": 0,
+        "ConditionalUpgrades": [
+            "OnExecutionStart"
+        ]
+    }
+}

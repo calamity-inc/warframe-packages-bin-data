@@ -1,0 +1,83 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "UseAmbient": 1,
+        "Mesh": "/Lotus/Fx/Explosions/GroundRockChunksMesh.fbx",
+        "OverrideMaterial": [
+            "FlyThruCameraAsteroidFieldRockMat"
+        ],
+        "MotionBlurred": 1,
+        "DissolveOverride": "/Lotus/Fx/Common/WrapTextureA_d.png",
+        "UseOcclusionQuery": 0,
+        "UseParentVisibility": 0,
+        "IgnoreParentRotation": 1,
+        "IgnoreParentScale": 1,
+        "BoundsExpansion": [
+            15,
+            15,
+            15
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 0.5,
+                "Multiplier": 1,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "TriggeredMaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 0.5,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "UseDitherDissolve": 1,
+        "RandomMaterialParameters": [
+            {
+                "Parameter": "AsteroidRandom",
+                "RandomLow": [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "RandomHigh": [
+                    5,
+                    0,
+                    0,
+                    0
+                ]
+            }
+        ]
+    }
+}

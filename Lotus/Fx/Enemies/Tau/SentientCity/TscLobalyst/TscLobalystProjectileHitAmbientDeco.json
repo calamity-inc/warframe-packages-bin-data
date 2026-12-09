@@ -1,0 +1,140 @@
+{
+    "parent": "/Lotus/Fx/Weapons/Tenno/Grimoire/GrimoireVoidElectricityAltCoreDeco",
+    "data": {
+        "MeshScale": 0.69999999,
+        "OverrideMaterial": [
+            "/Lotus/Fx/Enemies/Tau/SentientCity/TscBrachiolyst/TscBrachiolystDiveBombAmbientDecoMatB"
+        ],
+        "MaterialParams": [
+            {
+                "name": "TintColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.033,
+                    0.44,
+                    1,
+                    1
+                ]
+            }
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "vScalesFade",
+                "Slot": -1,
+                "TimeLength": 0.1,
+                "Multiplier": 2.5,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.5,
+                            "Value": 0.76128697
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 1
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 0.5,
+                "Multiplier": 3,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0.49171901
+                        },
+                        {
+                            "Time": 0.2,
+                            "Value": 0.88805199
+                        },
+                        {
+                            "Time": 0.40000001,
+                            "Value": 0.86905998
+                        },
+                        {
+                            "Time": 0.60000002,
+                            "Value": 0.306061
+                        },
+                        {
+                            "Time": 0.80000001,
+                            "Value": 0.044696901
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "CustomTime",
+                "Slot": -1,
+                "TimeLength": 2,
+                "Multiplier": 4,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.33333299,
+                            "Value": 0.49950501
+                        },
+                        {
+                            "Time": 0.66666698,
+                            "Value": 0.65976602
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0.746912
+                        }
+                    ],
+                    "SplineType": "CUBIC_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "TriggeredMaterialFade": []
+    }
+}

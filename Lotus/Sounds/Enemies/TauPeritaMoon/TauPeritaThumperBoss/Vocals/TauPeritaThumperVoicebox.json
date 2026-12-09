@@ -1,0 +1,177 @@
+{
+    "parent": "/Lotus/Sounds/GuildVoiceBox",
+    "data": {
+        "Phrases": {
+            "ALL_CLEAR": {
+                "barkSelectors": [],
+                "speakInterval": [
+                    0.5,
+                    2
+                ],
+                "requiresTeammates": 0,
+                "playWhileBlocking": 1
+            },
+            "ATTACK": {
+                "speakInterval": [
+                    0.5,
+                    3.5
+                ],
+                "playWhileBlocking": 1
+            },
+            "ATTACK_SCREAM": {
+                "speakInterval": [
+                    1,
+                    3.5
+                ],
+                "playWhileBlocking": 1
+            },
+            "COVER_ME": {
+                "speakInterval": [
+                    1,
+                    3
+                ],
+                "useGlobalThrottle": 0,
+                "requiresTeammates": 0,
+                "playWhileBlocking": 1
+            },
+            "DEATH": {
+                "barkSelectors": [
+                    {
+                        "barks": [
+                            {
+                                "bark": "TauPeritaThumperDeathGroan",
+                                "likelihood": 1
+                            }
+                        ],
+                        "localBarks": [],
+                        "replies": [],
+                        "localReplies": [],
+                        "targetType": "",
+                        "filter": ""
+                    }
+                ],
+                "speakInterval": [
+                    3,
+                    3
+                ],
+                "delay": 0.5
+            },
+            "ENEMY_SPOTTED": {
+                "speakInterval": [
+                    1,
+                    1
+                ],
+                "requiresTeammates": 0
+            },
+            "ENEMY_SPOTTED_IDLE": {
+                "speakInterval": [
+                    1,
+                    3
+                ],
+                "playWhileBlocking": 1
+            },
+            "FEAR": {
+                "playWhileBlocking": 1
+            },
+            "HEAR_SOUND": {
+                "speakInterval": [
+                    0.2,
+                    1
+                ],
+                "playWhileBlocking": 1
+            },
+            "IDLE": {
+                "speakInterval": [
+                    2,
+                    5
+                ],
+                "playWhileBlocking": 1
+            },
+            "INVESTIGATING": {
+                "speakInterval": [
+                    1,
+                    6
+                ],
+                "playWhileBlocking": 1
+            },
+            "GRENADE": {
+                "speakInterval": [
+                    1,
+                    3.5
+                ],
+                "useGlobalThrottle": 1,
+                "playWhileBlocking": 1
+            },
+            "PAIN": {
+                "barkSelectors": [
+                    {
+                        "barks": [
+                            {
+                                "bark": "TauPeritaThumperPainGroan",
+                                "likelihood": 1
+                            }
+                        ],
+                        "localBarks": [],
+                        "replies": [],
+                        "localReplies": [],
+                        "targetType": "",
+                        "filter": ""
+                    }
+                ],
+                "speakInterval": [
+                    2,
+                    8
+                ]
+            },
+            "PLAYER_NEAR_DEATH": {
+                "speakInterval": [
+                    1,
+                    3
+                ]
+            },
+            "PLAYER_SPOTTED": {
+                "speakInterval": [
+                    1,
+                    1
+                ],
+                "playWhileBlocking": 1
+            },
+            "RELOADING_WEAP": {
+                "speakInterval": [
+                    1,
+                    3.5
+                ],
+                "requiresTeammates": 0,
+                "playWhileBlocking": 1
+            },
+            "UNDER_FIRE": {
+                "playWhileBlocking": 1
+            },
+            "INTIMIDATE": {
+                "speakChance": 0.75
+            },
+            "MODE_CHANGED": {
+                "barkSelectors": [
+                    {
+                        "barks": [
+                            {
+                                "bark": "TauPeritaThumperChargeGroan",
+                                "likelihood": 1
+                            }
+                        ],
+                        "localBarks": [],
+                        "replies": [],
+                        "localReplies": [],
+                        "targetType": "",
+                        "filter": "ThumperChargeGroan"
+                    }
+                ],
+                "speakInterval": [
+                    5,
+                    15
+                ],
+                "delay": 0.1
+            }
+        }
+    }
+}

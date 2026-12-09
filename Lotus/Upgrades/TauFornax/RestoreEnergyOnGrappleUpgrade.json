@@ -1,0 +1,46 @@
+{
+    "parent": "TauFornaxBaseUpgrade",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauFornaxUpgrades/RestoreEnergyOnGrappleUpgradeName",
+        "LocalizeDescTag": "",
+        "StatusDescTag": "/Lotus/Language/TauFornaxUpgrades/RestoreEnergyOnGrappleUpgradeBuffDesc",
+        "Icon": "/Lotus/Interface/Icons/TauProgression/Junkyard/Pair3B.png",
+        "Upgrades": [
+            {
+                "UpgradeType": "AVATAR_POWER_RATE",
+                "OperationType": "ADD",
+                "Value": 5,
+                "DamageType": "DT_ANY",
+                "AutoType": 0,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/TauFornaxUpgrades/RestoreEnergyOnGrappleUpgradeDesc",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 0,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ApplyUpgradesByDefault": 0,
+        "UpgradeChance": 1,
+        "UpgradeDuration": 10,
+        "DurationScalesWithRank": 0,
+        "ConditionalUpgrades": [
+            "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OnGrappleEndedCondition"
+        ],
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/TauProgressionSystem/EnergyRegeneration.png"
+    }
+}

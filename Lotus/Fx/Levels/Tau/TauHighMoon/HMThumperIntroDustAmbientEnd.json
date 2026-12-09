@@ -1,0 +1,156 @@
+{
+    "parent": "/Lotus/Fx/PowersuitAbilities/Asp/ShedAttachSmoke",
+    "data": {
+        "UseLightProbes": 1,
+        "DepthSortBias": 200,
+        "MaterialParams": [
+            {
+                "name": "AlphaAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 0.30000001
+            },
+            {
+                "name": "SmokeEnergyMix",
+                "type": "Float",
+                "slot": -1,
+                "value": 1
+            },
+            {
+                "name": "DepthBias",
+                "type": "Float",
+                "slot": -1,
+                "value": -0.1
+            },
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 1.5
+            }
+        ],
+        "CompositedEffect": 1,
+        "DetailLevel": "PQ_MEDIUM",
+        "UseTeamEffectsSetting": 0,
+        "CanNano": 0,
+        "HasLifeSpan": 1,
+        "AutoKill": 0,
+        "LifeSpan": 0,
+        "Life": [
+            5,
+            10
+        ],
+        "Size": [
+            4,
+            7
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0.0077399402,
+                    "Value": 0.60000002
+                },
+                {
+                    "Time": 0.29752299,
+                    "Value": 0.723333
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "EmissionTime": [
+            3,
+            3
+        ],
+        "DecayRegenByEmission": 1,
+        "InitialCount": [
+            16,
+            20
+        ],
+        "SpewCount": [
+            40,
+            40
+        ],
+        "Material": "/Lotus/Fx/Explosions/Generic/ExplosionSmokeMat",
+        "RandomStartFrame": 1,
+        "AnimateRate": 0.5,
+        "ColorMin": [
+            211,
+            195,
+            175,
+            255
+        ],
+        "ColorMax": [
+            166,
+            158,
+            144,
+            255
+        ],
+        "ColorKeys": [],
+        "Spin": [
+            -0.0099999998,
+            0.0099999998
+        ],
+        "SpinByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 1,
+                    "Value": 0.40000001
+                }
+            ]
+        },
+        "FadeInOut": [
+            0,
+            1
+        ],
+        "FadeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1.004693
+                },
+                {
+                    "Time": 0.60000002,
+                    "Value": 0.40000001
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ]
+        },
+        "EyeFadeDist": 0.2,
+        "Nozzle": "RING",
+        "NozzleBox": [
+            0.2,
+            0.2,
+            0
+        ],
+        "NozzleSize": 9.138382,
+        "Speed": [
+            0,
+            0
+        ],
+        "Drag": 10,
+        "Mass": [
+            0,
+            0
+        ],
+        "PushVector": [
+            0,
+            0,
+            0
+        ],
+        "PushMass": [
+            0,
+            0
+        ]
+    }
+}

@@ -1,0 +1,87 @@
+{
+    "parent": "/Lotus/Types/Game/WarframeHealthCosmeticEnhancer",
+    "data": {
+        "Rarity": "RARE",
+        "MarketMode": "MM_HIDDEN",
+        "LocalizeTag": "/Lotus/Language/Arcanes/HealthRegenOnAbilitySlashName",
+        "LocalizeDescTag": "",
+        "StatusDescTag": "/Lotus/Language/Buffs/HealthRegenOnAbilitySlashBuffDesc",
+        "Icon": "/Lotus/Interface/Icons/CosmeticEnhancers/Arcanes/Projections/ArcaneTauE.png",
+        "ExcludeFromCodex": 0,
+        "Upgrades": [
+            {
+                "UpgradeType": "AVATAR_HEAL_PERCENT_MAX_HEALTH",
+                "OperationType": "ADD",
+                "Value": 2,
+                "DamageType": "DT_ANY",
+                "AutoType": 0,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Upgrades/HealthRegeneration",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 0,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ExtraUpgrades": [
+            {
+                "UpgradeType": "GAMEPLAY_FREE_REVIVE_COUNT",
+                "OperationType": "ADD",
+                "Value": 1,
+                "DamageType": "DT_ANY",
+                "AutoType": 0,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/Upgrades/CosmeticEnhancerBonusRevive",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 0,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.1,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ApplyUpgradesByDefault": 0,
+        "FusionLimit": "QA_HIGH",
+        "EnhancementTag": "/Lotus/Language/Upgrades/HealthRegenOnAbilitySlashDesc",
+        "EnhancementTagLocScript": {
+            "Script": ""
+        },
+        "UpgradeChance": 1,
+        "UpgradeDuration": 6,
+        "DurationScalesWithRank": 0,
+        "ChanceScalesWithRank": 0,
+        "ShowBonusForStacks": 1,
+        "ConditionalUpgrades": [
+            "OnAbilityBleedProcCondition"
+        ],
+        "ConditionTag": "/Lotus/Language/Upgrades/OnAbilitySlashConditionDesc",
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/ArcaneBuffs/ArcaneTauEBuff.png",
+        "BaseDistillPointValue": 18
+    }
+}

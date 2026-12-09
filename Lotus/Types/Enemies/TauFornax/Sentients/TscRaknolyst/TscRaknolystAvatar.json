@@ -1,0 +1,252 @@
+{
+    "parent": "/Lotus/Types/Game/LotusNpcAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Addicts/RainCollector/RainCollector_skel.fbx",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HORN",
+                "Type": "/Lotus/Characters/Sentient/Tau/Addicts/RainCollector/Cloth/RainCollectorFaceDripSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_TOP",
+                "Type": "/Lotus/Characters/Sentient/Tau/Addicts/RainCollector/Cloth/RainCollectorTopDripSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_COG",
+                "Type": "/Lotus/Characters/Sentient/Tau/Addicts/RainCollector/Cloth/RainCollectorBodyDripSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_COG",
+                "Type": "/Lotus/Characters/Sentient/Tau/Addicts/RainCollector/Cloth/RainCollectorFxTailSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_L1_FORELEG2",
+                "Type": "/Lotus/Characters/Sentient/Tau/Addicts/RainCollector/Cloth/RainCollectorForeLegDripSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_R1_HINDLEG2",
+                "Type": "/Lotus/Characters/Sentient/Tau/Addicts/RainCollector/Cloth/RainCollectorHindLegDripSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Types/Fx/SpeechEmissiveHandler",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "RaknolystWalk",
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/Enemies/TauSentientCityEnemiesUtil.lua",
+            "Function": "RainCheck",
+            "_rainCheckDelay": 1,
+            "_rainNetVarName": "IsRaining",
+            "_netVarValue": 1,
+            "_rainEnemyEnhacement": "/Lotus/Types/Enemies/TauFornax/Sentients/SentientFornaxRainEnhancement",
+            "_zoneAttribsRainCovered": "/Lotus/Levels/TauFornax/Templates/TauFornaxInteriorZoneAttribs",
+            "_normalSoundState": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscRaknolyst/TscRaknolystMaster",
+            "_isRainingSoundState": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscRaknolyst/TscRaknolystRainMaster",
+            "_rainEnrageSound": "/Lotus/Sounds/Enemies/TauCitySentients/Common/BlackRain/TscSntBlackRainTransform",
+            "_rainHeatMeleeWeapon": "",
+            "_decoAgentType": "",
+            "_rainEnrageAnimation": "/Lotus/Animations/Tau/RainCollector/RainEnragedTransition_anim.fbx",
+            "_rainEnrageVFX": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientEnemyRainStartFX",
+            "_enrageAnimEventToWaitFor": "",
+            "_rainEnrageDowntime": 3,
+            "_needTriggeredAnimation": 1,
+            "_rainActiveDelay": [
+                0,
+                4
+            ],
+            "_recastRainCheck": 1,
+            "_decoSleepAnim": "",
+            "_decoSpawnAnim": "",
+            "_animEventToWaitFor": "",
+            "_spawnOffset": [
+                0,
+                0.050000001,
+                0
+            ],
+            "_needTrigger": 1,
+            "_triggerSearchRange": 10,
+            "_rainFaction": "RainMad",
+            "_abilityType": "",
+            "_abilityCooldownDelay": 0,
+            "_summulystRainRightWeapon": "",
+            "_summulystRainLeftWeapon": "",
+            "_esoptrolystSpawnAnim": "",
+            "_esoptrolystSpawnSound": "",
+            "_useBossBar": 0
+        },
+        "EyeOffset": [
+            0,
+            0.5,
+            0
+        ],
+        "HeadBone": "GAME_C1_TOP",
+        "HeadRotation": [
+            180,
+            0,
+            0
+        ],
+        "UseHeadBoneForEyePosition": 1,
+        "Faction": "TauSentient",
+        "LocTag": "/Lotus/Language/TauMafia/TscRaknolystName",
+        "ShortDesc": "/Lotus/Language/TauMafia/TscRaknolystDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Fornax/Raknolyst.png",
+        "MaxHealth": 325,
+        "DropTable": "/Lotus/Types/DropTables/TauFornax/TauFornax/SentientJunkyardEnemyDropTable",
+        "AnimControllerType": "TscRaknolystAnimController",
+        "DamageControllerType": "TscRaknolystDamageController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Corpus/Vip/Arachnoid/ArachnoidWraithInventory",
+        "MotionControllerType": "/Lotus/Types/Enemies/Corpus/Vip/Arachnoid/ArachnoidHungerMotionController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                1.25,
+                0
+            ],
+            "Type": "HitProxies/TscRaknolystFullBody"
+        },
+        "KillXPReward": 250,
+        "UINameAttachOffset": [
+            0,
+            1.5,
+            0
+        ],
+        "FactionResistanceKeyword": "RK_TAU_SENTIENT_FACTION",
+        "DisarmAction": "DA_DAMAGE_ONLY",
+        "ReactionAnims": "/Lotus/Types/Game/ReactionAnims/TscRaknolystReactionAnims",
+        "MultiHealthShieldColor": [
+            0,
+            213,
+            255,
+            1
+        ],
+        "SoundStateContainer": "/Lotus/Sounds/Dialog/Barks/EnemyBarkLogicCommon/EnemySoundStateContainersCommon/EnemySoundStateContainerCommon",
+        "StateSound": "/Lotus/Sounds/Dialog/Barks/Battle/TauCitySentients/TscRaknolyst/TscRaknolystMaster"
+    }
+}

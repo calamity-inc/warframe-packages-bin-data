@@ -1,0 +1,279 @@
+{
+    "parent": "/Lotus/Types/NeutralCreatures/ErsatzHorse/ErsatzHorseAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Wildlife/Ersatz/OrokinKaithe/OrokinKaithe_skel.fbx",
+        "MeshScale": 1.1,
+        "OverrideMaterial": [
+            "/Lotus/Characters/Wildlife/Ersatz/OrokinKaithe/SumpOrokinKaithe/SumpOrokinKaitheMat",
+            ""
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE4",
+                "Type": "/Lotus/Characters/Wildlife/Ersatz/Wings/ErsatzWings_skelDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 0
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Horse/Steps/TauPeritaDaxHorseStepsGallop",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_TAIL1",
+                "Type": "/Lotus/Characters/Wildlife/Ersatz/Tails/DaxHorseTail/SumpDaxHorseTailDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE3",
+                "Type": "/Lotus/Characters/Wildlife/Ersatz/Saddles/DaxHorseSaddle/SumpDaxHorseSaddleDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HEAD1",
+                "Type": "/Lotus/Characters/Wildlife/Ersatz/Helmets/DaxHorseHelmet/SumpDaxHorseHelmet",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ServerChildren": [],
+        "PhysicsBehavior": "/Lotus/Types/Enemies/Duviri/Mounted/MountedDaxHorseWalk",
+        "ScriptInstance": {
+            "Script": ""
+        },
+        "Faction": "Dazannah",
+        "LocTag": "/Lotus/Language/TauHighMoon/MountName",
+        "ShortDesc": "/Lotus/Language/TauHighMoon/MountDesc",
+        "Icon": "/Lotus/Interface/Icons/Npcs/Tau/Perita/HMTauDaxMountedKnockback.png",
+        "MaxHealth": 5000,
+        "VoiceBox": "",
+        "DamageControllerType": "/Lotus/Types/Enemies/TauHighMoon/HMTauMountedUnits/HorseDamageController",
+        "InputControllerType": "/Lotus/Types/Enemies/Duviri/Mounted/NpcPegasusInputController",
+        "MotionControllerType": "/Lotus/Types/Enemies/TauHighMoon/HMTauMountedUnits/TauHMHorseMotionController",
+        "AimAssistEnabled": 0,
+        "OnDamageScript": {
+            "Script": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/Duviri/DuviriAbilityUtility.lua",
+            "Function": "CheckInterruptionDamage"
+        },
+        "SoundEvents": [
+            {
+                "EventName": "ErsatzHorseGallopStart",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Horse/Foley/TauPeritaDaxHorseGallopStartWhip",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "ErsatzHorseIdleEnd",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Horse/Foley/TauPeritaDaxHorseTrotStartWhip",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "ErsatzHorseGallopEnd",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Horse/Foley/TauPeritaDaxHorseGallopBrakes",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "ErsatzHorseTrotEnd",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Horse/Foley/TauPeritaDaxHorseBrakesTrot",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTrotLand",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Horse/Foley/TauPeritaDaxHorseJumpLandTrot",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXGallopLand",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Horse/Foley/TauPeritaDaxHorseJumpLandGallop",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriHorseSummonMount",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Horse/Foley/TauPeritaDaxHorseFoleyMount",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXJumpHeavyLand",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Horse/Foley/TauPeritaDaxHorseJumpLandHeavy",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXJumpHeavyLandAccent",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Horse/Foley/TauPeritaDaxHorseJumpLandHeavyAccent",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriEnemyHorseRear",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Horse/Foley/TauPeritaDaxHorseRear",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXDuviriEnemyHorseStomp",
+                "Sound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Horse/Foley/TauPeritaDaxHorseStomp",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "ShowLevelInHud": 0,
+        "ShowHealthInHud": 0,
+        "ExcludedFromCodex": 1,
+        "FactionResistanceKeyword": "RK_DAZANNAH_FACTION",
+        "SoundStateContainer": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Horse/Vocals/TauPeritaDaxHorseSoundStateContainer",
+        "StateSound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Horse/Vocals/TauPeritaDaxHorseMaster",
+        "RiderAlwaysTakeDamage": 0,
+        "ShowRiderLabels": 1,
+        "NpcRiderSwitchAnimController": 1,
+        "PauseNpcPilotAgent": 0,
+        "ChangeNpcRiderWeapon": 0,
+        "AIMountedSkiffAgentType": "HMTauDaxMountedKnockbackHorseAgent",
+        "UnmannedSkiffAgentType": "HMTauDaxMountedKnockbackHorseAgent",
+        "MountActionType": "",
+        "OnSkiffTennoAnimController": "HMTauDaxOnHorseAnimController",
+        "GetOffSounds": [
+            "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Horse/Foley/TauPeritaDaxHorseFoleyDismount"
+        ],
+        "GetOnSounds": [
+            "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaDaxMounted/Horse/Foley/TauPeritaDaxHorseFoleyMount"
+        ],
+        "RiderCinMap": [],
+        "KnockOffVehicleAnim": "/Lotus/Animations/Creatures/ErstazHorse/Idle06_anim.fbx",
+        "RunPhysicsLogicOnNpc": 1,
+        "RunMountScriptsLocalOnly": 0,
+        "DismountScript": {
+            "Script": "/Lotus/Types/NeutralCreatures/ErsatzHorse/ErsatzWings.lua",
+            "Function": "RunAndDie",
+            "_playerInAirSummonVehicleAnim": "",
+            "_playerSummonVehicleAnim": "/Lotus/Animations/Creatures/ErstazHorse/MountRear02_anim.fbx",
+            "_innerRadius": 5,
+            "_outerRadius": 30,
+            "_intervalMin": 0.34999999,
+            "_intervalMax": 0.75,
+            "_orphanedHorseCheckInterval": 0.5,
+            "_horseAvatarFadeInTimeMultiplier": 0.5,
+            "_dissolveTime": 4
+        },
+        "PS_WALK": {
+            "sequencerType": ""
+        },
+        "PS_GALLOP": {
+            "sequencerType": ""
+        },
+        "PS_GLIDING": {
+            "sequencerType": ""
+        }
+    }
+}

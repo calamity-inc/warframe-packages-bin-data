@@ -1,0 +1,210 @@
+{
+    "parent": "/EE/Types/Npc/Logic/LogicGraph",
+    "data": {
+        "nodes": [
+            {
+                "key": 18,
+                "value": {
+                    "type": "Selector",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 0,
+                    "posY": -31
+                }
+            },
+            {
+                "key": 19,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 394,
+                    "posY": 204
+                }
+            },
+            {
+                "key": 20,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 0,
+                    "posX": 113,
+                    "posY": -32
+                }
+            },
+            {
+                "key": 22,
+                "value": {
+                    "type": "Selector",
+                    "comment": "",
+                    "requiresChildAction": 1,
+                    "posX": 283,
+                    "posY": 186
+                }
+            },
+            {
+                "key": 25,
+                "value": {
+                    "type": "Action",
+                    "comment": "",
+                    "requiresChildAction": 1,
+                    "posX": 371,
+                    "posY": -12
+                }
+            }
+        ],
+        "NodeProperties": {
+            "18": {
+                "links": []
+            },
+            "19": {
+                "Type": "/Lotus/Types/Behaviors/UsePowerSuitAbilitiesBehavior",
+                "UsePowerSuitAbilitiesBehavior": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0.25,
+                    "BlockForPowerCompleteType": "BT_ALWAYS",
+                    "AllowInterruptOfAbility": 0,
+                    "StopFiring": 1,
+                    "StopMovingOnStart": 0,
+                    "ExtraReevaluationDelay": 0,
+                    "ActiveAction:Type": "/EE/Types/Npc/Action",
+                    "ActiveAction:Enabled": 1,
+                    "ActiveAction:OnStartScript": {
+                        "Script": ""
+                    },
+                    "ActiveAction:OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "EvaluateAction": 1,
+                    "FaceTarget": 0,
+                    "TurnAccuracyThreshold": 0,
+                    "TurnTimeout": 2,
+                    "AimTimeout": 0.5,
+                    "ValidAbilities": [],
+                    "MaxProcessPerEval": 2,
+                    "AimAtTarget": 0,
+                    "CheckIfAbilityUnlocked": 0,
+                    "MultipleConcurrentAbilities": 0,
+                    "EvaluateDelayRange": [
+                        0.5,
+                        1
+                    ],
+                    "PreventUsageOnWeaponUse": 0,
+                    "TurnDuringAbility": 0,
+                    "DeactivateAbilitiesOnPredeath": 0,
+                    "ResetEvalTimerOnEnemySpotted": 0
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 19,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 22,
+                            "prop": 2
+                        }
+                    }
+                ]
+            },
+            "20": {
+                "Type": "/EE/Types/Npc/BehaviorParallel",
+                "BehaviorParallel": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0,
+                    "RequireAllToRun": 0,
+                    "FailOnChildFailure": 0,
+                    "Behaviors": []
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 20,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 18,
+                            "prop": 2
+                        }
+                    }
+                ]
+            },
+            "22": {
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 22,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 20,
+                            "prop": 3
+                        }
+                    }
+                ]
+            },
+            "25": {
+                "Type": "/Lotus/Types/Behaviors/HighwayEngageTargetBehavior",
+                "HighwayEngageTargetBehavior": {
+                    "Enabled": 1,
+                    "OnStartScript": {
+                        "Script": ""
+                    },
+                    "OnDamagedScript": {
+                        "Script": ""
+                    },
+                    "DefaultReevaluationDelay": 0,
+                    "LaneBasedSpacing": 1,
+                    "CellCenterAcceptableDistancePct": [
+                        0.25,
+                        0.25
+                    ],
+                    "TargetLaneChangeThreshold": 0.2,
+                    "OrthogonalLaneChangeIfPinched": 0,
+                    "AcceptableDistanceY": 1.5,
+                    "IdealDistanceX": 6,
+                    "DistanceErrorX": 2,
+                    "TrackingSpeed": 0.5,
+                    "AllySpacingDistance": 2,
+                    "AvoidCollisions": 1,
+                    "AllowDrivingInTargetLane": [],
+                    "AvoidLateralObstacles": 1,
+                    "MinLateralAvoidanceStrength": 0.25,
+                    "LateralAvoidanceStrengthMult": 7.5,
+                    "LateralAvoidanceCapsuleRadiusOverride": 0.5,
+                    "LateralSweepIgnoreTypes": [],
+                    "DebugDraw": 0
+                },
+                "links": [
+                    {
+                        "type": "",
+                        "fromPort": {
+                            "node": 25,
+                            "prop": 0
+                        },
+                        "toPort": {
+                            "node": 20,
+                            "prop": 2
+                        }
+                    }
+                ]
+            }
+        },
+        "RootId": 18
+    }
+}

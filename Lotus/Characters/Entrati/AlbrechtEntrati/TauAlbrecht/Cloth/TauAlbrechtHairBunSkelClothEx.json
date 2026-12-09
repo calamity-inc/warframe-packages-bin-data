@@ -1,0 +1,95 @@
+{
+    "parent": "/EE/Types/Effects/SkeletalClothEx",
+    "data": {
+        "SharpenSH": 1,
+        "Mesh": "TauAlbrechtHairBunCloth_skel.fbx",
+        "Attached": 1,
+        "AttachBone": "GAME_C1_HEAD1",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Sigil.lua",
+            "Function": "RemoveSigilFromThis",
+            "_applyTintColor": 1,
+            "_colorParam": "TintColor",
+            "_applyEnergyColor": 0,
+            "_energyParam": "FlipTintColor",
+            "_applyAlpha": 1,
+            "_minAlpha": 0.1,
+            "_maxAlpha": 1,
+            "_illumBase": 0,
+            "_illumAtten": 1,
+            "_emblemType": "ET_GUILD",
+            "_twitchProj": "",
+            "_useLegacyMastery": 0,
+            "_legacyMasteryTextures": [],
+            "_sigilType": "/Lotus/Fx/Sigils/BasicSigil"
+        },
+        "ReplicaRunScriptInstance": 1,
+        "CollisionDebugVis": "CDV_ALL",
+        "ControlData": "TauAlbrechtHairBunSkelClothData",
+        "Collision": "TauAlbrechtEntratiSimCollision",
+        "Attribs": {
+            "dampeningRange": [
+                0.082000002,
+                0.1
+            ],
+            "collidingDampeningRange": [
+                0.050000001,
+                0.1
+            ],
+            "massRange": [
+                0.28999999,
+                0.89999998
+            ],
+            "distConstraintRange": [
+                0.000099999997,
+                0.28999999
+            ],
+            "backstopConstraintRange": [
+                0.0099999998,
+                0.039999999
+            ],
+            "reduceStretchExponent": 0.28999999,
+            "shearingStiffness": 0.19,
+            "worldVelocitySmooth": 0,
+            "windVelocityScale": 0.5,
+            "windAffected": 0,
+            "windStrength": [
+                0,
+                0
+            ],
+            "noiseSpeed": 0.5,
+            "windVolume": "/EE/Types/GraphicsRes/DefaultFlowVolumeB",
+            "windVolumeStrength": [
+                0.19,
+                0.28999999,
+                0.19
+            ],
+            "windVolumeScale": [
+                0.5,
+                0.5,
+                0.5
+            ],
+            "windVolumeOffsetRate": [
+                0.050000001,
+                0.050000001,
+                0.050000001
+            ],
+            "dividingPlane": [
+                0,
+                0,
+                -0.1,
+                0
+            ],
+            "collisionExemptions": [
+                "Clav",
+                "Spine"
+            ],
+            "orientationBasis": "X_Y",
+            "simulateCollisionLast": 0
+        },
+        "DefaultBoneConfig": {
+            "distContraint": 0.5
+        },
+        "UseClothCollision": 1
+    }
+}

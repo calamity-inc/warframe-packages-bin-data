@@ -1,0 +1,100 @@
+{
+    "parent": "/Lotus/Fx/Weapons/Syndicates/NewLoka/NLCastanasExplosionLightningBeam",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 60
+            }
+        ],
+        "UseParentDissolve": 0,
+        "UseParentVisibility": 0,
+        "Material": "SentientTwinElectricityBeamMat",
+        "Tint": [
+            148,
+            250,
+            255,
+            255
+        ],
+        "TexturePanRateV": -2,
+        "TextureScaleV": 0.30000001,
+        "Radius": 0.0099999998,
+        "RadiusDistanceIncrease": 0.0099999998,
+        "RadiusTaperDist": 1,
+        "SectionLength": 0.25,
+        "MaxSections": 120,
+        "Waves": [
+            {
+                "Frequency": 1,
+                "Amplitude": [
+                    0.2,
+                    0.2,
+                    0
+                ],
+                "RadiusAmplitude": 0.02,
+                "PhaseShift": -4
+            },
+            {
+                "Frequency": 3,
+                "Amplitude": [
+                    -0.050000001,
+                    0.050000001,
+                    0
+                ],
+                "RadiusAmplitude": 0.02,
+                "PhaseShift": -5
+            },
+            {
+                "Frequency": 0.5,
+                "Amplitude": [
+                    0.1,
+                    0.1,
+                    0
+                ],
+                "RadiusAmplitude": 0.0099999998,
+                "PhaseShift": -2
+            }
+        ],
+        "RaycastOffset": [
+            0,
+            8,
+            0
+        ],
+        "RaycastSpread": [
+            180,
+            180,
+            180
+        ],
+        "GrowthRate": 50,
+        "RetractRate": 1,
+        "EndPointEffect": {
+            "Type": "SentientTwinElectricityBeamEndSparks",
+            "FadeOutOnDestruction": 1
+        },
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "TimeLength": 1,
+                "Multiplier": 500,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsRadius": 0,
+                "IsAmplitude": 0,
+                "IsOffsetCurveScale": 0,
+                "IsRepeating": 0,
+                "IsWorldPosUpdate": 0
+            }
+        ],
+        "Lifespan": [
+            0.125,
+            0.25
+        ]
+    }
+}

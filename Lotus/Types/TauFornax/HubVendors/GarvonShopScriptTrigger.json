@@ -1,0 +1,100 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "TauFornaxVendorCameraSpot",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "Tag": "GarvonShop",
+        "Dimensions": [
+            0,
+            0,
+            0
+        ],
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Scripts/Events/EventVendor.lua",
+                    "Function": "OpenEventTraderMenu",
+                    "_name": "/Lotus/Language/TauMafia/GarvonName",
+                    "_customSpeakerNamesPerRank": [],
+                    "_subTitle": "",
+                    "_topicName": "",
+                    "_eventTag": "",
+                    "_clanEventTag": "",
+                    "_gracePeriodOverrideTag": "",
+                    "_syndicate": "/Lotus/Syndicates/TauFornax/TauFornaxSyndicate",
+                    "_isNightwave": 0,
+                    "_idleTransFunction": "",
+                    "_transmissionSet": "/Lotus/Sounds/Dialog/TauVendors/Garvon/GarvonVendorTransmissionSet",
+                    "_transmissionIdleDelay": [
+                        20,
+                        25
+                    ],
+                    "_transmissionIdleInterupt": 0,
+                    "_setConversationTransmissionSet": 0,
+                    "_vendorManifest": "/Lotus/Types/Game/VendorManifests/TheHex/HexScaldranWeaponsVendorManifest",
+                    "_loopingSound": "",
+                    "_openSound": "",
+                    "_closeSound": "",
+                    "_extraCurrencyTypes": [],
+                    "_hideBackground": 1,
+                    "_widthOffset": 0,
+                    "_timeLeftTitle": "/Lotus/Language/Store/EventVendor_WaresRefreshTimeLeft",
+                    "_addSortBys": 0,
+                    "_sortByFunctions": [
+                        "NAME",
+                        "DEFAULT",
+                        "PRICE"
+                    ],
+                    "_perItemExpiry": 0,
+                    "_priceTagIgnoresCount": 0,
+                    "_hideMisc": 0,
+                    "_showHideOwned": 0,
+                    "_showSyndicateProgressInfo": 0,
+                    "_addExtraCurrencyFilter": 0,
+                    "_isTiedToCiruitTimer": 0,
+                    "_hideInstigatorAvatar": 1,
+                    "_disableTransmissionCameraTracking": 0,
+                    "_cameraSpot": "",
+                    "_light": "",
+                    "_useThemedLight": 1,
+                    "_entityToTrack": "",
+                    "_entityBone": "",
+                    "_midMissionPurchaseActionTag": "",
+                    "_useAttachedCameraSpot": 1,
+                    "_cameraSpotTransitionTime": 0.2,
+                    "_dpdSquadOverlayTitle": "",
+                    "_dpdPurchaseBtnTag": "",
+                    "_dpdPriceTagOverride": "",
+                    "_dpdBundleTag": "",
+                    "_dpdHidePurchaseConfirm": 0,
+                    "_dpdHideRelated": 0,
+                    "_dpdVendorMode": 0,
+                    "_requirementsMetBacker": "/Lotus/Interface/Icons/Store/RequirementsMetBacker.png"
+                }
+            }
+        ]
+    }
+}

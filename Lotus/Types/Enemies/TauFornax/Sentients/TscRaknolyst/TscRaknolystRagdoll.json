@@ -1,0 +1,32 @@
+{
+    "parent": "/EE/Characters/BoxMan/BoxmanRagdoll",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Addicts/RainCollector/RainCollector_skel.fbx",
+        "Level": "/Lotus/Characters/Guild/Arachnoid/Wraith/WraithROM_physics.fbx",
+        "ContactEffects": [
+            {
+                "HitEffect": "/Lotus/Sounds/Enemies/TauCitySentients/Common/Foley/TscEnemyBodyfallHitEffect",
+                "VelocityThreshold": 0
+            }
+        ],
+        "ContactDamageMultiplier": 7,
+        "RecoverAnims": [
+            "/Lotus/Animations/Corpus/Arachnoid/WraithCrouchEnd_anim.fbx"
+        ],
+        "RecoveryProxy": "GAME_C1_COG",
+        "RecoveryHeight": 1.3,
+        "DeathEffectTimeOffset": 0.80000001,
+        "BoneHead": "GAME_C1_HEAD1",
+        "BoneNeck": "GAME_C1_NECK2",
+        "BoneSpine": "GAME_C1_COG",
+        "BonePelvis": "GAME_C1_COG",
+        "BoneArmL": "GAME_L1_ARM1",
+        "BoneWristL": "GAME_L1_ARM4",
+        "BoneThighL": "GAME_L1_LEG1",
+        "BoneShinL": "GAME_L1_LEG4",
+        "BoneArmR": "GAME_R1_ARM1",
+        "BoneWristR": "GAME_R1_ARM4",
+        "BoneThighR": "GAME_R1_LEG1",
+        "BoneShinR": "GAME_R1_LEG4"
+    }
+}

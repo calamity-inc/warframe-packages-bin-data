@@ -1,0 +1,92 @@
+{
+    "parent": "/EE/Types/Npc/NpcAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "TscRasposLimoAvatar"
+        },
+        "NewAdditionalInventory": [
+            {
+                "item": "TscRasposCarSuit",
+                "forceEquip": 0,
+                "hand": "MAIN_HAND"
+            }
+        ],
+        "IncludeInCombatAxis": 0,
+        "IgnoredByAiDirector": 1,
+        "NeverPauseByAiDirector": 1,
+        "AllowTeleportedByAiDirector": 0,
+        "SuicideOffNavAndHidden": 0,
+        "SuicideOnWaterRestrictionViolation": 0,
+        "IgnoredByGroupCoordinators": 1,
+        "CountedAsKillObjective": 0,
+        "BehaviorDatabase": [
+            "/EE/Types/Npc/Logic/LogicGraphAction"
+        ],
+        "LogicGraphAction": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "GraphRes": "TscRasposCarLogicGraph"
+        },
+        "CustomRunToCoverBehavior": "",
+        "CustomShootBehavior": "/EE/Types/Npc/ScriptedShootBehavior",
+        "LocomotionController:Type": "/EE/Types/Npc/DynamicLocomotionControllerHover",
+        "LocomotionController:PathFinder": [
+            "/Lotus/Types/Game/DynamicPathFinderWaypoint",
+            ""
+        ],
+        "LocomotionController:DynamicPathFinderWaypoint": {
+            "WaypointType": "/Lotus/Types/Npc/NavWaypoint",
+            "MaxGraphDistance": 10,
+            "BidirectionalLinks": 1
+        },
+        "LocomotionController:PathFollower": [
+            "/Lotus/Types/Game/DynamicPathFollowerFlightSpline"
+        ],
+        "LocomotionController:DynamicPathFollowerFlightSpline": {
+            "TargetDistance": 5,
+            "Deceleration": 12,
+            "TangentTension": 0.40000001
+        },
+        "LocomotionController:MoveModifierCollection": [],
+        "LocomotionController:PathingPreferences": {
+            "maxHeight": 5,
+            "minHeight": 0,
+            "preferredHeight": 1.5,
+            "offNavToleranceRadius": 1,
+            "maxShortenSteps": 20,
+            "useAvoidance": 0,
+            "avoidanceRadius": 6,
+            "avoidanceExtraRange": 20,
+            "flightPathClearance": 8
+        },
+        "LocomotionController:ImplicitActionAheadDistance": 0.5,
+        "ViewIdleFov": 360,
+        "IdleVerticalFov": 90,
+        "ViewIdleDistance": 200,
+        "ViewIdleFovSphereRadius": 100,
+        "ViewFov": 360,
+        "ViewDistance": 200,
+        "ViewAlertFovSphereRadius": 100,
+        "DarkVisionSensitivity": [
+            1,
+            1
+        ],
+        "ReportAwareness": 1,
+        "alertRadiusBounds": [
+            1,
+            100
+        ],
+        "AlertDecayTime": 0,
+        "PerceiverType": "/Lotus/Types/Enemies/Tau/Monolyst/MonolystPerceiver",
+        "BaseHitChance": [
+            0.69999999,
+            1
+        ],
+        "TargetEvaluatorType": "/Lotus/Types/Enemies/PlayerPrefRangedTargetEvaluator"
+    }
+}

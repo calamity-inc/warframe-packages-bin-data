@@ -1,0 +1,132 @@
+{
+    "parent": "/Lotus/Upgrades/Skins/Armor/KuvaLichSetA/KuvaLichArmourAArms",
+    "data": {
+        "MarketMode": "MM_HIDDEN",
+        "LocalizeTag": "/Lotus/Language/Armour/GrnDesertTiregArmourAName",
+        "LocalizeDescTag": "/Lotus/Language/Armour/GrnDesertTiregArmourDesc",
+        "Icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/Armour/GrnDesertTiregArmourA.png",
+        "ExcludeFromCodex": 0,
+        "GraphicsOverrides": {
+            "MAIN_HAND": {
+                "THIRD_PERSON_Attachment": {
+                    "UpgradeAutoChildren": [
+                        {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                0.54167497,
+                                -0.454519,
+                                -0.54167497,
+                                0.454519
+                            ],
+                            "BoneName": "ATT_R1_SHOULDERARMOUR",
+                            "Type": "/Lotus/Characters/Tenno/Accessory/Armour/KuvaLichSetC/GrnDesertTiregARDeco",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1
+                        }
+                    ]
+                }
+            },
+            "OFF_HAND": {
+                "THIRD_PERSON_Attachment": {
+                    "UpgradeAutoChildren": [
+                        {
+                            "LocalPosition": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "LocalRotation": [
+                                -0.454519,
+                                -0.54167497,
+                                0.454519,
+                                0.54167497
+                            ],
+                            "BoneName": "ATT_L1_SHOULDERARMOUR",
+                            "Type": "/Lotus/Characters/Tenno/Accessory/Armour/KuvaLichSetC/GrnDesertTiregALDeco",
+                            "Chance": 255,
+                            "RelativeToBounds": 0,
+                            "Attach": 1,
+                            "DestroyWithOwner": 1,
+                            "DestroyParentOnDeath": 0,
+                            "FadeOutOnDestruction": 0,
+                            "Scale": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "DefaultCustomizationOverrides": {
+            "CustomEmblem": {
+                "MAIN_HAND": [
+                    {
+                        "BoneOverride": "UseAttachment",
+                        "PosOffset": [
+                            -0.02,
+                            -0.029999999,
+                            -0.145
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            -0.042133,
+                            0.258573,
+                            0.01129,
+                            0.96500599
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 1,
+                        "Scale": 1
+                    }
+                ]
+            },
+            "EventEmblem": {
+                "OFF_HAND": [
+                    {
+                        "BoneOverride": "UseAttachment",
+                        "PosOffset": [
+                            0.02,
+                            0.029999999,
+                            0.145
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            -0.030813999,
+                            0.26016399,
+                            0.053371999,
+                            0.96359599
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 1,
+                        "Scale": 1
+                    }
+                ]
+            }
+        }
+    }
+}

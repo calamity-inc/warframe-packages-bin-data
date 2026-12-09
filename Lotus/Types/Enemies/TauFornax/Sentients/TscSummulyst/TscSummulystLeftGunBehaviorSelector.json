@@ -1,0 +1,67 @@
+{
+    "parent": "/EE/Types/Npc/RequiredEquipmentBehaviorSelector",
+    "data": {
+        "ItemType": "/Lotus/Weapons/TauFornax/Sentients/TscSummulystSmallGunLeft",
+        "Hand": "OFF_HAND",
+        "SubBehaviors": [
+            "/Lotus/Types/Behaviors/IndependentWeaponShootingBehavior",
+            "/EE/Types/Npc/WaitBehavior"
+        ],
+        "IndependentWeaponShootingBehavior": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "DefaultReevaluationDelay": 0,
+            "AttackSegmentTime": [
+                4,
+                7
+            ],
+            "WaitSegmentTime": [
+                0,
+                0
+            ],
+            "AttackRange": [
+                0,
+                100
+            ],
+            "RequireAim": 0,
+            "StartAimAction": "AimLeft",
+            "StopAimAction": "StopAimLeft",
+            "AimHeadingOffset": 0,
+            "AimArc": 90,
+            "TargetLostTime": 180,
+            "WeaponHand": "OFF_HAND",
+            "UseIKTargetForAim": 1,
+            "MinHandAim": 0.5,
+            "WaitClearsIkTarget": 0,
+            "ChainName": "IKT_LEFT_HAND",
+            "UseAltFire": 0,
+            "UseTargeter": 1,
+            "PlayAttack": 1
+        },
+        "WaitBehavior": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "DefaultReevaluationDelay": 0,
+            "TimeOut": 0,
+            "CoverOnly": 0,
+            "AimPosture": 0,
+            "MinimalEnemyDistance": 0,
+            "TrackTarget": 0,
+            "TrackTargetNotVisible": 0,
+            "Peek": 0,
+            "FailOnDamaged": 0,
+            "PreventShooting": 0,
+            "StopMovingOnEnter": 0
+        }
+    }
+}

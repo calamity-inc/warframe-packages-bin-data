@@ -1,0 +1,103 @@
+{
+    "parent": "/EE/Types/Effects/GPUParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 50
+            }
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Explosions/ImplosionWindPersistentParentMedium",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "IgnoreParentRotation": 1,
+        "SpawnRate": 12,
+        "fireOnce": 0,
+        "affectedByWind": 1,
+        "drag": 0.30000001,
+        "mass": [
+            -0.2,
+            -0.050000001
+        ],
+        "life": [
+            0.1,
+            1
+        ],
+        "size": [
+            0.0049999999,
+            0.02
+        ],
+        "windAttenuation": [
+            0.2,
+            0.5
+        ],
+        "streaksFactor": 2,
+        "inheritVelocity": 0.25,
+        "spawnScale": [
+            2,
+            2,
+            2
+        ],
+        "flowForce": [
+            4,
+            4,
+            4
+        ],
+        "flowForceEnd": [
+            4,
+            4,
+            4
+        ],
+        "flowScrolling": [
+            0.5,
+            0.5,
+            0.5
+        ],
+        "forceField": "/EE/Materials/Util/CurlNoiseFlowVolumeNoise_v.png",
+        "drawingMaterial": "/Lotus/Fx/Common/GpuMats/FlowSpotFadeCloseAlpha",
+        "colorKeys[0]": [
+            1,
+            0.079000004,
+            0.045000002,
+            1
+        ],
+        "colorKeys[1]": [
+            0.75,
+            0.0041,
+            0,
+            1
+        ],
+        "colorKeys[2]": [
+            0.012,
+            0.0014,
+            0.0014,
+            1
+        ],
+        "numColors": 3,
+        "simVortex": 1,
+        "vortexSpeed": 1
+    }
+}

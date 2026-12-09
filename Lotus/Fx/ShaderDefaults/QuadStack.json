@@ -3,6 +3,7 @@
     "data": {
         "Blend": "BLEND_ADD",
         "Shader0": "/Lotus/Shaders/QuadEffects.hlsl",
+        "Shader2": "/Lotus/Shaders/QuadEffectsDeferred.hlsl",
         "Shader10": "/Lotus/Shaders/QuadEffectsDepth.hlsl",
         "MOTION": "NONE",
         "DEPTH_EFFECT": "NONE",
@@ -10,6 +11,7 @@
         "VERTICAL": 0,
         "WORLD_SPACE_TILE": 0,
         "VOLUME_MOTION": 0,
+        "IMPOSTER_TEXTURES": 0,
         "PROJECTION": 0,
         "PROJECTION_RGB": 0,
         "ALPHA_MATERIAL": 0,
@@ -37,6 +39,10 @@
         "VS:ModelDotStrengthPow": [
             0,
             0
+        ],
+        "VS:AspectXY": [
+            1,
+            1
         ],
         "VS:Capacity": 1,
         "VS:QuadTimeAddition": 0,

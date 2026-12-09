@@ -1,0 +1,56 @@
+{
+    "parent": "/Lotus/Types/Enemies/Sentients/Troopers/SentientBaseTrooperAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "TscVomalystAvatar",
+            "EXIMUS": "TscVomalystLeaderAvatar"
+        },
+        "NewAdditionalInventory": [
+            {
+                "item": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/TauFornax/TSCVomalystPowerSuit",
+                "forceEquip": 0,
+                "hand": "MAIN_HAND"
+            }
+        ],
+        "DefaultSlot": "SLOT_6",
+        "ShouldIgnoreGCS": 0,
+        "IgnoredByAiDirector": 1,
+        "SuicideOffNavAndHidden": 0,
+        "SuicideOnWaterRestrictionViolation": 0,
+        "BehaviorDatabase": [
+            "/EE/Types/Npc/Logic/LogicGraphAction"
+        ],
+        "LogicGraphAction": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "GraphRes": "TscVomalystLogicGraph"
+        },
+        "LocomotionController:PathingPreferences": {
+            "maxHeight": 5,
+            "preferredHeight": 1.5,
+            "nearbyNavSearchRadius": 5,
+            "disallowedNodeFlags": 409
+        },
+        "ShootingController:DefaultFiringPrefs": {
+            "controlAim": 1,
+            "continuousAim": 1,
+            "onlyFireWithinRangeMultiplier": 1.5
+        },
+        "AccuracyModsType": "/EE/Types/Npc/WeaponAimGraphs/NpcPerfectAccuracyMods",
+        "ViewIdleFov": 130,
+        "IdleVerticalFov": 60,
+        "ViewIdleDistance": 70,
+        "ExtraViewConeIdleFovFactor": 1.5,
+        "ExtraViewConeIdleDistFactor": 0.40000001,
+        "UseCombatView": 1,
+        "hearingSensitivity": 100,
+        "ReportAwareness": 1,
+        "IsCoverUseEnabled": 0,
+        "TargetEvaluatorType": "/Lotus/Types/Enemies/Sentients/Eidolon/VomvalystTargetEvaluator"
+    }
+}

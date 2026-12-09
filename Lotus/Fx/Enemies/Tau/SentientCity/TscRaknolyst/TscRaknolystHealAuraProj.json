@@ -1,0 +1,51 @@
+{
+    "parent": "/Lotus/Fx/Projectors/FinisherVision",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "ImpactPoint",
+                "type": "Float4",
+                "slot": -1,
+                "value": 0,
+                "value1": 2,
+                "value2": 0,
+                "value3": 0
+            },
+            {
+                "name": "TintColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.037999999,
+                    0.38,
+                    0.41,
+                    1
+                ]
+            }
+        ],
+        "DeadParentInheritanceRule": "NONE",
+        "Material": "TscRaknolystHealAuraProjMat",
+        "UseAttachRoot": 0,
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "TimeLength": 2,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0.5,
+                "IsDissolve": 0,
+                "DestroyWhenComplete": 1,
+                "IsWorldPosUpdate": 0,
+                "IsRepeating": 0
+            }
+        ]
+    }
+}

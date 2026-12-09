@@ -1,0 +1,58 @@
+{
+    "parent": "SentSlotMachine",
+    "data": {
+        "ServerChildren": [],
+        "ScriptInstance": {
+            "Function": "HubNpcSentSlotMachine",
+            "_slotRampUpTimes": [
+                1,
+                1.2,
+                1.6
+            ],
+            "_rewardPortTag": "PRT_Jackpot",
+            "_completePortTag": "PRT_SlotMachine",
+            "_rewardSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineWinNpc",
+            "_loseSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineLoseNpc",
+            "_initializeSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineStart",
+            "_initializeWhooshSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineStartWhoosh",
+            "_interactSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineInteractNpc",
+            "_winAnimEndSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineWinReactEnd",
+            "_prizeCreateSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachinePrizeMaterialize",
+            "_prizeDestroySound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachinePrizeDematerialize",
+            "_exitWhooshSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineExitWhoosh",
+            "_spinLoopSeq": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineSpinningLoopNpcSeq",
+            "_landSounds": [
+                "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineRowLandANpc",
+                "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineRowLandBNpc",
+                "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineRowLandCNpc"
+            ],
+            "_slotReactAnim": "/Lotus/Animations/Tau/Sentients/SlotMachine/Shake_anim.fbx",
+            "_slotLoseAnim": "/Lotus/Animations/Tau/Sentients/SlotMachine/Lose_anim.fbx",
+            "_slotWinStartAnim": "/Lotus/Animations/Tau/Sentients/SlotMachine/WinStart_anim.fbx",
+            "_slotWinIdleAnim": "/Lotus/Animations/Tau/Sentients/SlotMachine/WinIdle_anim.fbx",
+            "_slotWinEndAnim": "/Lotus/Animations/Tau/Sentients/SlotMachine/WinEnd_anim.fbx",
+            "_userInteractAnim": "/Lotus/Animations/Tau/Contextual/BryskoSlots_anim.fbx",
+            "_hubNpcTypes": [
+                "/Lotus/Types/TauFornax/Civilians/ChairmanCivilian",
+                "/Lotus/Types/TauFornax/Civilians/DandyCivilian",
+                "/Lotus/Types/TauFornax/Civilians/DoctorCivilian",
+                "/Lotus/Types/TauFornax/Civilians/MedicantCiv",
+                "/Lotus/Types/TauFornax/Civilians/UncleCivilian"
+            ],
+            "_hubNpcIdleAnim": "/Lotus/Animations/Tau/GameTableAnims/SlotsIdle01_anim.fbx",
+            "_agentType": "/Lotus/Types/Enemies/Sentients/Eidolon/SentientVomvalystReinforceAgent",
+            "_coinsEntityType": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChips",
+            "_coinsDeco": "/Lotus/Fx/Levels/Tau/SentientCity/Games/SlotMachineCoinsDeco",
+            "_buttonPushEffect": "/Lotus/Fx/Levels/Tau/SentientCity/Games/SlotMachineButtonPress",
+            "_slowSpeed": [
+                1,
+                1.5,
+                2
+            ],
+            "_isDebug": 1,
+            "_operationMode": 3
+        },
+        "ReplicaRunScriptInstance": 1,
+        "AmbientAnimation": "/Lotus/Animations/Tau/Sentients/SlotMachine/Idle_anim.fbx"
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "parent": "/EE/Types/Game/DamageTrigger",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "IgnoreParentScale": 0,
+        "ReplicationOverride": "RO_NEVER",
+        "Dimensions": [
+            3,
+            1,
+            3
+        ],
+        "Radius": 3,
+        "DebugColor": [
+            255,
+            0,
+            245,
+            255
+        ],
+        "RearmDelay": 0.1,
+        "AcceptType": "/Lotus/Types/Game/LotusAvatar",
+        "AllowRagdolls": 1,
+        "LiveRagdollsOnly": 1,
+        "IgnoredTypes": [
+            "/Lotus/Types/Enemies/Sentients/Eidolon/SentientTeralystAvatar",
+            "/Lotus/Types/Enemies/Sentients/Eidolon/SentientVomvalystAvatar"
+        ],
+        "RiftStatus": "RS_OUT_RIFT",
+        "AttackData": {
+            "Type": "DT_SENTIENT",
+            "Amount": 10,
+            "ProcChance": 0
+        },
+        "DamageOnEnter": 1,
+        "DamageOverTimeInterval": 0.5,
+        "ContinueDOTAfterDurationEnds": 0,
+        "DamageAttachedParent": 0,
+        "ScaleDamageByDifficulty": 1,
+        "Faction": "TauSentient"
+    }
+}

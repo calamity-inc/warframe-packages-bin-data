@@ -1,0 +1,58 @@
+{
+    "parent": "/Lotus/Types/Enemies/Tau/Dax/TauDaxArcher/EmpireTauDaxArcherAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "HMTauSNiperHumanAvatar",
+            "EXIMUS": ""
+        },
+        "NewAdditionalInventory": [
+            {
+                "item": "HMTauSniperRifleAI",
+                "forceEquip": 0,
+                "hand": "MAIN_HAND"
+            }
+        ],
+        "AllowTeleportedByAiDirector": 0,
+        "LogicGraphAction": {
+            "GraphRes": "/Lotus/Types/Enemies/NokkoColony/LogicGraphs/NokkoInfSniperLogicGraph"
+        },
+        "CustomShootBehavior": "",
+        "LocomotionController:PathFinder": [],
+        "LocomotionController:PathFollower": [
+            "/EE/Types/Npc/DynamicPathFollowerGround"
+        ],
+        "LocomotionController:MoveModifierCollection": [],
+        "LocomotionController:PathingPreferences": {
+            "coverBias": 10,
+            "maxHeight": 3,
+            "minHeight": -2
+        },
+        "RegisterAvoidance": 0,
+        "ShootingController:Type": "/Lotus/Types/Npc/LotusShootingController",
+        "ShootingController:DefaultFiringPrefs": {
+            "continuousAim": 0
+        },
+        "AccuracyModsType": "/EE/Types/Npc/NpcArchwingAccuracyMods",
+        "UseEnhancedViewCone": 0,
+        "ViewIdleFov": 360,
+        "IdleVerticalFov": 90,
+        "ViewIdleDistance": 1000,
+        "ViewFov": 360,
+        "ViewDistance": 120,
+        "DarkVisionSensitivity": [
+            1,
+            1
+        ],
+        "AwarenessDecayTime": 120,
+        "ReportTargetRadius": 25,
+        "ReactionControllerType": "",
+        "PerceiverType": "/Lotus/Types/Enemies/Corpus/Turrets/AutoTurretPerceiver",
+        "SightReactionProbability": 0.60000002,
+        "BaseHitChance": [
+            0.89999998,
+            1
+        ],
+        "CoverEvaluatorType": "/EE/Types/Npc/GenericCoverEvaluator",
+        "TargetEvaluatorType": "/Lotus/Types/Enemies/TurretTargetEvaluator"
+    }
+}

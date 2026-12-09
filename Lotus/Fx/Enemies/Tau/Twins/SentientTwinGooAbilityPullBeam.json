@@ -1,0 +1,75 @@
+{
+    "parent": "/Lotus/Types/Game/LotusBeam",
+    "data": {
+        "Material": "SentientTwinGooAbilityPullBeamMaterial",
+        "Tint": [
+            99,
+            99,
+            99,
+            255
+        ],
+        "TexturePanRateV": 3,
+        "TextureScaleV": 0.075000003,
+        "NumPlanes": 2,
+        "Solid": 1,
+        "Radius": 0.075000003,
+        "SectionLength": 0.15000001,
+        "SectionRotationMax": 90,
+        "MaxSections": 300,
+        "Waves": [
+            {
+                "Frequency": 0.30000001,
+                "Amplitude": [
+                    0.1,
+                    0.2,
+                    0.1
+                ],
+                "RadiusAmplitude": 0,
+                "PhaseShift": 2
+            },
+            {
+                "Frequency": 1,
+                "Amplitude": [
+                    0.12,
+                    -0.2,
+                    0.12
+                ],
+                "RadiusAmplitude": 0,
+                "PhaseShift": -14
+            },
+            {
+                "Frequency": 0.60000002,
+                "Amplitude": [
+                    0.15000001,
+                    0.15000001,
+                    -0.15000001
+                ],
+                "RadiusAmplitude": 0,
+                "PhaseShift": 6
+            }
+        ],
+        "WaveTaperExponent": 2,
+        "CurveControlPoints": [
+            [
+                0.30000001,
+                0,
+                0.30000001
+            ],
+            [
+                0.5,
+                0.5,
+                0.5
+            ],
+            [
+                0.30000001,
+                0,
+                0.30000001
+            ]
+        ],
+        "MaxLength": 500,
+        "GrowthRate": 200,
+        "FollowPlayerAutoChild": {
+            "Type": "/Lotus/Sounds/Warframes/Infestation/SymbioticLinkLoop3DSeq"
+        }
+    }
+}

@@ -1,0 +1,110 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "ApplyColorCustomization": 1,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "LifeSpan": 0,
+        "InheritVelocity": [
+            0.30000001,
+            0.69999999
+        ],
+        "Life": [
+            1,
+            2
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.85726702
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "EmissionTime": [
+            0.80000001,
+            0.80000001
+        ],
+        "SpewCount": [
+            2,
+            2
+        ],
+        "VelocityCount": [
+            1,
+            1
+        ],
+        "Shape": "SH_MESH",
+        "Material": "/Lotus/Characters/Tenno/PaxDuviricus/KullervoPrime/Textures/KullervoPrimeLaurelFXMat",
+        "ColorMin": [
+            16,
+            164,
+            221,
+            255
+        ],
+        "ColorMax": [
+            1,
+            255,
+            183,
+            255
+        ],
+        "RandOrientation": 1,
+        "MeshFullRotation": 1,
+        "ParticleMeshes": [
+            "KullervoPrimeHelmetPetal.fbx"
+        ],
+        "MeshUsesColor": 1,
+        "MeshUsesDissolve": 1,
+        "Spin": [
+            -0.1,
+            0.1
+        ],
+        "SpinByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.80769199
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "FadeInOut": [
+            0.1,
+            0.40000001
+        ],
+        "EyeFadeDist": 0.40000001,
+        "Nozzle": "MESH",
+        "UseRootForParent": 0,
+        "NozzleMesh": "KullervoHelmetParticleEmit.fbx",
+        "NozzleBox": [
+            0.25,
+            0.050000001,
+            0.050000001
+        ],
+        "Speed": [
+            0.1,
+            0.5
+        ],
+        "Drag": 2.5,
+        "Mass": [
+            -0.059999999,
+            -0.02
+        ]
+    }
+}

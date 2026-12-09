@@ -1,0 +1,66 @@
+{
+    "parent": "/EE/Types/Engine/ScriptTrigger",
+    "data": {
+        "PhysicsBehavior": "",
+        "Tag": "AntiWarframeSpawner",
+        "ReplicationOverride": "RO_ALWAYS",
+        "Dimensions": [
+            0,
+            0,
+            0
+        ],
+        "DebugColor": [
+            31,
+            228,
+            34,
+            255
+        ],
+        "AcceptType": "",
+        "Replication": "BOTH",
+        "Scripts": [
+            {
+                "Target": "",
+                "Script": {
+                    "Script": "/Lotus/Scripts/Modes/ZarimanSurvivalWraithSpawner.lua",
+                    "Function": "SpawnAura",
+                    "_duviriWraithAgentTypes": [],
+                    "_killMarkerType": "/Lotus/Types/Game/MarkerInfos/BossKillMarker",
+                    "_corruptBehaviorScript": "",
+                    "_antiWarframeMonitorTrigger": "",
+                    "_wraithSpawnFXType": "",
+                    "_duviriWraithBaseType": "/Lotus/Types/Enemies/Duviri/Avatars/BaseDuviriAvatar",
+                    "_antiWarframeAuraType": "ZarimanSurvivalAntiWarframeArea",
+                    "_antiWarframeFxType": "/Lotus/Fx/Gameplay/ZarimanSurvival/RiftRangeDeco",
+                    "_corruptedExplosionFxType": "/Lotus/Fx/Gameplay/ZarimanSurvival/RiftAnchorCorruptedExplosionSpawner",
+                    "_corruptionAuraFxType": "/Lotus/Fx/Gameplay/ZarimanSurvival/TauRiftAnchorCorruptedDeco",
+                    "_knockDownAnimRes": "/Lotus/Animations/Tenno/HitReacts/KnockDown_anim.fbx",
+                    "_auraFxColor": [
+                        0,
+                        177,
+                        103,
+                        255
+                    ],
+                    "_tauAuraFxColor": [
+                        255,
+                        0,
+                        0,
+                        255
+                    ],
+                    "_cleansedPillarMeshRes": "/Lotus/Objects/Fornax/Gameplay/FNXxSentientExolizer.fbx",
+                    "_cleansedPillarMatRes": "/Lotus/Objects/Zariman/Props/Indoctrination/ZARxPBRBlendIndocGoldDullFractal",
+                    "_cleansedOuterDiscMeshRes": "/Lotus/Objects/Zariman/Gameplay/ZARxAnchorPillarDiscs_dcm.fbx",
+                    "_cleansedPillarFxType": "/Lotus/Fx/Gameplay/ZarimanSurvival/TauRiftAnchorCleansedCoreDecoB",
+                    "_cleansedAuraFxType": "/Lotus/Fx/Gameplay/ZarimanSurvival/RiftAnchorBonusArea",
+                    "_cleanseExplosionFxType": "/Lotus/Fx/Gameplay/ZarimanSurvival/RiftAnchorCleansedExplosionSpawner",
+                    "_corruptedPillarMeshRes": "/Lotus/Objects/Fornax/Gameplay/FNXxSentientExolizer.fbx",
+                    "_corruptedPillarMatRes": "/Lotus/Objects/Zariman/Props/Indoctrination/ZARxPBRBlendIndocGoldDullFractal",
+                    "_corruptedOuterDiscMeshRes": "/Lotus/Objects/Zariman/Gameplay/ZARxAnchorPillarDiscStatic.fbx",
+                    "_pillarDiscCenterWRes": "ZarimanSurvivalDiscCenter",
+                    "_pillarOuterDiscWRes": "ZarimanSurvivalDiscsOuter",
+                    "_pillarVoidEnergyWRes": "ZarimanSurvivalVoidEnergy",
+                    "_pillarVoidFractalWRes": "ZarimanSurvivalVoidFractal"
+                }
+            }
+        ]
+    }
+}

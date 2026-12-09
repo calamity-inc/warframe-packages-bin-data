@@ -1,0 +1,136 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Objects/Tau/SentientMoon/TauHighMoon/Terrain/Foliage/HMxPlantPatchB.fbx",
+        "MeshScale": 2,
+        "OverrideMaterial": [
+            "LushFoliagePlantsA"
+        ],
+        "DistortionMaterial": "/Lotus/Fx/Common/EnergyDistortionAMat",
+        "AcceptsDynamicProjectors": 0,
+        "DeadParentInheritanceRule": "NONE",
+        "IgnoreParentRotation": 1,
+        "Tag": "EffectsDeco",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/CustomEffects.lua",
+            "Function": "SetAttachmentColourParam",
+            "_TintColor0": "TintColor0",
+            "_TintColor1": "TintColor1",
+            "_TintColor2": "",
+            "_TintColor3": "",
+            "_EmissiveTintColor0": "",
+            "_EmissiveTintColor1": "",
+            "_Desaturation": 0,
+            "_AlphaStrength": 1,
+            "_Spawner": "",
+            "_Delay": 0.0099999998,
+            "_UnlitAtten": 0,
+            "_CustomDitherDissolve": 1,
+            "_invulnDamageProj": "",
+            "_invulnDamageEffect": "",
+            "_ParamToSampleHigh": "HighColor",
+            "_ParamToSampleLow": "LowColor"
+        },
+        "ReplicaRunScriptInstance": 1,
+        "RandomMeshScale": [
+            0.49599999,
+            0.69999999
+        ],
+        "MaterialFade": [
+            {
+                "Parameter": "",
+                "Slot": -1,
+                "TimeLength": 3,
+                "Multiplier": 0.5,
+                "FadeRange": [
+                    0.032000002,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.115385,
+                            "Value": 1.487018
+                        },
+                        {
+                            "Time": 0.203142,
+                            "Value": 0.99372798
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 0.98943502
+                        }
+                    ],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 0,
+                "IsMeshScale": 1,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 3,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0.48800001
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 0
+                        },
+                        {
+                            "Time": 0.052545998,
+                            "Value": 0.99861097
+                        },
+                        {
+                            "Time": 0.362405,
+                            "Value": 0.99583298
+                        },
+                        {
+                            "Time": 0.99729103,
+                            "Value": 0.0055555599
+                        }
+                    ],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 1,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ]
+    }
+}

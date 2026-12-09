@@ -1,0 +1,51 @@
+{
+    "parent": "/Lotus/Types/Game/LotusAuraUpgrade",
+    "data": {
+        "LocalizeTag": "RedeemedOrbAura",
+        "LocalizeDescTag": "Give me a description",
+        "Icon": "/Lotus/Interface/Icons/ModBuffIndicators/Conquest/AbilityLockout.png",
+        "Upgrades": [],
+        "TargetType": "/Lotus/Types/Game/LotusNpcAvatar",
+        "ExcludedFaction": "TENNO",
+        "ApplyToOwner": 0,
+        "AffectedByAuraEffectiveness": 0,
+        "Range": 8,
+        "MaxStacks": 1,
+        "OnAuraEnabledScript": {
+            "Script": "/Lotus/Scripts/TauFornax/TauRainRedeemedOrb.lua",
+            "Function": "AuraApplied",
+            "_beamFxType": "/Lotus/Fx/Gameplay/VulchieDropRedeemedBeam",
+            "_baseDamage": 250,
+            "_numCharges": 10,
+            "_redemptionCompanionFxType": "/Lotus/Fx/Gameplay/VulchieDropRedeemedBuffDeco",
+            "_dotTick": 0.5,
+            "_beamDuration": 2,
+            "_sameTargetCooldown": 1,
+            "_killLootTable": ""
+        },
+        "OnEnterAuraScript": {
+            "Script": "/Lotus/Scripts/TauFornax/TauRainRedeemedOrb.lua",
+            "Function": "EnemyEnteredRange",
+            "_beamFxType": "/Lotus/Fx/PowersuitAbilities/Trinity/LinkBeam",
+            "_baseDamage": 100,
+            "_numCharges": 3,
+            "_redemptionCompanionFxType": "/Lotus/Fx/Gameplay/VulchieDropRedeemedBuffDeco",
+            "_dotTick": 0.5,
+            "_beamDuration": 2,
+            "_sameTargetCooldown": 1,
+            "_killLootTable": "/Lotus/Types/DropTables/TauFornax/TauFornaxRedeemedKillDropTable"
+        },
+        "OnExitAuraScript": {
+            "Script": "/Lotus/Scripts/TauFornax/TauRainRedeemedOrb.lua",
+            "Function": "EnemyExited",
+            "_beamFxType": "",
+            "_baseDamage": 100,
+            "_numCharges": 6,
+            "_redemptionCompanionFxType": "",
+            "_dotTick": 0.5,
+            "_beamDuration": 2,
+            "_sameTargetCooldown": 1,
+            "_killLootTable": ""
+        }
+    }
+}

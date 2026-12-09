@@ -1,0 +1,127 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 4
+            }
+        ],
+        "IgnoreParentRotation": 1,
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/CustomEffects.lua",
+            "Function": "SetParticleColor",
+            "_TintColor0": "TintColor",
+            "_TintColor1": "SecondaryTintColor",
+            "_TintColor2": "TintColor_1",
+            "_TintColor3": "SecondaryTintColor_1",
+            "_EmissiveTintColor0": "EmissiveTintColorHi",
+            "_EmissiveTintColor1": "EmissiveTintColorLo",
+            "_Desaturation": 0,
+            "_AlphaStrength": 1,
+            "_Spawner": "",
+            "_Delay": 0.0099999998,
+            "_UnlitAtten": 0,
+            "_CustomDitherDissolve": 1,
+            "_invulnDamageProj": "",
+            "_invulnDamageEffect": "",
+            "_ParamToSampleHigh": "HighColor",
+            "_ParamToSampleLow": "LowColor"
+        },
+        "HasLifeSpan": 0,
+        "Life": [
+            3,
+            5
+        ],
+        "Size": [
+            0.050000001,
+            0.1
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.30000001
+                },
+                {
+                    "Time": 0.14285715,
+                    "Value": 0.60000002
+                },
+                {
+                    "Time": 0.2857143,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.42857146,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.5714286,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.71428573,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.85714293,
+                    "Value": 0.60000002
+                },
+                {
+                    "Time": 1,
+                    "Value": 0.30000001
+                }
+            ]
+        },
+        "SpewCount": [
+            3,
+            3
+        ],
+        "Material": "/Lotus/Fx/Env/Common/ButterflyFlipPMat",
+        "AnimateTiles": 1,
+        "RandomStartFrame": 1,
+        "AnimateRate": 16,
+        "ColorMin": [
+            255,
+            242,
+            158,
+            0
+        ],
+        "ColorMax": [
+            90,
+            197,
+            255,
+            255
+        ],
+        "Pivot": [
+            0,
+            1,
+            0
+        ],
+        "Spin": [
+            0.039999999,
+            0.039999999
+        ],
+        "Orbit": 1,
+        "DrawRelative": 1,
+        "DrawRelativeSpawnOffsetInit": [
+            0,
+            40,
+            0
+        ],
+        "Nozzle": "PLANE",
+        "NozzleBox": [
+            0.60000002,
+            1.5,
+            0.60000002
+        ],
+        "FlowVolume": "/EE/Types/GraphicsRes/DefaultFlowVolume",
+        "FlowVelocity": [
+            0.30000001,
+            0.30000001,
+            0.30000001
+        ]
+    }
+}

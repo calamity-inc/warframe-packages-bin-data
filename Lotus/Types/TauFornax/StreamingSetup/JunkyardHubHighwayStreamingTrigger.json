@@ -1,0 +1,47 @@
+{
+    "parent": "/Lotus/Levels/Proc/CivilianHubs/LandscapeToTownTrigger",
+    "data": {
+        "Tag": "StreamTownJunkyardHw",
+        "Dimensions": [
+            27,
+            14,
+            25
+        ],
+        "DebugColor": [
+            66,
+            218,
+            206,
+            255
+        ],
+        "AcceptType": "/Lotus/Types/TauFornax/Vehicles/Player/TauHighwayVehicleAvatar",
+        "OnFirstTouchedScript": {
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingGarageJunkyard/Scope",
+            "_hubNodeTag": "FornaxJunkyardHub2",
+            "_tagPostFix": "JunkyardHw"
+        },
+        "OnEmptiedScript": {
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingGarageJunkyard/Scope",
+            "_hubNodeTag": "FornaxJunkyardHub2",
+            "_tagPostFix": "JunkyardHw"
+        },
+        "OnFullScript": {
+            "_levelToStream": "/Lotus/Levels/Proc/TauFornax/JunkyardHub",
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingGarageJunkyard/Scope",
+            "_hubNodeTag": "FornaxJunkyardHub2",
+            "_tagPostFix": "JunkyardHw"
+        },
+        "ReplicatedScript": {
+            "_levelToStream": "/Lotus/Levels/Proc/TauFornax/JunkyardHub",
+            "_streamingOffset": [
+                0,
+                1,
+                0
+            ],
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingGarageJunkyard/Scope",
+            "_hubNodeTag": "FornaxJunkyardHub2",
+            "_isLowPriorityStreaming": 1,
+            "_allowVehicles": 1,
+            "_tagPostFix": "JunkyardHw"
+        }
+    }
+}

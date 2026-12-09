@@ -5,7 +5,8 @@
         "PremiumPrice": 165,
         "AdditionalItems": [
             "VorunaDeluxeHelmet",
-            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeArmArmor"
+            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeArmArmor",
+            "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeLegAux"
         ],
         "LocalizeTag": "/Lotus/Language/Deluxe/VorunaDeluxeSkinName",
         "LocalizeDescTag": "/Lotus/Language/Deluxe/VorunaDeluxeSkinDesc",
@@ -86,50 +87,6 @@
                 "DestroyParentOnDeath": 0,
                 "FadeOutOnDestruction": 0,
                 "Scale": 1
-            },
-            {
-                "LocalPosition": [
-                    0,
-                    0,
-                    0
-                ],
-                "LocalRotation": [
-                    0,
-                    0,
-                    0,
-                    1
-                ],
-                "BoneName": "",
-                "Type": "/Lotus/Characters/Tenno/Lycath/VorunaDeluxe/VorunaDeluxeHeadLegLDeco",
-                "Chance": 255,
-                "RelativeToBounds": 0,
-                "Attach": 1,
-                "DestroyWithOwner": 1,
-                "DestroyParentOnDeath": 0,
-                "FadeOutOnDestruction": 0,
-                "Scale": 1
-            },
-            {
-                "LocalPosition": [
-                    0,
-                    0,
-                    0
-                ],
-                "LocalRotation": [
-                    0,
-                    0,
-                    0,
-                    1
-                ],
-                "BoneName": "",
-                "Type": "/Lotus/Characters/Tenno/Lycath/VorunaDeluxe/VorunaDeluxeHeadLegRDeco",
-                "Chance": 255,
-                "RelativeToBounds": 0,
-                "Attach": 1,
-                "DestroyWithOwner": 1,
-                "DestroyParentOnDeath": 0,
-                "FadeOutOnDestruction": 0,
-                "Scale": 1
             }
         ],
         "DefaultEnergyColor": [
@@ -139,11 +96,17 @@
             255
         ],
         "DefaultCustomizationOverrides": {
+            "Helmet": {
+                "ItemType": "VorunaDeluxeHelmet"
+            },
             "ArmLeft": {
                 "ItemType": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeArmArmor"
             },
             "ArmRight": {
                 "ItemType": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeArmArmor"
+            },
+            "Face": {
+                "ItemType": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeLegAux"
             }
         },
         "ResourceOverrides": [

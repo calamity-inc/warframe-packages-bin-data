@@ -1,0 +1,37 @@
+{
+    "parent": "/Lotus/Types/Friendly/Agents/Hitproxy",
+    "data": {
+        "Type": "BOX",
+        "Dimensions": [
+            5,
+            2,
+            10
+        ],
+        "CapsuleHeight": 8,
+        "Radius": 0.1,
+        "HitEffect": "/Lotus/Fx/Weapons/Corpus/ElectroMag/CorpusElectroMagHitEffect",
+        "DebugColor": [
+            21,
+            221,
+            33,
+            255
+        ],
+        "DebugDraw": 0,
+        "DebugDrawWireFrame": 1,
+        "PhysicsRegister": 1,
+        "NormalCollision": 0,
+        "CollisionAndRaycast": 0,
+        "CanBeAutoTargeted": 0,
+        "Part": "ANY_PART",
+        "UseParentEntityHealth": 1,
+        "UseAttachParent": 1,
+        "IgnoreTeamDamage": 1,
+        "HitTypeMultipliers": {
+            "DHT_RADIAL": 0.5,
+            "DHT_SCRIPT": 0.5,
+            "DHT_LINK": 0.5,
+            "DHT_DOT": 0.5
+        },
+        "AllowedProcs": []
+    }
+}

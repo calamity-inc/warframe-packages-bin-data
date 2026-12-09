@@ -1,0 +1,33 @@
+{
+    "parent": "LisetPropCleaningDroneAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Mafia/MafiaDrone/MafiaBloomDrone_skel.fbx",
+        "MeshScale": 0.60000002,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Ambience/TauSentientCity/Levels/HubDocks/TauSentientCityDocksDroneLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "AnimControllerType": "MafiaBloomDroneAnimTreeController",
+        "MotionControllerType": "/Lotus/Types/Enemies/Infested/InfestedAvatars/ZombieMotionController"
+    }
+}

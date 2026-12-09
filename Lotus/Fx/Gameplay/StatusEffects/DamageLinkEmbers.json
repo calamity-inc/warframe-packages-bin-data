@@ -1,0 +1,131 @@
+{
+    "parent": "/EE/Types/Effects/GPUParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 25
+            },
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0,
+                    0.89999998,
+                    1,
+                    1
+                ]
+            }
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    6
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "DamageLinkEmbersWind",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "DetailLevel": "PQ_MEDIUM",
+        "SpawnRate": 200,
+        "fireOnce": 0,
+        "useCollisions": 0,
+        "affectedByWind": 1,
+        "resilience": 0,
+        "drag": 1,
+        "mass": [
+            -0.1,
+            0.1
+        ],
+        "life": [
+            0.1,
+            2
+        ],
+        "size": [
+            0.012,
+            0.02
+        ],
+        "velocity": [
+            0.30000001,
+            0.5
+        ],
+        "windAttenuation": [
+            0.2,
+            1
+        ],
+        "streaksFactor": 6,
+        "velocityDeviation": [
+            0,
+            1
+        ],
+        "inheritVelocity": 0.30000001,
+        "useForceFieldForSpawn": 1,
+        "spawnScale": [
+            0.30000001,
+            0.60000002,
+            0.30000001
+        ],
+        "spawnFlowBlend": 0.69080001,
+        "spawnDelay": 0.050000001,
+        "flowForce": [
+            6,
+            2,
+            6
+        ],
+        "flowForceEnd": [
+            1,
+            0.1,
+            1
+        ],
+        "flowScrolling": [
+            0,
+            -0.30000001,
+            0
+        ],
+        "forceField": "/Lotus/Fx/Common/PerlinVolume_v.png",
+        "drawingMaterial": "/Lotus/Fx/Common/GpuMats/FlowSparksFadeMid",
+        "colorKeys[0]": [
+            0.64999998,
+            0.47999999,
+            0.083999999,
+            1
+        ],
+        "colorKeys[1]": [
+            0.58999997,
+            0.093000002,
+            0.00098999997,
+            1
+        ],
+        "colorKeys[2]": [
+            0.34999999,
+            0.056000002,
+            0.0020999999,
+            1
+        ],
+        "colorKeys[3]": [
+            0.016000001,
+            0.0020999999,
+            0,
+            1
+        ],
+        "numColors": 2
+    }
+}

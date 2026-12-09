@@ -1,0 +1,32 @@
+{
+    "parent": "DrugBoxCrateDestructible",
+    "data": {
+        "MotionBlurred": 1,
+        "PhysicsBehavior": "/EE/Types/Physics/DynamicCCDLargeGravityOnly",
+        "RespondToDamageImpulse": 0,
+        "Tag": "SentientTwinBossCrates",
+        "ContactDamageSelfVelocityReject": 25,
+        "ContactMinImpactForce": 1.8,
+        "DamageOnContact": 0,
+        "Health": 20,
+        "MasterCreateOnDestroy": {
+            "Type": "Spawners/DrugBoxCrateBOSSDestructibleSpawner"
+        },
+        "PlayOnDestroy": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Gameplay/TscTwinsCrateDestroyed",
+        "ModifyDamageScript": {
+            "Script": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinBoxScript.lua",
+            "Function": "ModifyCrateDamage",
+            "_twinPhase1TopAvatarType": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinTopAvatar",
+            "_twinPhase1BottomAvatarType": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinBottomAvatar",
+            "_twinPhase1PackAvatarType": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinPackAvatar",
+            "_twinBoxProjectile": "/Lotus/Types/Enemies/Tau/Twin/Abilities/SentientTwinBoxProjectile",
+            "_twinBeamType": "/Lotus/Types/Enemies/Tau/Twin/Abilities/SentientTwinDancingRopeBeamDamageTrig",
+            "_twinAttackProjectile": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinBottomGunProjectile",
+            "_twinHomingProjectile": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinBottomDanceProjectile"
+        },
+        "IgnoreDamageFromFriendlyFactions": 1,
+        "Faction": "TENNO",
+        "CanBeTargetted": 0,
+        "NavMeshInfluence": "NMI_NONE"
+    }
+}

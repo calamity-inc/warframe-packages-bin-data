@@ -1,0 +1,42 @@
+{
+    "parent": "/EE/Types/Engine/SimpleAnimationAction",
+    "data": {
+        "DeadParentInheritanceRule": "NONE",
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "Tag": "HMEngineerMoveAction",
+        "Enabled": 0,
+        "Dimensions": [
+            4,
+            3,
+            4
+        ],
+        "Shape": "VES_SPHERE",
+        "Radius": 2,
+        "AcceptType": "/Lotus/Types/Player/TennoAvatar",
+        "ConditionalScript": {
+            "Script": "/Lotus/Types/Enemies/TennoReplicants/ReplicantEquipLoadout.lua",
+            "Function": "EvaluateFollowAction",
+            "_damageModifier": 0.5,
+            "_spectreCustomization": "",
+            "_regenLow": 15,
+            "_regenHigh": 25,
+            "_stationaryBehavior": "",
+            "_hideWeaponsInitially": 0,
+            "_anim": ""
+        },
+        "Action": "HIT_SWITCH",
+        "ActionPriority": "CA_PRIORITY_LOW",
+        "ActionText": "/Lotus/Language/TauHighMoon/EngineerMobileDefenseContextAction_MoveOn",
+        "ActionSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauPeritaMoon/TauPeritaMoonEngineerMoveOnStinger",
+        "PlayerNpcUse": "PN_PLAYERS_ONLY",
+        "FacingAngle": 180,
+        "DisableOnUse": 1,
+        "HudIndicatorOffset": [
+            0,
+            1.8,
+            0
+        ],
+        "HudIndicatorBillboard": 1,
+        "PlaySoundOnEnter": 0
+    }
+}

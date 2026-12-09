@@ -1,32 +1,21 @@
 {
-    "parent": "/EE/Materials/Defaults/GPUParticlesDrawDefMaterial",
+    "parent": "FlowSparks",
     "data": {
         "Blend": "BLEND_PREMULT_ALPHA",
-        "ENERGY_COLOR": 1,
-        "ONE_COMPONENT": 1,
+        "COLOR_MAPPING": 1,
+        "CM_USE_PARTICLE_COLOR": 1,
+        "PS:yValue": 0,
         "PS:UnlitAtten": 3,
-        "PS:LowColor": [
-            0,
-            0,
-            0,
-            1
-        ],
         "PS:HighColor": [
             0.55000001,
             0.77999997,
             0.89999998,
             0.67000002
         ],
-        "PS:SecondaryTintColor": [
-            0,
-            0,
-            0,
-            0
-        ],
         "PS:TintSmoothRange": [
             0,
             0.68000001
         ],
-        "TX:DiffuseTex": "FlowSpark_d.png"
+        "TX:ColorMap": "/Lotus/Fx/Common/ExplosionColorMapFourColor_d.png"
     }
 }

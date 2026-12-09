@@ -1,0 +1,29 @@
+{
+    "parent": "Transmission",
+    "data": {
+        "IsDroppable": 0,
+        "Fullscreen": 1,
+        "Sender": "/Lotus/Language/TauMafia/SentientTwinBossName",
+        "Severity": "TS_ALERT",
+        "TagToPlayOn": "SentientTwinBossAvatarSplitBottom",
+        "Script": {
+            "Script": "/Lotus/Scripts/Effects/TransmissionEffects.lua",
+            "Function": "TransmissionEmissivesOnMultipleTags",
+            "_entityTagToPlayOn": "SentientTwinBossAvatarSplitBottom",
+            "_entityTagsToPlayOn": [
+                "SentientTwinBossAvatarSplitTop",
+                "SentientTwinBossAvatarSplitBottom"
+            ],
+            "_emissiveParam": "EmissiveMapAtten",
+            "_emissiveMin": 1,
+            "_emissiveMax": 6,
+            "_emissiveIdle": 2,
+            "_transmissionTag": "",
+            "_applyToChildren": 1,
+            "_materialIndex": -1,
+            "_cinematicSoundTag": "",
+            "_allowPlayerAvatar": 0,
+            "_pulseFlares": 1
+        }
+    }
+}

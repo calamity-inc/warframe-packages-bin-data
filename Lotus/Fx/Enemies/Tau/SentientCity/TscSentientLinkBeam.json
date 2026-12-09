@@ -1,0 +1,118 @@
+{
+    "parent": "/Lotus/Types/Game/LotusBeam",
+    "data": {
+        "DeadParentInheritanceRule": "NONE",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/PowersuitAbilities/Berserker/GrappleHookStartPointLensflare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Enemies/Sentients/SentientTrooper/Link/SntTrooperLinkBeamLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "ScriptInstance": {
+            "Script": "/Lotus/Types/Enemies/TauFornax/Sentients/TscAlkonost/Accessories/BeamSanityScript.lua",
+            "Function": "BeamChecker",
+            "_beamDisconnectSound": "/Lotus/Sounds/Enemies/TauCitySentients/Alkonost/Abilities/TscAlkonostSupportBeamStop",
+            "_helperWeakRes": "/Lotus/Types/Enemies/TauFornax/Sentients/TscAlkonost/Accessories/TscAlkonostSupportHelperHitProxy"
+        },
+        "ReplicaRunScriptInstance": 1,
+        "Material": "TscSentientLinkBeamMat",
+        "Tint": [
+            248,
+            19,
+            19,
+            255
+        ],
+        "TexturePanRateV": 0.2,
+        "TextureScaleV": 0.079999998,
+        "NumPlanes": 2,
+        "Radius": 0.30000001,
+        "SectionRotationMax": 90,
+        "MaxSections": 160,
+        "Waves": [
+            {
+                "Frequency": 0.55000001,
+                "Amplitude": [
+                    0.25,
+                    0.25,
+                    0.25
+                ],
+                "RadiusAmplitude": 0,
+                "PhaseShift": 5
+            },
+            {
+                "Frequency": 1.2,
+                "Amplitude": [
+                    -0.13,
+                    0.13,
+                    0.13
+                ],
+                "RadiusAmplitude": 0,
+                "PhaseShift": -2
+            }
+        ],
+        "WaveTaperDistance": 3,
+        "MaxLength": 500,
+        "GrowthRate": 200,
+        "RetractRate": 0,
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "TimeLength": 0.28,
+                "Multiplier": 2,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsRadius": 0,
+                "IsAmplitude": 0,
+                "IsOffsetCurveScale": 0,
+                "IsRepeating": 0,
+                "IsWorldPosUpdate": 0
+            }
+        ],
+        "ApplyColorCustomization": 1
+    }
+}

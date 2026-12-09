@@ -1,0 +1,43 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "FNXxWindowFrame6CrnIn8m45AWindowGlassAShatterVfx_skel.fbx",
+        "MaterialParams": [
+            {
+                "name": "TintColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            }
+        ],
+        "AmbientAnimation": "FNXxWindowFrame6CrnIn8m45AWindowGlassAShatterVfx_anim.fbx",
+        "InitAmbientAnimationAtStart": 1,
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 2.9000001,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 1,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ]
+    }
+}

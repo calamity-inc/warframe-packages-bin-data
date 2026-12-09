@@ -1,0 +1,32 @@
+{
+    "parent": "/Lotus/Types/Game/InjuryHandlers/DamageProc",
+    "data": {
+        "EvaluatorTypes": [
+            "DefaultSentientImpactEvaluator"
+        ],
+        "CanBlockInjury": 1,
+        "StackStyle": "OneInstancePerHit",
+        "MaxStacks": 10,
+        "InstigatorSound": "/Lotus/Sounds/Mods/Proc/Tau/ProcTauBind",
+        "Duration": 8,
+        "DamageRadius": [
+            5,
+            15
+        ],
+        "DamageRadiusMaxStacks": 10,
+        "RadialRangeDecoRadius": 5,
+        "OnDeathScript": {
+            "Script": "BlackHoleProc.lua",
+            "Function": "SentientImpactOnDeath",
+            "_tetherBaseRange": 5,
+            "_tetherRangePerStack": 1,
+            "_burstEffect": "/Lotus/Fx/Weapons/Procs/SentientImpactVortexSpawn",
+            "_tetherDuration": 0.75,
+            "_tetherEquilibriumDistance": 0.5,
+            "_springForce": 5,
+            "_maxSpringForce": 15,
+            "_maxTrapped": 8,
+            "_abilityReactionType": "MAG_PULL_STUN"
+        }
+    }
+}

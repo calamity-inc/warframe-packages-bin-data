@@ -1,0 +1,41 @@
+{
+    "parent": "/EE/Types/Game/DamageTrigger",
+    "data": {
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "Dimensions": [
+            4,
+            20,
+            4
+        ],
+        "Shape": "VES_SPHERE",
+        "Radius": 5,
+        "DebugColor": [
+            244,
+            14,
+            251,
+            255
+        ],
+        "RearmDelay": 0.1,
+        "AcceptType": "/Lotus/Types/Game/LotusAvatar",
+        "AllowRagdolls": 1,
+        "LiveRagdollsOnly": 1,
+        "AttackData": {
+            "Type": "DT_FIRE",
+            "Amount": 5,
+            "ProcChance": 0,
+            "ForcedProcs": [
+                "PT_STAGGERED"
+            ],
+            "HitType": "DHT_RADIAL"
+        },
+        "DamageOnEnter": 1,
+        "AvatarOnEnterEffectAttachment": {
+            "FadeOutOnDestruction": 1
+        },
+        "DamageOverTimeInterval": 0.5,
+        "DamageSource": "ATTACHED_PARENT",
+        "DamageAttachedParent": 0,
+        "ScaleDamageByDifficulty": 1,
+        "Faction": "TauSentient"
+    }
+}

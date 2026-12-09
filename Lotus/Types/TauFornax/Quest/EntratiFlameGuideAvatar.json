@@ -1,0 +1,210 @@
+{
+    "parent": "/Lotus/Types/Enemies/Corpus/Drones/DroneAvatars/DroneAttackAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Orokin/Drone/OrokinDrone_skel.fbx",
+        "MeshScale": 0.050000001,
+        "OverrideMaterial": [
+            "/EE/Materials/Hidden"
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "EntratiFlameFlyingDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "EntratiFlameFlyingNoColourDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    2,
+                    0
+                ],
+                "LocalRotation": [
+                    0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "BoneName": "",
+                "Type": "",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "FlameGuideMarkerInfo",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Quests/TauSentientCity/Stage11PeritaOne/Gameplay/TauCityFlyingLotusGuideLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/Lotus/Types/Gameplay/Duviri/LotusHand/LotusHandGuideHover",
+        "PhysicsOverrideScale": 1,
+        "UseCollisionShapesForRaycast": 1,
+        "Tag": "EntratiGuidingLight",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Quests/TauFornax/TauQuestStage11Conversation.lua",
+            "Function": "GuideAvatar",
+            "_albrechtConversationAvatar": "",
+            "_operatorAnimController": "",
+            "_operatorPosition": "OperatorPosition",
+            "_albrechtAvatarTag": "AlbrechtDialogueAvatar",
+            "_isPositive": 0,
+            "_cameraTag": "",
+            "_loveEntities": [],
+            "_hateEntities": [],
+            "_avatarLoveColorMin": [
+                119,
+                202,
+                242,
+                255
+            ],
+            "_avatarLoveColorMax": [
+                0,
+                46,
+                255,
+                255
+            ],
+            "_avatarHateColorMin": [
+                255,
+                151,
+                151,
+                255
+            ],
+            "_avatarHateColorMax": [
+                191,
+                18,
+                18,
+                255
+            ],
+            "_zoneTintRage": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_zoneTintLove": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_positiveResponseEffect": "/Lotus/Fx/Quests/TauFornax/Stage11ChoicePositive",
+            "_negativeResponseEffect": "/Lotus/Fx/Quests/TauFornax/Stage11ChoiceNegative",
+            "_positiveResponseSound": "/Lotus/Sounds/Quests/TauSentientCity/Stage11PeritaOne/Gameplay/TauCityResponsePositive",
+            "_negativeResponseSound": "/Lotus/Sounds/Quests/TauSentientCity/Stage11PeritaOne/Gameplay/TauCityResponseNegative",
+            "_startSitting": 0,
+            "_eyesClosed": 0,
+            "_idleOverride": "",
+            "_useFlashbackOut": 0,
+            "_fadeTime": 1,
+            "_cameraCraneTargetDelta": 1,
+            "_cameraCraneDuration": 1,
+            "_isApparation": 0,
+            "_apparationAttach": "",
+            "_forceRespawnAlbrecht": 0
+        },
+        "Faction": "TENNO",
+        "LocTag": "",
+        "ShortDesc": "",
+        "Icon": "",
+        "ForceNotTargetable": 1,
+        "DropTable": "",
+        "SuicideImmune": 1,
+        "DamageControllerType": "/Lotus/Types/Gameplay/BardQuest/ScavengerHuntDamageController",
+        "MotionControllerType": "/Lotus/Types/Gameplay/Duviri/LotusHand/LotusHandMotionController",
+        "RaycastProxy": {
+            "Type": ""
+        },
+        "KillXPReward": 0,
+        "AppliesToKillStats": 0,
+        "ShowMiniMapMarker": 0,
+        "ShowLevelInHud": 0,
+        "ShowHealthInHud": 0,
+        "CodexSecret": 1,
+        "ExcludedFromCodex": 1,
+        "ExcludedFromSimulacrum": 1,
+        "AbilityResistanceData": "/Lotus/Types/Game/LotusAbilityResistanceDatas/AbilityResistanceDataImmuneAll",
+        "ReactionAnims": ""
+    }
+}

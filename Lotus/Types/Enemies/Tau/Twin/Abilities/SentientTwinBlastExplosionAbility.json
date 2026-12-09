@@ -1,0 +1,74 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "Script": {
+            "Script": "SentientTwinBlastExplosion.lua",
+            "Function": "ActivateAbility",
+            "_addAgentType": "/Lotus/Types/Enemies/TauFornax/Sentients/TscVulchie/TscVulchieAgent",
+            "_addSpawnAnimLedge": "/Lotus/Animations/Tau/Sentients/Vulchie/CrawlOver_anim.fbx",
+            "_addSpawnAnimGround": "/Lotus/Animations/Tau/Sentients/Vulchie/SpawnFromPuddle_anim.fbx",
+            "_addCount": [
+                40,
+                50,
+                60,
+                70
+            ],
+            "_addsSpawnedAtOnce": 8,
+            "_floorAddsSpawnedAtOnce": 2,
+            "_addSpawnPuddle": "/Lotus/Fx/Enemies/Tau/SentientCity/TscVulchie/TscVulchieSpawnPuddleDeco",
+            "_addDropTable": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinAddSmallDropTable",
+            "_castEffect": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinExplosionBuildupDeco",
+            "_startAnim": "/Lotus/Animations/Tau/Twins/Combined/BlackRainRoarStart_anim.fbx",
+            "_loopAnim": "/Lotus/Animations/Tau/Twins/Combined/BlackRainRoarLoop_anim.fbx",
+            "_endAnim": "/Lotus/Animations/Tau/Twins/Combined/BlackRainRoarEnd_anim.fbx",
+            "_roarTime": 6,
+            "_projectileRate": 1,
+            "_explodeEffect": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinBlastExplosionFX",
+            "_explosionDamage": 25,
+            "_explosionRange": 12,
+            "_explosionDT": "DT_EXPLOSION",
+            "_explosionProcType": "PT_KNOCKED_DOWN",
+            "_explosionSound": "",
+            "_projectileType": "SentientTwinCombinedProjectileGround",
+            "_trackingProjectileType": "SentientTwinCombinedProjectileTracking",
+            "_telegraphFxType": "",
+            "_totalProjectiles": [
+                5,
+                10
+            ],
+            "_screamScreenEffect": "/Lotus/Fx/Enemies/Tau/Twins/SentientTwinCinematicScreamScreenLocal",
+            "_ATTACH_BONE": "GAME_C1_ROOT",
+            "_ATTACH_OFFSET": [
+                0,
+                3,
+                0
+            ],
+            "_trackingProjectileVelocity": 10,
+            "_trackingProjectileAcceleration": 5,
+            "_trackingProjectileLifetime": 10,
+            "_unguidedFlightTime": 0.5
+        },
+        "CooldownDuration": 20,
+        "NpcCooldownDuration": 20,
+        "EnergyRequiredToActivate": 0,
+        "IsBlockable": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXTwinsBlackRainRoarCast",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainRoarCast",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTwinsBlackRainRoarCharge",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Twins/Abilities/TscTwinsBlackRainRoarCharge",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
+    }
+}

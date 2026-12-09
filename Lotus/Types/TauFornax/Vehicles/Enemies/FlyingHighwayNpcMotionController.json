@@ -1,0 +1,34 @@
+{
+    "parent": "/Lotus/Types/TauFornax/Vehicles/Player/FlyingHighwayVehicleMotionController",
+    "data": {
+        "SteeringAcceleration": 4,
+        "SteeringSpeed": 12,
+        "HitReactSteerScale": 2.5,
+        "OnContactNotifyScript": {
+            "Script": "/Lotus/Types/Vehicles/Highway/HighwayNpc.lua",
+            "_shouldMatchSpeed": 1,
+            "_aheadOffset": 0,
+            "_speedMatchAcceleration": 8,
+            "_speedMatchMinSpeed": 30,
+            "_matchErrorAhead": 5,
+            "_matchErrorBehind": 2,
+            "_initialSpeed": 40,
+            "_scrapeFX": "/Lotus/Types/TauFornax/Vehicles/Player/ScrapeSpawner",
+            "_collisionHardSFX": "/Lotus/Sounds/Vehicles/TauHighwayVehicle/Gameplay/TauCarImpactLarge3D",
+            "_deathAttachType": "",
+            "_rewardPickup": "",
+            "_rewardPickupAmountOverride": 500
+        },
+        "SweepIgnoreTypes": [
+            "/EE/Types/Physics/FullBody",
+            "/EE/Types/Engine/Decoration",
+            "/Lotus/Types/TauFornax/Vehicles/Player/TauHighwayVehicleAvatar",
+            "HighwayGrenadeProjectile",
+            "HighwayBombDropProjectile",
+            "/Lotus/Types/TauFornax/Vehicles/Player/PlayerHighwayVehicleHitProxy",
+            "/Lotus/Types/Player/TennoAvatar",
+            "/Lotus/Types/TauFornax/Vehicles/Pickups/HighwayPickupNoPhysics"
+        ],
+        "LaneObstacleDetectionStepSize": 20
+    }
+}

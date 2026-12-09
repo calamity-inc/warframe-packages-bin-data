@@ -1,0 +1,46 @@
+{
+    "parent": "TauFornaxBaseUpgrade",
+    "data": {
+        "LocalizeTag": "/Lotus/Language/TauFornaxUpgrades/ParkourVelocityOnGrappleUpgradeName",
+        "LocalizeDescTag": "",
+        "StatusDescTag": "/Lotus/Language/TauFornaxUpgrades/ParkourVelocityOnGrappleUpgradeBuffDesc",
+        "Icon": "/Lotus/Interface/Icons/TauProgression/Junkyard/Pair3A.png",
+        "Upgrades": [
+            {
+                "UpgradeType": "AVATAR_PARKOUR_BOOST",
+                "OperationType": "STACKING_MULTIPLY",
+                "Value": 0.25,
+                "DamageType": "DT_ANY",
+                "AutoType": 0,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": [],
+                "OverrideLocalization": 1,
+                "LocTag": "/Lotus/Language/TauFornaxUpgrades/ParkourVelocityOnGrappleUpgradeDesc",
+                "LocKeyWordScript": {
+                    "Script": ""
+                },
+                "DisplayAsMultiplier": 0,
+                "DisplayAsPercent": 1,
+                "ReverseValueSymbol": 0,
+                "SmallerIsBetter": 0,
+                "RoundTo": 0.0099999998,
+                "RoundingMode": "RM_ROUND",
+                "AllowConditionalLocMerge": 0
+            }
+        ],
+        "ApplyUpgradesByDefault": 0,
+        "UpgradeChance": 1,
+        "UpgradeDuration": 20,
+        "DurationScalesWithRank": 0,
+        "ConditionalUpgrades": [
+            "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OnGrappleEndedCondition"
+        ],
+        "HudBuffIcon": "/Lotus/Interface/Icons/ModBuffIndicators/TauProgressionSystem/IncresaseParkourVelo.png"
+    }
+}

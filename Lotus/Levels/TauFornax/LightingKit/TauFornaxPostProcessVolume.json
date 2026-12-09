@@ -1,0 +1,98 @@
+{
+    "parent": "/EE/Types/Engine/PostProcessVolume",
+    "data": {
+        "Tag": "BlackRainPPvol",
+        "Enabled": 0,
+        "PostProcess": {
+            "targetExposure": 0.015,
+            "adaptationRateUp": 3,
+            "useExposureEVCurve": 1,
+            "exposureCurveAdjustClamp": [
+                -10,
+                10
+            ],
+            "exposureCurveBias": 0.31400001,
+            "toneMapType": "TM_ACES_REF",
+            "toneMapLUTBlend": 0,
+            "colorGrading": "/Lotus/Fx/ColorGradingData/BlackRainColorGrading",
+            "radialBlurScale": [
+                0.5,
+                0.5
+            ],
+            "fogColor": [
+                166,
+                198,
+                213,
+                240
+            ],
+            "distanceFogDensity": 0.12,
+            "fogTexture": "/Lotus/Objects/Natural/Skybox/FogTextures/EidolonMiddayFogTexture.png",
+            "lightMapTint": [
+                214,
+                220,
+                255,
+                255
+            ],
+            "postFXMaterial": "/Lotus/Types/ACESPost",
+            "lightning": 1,
+            "lightningFlashSpacing": [
+                1.5,
+                3
+            ],
+            "lightningBloom": [
+                1,
+                3
+            ],
+            "lightningLightMapIntensity": 200,
+            "lightningLightMapTint": [
+                255,
+                51,
+                0,
+                255
+            ],
+            "sunPosition": [
+                0.94961202,
+                0.28663701,
+                0.126794
+            ],
+            "sunColor": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "giOmphAttenuation": 0.050000001,
+            "dynamicObjectsTargetIntensity": 0.25,
+            "weatherParams": [
+                0.25,
+                0,
+                0,
+                0
+            ],
+            "cloudShadowsMovementParams": [
+                0.015,
+                0.015,
+                0.0255,
+                -0.025
+            ],
+            "cloudShadowsAttenuationsParams": [
+                0.34999999,
+                4
+            ],
+            "volumetricFog": {
+                "Enabled": 1,
+                "Extinction": 0.75,
+                "GlobalFog": {
+                    "Density": 0.02
+                },
+                "ClumpyNoise": {
+                    "ClumpAmount": 0.40000001,
+                    "ClumpStart": 0.30000001,
+                    "ClumpEnd": 0.60000002,
+                    "NoiseScale": 0.025
+                }
+            }
+        },
+        "VolumeBoundType": "PPVBT_UNBOUND"
+    }
+}

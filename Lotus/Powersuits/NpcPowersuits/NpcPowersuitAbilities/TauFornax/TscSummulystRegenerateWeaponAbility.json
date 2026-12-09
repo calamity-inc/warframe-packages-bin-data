@@ -1,0 +1,30 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "LocalizeTag": "[HC] TscSummulystRegenerateWeaponAbility",
+        "LocalizeDescTag": "[HC] Give me a description",
+        "Icon": "/Lotus/Interface/Icons/Abilities/EmberFireBall.png",
+        "Script": {
+            "Script": "TscSummulystRegenerateWeaponAbility.lua",
+            "Function": "ActivateAbility",
+            "_hookToSymbol": [
+                "LeftArm",
+                "RightArm"
+            ],
+            "_durationForWait": 1,
+            "_regenTimer": "RegenerationTimeActive",
+            "_regenerateStartAnim": "/Lotus/Animations/Sentient/Dolicholyst/ElectricalReact_anim.fbx",
+            "_regenerateLoopAnim": "/Lotus/Animations/Sentient/Trooper/TornadoLoop_anim.fbx",
+            "_regenerateEndAnim": "/Lotus/Animations/Sentient/Trooper/TornadoEnd_anim.fbx",
+            "_loopDuration": 2,
+            "_slamShockwave": "/Lotus/Types/Enemies/Sentients/Clotholyst/ClotholystSlamShockwaveEntity",
+            "_damage": 100,
+            "_radius": 20
+        },
+        "CooldownDuration": 1,
+        "EnergyRequiredToActivate": 0,
+        "ActivationXP": 0,
+        "Blocking": 0,
+        "EvaluateScript": 0
+    }
+}

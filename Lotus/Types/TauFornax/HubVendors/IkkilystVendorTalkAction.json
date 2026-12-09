@@ -1,0 +1,51 @@
+{
+    "parent": "TauFornaxTalkActionBase",
+    "data": {
+        "Tag": "IkkilystTalkAction",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Eidolon/TownNpcs/JobNpc.lua",
+            "Function": "JobNpc",
+            "_townSyndicate": "/Lotus/Syndicates/TauFornax/TauFornaxSyndicate",
+            "_townJobManifest": "/Lotus/Types/TauFornax/Jobs/TauDocksJobManifest",
+            "_jobManifestTag": "Docks",
+            "_jobChurn": 0,
+            "_nokkoSteelpathRewards": [],
+            "_goalTagsSupported": [],
+            "_unlockJobBoardNodes": [],
+            "_leaveTownLoc": "",
+            "_inTown": 1,
+            "_allowContinuousJobs": 0,
+            "_uiLoopingSound": "",
+            "_uiOpenSound": "",
+            "_uiCloseSound": "",
+            "_heistJobs": [],
+            "_ruinsBountyType": "/Lotus/Types/Gameplay/InfestedMicroplanet/Jobs/RuinsBounty",
+            "_syndicateMovieRes": "/Lotus/Interface/ThemedSyndicates.swf",
+            "_doorPortalPortForwarderTag": "",
+            "_questJob": "",
+            "_minEnemyLevel": 0,
+            "_maxEnemyLevel": 0,
+            "_sharedHub": 0,
+            "_encounterSuccess": 1
+        },
+        "ActionText": "/Lotus/Language/TauMafia/IkkilystName",
+        "CompleteScript": {
+            "_speakerName": "/Lotus/Language/TauMafia/IkkilystName",
+            "_dialogTags": [],
+            "_introTransFunction": "DocksVendorIntroTransFunction",
+            "_npcAvatarTag": "IkkilystNPC",
+            "_transmissionSet": "/Lotus/Sounds/Dialog/TauVendors/Ikkilyst/IkkilystVendorTransmissionSet"
+        },
+        "HudIndicatorOffset": [
+            -0.25,
+            2.2,
+            1
+        ],
+        "HudIndicatorRotationOffset": [
+            0,
+            0,
+            0
+        ],
+        "DialogueToPlay": "IkkilystVendor"
+    }
+}

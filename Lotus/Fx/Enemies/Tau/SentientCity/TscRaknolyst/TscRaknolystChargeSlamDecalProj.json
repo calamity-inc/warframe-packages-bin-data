@@ -1,0 +1,42 @@
+{
+    "parent": "/Lotus/Types/Game/LotusDynamicDecalProjector",
+    "data": {
+        "UseLightProbes": 1,
+        "DissolveOverride": "/Lotus/Fx/Weapons/Melee/Clean/Slams/MeleeSlamDecalDissolve_d.png",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/DecalEmissiveFade.lua",
+            "Function": "FadeEmissive",
+            "_emissiveAtten": 20,
+            "_fadeDuration": 1,
+            "_lowClamp": 0,
+            "_useAttachmentsColorSlot": 0,
+            "_energyColorA": [
+                255,
+                255,
+                255,
+                255
+            ],
+            "_energyColorB": [
+                255,
+                255,
+                255,
+                255
+            ]
+        },
+        "ReplicaRunScriptInstance": 1,
+        "LifeSpan": 6.5,
+        "FadeParameter": "",
+        "UseDissolve": 1,
+        "RequiresTarget": 0,
+        "Material": "TscRaknolystChargeSlamDecal",
+        "Width": 4,
+        "Height": 4,
+        "Length": 1.5,
+        "ScaleDeviation": [
+            0.80000001,
+            1.2
+        ],
+        "ProjectiveSplat": 0,
+        "ApplyColorCustomization": 1
+    }
+}

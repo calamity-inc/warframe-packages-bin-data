@@ -1,0 +1,62 @@
+{
+    "parent": "/Lotus/Types/Weapon/QuadRobotShockwaveEntity",
+    "data": {
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Explosions/Generic/ExplosionFXScifiLargeNoEnergyC",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "Range": [
+            0,
+            4
+        ],
+        "RayCheckExpand": 0,
+        "CameraShake": {
+            "origin": [
+                0,
+                1,
+                0
+            ],
+            "radius": 25,
+            "strength": 1
+        },
+        "Spherical": 1,
+        "ShockwaveDecoType": "/Lotus/Fx/Enemies/Tau/SentientCity/MercyKillShockwaveDeco",
+        "ScaleSoundWithShockwave": 1,
+        "AttackData": {
+            "Amount": 100,
+            "ProcChance": 0,
+            "ForcedProcs": []
+        },
+        "Impulse": 500,
+        "UpwardVelocity": [
+            0,
+            0,
+            0
+        ],
+        "MaxPushVelocity": 0,
+        "AttackTime": 0.5,
+        "HitAirTargets": 1,
+        "DamageProximity": 0.5,
+        "ShockWaveCenterHeight": 2
+    }
+}

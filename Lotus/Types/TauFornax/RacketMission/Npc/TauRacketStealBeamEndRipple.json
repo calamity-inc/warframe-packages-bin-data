@@ -1,0 +1,82 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "DistortionEffect": 1,
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "Life": [
+            0.30000001,
+            0.40000001
+        ],
+        "Size": [
+            3,
+            3
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 2.45625
+                },
+                {
+                    "Time": 1,
+                    "Value": 3
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "InitialCount": [
+            1,
+            1
+        ],
+        "SpewCount": [
+            12,
+            12
+        ],
+        "Material": "/Lotus/Fx/Common/DistortionRippleMat",
+        "ColorMin": [
+            255,
+            255,
+            255,
+            50
+        ],
+        "ColorMax": [
+            255,
+            255,
+            255,
+            70
+        ],
+        "ColorKeys": [
+            [
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                10
+            ],
+            [
+                0,
+                0,
+                0,
+                0
+            ]
+        ],
+        "Spin": [
+            -0.029999999,
+            0.029999999
+        ],
+        "FadeInOut": [
+            0.2,
+            0.5
+        ]
+    }
+}

@@ -1,0 +1,104 @@
+{
+    "parent": "/Lotus/Types/Game/LotusParticleSys",
+    "data": {
+        "UseLightProbes": 1,
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 2
+            }
+        ],
+        "CompositedEffect": 1,
+        "DetailLevel": "PQ_MEDIUM",
+        "HasLifeSpan": 0,
+        "AutoKill": 1,
+        "LifeSpan": 0,
+        "FadeOutTime": 1,
+        "Life": [
+            2,
+            6
+        ],
+        "Size": [
+            1,
+            2
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.25
+                },
+                {
+                    "Time": 0.5,
+                    "Value": 0.89999998
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "SpewCount": [
+            4,
+            7
+        ],
+        "Material": "Stage12VoidMistMat",
+        "RandomStartFrame": 1,
+        "ColorMin": [
+            4,
+            35,
+            0,
+            255
+        ],
+        "ColorMax": [
+            0,
+            237,
+            255,
+            255
+        ],
+        "RandOrientation": 1,
+        "Spin": [
+            -0.050000001,
+            0.050000001
+        ],
+        "SpinByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 1
+                },
+                {
+                    "Time": 0.2,
+                    "Value": 0.1
+                },
+                {
+                    "Time": 1,
+                    "Value": 0
+                }
+            ]
+        },
+        "OrbitOffset": 0,
+        "FadeInOut": [
+            0.2,
+            0.5
+        ],
+        "EyeFadeDist": 0.2,
+        "Nozzle": "SPHERE",
+        "NozzleDev": 0.2,
+        "NozzleBox": [
+            25,
+            25,
+            2
+        ],
+        "NozzleSize": 0.2,
+        "Drag": 0.40000001,
+        "Mass": [
+            -0.0099999998,
+            -0.001
+        ],
+        "WindDragIncrease": 0
+    }
+}

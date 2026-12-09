@@ -17,16 +17,10 @@
         "AttackData": {
             "Amount": 0,
             "ForcedProcs": [
-                "PT_STAGGERED"
+                "PT_KNOCKED_DOWN"
             ]
         },
-        "AdditionalProcs": [
-            {
-                "key": "PT_BIG_STAGGER",
-                "value": 0.2
-            }
-        ],
-        "DamageTick": 0.1,
+        "DamageTick": 2,
         "Impulse": 1000,
         "RadialDamageOnEnable": 0,
         "DischargeOnDamageType": "/EE/Types/Engine/BaseAvatar",
@@ -48,7 +42,15 @@
             "_wallFxType": "",
             "_horseDissipateSound": "",
             "_damageTrigger": "",
-            "_horseDummyType": ""
+            "_horseDamageTrigger": "",
+            "_horseDummyType": "",
+            "_augmentOneHorseAgent": "",
+            "_augmentOneHorseAvatar": "",
+            "_augmentOneHorseMountAnim": "",
+            "_augmentOneHorseSpawnFx": "",
+            "_augmentOneHorseCastSound": "",
+            "_augmentOneHorseMountSound": "",
+            "_augmentOneBuffIcon": "DagathHorseAugmentCard"
         }
     }
 }

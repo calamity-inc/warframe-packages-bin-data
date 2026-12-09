@@ -1,0 +1,163 @@
+{
+    "parent": "/EE/Types/Npc/NpcAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "TscSecurityCameraNarrowAvatar",
+            "EXIMUS": "TscSecurityCameraNarrowAvatar"
+        },
+        "MaxLevel": 30,
+        "NewAdditionalInventory": [
+            {
+                "item": "/Lotus/Weapons/Tenno/Rifle/DroneRifle",
+                "forceEquip": 0,
+                "hand": "MAIN_HAND"
+            }
+        ],
+        "IgnoredByAiDirector": 1,
+        "ShouldSave": 0,
+        "BehaviorDatabase": [
+            "/Lotus/Types/Behaviors/LotusSecurityCameraBehavior"
+        ],
+        "LotusSecurityCameraBehavior": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "DefaultReevaluationDelay": 0,
+            "ScanArcMaxAngle": 45,
+            "UseSmallestAngleTrackingTarget": 0,
+            "Allow360Scan": 0,
+            "UseSimPosition": 0,
+            "ScanSpeed": 15,
+            "AlertScanSpeed": 180,
+            "MaxAngleWaitDuration": 1,
+            "LostTargetTimeout": 2,
+            "ShouldFixOnTarget": 0,
+            "StopTurningOnPaused": 0,
+            "OnAlertedScript": {
+                "Script": "/Lotus/Scripts/NPC/SecurityCamera.lua",
+                "Function": "OnAlerted",
+                "_laserHintType": "/Lotus/Types/Ship/LaserDoorHint",
+                "_turretAvatarType": "/Lotus/Types/Enemies/Corpus/Turrets/TurretAvatars/AutoTurretAvatar",
+                "_coneType": "",
+                "_GreenFlareType": "/Lotus/Fx/Enemies/Corpus/TurretFlareRed",
+                "_RedFlareType": "/Lotus/Fx/Enemies/Corpus/TurretFlareRed",
+                "_alertedSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxSpyCameraAlarm",
+                "_unalertedSound": "",
+                "_laserScanType": "/Lotus/Types/EnvDangers/SecurityCamDetectionBeamFortress",
+                "_damageTrigger": "",
+                "_laserDeco": "",
+                "_laserSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxSpyDetectionLaserLoop",
+                "_grineerBeamLargeType": "/Lotus/Types/EnvDangers/FornaxSpyLaserBeam",
+                "_softDetectOn": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxSpyCameraDetectStart",
+                "_softDetectOff": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxSpyCameraDetectStop",
+                "_deathSmoke": "",
+                "_deathBeamSparks": "/Lotus/Fx/Enemies/Turrets/TurretOnDeathBeamSparks",
+                "_deathMesh": "/Lotus/Objects/Grineer/GrineerFortress/GfsLaserScannerBottom_skel.fbx",
+                "_deathElectric": "",
+                "_useSecurityArrayActivation": 1,
+                "_softDetectTime": 0.5,
+                "_overrideArcAngle": -1,
+                "_overrideSpeed": -1,
+                "_invertStartDir": 0,
+                "_scaleMultiplier": 1,
+                "_raycastDepth": 50,
+                "_raycastFrequency": 1,
+                "_coneChildType": "",
+                "_diffLengthMax": 1,
+                "_maxLength": 25
+            },
+            "OnUnAlertedScript": {
+                "Script": "/Lotus/Scripts/NPC/SecurityCamera.lua",
+                "Function": "OnUnAlerted",
+                "_laserHintType": "/Lotus/Types/Ship/LaserDoorHint",
+                "_turretAvatarType": "/Lotus/Types/Enemies/Corpus/Turrets/TurretAvatars/AutoTurretAvatar",
+                "_coneType": "/Lotus/Types/Gameplay/Grineer/FortressDetectionBeamSheetDeco",
+                "_GreenFlareType": "/Lotus/Fx/Enemies/Corpus/TurretFlareRed",
+                "_RedFlareType": "/Lotus/Fx/Enemies/Corpus/TurretFlareRed",
+                "_alertedSound": "",
+                "_unalertedSound": "/Lotus/Sounds/Gameplay/TauSentientCity/TauFornaxModes/TauFornaxSpyCameraUnAlerted",
+                "_laserScanType": "/Lotus/Types/EnvDangers/SecurityCamDetectionBeamFortress",
+                "_damageTrigger": "",
+                "_laserDeco": "",
+                "_laserSound": "",
+                "_grineerBeamLargeType": "/Lotus/Fx/Levels/Grineer/Fortress/SecurityCamDetectionBeamFortressLarge",
+                "_softDetectOn": "",
+                "_softDetectOff": "",
+                "_deathSmoke": "",
+                "_deathBeamSparks": "/Lotus/Fx/Enemies/Turrets/TurretOnDeathBeamSparks",
+                "_deathMesh": "/Lotus/Objects/Grineer/GrineerFortress/GfsLaserScannerBottom_skel.fbx",
+                "_deathElectric": "",
+                "_useSecurityArrayActivation": 1,
+                "_softDetectTime": 0.5,
+                "_overrideArcAngle": -1,
+                "_overrideSpeed": -1,
+                "_invertStartDir": 0,
+                "_scaleMultiplier": 1,
+                "_raycastDepth": 50,
+                "_raycastFrequency": 1,
+                "_coneChildType": "",
+                "_diffLengthMax": 1,
+                "_maxLength": 25
+            },
+            "OnPauseChangeScript": {
+                "Script": "/Lotus/Scripts/NPC/SecurityCamera.lua",
+                "Function": "OnPaused",
+                "_laserHintType": "",
+                "_turretAvatarType": "",
+                "_coneType": "/Lotus/Types/Gameplay/Grineer/FortressDetectionBeamSheetDeco",
+                "_GreenFlareType": "/Lotus/Fx/Enemies/Corpus/TurretFlareRed",
+                "_RedFlareType": "",
+                "_alertedSound": "",
+                "_unalertedSound": "",
+                "_laserScanType": "/Lotus/Types/EnvDangers/SecurityCamDetectionBeamFortress",
+                "_damageTrigger": "",
+                "_laserDeco": "",
+                "_laserSound": "",
+                "_grineerBeamLargeType": "/Lotus/Fx/Levels/Grineer/Fortress/SecurityCamDetectionBeamFortressLarge",
+                "_softDetectOn": "",
+                "_softDetectOff": "",
+                "_deathSmoke": "",
+                "_deathBeamSparks": "/Lotus/Fx/Enemies/Turrets/TurretOnDeathBeamSparks",
+                "_deathMesh": "/Lotus/Characters/Guild/Turret/SecurityCameraDestroyed_skel.fbx",
+                "_deathElectric": "",
+                "_useSecurityArrayActivation": 0,
+                "_softDetectTime": 0.5,
+                "_overrideArcAngle": -1,
+                "_overrideSpeed": -1,
+                "_invertStartDir": 0,
+                "_scaleMultiplier": 1,
+                "_raycastDepth": 50,
+                "_raycastFrequency": 1,
+                "_coneChildType": "",
+                "_diffLengthMax": 1,
+                "_maxLength": 25
+            }
+        },
+        "LocomotionController:PathFinder": [],
+        "LocomotionController:MoveModifierCollection": [],
+        "LocomotionController:PathingPreferences": {
+            "maxHeight": 3
+        },
+        "ShootingController:Type": "/Lotus/Types/Npc/LotusShootingController",
+        "ShootingController:DefaultFiringPrefs": {
+            "minimumAimMask": 0
+        },
+        "ViewIdleFov": 20,
+        "IdleVerticalFov": 15,
+        "ViewIdleDistance": 35,
+        "ViewFov": 20,
+        "VerticalFov": 20,
+        "DarkVisionSensitivity": [
+            1,
+            1
+        ],
+        "ReactionControllerType": "",
+        "PerceiverType": "/Lotus/Types/Enemies/Corpus/Turrets/SecurityCameraPerceiver",
+        "NpcTargeterType": "/Lotus/Types/Enemies/Corpus/Turrets/CameraTargetEvaluator",
+        "TargetEvaluatorType": "/Lotus/Types/Enemies/RangedTargetEvaluator"
+    }
+}

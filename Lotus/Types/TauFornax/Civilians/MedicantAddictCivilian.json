@@ -1,0 +1,188 @@
+{
+    "parent": "TauCivilian",
+    "data": {
+        "Mesh": "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/Medicant/Medicant_skel.fbx",
+        "MeshScale": 1.1,
+        "OverrideMaterial": [
+            "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/Medicant/Textures/MedicanAddicttMat"
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_HEAD1",
+                "Type": "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/Medicant/Cloth/MedicantHatFxSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_L1_ARM1",
+                "Type": "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/Medicant/Cloth/MedicantLArm1FxSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_L1_ARM2",
+                "Type": "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/Medicant/Cloth/MedicantLArm2FxSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_SPINE3",
+                "Type": "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/Medicant/Cloth/MedicantBackFxSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_R1_ARM1",
+                "Type": "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/Medicant/Cloth/MedicantRArm1FxSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_R1_ARM2",
+                "Type": "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/Medicant/Cloth/MedicantRArm2FxSkelClothEx",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Sentient/Tau/Addicts/Crowd/Medicant/MedicantTorsoFxDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "Tag": "TauAddict",
+        "SoundEvents": [
+            {
+                "EventName": "SFXTscBloomHeadJunkieCowerA",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityBloomHeadJunkieCower",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            },
+            {
+                "EventName": "SFXTscBloomHeadAddictMovement",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Misc/TauSentientCityBloomHeadMovement",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "InactiveAnims": [
+            "/Lotus/Animations/Tau/Addicts/MedicantIdle01_anim.fbx"
+        ]
+    }
+}

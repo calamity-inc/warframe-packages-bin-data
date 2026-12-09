@@ -1,0 +1,37 @@
+{
+    "parent": "/Lotus/Fx/Common/VolumetricLightDeco",
+    "data": {
+        "Mesh": "THMThumperKneeDamageMesh.fbx",
+        "MeshScale": 1.001,
+        "OverrideMaterial": [
+            "THMAssassinationKneeDamage"
+        ],
+        "CullDistance": 30,
+        "MaterialParams": [],
+        "IgnoreParentRotation": 0,
+        "IgnoreParentScale": 0,
+        "TestRotate": 0,
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 0.5,
+                "Multiplier": 3,
+                "FadeRange": [
+                    0.38255,
+                    0.38255
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0.1,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 1
+            }
+        ]
+    }
+}

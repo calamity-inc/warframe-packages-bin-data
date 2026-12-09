@@ -1,0 +1,37 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuitAbility",
+    "data": {
+        "LocalizeTag": "[HC] TSCAlkonostCheapShot",
+        "LocalizeDescTag": "[HC] Give me a description",
+        "UniquePowerIdentifier": "ALKONOST_SHOT",
+        "Script": {
+            "Script": "TscAlkonostRainCheapShotAbility.lua",
+            "Function": "ActivateAbility",
+            "_maxTargetDistance": 31,
+            "_clearProjectilesToShoot": 1,
+            "_clearDelayBetweenShots": 0.1,
+            "_clearProjectileRes": "/Lotus/Weapons/TauFornax/Sentients/TscAlkonostWeaponProjectile",
+            "_clearAtkAnim": "/Lotus/Animations/Amalgam/Override/Firing_anim.fbx",
+            "_rainProjectilesToShoot": 3,
+            "_rainDelayBetweenShots": 1,
+            "_rainProjectileRes": "/Lotus/Weapons/TauFornax/Sentients/TscAlkonostWeaponProjectile",
+            "_rainAtkAnim": "/Lotus/Animations/Amalgam/Override/QuickFiring_anim.fbx",
+            "_projectileFireSound": "/Lotus/Sounds/Enemies/TauCitySentients/Alkonost/Abilities/TscAlkonostProjectileFire"
+        },
+        "CooldownDuration": 3,
+        "EnergyRequiredToActivate": 0,
+        "ActivationXP": 0,
+        "TurnToTarget": 1,
+        "EvaluateScript": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXAmalgamOverrideAttackDash",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Alkonost/Abilities/TscAlkonostProjectileCast",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
+    }
+}

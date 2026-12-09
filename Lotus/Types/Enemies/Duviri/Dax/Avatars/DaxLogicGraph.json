@@ -417,7 +417,7 @@
                         "_maxChargeDist": 22,
                         "_threshold": 0.30000001,
                         "_useBark": 0,
-                        "_bark": "VoiceBox_ATTACK",
+                        "_bark": "VoiceBoxPhrase_ATTACK",
                         "_barkFilter": "",
                         "_doAffineNavCheck": 0,
                         "_stopChargeAfterPassingTarget": 0,
@@ -1847,6 +1847,7 @@
                     "DefaultReevaluationDelay": 0,
                     "TimeSinceLastSeen": 5,
                     "MaxDistToTarget": 25,
+                    "SpeedMultiplier": 1,
                     "ConsiderOrderType": 1,
                     "Order": "StormTarget",
                     "FailsOnTargetAcquired": 1,
@@ -1866,7 +1867,9 @@
                     "AllowTeleportToCatchUp": 1,
                     "TeleportToDestination": 0,
                     "AllowPartialPath": 1,
-                    "RestrictToDV": 1
+                    "RestrictToDV": 1,
+                    "RequireTargetLOS": 1,
+                    "TargetSightTimeout": 20
                 },
                 "links": [
                     {
@@ -1897,6 +1900,7 @@
                         0,
                         0
                     ],
+                    "UseAttackStickyRange": 0,
                     "AttackStickyRange": [
                         0,
                         4
@@ -2178,6 +2182,7 @@
                         1,
                         5
                     ],
+                    "UseAttackStickyRange": 0,
                     "AttackStickyRange": [
                         0,
                         5
@@ -2225,6 +2230,7 @@
                         1,
                         4
                     ],
+                    "UseAttackStickyRange": 0,
                     "AttackStickyRange": [
                         0,
                         5

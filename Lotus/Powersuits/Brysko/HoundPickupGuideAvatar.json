@@ -1,0 +1,64 @@
+{
+    "parent": "/Lotus/Types/Game/LotusNpcAvatar",
+    "data": {
+        "Mesh": "/Lotus/Characters/Orokin/Drone/OrokinDrone_skel.fbx",
+        "MeshScale": 0.050000001,
+        "OverrideMaterial": [
+            "/EE/Materials/Hidden"
+        ],
+        "RootMotionChannel": "GAME_C1_ROOT",
+        "PhysicsBehavior": "/Lotus/Types/Gameplay/1999Wf/Capture/InfestedCaptureGuideHover",
+        "PhysicsOverrideScale": 1,
+        "UseCollisionShapesForRaycast": 1,
+        "Tag": "HoundGuideAgent",
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Effects/SplineEffects.lua",
+            "Function": "GenerateSplineOnMovingEntity",
+            "_splineType": "",
+            "_newPointDelay": 0.25,
+            "_minDistance": 1,
+            "_maxPoints": 80
+        },
+        "ReplicaRunScriptInstance": 1,
+        "EyeOffset": [
+            0,
+            0.5,
+            0
+        ],
+        "InputFilter": "/EE/Types/Input/HaydenInputFilter",
+        "Faction": "TENNO",
+        "MaxHealth": 250,
+        "ForceNotTargetable": 1,
+        "SuicideImmune": 1,
+        "AnimControllerType": "/Lotus/Types/Enemies/Corpus/Drones/DroneAvatars/DroneAttackAnimTreeController",
+        "CameraControllerType": "/EE/Types/DefaultAvatar/DefaultCamera",
+        "DamageControllerType": "/Lotus/Types/Gameplay/BardQuest/ScavengerHuntDamageController",
+        "InventoryControllerType": "/Lotus/Types/Enemies/Corpus/Drones/DroneAvatars/DroneInventoryController",
+        "MotionControllerType": "/Lotus/Types/Gameplay/Duviri/LotusHand/LotusHandMotionController",
+        "RaycastProxy": {
+            "LocalPosition": [
+                0,
+                0.75,
+                0
+            ],
+            "LocalRotation": [
+                0,
+                0,
+                0.70710677,
+                0.70710677
+            ],
+            "Type": ""
+        },
+        "KillXPReward": 0,
+        "AiDirEncounterScore": 150,
+        "AppliesToKillStats": 0,
+        "ShowMiniMapMarker": 0,
+        "ShowLevelInHud": 0,
+        "ShowHealthInHud": 0,
+        "CodexSecret": 1,
+        "ExcludedFromCodex": 1,
+        "ExcludedFromSimulacrum": 1,
+        "AbilityResistanceData": "/Lotus/Types/Game/LotusAbilityResistanceDatas/AbilityResistanceDataImmuneAll",
+        "FactionResistanceKeyword": "RK_CORPUS_FACTION"
+    }
+}

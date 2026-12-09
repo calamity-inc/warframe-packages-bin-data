@@ -1,0 +1,45 @@
+{
+    "parent": "/Lotus/Powersuits/PowersuitAbilities/PlayerPowerSuitAbility",
+    "data": {
+        "LocalizeTag": "[HC] HMThumperBossBouncingBombsAbility",
+        "LocalizeDescTag": "[HC] Give me a description",
+        "StatusDescTag": "/Lotus/Language/Suits/NokkoLaunchAbilityDesc",
+        "Icon": "/Lotus/Interface/Icons/Abilities/NokkoLaunch.png",
+        "UniquePowerIdentifier": "NOKKO_TOXIC_SHROOM",
+        "AdditionalPowerIdentifiers": [
+            "EFFECT_DAMAGE"
+        ],
+        "Script": {
+            "Script": "ThumperBossBouncingBombs.lua",
+            "Function": "ActivateAbility",
+            "_activateAnim": "/Lotus/Animations/Grineer/Thumper/JumpShort_anim.fbx",
+            "_damageHitEffect": "/EE/Types/FX/Cars/ExplosionSparks",
+            "_explosionEffect": "/Lotus/Fx/Explosions/DefaultExplosion",
+            "_projectileType": "HMThumperBossBouncingProjectile",
+            "_bounceSound": "",
+            "_baseRange": 5,
+            "_baseDamage": 175,
+            "_minThrowingSpeed": 5,
+            "_maxThrowingSpeed": 20,
+            "_MAX_PROJECTILES": 16,
+            "_MAX_BOUNCES": 3,
+            "_DAMAGE_ONLY_ON_FINAL_BOUNCE": 0,
+            "_BOUNCE_DAMAGE_MULT": 1.5,
+            "_BOUNCE_CRIT_MULT": 0.25,
+            "_BOUNCE_INITIAL_VELOCITY_MULT": 0.5,
+            "_CRIT_MULT": 2,
+            "_BASE_CRIT_CHANCE": 0.75,
+            "_THROW_TARGETING_RANGE": 60,
+            "_AIM_AT_TARGET": 0,
+            "_TARGET_BOUNCE_VELOCITY_MULTI": 1,
+            "_MaxRange": 60,
+            "_sLaunchBone": "GAME_C1_HATCH_FX",
+            "_isMountedUnit": 0
+        },
+        "NpcCooldownDuration": 6,
+        "EnergyRequiredToActivate": 0,
+        "AllowOnZipLines": 1,
+        "CastSound": "/Lotus/Sounds/Enemies/TauPeritaMoon/TauPeritaThumperBoss/Abilities/TauPeritaThumperMineBounceCast",
+        "VideoTexture": "/Lotus/Interface/AbilityVideos/NokkoPower4_s.bk2"
+    }
+}

@@ -1,0 +1,160 @@
+{
+    "parent": "/Lotus/Types/Game/LotusWarframeCustomization",
+    "data": {
+        "MarketMode": "MM_VISIBLE",
+        "PremiumPrice": 165,
+        "AdditionalItems": [
+            "KoumeiDeluxeHelmet",
+            "KoumeiDeluxeAux"
+        ],
+        "LocalizeTag": "/Lotus/Language/Deluxe/KoumeiDeluxeSkinName",
+        "LocalizeDescTag": "/Lotus/Language/Deluxe/KoumeiDeluxeSkinDesc",
+        "Icon": "/Lotus/Interface/Icons/StoreIcons/Cosmetics/WarframeSkins/KoumeiDeluxeSkin.png",
+        "ExcludeFromCodex": 0,
+        "OverrideDateAddedToManifest": 1796821200,
+        "AvailableOnPvp": 1,
+        "Weapon": "/Lotus/Powersuits/Koumei/KoumeiBaseSuit",
+        "THIRD_PERSON_Attachment": {
+            "UpgradeAutoChildren": [
+                {
+                    "LocalPosition": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "LocalRotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "BoneName": "GAME_C1_SPINE5",
+                    "Type": "/Lotus/Characters/Tenno/Koumei/KoumeiDeluxe/Cloth/KoumeiDeluxeExrtraCollarSkelClothEx",
+                    "Chance": 255,
+                    "RelativeToBounds": 0,
+                    "Attach": 1,
+                    "DestroyWithOwner": 1,
+                    "DestroyParentOnDeath": 0,
+                    "FadeOutOnDestruction": 0,
+                    "Scale": 1
+                }
+            ]
+        },
+        "UpgradeSkinOverride": "KoumeiDeluxeWeaponSkin",
+        "CompatibleSlots": [
+            "BodySkin"
+        ],
+        "ApplyEnergyColor": 1,
+        "OverrideAttachedFx": 1,
+        "AttachedFxOverrides": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Characters/Tenno/Koumei/KoumeiDeluxe/KoumeiDeluxeBodyExtDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "DefaultEnergyColor": [
+            64,
+            200,
+            223,
+            255
+        ],
+        "DefaultEnergyColor1": [
+            0,
+            0,
+            0,
+            255
+        ],
+        "DefaultCustomizationOverrides": {
+            "CustomEmblem": {
+                "MAIN_HAND": [
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            0.12,
+                            0,
+                            -0.0049999999
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0,
+                            -0.087155998,
+                            0,
+                            0.99619502
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 0,
+                        "Scale": 1
+                    }
+                ]
+            },
+            "EventEmblem": {
+                "OFF_HAND": [
+                    {
+                        "BoneOverride": "",
+                        "PosOffset": [
+                            -0.12,
+                            0,
+                            0.0049999999
+                        ],
+                        "PosOffsetSecondary": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "RotOffset": [
+                            0,
+                            -0.087155998,
+                            0,
+                            0.99619502
+                        ],
+                        "RotOffsetSecondary": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "UseSecondaryOffset": 0,
+                        "Scale": 1
+                    }
+                ]
+            },
+            "Face": {
+                "ItemType": "KoumeiDeluxeAux"
+            }
+        },
+        "SimCollisionOverride": "/Lotus/Characters/Tenno/Koumei/Cloth/KoumeiBodySimCollision",
+        "ResourceOverrides": [
+            {
+                "Tag": "blockStackDeco",
+                "Resource": "/Lotus/Fx/PowersuitAbilities/Koumei/KoumeiDeluxeBlockDeco"
+            }
+        ]
+    }
+}

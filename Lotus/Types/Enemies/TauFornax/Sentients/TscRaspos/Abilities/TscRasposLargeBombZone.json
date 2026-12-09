@@ -1,0 +1,60 @@
+{
+    "parent": "/EE/Types/Game/DamageTrigger",
+    "data": {
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Fx/Enemies/Tau/RasposBoss/RasposTimebombZoneDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/KinematicTrigger",
+        "Tag": "ExpandingBomb",
+        "ScriptInstance": {
+            "Script": "TscRasposDamageZones.lua",
+            "Function": "ExpandingBomb",
+            "_damageZoneTickRate": 0.5,
+            "_damageZoneLifeSpan": 20,
+            "_damageZoneTickDamage": 20,
+            "_impactVFX": "",
+            "_areaLingerVFX": "",
+            "_detonateVFX": "",
+            "_detonateDamage": 100,
+            "_bombRadius": 30,
+            "_bombExpandDuration": 8,
+            "_bombLinger": 5
+        },
+        "ReplicaRunScriptInstance": 1,
+        "Shape": "VES_SPHERE",
+        "IgnoredTypes": [
+            "/Lotus/Types/Enemies/TauFornax/Sentients/TscRaspos/Car/TscRasposLimoAvatar",
+            "/Lotus/Types/Enemies/TauFornax/Sentients/TscRaspos/Car/TscRasposCarTurretAvatar",
+            "/Lotus/Types/Enemies/TauFornax/Sentients/TscRaspos/TscRasposAvatar"
+        ],
+        "AttackData": {
+            "Type": "DT_ELECTRICITY",
+            "Amount": 20,
+            "ProcChance": 0
+        },
+        "DamageOnEnter": 1,
+        "DamageOnExit": 1,
+        "DamageOverTimeInterval": 0.5
+    }
+}

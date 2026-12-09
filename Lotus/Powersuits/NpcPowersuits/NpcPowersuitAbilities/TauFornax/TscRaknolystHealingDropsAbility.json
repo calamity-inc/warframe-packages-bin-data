@@ -1,0 +1,33 @@
+{
+    "parent": "/Lotus/Powersuits/NpcPowersuits/NpcPowersuitAbilities/NpcAbility",
+    "data": {
+        "Script": {
+            "Script": "TscRaknolystHealingDrops.lua",
+            "Function": "ActivateAbility",
+            "_healingRange": 40,
+            "_anticipationVfx": "/Lotus/Fx/Enemies/Tau/SentientCity/TscRaknolyst/TscRaknolystHealAnticipationFX",
+            "_anticipationBone": "GAME_C1_TOP_ORI",
+            "_anticipationOffset": [
+                0,
+                1,
+                0
+            ],
+            "_castFx": "",
+            "_castAnim": "/Lotus/Animations/Tau/RainCollector/Heal_anim.fbx",
+            "_chargeSound": "/Lotus/Sounds/Enemies/TauCitySentients/Raknolyst/Abilities/TscRaknolystHealCharge",
+            "_castSound": "/Lotus/Sounds/Enemies/TauCitySentients/Raknolyst/Abilities/TscRaknolystHealCast",
+            "_projectileHealSound": "/Lotus/Sounds/Enemies/TauCitySentients/Raknolyst/Abilities/TscRaknolystHealProjConnect",
+            "_projectileMissSound": "/Lotus/Sounds/Enemies/TauCitySentients/Raknolyst/Abilities/TscRaknolystHealProjMiss",
+            "_healingProjectile": "/Lotus/Types/Enemies/TauFornax/Sentients/TscRaknolyst/RaknolystAccessories/TscRaknolystHealingProjectile",
+            "_numProjectiles": 25,
+            "_vipAvatarList": [],
+            "_vipHealingPct": 0.050000001,
+            "_healingPct": 5,
+            "_healProjectorVFX": "",
+            "_ignoredAvatarTypes": []
+        },
+        "CooldownDuration": 6,
+        "ActivationXP": 0,
+        "EvaluateScript": 0
+    }
+}

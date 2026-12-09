@@ -1,0 +1,155 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "BakeShadowsOnLightMaps": 0,
+        "Mesh": "/EE/Interface/Widgets/TestSphere.x",
+        "MeshScale": 1.5,
+        "OverrideMaterial": [
+            "/EE/Materials/Hidden"
+        ],
+        "UseParentDissolve": 0,
+        "UseParentVisibility": 0,
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "RacketDepositRainShieldSwirlsDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0.70710677,
+                    0,
+                    0,
+                    0.70710677
+                ],
+                "BoneName": "",
+                "Type": "RacketDepositRainShieldSparks",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "RacketDepositRainShieldLight",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "RacketDepositRainShieldLightDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "RacketDepositRainShieldShellDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 1
+            }
+        ],
+        "PhysicsBehavior": "",
+        "IgnoreParentScale": 1,
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/Modes/TauRacketDepositAvatar.lua",
+            "Function": "RainShieldEntity",
+            "_maxDepositTime": [
+                3,
+                4,
+                5,
+                6
+            ],
+            "_depositRadius": 5,
+            "_progressMarkerBoneName": "GAME_C1_SPINE1",
+            "_progressMarkerTypes": [],
+            "_depositBeam": "",
+            "_depositAnimStart": "",
+            "_depositAnimLoop": "",
+            "_moveOnSound": "",
+            "_kinHelpCompleteNotPosSound": "",
+            "_kinHelpCompletePosSound": "",
+            "_fleeAnimLoop": "",
+            "_spawnOutAnim": "",
+            "_spawnOutEffectStart": "",
+            "_spawnOutEffectEnd": "",
+            "_rainShieldType": ""
+        },
+        "ReplicaRunScriptInstance": 1,
+        "ReplicationOverride": "RO_NEVER",
+        "AcceptedDamageTypes": [],
+        "RemoveOnDestroy": 1
+    }
+}

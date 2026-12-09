@@ -1,0 +1,32 @@
+{
+    "parent": "/EE/Types/Engine/Decoration",
+    "data": {
+        "Mesh": "TauVendorEyeL_skel.fbx",
+        "IgnoreParentScale": 1,
+        "ScriptInstance": {
+            "Script": "/Lotus/Scripts/SpookyEyeball.lua",
+            "Function": "DirectorEyeball",
+            "_maxDistance": 10,
+            "_softMaxHeading": 45,
+            "_hardMaxHeading": 60,
+            "_softMaxPitch": 30,
+            "_smoothTime": 0.1,
+            "_restingSmoothTime": 0.30000001,
+            "_restingPupilDilation": 0.5,
+            "_restingPitch": 0,
+            "_trackingPupilDilation": 0,
+            "_eyeBone": "GAME_L1_EYE1"
+        },
+        "SoundEvents": [
+            {
+                "EventName": "TauVendorEyeBlink",
+                "Sound": "/Lotus/Sounds/Ambience/TauSentientCity/Vendors/TauSentientCityVyathanAnimBlink",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ],
+        "AmbientAnimation": "/Lotus/Animations/Poses/Tenno/MummyIdle_anim.fbx"
+    }
+}

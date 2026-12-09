@@ -1,0 +1,25 @@
+{
+    "parent": "/Lotus/Types/Friendly/Pets/CatbrowPetAgent",
+    "data": {
+        "AvatarTypes": {
+            "STANDARD": "BryskoHoundAvatar"
+        },
+        "MaxLevel": 1,
+        "NewAdditionalInventory": [
+            {
+                "item": "BryskoHoundSuit",
+                "forceEquip": 1,
+                "hand": "MAIN_HAND"
+            },
+            {
+                "item": "BryskoHoundWeapon",
+                "forceEquip": 1,
+                "hand": "MAIN_HAND"
+            }
+        ],
+        "LogicGraphAction": {
+            "GraphRes": "BryskoHoundLogicGraph"
+        },
+        "CustomTravelBehavior": "/Lotus/Types/Friendly/Pets/KubrowPetBehaviors/KhoraKavatTravelBehavior"
+    }
+}

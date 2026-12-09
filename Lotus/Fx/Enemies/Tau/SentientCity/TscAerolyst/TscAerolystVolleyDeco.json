@@ -1,0 +1,92 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/Common/VolumetricLightMesh.fbx",
+        "MeshScale": 0.2,
+        "OverrideMaterial": [
+            "TscAerolystFeatherHitAuraMat"
+        ],
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 20
+            }
+        ],
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientSparkFlare",
+                "Type": "TscAerolystVolleyFlare",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 4
+            },
+            {
+                "LocalPosition": [
+                    0,
+                    0,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "TscAerolystVolleyGlow",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 1,
+                "Scale": 2.5
+            }
+        ],
+        "ReplicationOverride": "RO_DEFAULT",
+        "TestRotate": 1,
+        "TestRotateMode": "TRM_AUTONOMOUS",
+        "TestRotateSpeed": [
+            -200,
+            200,
+            200
+        ],
+        "ReplicaPositionNoise": [
+            10,
+            1,
+            0,
+            0.1
+        ],
+        "ReplicaRotationNoise": [
+            0,
+            5,
+            10,
+            0.1
+        ],
+        "DetailLevel": "PQ_MEDIUM",
+        "Orbit": 1,
+        "OrbitOffset": [
+            0,
+            0,
+            0.050000001
+        ],
+        "ApplyColorCustomization": 1
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "parent": "/Lotus/Types/Game/PowerSuit",
+    "data": {
+        "LocalizeTag": "[HC] TscClotholystPowerSuit",
+        "LevelUpgrades": [
+            {
+                "UpgradeType": "AVATAR_MOVEMENT_SPEED",
+                "OperationType": "SET",
+                "Value": 4,
+                "DamageType": "DT_ANY",
+                "AutoType": 1,
+                "ValidType": "",
+                "CheckTypeOnInstall": 0,
+                "SymbolFilter": "",
+                "UpgradeObject": "",
+                "ValidPostures": [],
+                "ValidModifiers": [],
+                "InvalidModifiers": [],
+                "ValidProcTypes": []
+            }
+        ],
+        "DefaultEnergyColor": [
+            70,
+            155,
+            224,
+            255
+        ],
+        "AbilityTypes": [
+            "TscClotholystSpinRainAbility",
+            "TscClotholystSpinAbility"
+        ],
+        "ArmourRatingOverride": 0,
+        "AttachedFX": [
+            {
+                "LocalPosition": [
+                    0,
+                    0.2,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "GAME_C1_COG",
+                "Type": "/Lotus/Fx/Enemies/Tau/SentientCity/TscSentientSparkDeco",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 4
+            }
+        ],
+        "ApplyEnergyColor": 1
+    }
+}

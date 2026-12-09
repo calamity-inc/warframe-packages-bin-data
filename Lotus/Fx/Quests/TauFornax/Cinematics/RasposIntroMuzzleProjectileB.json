@@ -1,0 +1,21 @@
+{
+    "parent": "/Lotus/Types/Weapons/GunProjectile",
+    "data": {
+        "Mesh": "RasposMuzzleProjectileMesh.fbx",
+        "MeshScale": 1.5,
+        "OverrideMaterial": [
+            "RasposIntroProjectileMat",
+            "RasposIntroProjectileMatB"
+        ],
+        "PhysicsBehavior": "/EE/Types/Physics/DynamicAvatarsWalkThrough",
+        "OnlyRegisterBounds": 0,
+        "AttackData": {
+            "Amount": 1
+        },
+        "HitEffect": "/Lotus/Fx/Weapons/Basic/Ballistic/Impacts/BallisticHitEffectSmall",
+        "KinematicMovement": 1,
+        "KinematicInitialSpeed": 1000,
+        "KinematicMinSpeed": 1000,
+        "KinematicMaxSpeed": 5000
+    }
+}

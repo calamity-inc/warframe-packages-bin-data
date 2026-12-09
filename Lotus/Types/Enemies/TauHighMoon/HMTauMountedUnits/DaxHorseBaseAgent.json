@@ -1,0 +1,68 @@
+{
+    "parent": "/Lotus/Types/Enemies/EnemyAgent",
+    "data": {
+        "MinLevel": 5,
+        "NeverPauseByAiDirector": 1,
+        "SuicideOffNavAndHidden": 0,
+        "IgnoredByGroupCoordinators": 1,
+        "CountedAsKillObjective": 0,
+        "AggroController:AggroEntryVisible": {
+            "IncreaseTimeLength": 4,
+            "DecayTimeLength": 2
+        },
+        "BehaviorDatabase": [
+            "/EE/Types/Npc/Logic/LogicGraphAction"
+        ],
+        "LogicGraphAction": {
+            "Enabled": 1,
+            "OnStartScript": {
+                "Script": ""
+            },
+            "OnDamagedScript": {
+                "Script": ""
+            },
+            "GraphRes": "TauHMHorseLogicGraph"
+        },
+        "CustomShootBehavior": "/EE/Types/Npc/ScriptedShootBehavior",
+        "LocomotionController:DynamicPathFollowerGround": {
+            "MoveFailureThreshold": 0.89999998,
+            "MinimumRunDistance": 3,
+            "ShortDistanceSpeedMultiplier": 2
+        },
+        "LocomotionController:limitToNav": 1,
+        "LocomotionController:AllowRestrictedNavInCombat": 0,
+        "AccuracyModsType": "/Lotus/Types/Enemies/Grineer/Eidolon/EidolonNpcAccuracyMods",
+        "UseEnhancedViewCone": 1,
+        "UseExtraViewCone": 1,
+        "ViewIdleFov": 360,
+        "IdleVerticalFov": 80,
+        "ViewIdleDistance": 100,
+        "ViewFov": 360,
+        "ViewDistance": 240,
+        "DarkVisionSensitivity": [
+            0.5,
+            1
+        ],
+        "ViewCenteredOnAvatar": 1,
+        "AwarenessDecayTime": 180,
+        "TargetLostTime": 10,
+        "AncientTargetTime": 180,
+        "TargetLowHealthPercent": 0.30000001,
+        "ReportTargetRadius": 40,
+        "alertRadiusBounds": [
+            0,
+            150
+        ],
+        "AlertDecayTime": 180,
+        "SuperAlertDecayTime": 180,
+        "ReactionControllerType": "/Lotus/Types/Enemies/Grineer/Eidolon/EidolonGrineerReactionController",
+        "PerceiverType": "/Lotus/Types/Enemies/Duviri/Mounted/DuviriMountedDaxPerceiver",
+        "SightReactionProbability": 0.80000001,
+        "BaseHitChance": [
+            2,
+            2
+        ],
+        "CoverEvaluatorType": "/EE/Types/Npc/AdvancingCoverEvaluator",
+        "MusicWeight": 0
+    }
+}

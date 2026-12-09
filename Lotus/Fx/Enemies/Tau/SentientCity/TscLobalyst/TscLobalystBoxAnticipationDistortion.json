@@ -1,0 +1,122 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 3
+            },
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    1,
+                    0.56999999,
+                    0.2,
+                    0
+                ]
+            }
+        ],
+        "DistortionEffect": 1,
+        "AutoKill": 1,
+        "AlwaysRespectParentVisibility": 1,
+        "LifeSpan": 0,
+        "InheritVelocity": [
+            0.5,
+            0.5
+        ],
+        "Life": [
+            0.30000001,
+            0.5
+        ],
+        "Size": [
+            2,
+            3
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.5
+                },
+                {
+                    "Time": 1,
+                    "Value": 1.4
+                }
+            ]
+        },
+        "EmissionTime": [
+            1.5,
+            1.5
+        ],
+        "InitialCount": [
+            24,
+            24
+        ],
+        "BurstCount": [
+            6,
+            6
+        ],
+        "BurstProbability": 0.5,
+        "SpewCount": [
+            12,
+            24
+        ],
+        "Material": "/Lotus/Fx/Common/RadialBlurCleanMat",
+        "ColorMin": [
+            0,
+            0,
+            0,
+            255
+        ],
+        "ColorMax": [
+            2,
+            1,
+            0,
+            255
+        ],
+        "ColorKeys": [
+            [
+                3,
+                2,
+                0,
+                225
+            ],
+            [
+                0,
+                0,
+                0,
+                0
+            ]
+        ],
+        "RandOrientation": 1,
+        "FadeInOut": [
+            0.1,
+            0.5
+        ],
+        "Nozzle": "MESH",
+        "NozzleMesh": "/Lotus/Fx/PowersuitAbilities/BuildUpMesh.fbx",
+        "InvertSkeletalMask": 1,
+        "Speed": [
+            -6,
+            -6
+        ],
+        "Drag": 1,
+        "Mass": [
+            -0.5,
+            0
+        ],
+        "PushVector": [
+            0,
+            0,
+            1
+        ],
+        "PushMass": [
+            0,
+            1
+        ]
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "parent": "/Lotus/Levels/Proc/CivilianHubs/LandscapeToTownTrigger",
+    "data": {
+        "Tag": "StreamTownDocksHw",
+        "Dimensions": [
+            27,
+            14,
+            25
+        ],
+        "DebugColor": [
+            66,
+            218,
+            206,
+            255
+        ],
+        "AcceptType": "/Lotus/Types/TauFornax/Vehicles/Player/TauHighwayVehicleAvatar",
+        "OnFirstTouchedScript": {
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingGarageDocks/Scope",
+            "_hubNodeTag": "FornaxDocksHub1",
+            "_tagPostFix": "DocksHw"
+        },
+        "OnEmptiedScript": {
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingGarageDocks/Scope",
+            "_hubNodeTag": "FornaxDocksHub1",
+            "_tagPostFix": "DocksHw"
+        },
+        "OnFullScript": {
+            "_levelToStream": "/Lotus/Levels/Proc/TauFornax/DocksHub",
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingGarageDocks/Scope",
+            "_hubNodeTag": "FornaxDocksHub1",
+            "_tagPostFix": "DocksHw"
+        },
+        "ReplicatedScript": {
+            "_levelToStream": "/Lotus/Levels/Proc/TauFornax/DocksHub",
+            "_streamingOffset": [
+                0,
+                1,
+                0
+            ],
+            "_connectorLayerName": "/Lotus/Levels/TauFornax/StreamingGarageDocks/Scope",
+            "_hubNodeTag": "FornaxDocksHub1",
+            "_isLowPriorityStreaming": 1,
+            "_allowVehicles": 1,
+            "_tagPostFix": "DocksHw"
+        }
+    }
+}
