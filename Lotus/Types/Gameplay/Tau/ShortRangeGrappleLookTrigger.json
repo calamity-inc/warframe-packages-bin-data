@@ -1,6 +1,12 @@
 {
     "parent": "GrappleLookTrigger",
     "data": {
-        "Distance": 50
+        "Distance": 50,
+        "ConditionalScript": {
+            "Script": "/Lotus/Types/Scripts/Tau/GrappleLookTriggerScript.lua",
+            "Function": "GrappleCheckFaction",
+            "_lastSeenDelay": 2,
+            "_hiddenDecoOnParentType": "GrappleCoreDeco"
+        }
     }
 }
