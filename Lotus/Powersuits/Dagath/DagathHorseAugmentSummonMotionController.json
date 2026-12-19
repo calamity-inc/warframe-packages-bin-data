@@ -8,7 +8,7 @@
                 "DefaultPhysicsBehavior": "",
                 "AlwaysFaceCamera": 0,
                 "CameraControlledPitch": 1,
-                "MaxAccel": 30,
+                "MaxAccel": 20,
                 "GroundPhysicsBehavior": "/Lotus/Types/NeutralCreatures/ErsatzHorse/ErsatzHorseWalk",
                 "AirPhysicsBehavior": "/Lotus/Types/NeutralCreatures/ErsatzHorse/ErsatzHorseGlide",
                 "FlyingLoop": "",
@@ -20,7 +20,7 @@
                 "TurnAcceleration": 210,
                 "TurningDampenZone": 20,
                 "FaceDodgingDirectionTime": 0.80000001,
-                "MaxAccelMultiplierDuringDodge": 3,
+                "MaxAccelMultiplierDuringDodge": 2,
                 "DesiredTurnForMaxBank": 72,
                 "BankAcceleration": 8,
                 "Gravity": [
@@ -75,6 +75,8 @@
             {
                 "Type": ""
             }
-        ]
+        ],
+        "DodgeImpulseAir": 11,
+        "PostAirDodgeSpeedMultiplier": 1.2
     }
 }

@@ -1,0 +1,154 @@
+{
+    "parent": "/Lotus/Types/Game/LotusEffectDecoration",
+    "data": {
+        "Mesh": "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoA_skel.fbx",
+        "MeshScale": 1.6,
+        "OverrideMaterial": [
+            "/Lotus/Fx/Enemies/Sentients/Clotholyst/SpinCMatA",
+            "/Lotus/Fx/Enemies/Sentients/Clotholyst/SpinCMatB"
+        ],
+        "UseParentVisibility": 0,
+        "DeadParentInheritanceRule": "NONE",
+        "AutoSimChildren": [
+            {
+                "LocalPosition": [
+                    0,
+                    5,
+                    0
+                ],
+                "LocalRotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                ],
+                "BoneName": "",
+                "Type": "/Lotus/Sounds/Enemies/TauCitySentients/Clotholyst/Abilities/TscClotholystSpinLoopSeq",
+                "Chance": 255,
+                "RelativeToBounds": 0,
+                "Attach": 1,
+                "DestroyWithOwner": 1,
+                "DestroyParentOnDeath": 0,
+                "FadeOutOnDestruction": 0,
+                "Scale": 1
+            }
+        ],
+        "AmbientAnimation": "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoA_anim.fbx",
+        "AmbientAnimationRate": 0.5,
+        "TestRotate": 1,
+        "TestRotateSpeed": [
+            -300,
+            0,
+            0
+        ],
+        "DetailClass": "GD_MEDIUM",
+        "Health": 500000,
+        "CanDie": 0,
+        "OnDamageScript": {
+            "Script": "/Lotus/Powersuits/Tengu/Abilities/Tornado.lua",
+            "Function": "OnDamaged",
+            "_baseRange": 20,
+            "_activateAnim": "",
+            "_castFx": "",
+            "_castBurstFx": "",
+            "_vortexType": "",
+            "_vortexAugmentType": "",
+            "_tornadoDeco": "",
+            "_augmentOneTornadoDeco": "",
+            "_decoAttachTypes": [],
+            "_postFxAttach": "",
+            "_tornadoMeshScale": 1.5,
+            "_decoAttachedDeco": "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoBaseTurbulenceDeco",
+            "_decoFireMats": [
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoMatAFire",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoMatAIce",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoMatAElec",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoMatAToxin",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoMatABlast",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoMatARadiation",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoMatAGas",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoMatAMagnetic",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoMatAViral",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoMatACorrosive"
+            ],
+            "_turbDecoFireMats": [
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoBaseTurbulenceAirMeshMatAFire",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoBaseTurbulenceAirMeshMatAIce",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoBaseTurbulenceAirMeshMatAElec",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoBaseTurbulenceAirMeshMatAToxin",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoBaseTurbulenceAirMeshMatABlast",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoBaseTurbulenceAirMeshMatARadiation",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoBaseTurbulenceAirMeshMatAGas",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoBaseTurbulenceAirMeshMatAMagnetic",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoBaseTurbulenceAirMeshMatAViral",
+                "/Lotus/Fx/PowersuitAbilities/Tengu/TornadoBaseTurbulenceAirMeshMatACorrosive"
+            ],
+            "_tornadoDeathSound": "",
+            "_tornadoDeathSoundTime": 4
+        },
+        "MaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 0.5,
+                "Multiplier": 1,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "vScalesFade",
+                "Slot": -1,
+                "TimeLength": 0.5,
+                "Multiplier": 1,
+                "FadeRange": [
+                    1,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 0,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ],
+        "TriggeredMaterialFade": [
+            {
+                "Parameter": "UnlitAtten",
+                "Slot": -1,
+                "TimeLength": 0.40000001,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    0
+                ],
+                "FadeCurve": {
+                    "Values": [],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 0,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            }
+        ]
+    }
+}

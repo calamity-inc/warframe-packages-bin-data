@@ -12,39 +12,33 @@
         ],
         "AcceptType": "/Lotus/Types/Player/TennoAvatar",
         "ConditionalScript": {
-            "Script": "SentSlotMachine.lua",
+            "Script": "RngSlotMachine.lua",
             "Function": "IsSlotDormant",
             "_baseSpeed": [
-                7,
-                8.5,
-                10
+                70,
+                80.5,
+                100
             ],
             "_slotRampUpTimes": [
-                1.5,
-                2,
-                3
+                10.5,
+                20,
+                30
             ],
             "_slotDistanceSlowDownThreshold": 200,
             "_rewardPortTag": "",
-            "_completePortTag": "",
             "_pickupCoinsSound": "",
             "_rewardSound": "",
-            "_loseSound": "",
             "_initializeSound": "",
-            "_initializeWhooshSound": "",
             "_interactSound": "",
             "_winAnimSound": "",
             "_winAnimEndSound": "",
-            "_wakeUpSound": "/Lotus/Sounds/Gameplay/TauSentientCity/SlotMachine/TauSentientCitySlotMachineWakeUp",
+            "_wakeUpSound": "",
             "_prizeCreateSound": "",
-            "_prizeDestroySound": "",
-            "_exitWhooshSound": "",
             "_slotLoopSeq": "",
             "_spinLoopSeq": "",
             "_jingleLoopSeq": "",
             "_inactiveLoopSeq": "",
             "_landSounds": [],
-            "_loseAnimSound": "",
             "_slotWakeAnim": "",
             "_slotIdleAnim": "",
             "_slotReactAnim": "",
@@ -61,9 +55,6 @@
                 -1.15,
                 0.5
             ],
-            "_hubNpcTypes": [],
-            "_hubNpcIdleAnim": "",
-            "_hubNpcButtonPressAnimLength": 0.40000001,
             "_pickupAnim": "",
             "_weaponPickups": [],
             "_weaponOffsets": [
@@ -79,12 +70,9 @@
             "_coinsEntityType": "",
             "_coinsDeco": "",
             "_coinsAmount": 10,
+            "_coinTrayAction": "",
             "_buttonPushEffect": "",
-            "_slowSpeed": [
-                4,
-                5.5,
-                7
-            ],
+            "_tauMessageResources": [],
             "_increasedWeaponOdds": [
                 0.175,
                 0.30000001,

@@ -18,18 +18,27 @@
             "_tornadoStartAnim": "/Lotus/Animations/Sentient/Clotholyst/SpinAttackStart_anim.fbx",
             "_tornadoLoopAnim": "/Lotus/Animations/Sentient/Clotholyst/SpinAttack_anim.fbx",
             "_tornadoEndAnim": "/Lotus/Animations/Sentient/Clotholyst/SpinAttackEnd_anim.fbx",
-            "_attachEffect": "/Lotus/Fx/Enemies/Sentients/Abilities/ClotholystTornadoAttach",
+            "_attachEffect": "/Lotus/Fx/Enemies/Tau/SentientCity/TscClotholyst/TscClotholystTornadoAttach",
             "_knockdownCd": 5,
             "_GroupCoolDown": 10,
             "_hitImpactSound": "/Lotus/Sounds/Warframes/Generic/GenericAbilityImpact",
             "_startSound": "/Lotus/Sounds/Enemies/TauCitySentients/Clotholyst/Abilities/TscClotholystSpinCast",
-            "_stopSound": "/Lotus/Sounds/Enemies/TauCitySentients/Clotholyst/Abilities/TscClotholystSpinEnd",
-            "_loopSoundSeq": "/Lotus/Sounds/Enemies/TauCitySentients/Clotholyst/Abilities/TscClotholystSpinLoopSeq"
+            "_stopSound": "/Lotus/Sounds/Enemies/TauCitySentients/Clotholyst/Abilities/TscClotholystSpinEnd"
         },
         "CooldownDuration": 50,
         "EnergyRequiredToActivate": 0,
         "ActivationXP": 0,
         "Blocking": 0,
-        "EvaluateScript": 0
+        "EvaluateScript": 0,
+        "SoundEvents": [
+            {
+                "EventName": "SFXSentClotholystSpinStart",
+                "Sound": "/Lotus/Sounds/Enemies/TauCitySentients/Clotholyst/Abilities/TscClotholystSpinImpact",
+                "Chance": 1,
+                "Period": 1,
+                "Context": "PEC_ALL",
+                "CancelEventName": ""
+            }
+        ]
     }
 }

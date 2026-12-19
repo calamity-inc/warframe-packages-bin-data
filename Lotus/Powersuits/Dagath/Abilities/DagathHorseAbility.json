@@ -29,7 +29,6 @@
             "_augmentOneHorseAvatar": "/Lotus/Powersuits/Dagath/DagathHorseAugmentSummonAvatar",
             "_augmentOneHorseMountAnim": "/Lotus/Animations/Creatures/ErstazHorse/HorseSummonV4_anim.fbx",
             "_augmentOneHorseSpawnFx": "/Lotus/Fx/Gameplay/Horse/HorseSpawnFX",
-            "_augmentOneAuraTrigger": "/Lotus/Powersuits/Dagath/DagathHorseAugmentBuffTrigger",
             "_augmentOneHorseCastSound": "/Lotus/Sounds/Warframes/Dagath/DagathUnyieldingGallopCastAugment",
             "_augmentOneHorseMountSound": "/Lotus/Sounds/Warframes/Dagath/DagathUnyieldingGallopCastVocalAugment",
             "_augmentOneBuffIcon": "/Lotus/Powersuits/Dagath/DagathHorseAugmentHudBuff"
@@ -61,7 +60,6 @@
                     "_augmentOneHorseAvatar": "/Lotus/Powersuits/Dagath/DagathHorseAugmentSummonAvatar",
                     "_augmentOneHorseMountAnim": "/Lotus/Animations/Creatures/ErstazHorse/HorseSummonV4_anim.fbx",
                     "_augmentOneHorseSpawnFx": "/Lotus/Fx/Gameplay/Horse/HorseSpawnFX",
-                    "_augmentOneAuraTrigger": "/Lotus/Powersuits/Dagath/DagathHorseAugmentBuffTrigger",
                     "_augmentOneHorseCastSound": "/Lotus/Sounds/Warframes/Dagath/DagathUnyieldingGallopCastAugment",
                     "_augmentOneHorseMountSound": "/Lotus/Sounds/Warframes/Dagath/DagathUnyieldingGallopCastVocalAugment",
                     "_augmentOneBuffIcon": "/Lotus/Powersuits/Dagath/DagathHorseAugmentHudBuff"
@@ -93,7 +91,6 @@
                     "_augmentOneHorseAvatar": "/Lotus/Powersuits/Dagath/DagathHorseAugmentSummonAvatar",
                     "_augmentOneHorseMountAnim": "/Lotus/Animations/Creatures/ErstazHorse/HorseSummonV4_anim.fbx",
                     "_augmentOneHorseSpawnFx": "/Lotus/Fx/Gameplay/Horse/HorseSpawnFX",
-                    "_augmentOneAuraTrigger": "/Lotus/Powersuits/Dagath/DagathHorseAugmentBuffTrigger",
                     "_augmentOneHorseCastSound": "/Lotus/Sounds/Warframes/Dagath/DagathUnyieldingGallopCastAugment",
                     "_augmentOneHorseMountSound": "/Lotus/Sounds/Warframes/Dagath/DagathUnyieldingGallopCastVocalAugment",
                     "_augmentOneBuffIcon": "/Lotus/Powersuits/Dagath/DagathHorseAugmentHudBuff"
@@ -125,7 +122,6 @@
                     "_augmentOneHorseAvatar": "/Lotus/Powersuits/Dagath/DagathHorseAugmentSummonAvatar",
                     "_augmentOneHorseMountAnim": "/Lotus/Animations/Creatures/ErstazHorse/HorseSummonV4_anim.fbx",
                     "_augmentOneHorseSpawnFx": "/Lotus/Fx/Gameplay/Horse/HorseSpawnFX",
-                    "_augmentOneAuraTrigger": "/Lotus/Powersuits/Dagath/DagathHorseAugmentBuffTrigger",
                     "_augmentOneHorseCastSound": "/Lotus/Sounds/Warframes/Dagath/DagathUnyieldingGallopCastAugment",
                     "_augmentOneHorseMountSound": "/Lotus/Sounds/Warframes/Dagath/DagathUnyieldingGallopCastVocalAugment",
                     "_augmentOneBuffIcon": "/Lotus/Powersuits/Dagath/DagathHorseAugmentHudBuff"
@@ -157,7 +153,35 @@
                     "_augmentOneHorseAvatar": "",
                     "_augmentOneHorseMountAnim": "",
                     "_augmentOneHorseSpawnFx": "",
-                    "_augmentOneAuraTrigger": "",
+                    "_augmentOneHorseCastSound": "",
+                    "_augmentOneHorseMountSound": "",
+                    "_augmentOneBuffIcon": "/Lotus/Powersuits/Dagath/DagathHorseAugmentCard"
+                }
+            },
+            {
+                "tag": "OnAugmentAuraVehicleHit",
+                "eventType": "ET_ON_HIT",
+                "scriptInstance": {
+                    "Script": "DagathHorse.lua",
+                    "Function": "OnAugmentAuraVehicleHit",
+                    "_activateAnim": "",
+                    "_spawnHorsesAnimEvent": "",
+                    "_chargeAnimEvent": "",
+                    "_spectreType": "",
+                    "_spectreChargeAnim": "",
+                    "_spectreFxProjType": "",
+                    "_spectreSpeed": 15,
+                    "_castEffect": "",
+                    "_castEffectBurst": "",
+                    "_wallFxType": "",
+                    "_horseDissipateSound": "",
+                    "_damageTrigger": "",
+                    "_horseDamageTrigger": "",
+                    "_horseDummyType": "",
+                    "_augmentOneHorseAgent": "",
+                    "_augmentOneHorseAvatar": "",
+                    "_augmentOneHorseMountAnim": "",
+                    "_augmentOneHorseSpawnFx": "",
                     "_augmentOneHorseCastSound": "",
                     "_augmentOneHorseMountSound": "",
                     "_augmentOneBuffIcon": "/Lotus/Powersuits/Dagath/DagathHorseAugmentCard"

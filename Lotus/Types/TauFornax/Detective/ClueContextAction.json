@@ -60,11 +60,12 @@
             "_totalDuration": 6,
             "_location": ""
         },
+        "ReplicationOverride": "RO_NEVER",
         "Shape": "VES_SPHERE",
         "Radius": 1.5,
         "Action": "HIT_SWITCH",
         "ActionText": "/Lotus/Language/Actions/Interact",
-        "DisableOnUse": 1,
+        "ActionSound": "/Lotus/Sounds/UI/Tau/DetectiveMode/UIDetectiveClueActivate",
         "CompleteScript": {
             "Script": "/Lotus/Scripts/TauFornax/TauCluePickup.lua",
             "Function": "OnCluePickup",
@@ -76,6 +77,7 @@
             "_totalDuration": 6,
             "_location": ""
         },
+        "RunCompleteScriptForLocalExecuterOnly": 1,
         "HudIndicatorScale": [
             2,
             2,
