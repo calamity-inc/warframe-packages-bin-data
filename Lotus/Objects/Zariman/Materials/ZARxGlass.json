@@ -3,10 +3,12 @@
     "data": {
         "Blend": "BLEND_ALPHA",
         "CUBEMAP": "ZONE_MAP",
+        "DISABLE_FOG": 1,
         "ROUGHNESS_MAP": 1,
         "SPECULAR_MAP": 1,
-        "USE_LOW_RES_LIGHTING": 1,
-        "PS:EnviroAtten": 0.69999999,
+        "EXPOSURE_SCALED_REFLECTION": 1,
+        "DISABLE_SSR": 1,
+        "PS:EnviroAtten": 1,
         "PS:DiffuseColor": [
             1,
             1,
@@ -19,11 +21,14 @@
             1,
             1
         ],
-        "PS:AlphaAtten": 0.69999999,
-        "PS:LowResLightingAttenuation": 1,
-        "PS:LowResLightingAttenuationLQ": 1,
-        "PS:LowResLightingAmount": 1,
-        "TX:DiffuseMap": "ZARxGlass_s.png",
+        "PS:AlphaAtten": 0.75,
+        "PS:BaseColor": [
+            0.0049000001,
+            0.0077,
+            0.0077,
+            0
+        ],
+        "TX:DiffuseMap": "ZARxGlassB_d.png",
         "TX:NormalMap": "/EE/Materials/Defaults/Textures/Blank_n.png",
         "TX:RoughnessMap": "ZARxGlass_r.png",
         "TX:SpecularMap": "ZARxGlass_s.png"

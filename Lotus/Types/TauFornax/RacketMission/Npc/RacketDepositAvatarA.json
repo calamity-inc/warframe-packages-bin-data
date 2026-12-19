@@ -1,30 +1,7 @@
 {
     "parent": "/Lotus/Types/TauFornax/Civilians/TscAddicts/TscAddictAvatarA",
     "data": {
-        "AutoSimChildren": [
-            {
-                "LocalPosition": [
-                    0,
-                    0,
-                    0
-                ],
-                "LocalRotation": [
-                    0,
-                    0,
-                    0,
-                    1
-                ],
-                "BoneName": "",
-                "Type": "CitizenShieldProj",
-                "Chance": 255,
-                "RelativeToBounds": 0,
-                "Attach": 1,
-                "DestroyWithOwner": 1,
-                "DestroyParentOnDeath": 0,
-                "FadeOutOnDestruction": 1,
-                "Scale": 1
-            }
-        ],
+        "AutoSimChildren": [],
         "ServerChildren": [
             {
                 "LocalPosition": [
@@ -96,7 +73,8 @@
             "_spawnOutAnim": "/Lotus/Animations/Tau/Addicts/MoneyReceived_anim.fbx",
             "_spawnOutEffectStart": "/Lotus/Fx/Enemies/CaptainVor/VorTutorialStrikePillar",
             "_spawnOutEffectEnd": "/Lotus/Fx/Electrical/ElectricityTrapExplosion",
-            "_rainShieldType": "RacketDepositRainShieldDeco"
+            "_rainShieldType": "RacketDepositRainShieldDeco",
+            "_rainShieldProjType": "CitizenShieldProj"
         },
         "ReplicaRunScriptInstance": 1,
         "SurvivesMigration": 1,
@@ -131,7 +109,8 @@
             "_spawnOutAnim": "",
             "_spawnOutEffectStart": "",
             "_spawnOutEffectEnd": "",
-            "_rainShieldType": ""
+            "_rainShieldType": "",
+            "_rainShieldProjType": ""
         },
         "Randomizer:OverrideAvatarNameUsingScript": 1
     }

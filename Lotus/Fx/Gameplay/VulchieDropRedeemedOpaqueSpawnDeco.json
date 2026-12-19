@@ -39,19 +39,15 @@
                             "Value": 0
                         },
                         {
-                            "Time": 0.893704,
-                            "Value": 3.417583
-                        },
-                        {
-                            "Time": 0.94999999,
-                            "Value": 25
+                            "Time": 0.92500001,
+                            "Value": 10
                         }
                     ],
                     "SplineType": "CARDINAL_SPLINE"
                 },
                 "BaseValue": 0,
                 "Delay": 0,
-                "DestroyWhenComplete": 1,
+                "DestroyWhenComplete": 0,
                 "IsDissolve": 0,
                 "IsMeshScale": 0,
                 "IsRepeating": 0
@@ -76,19 +72,15 @@
                             "Value": 1
                         },
                         {
-                            "Time": 0.935,
+                            "Time": 0.92500001,
                             "Value": 1
-                        },
-                        {
-                            "Time": 1,
-                            "Value": 0
                         }
                     ],
                     "SplineType": "BEZIER_SPLINE"
                 },
                 "BaseValue": 0,
                 "Delay": 0,
-                "DestroyWhenComplete": 1,
+                "DestroyWhenComplete": 0,
                 "IsDissolve": 1,
                 "IsMeshScale": 0,
                 "IsRepeating": 0
@@ -109,12 +101,8 @@
                             "Value": 0
                         },
                         {
-                            "Time": 0.935,
+                            "Time": 0.92500001,
                             "Value": 3
-                        },
-                        {
-                            "Time": 1,
-                            "Value": 15
                         }
                     ],
                     "SplineType": "LINEAR_SPLINE"
@@ -164,7 +152,7 @@
             {
                 "Parameter": "Dissolve",
                 "Slot": -1,
-                "TimeLength": 0.5,
+                "TimeLength": 0.25,
                 "Multiplier": 1,
                 "FadeRange": [
                     0,
@@ -178,6 +166,64 @@
                 "Delay": 0,
                 "DestroyWhenComplete": 1,
                 "IsDissolve": 1,
+                "IsMeshScale": 0,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "MeshScale",
+                "Slot": -1,
+                "TimeLength": 0.25,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 3
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 10
+                        }
+                    ],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 0,
+                "IsMeshScale": 1,
+                "IsRepeating": 0
+            },
+            {
+                "Parameter": "EmissiveMapAtten",
+                "Slot": -1,
+                "TimeLength": 0.25,
+                "Multiplier": 1,
+                "FadeRange": [
+                    0,
+                    1
+                ],
+                "FadeCurve": {
+                    "Values": [
+                        {
+                            "Time": 0,
+                            "Value": 10
+                        },
+                        {
+                            "Time": 1,
+                            "Value": 25
+                        }
+                    ],
+                    "SplineType": "LINEAR_SPLINE"
+                },
+                "BaseValue": 0,
+                "Delay": 0,
+                "DestroyWhenComplete": 1,
+                "IsDissolve": 0,
                 "IsMeshScale": 0,
                 "IsRepeating": 0
             }

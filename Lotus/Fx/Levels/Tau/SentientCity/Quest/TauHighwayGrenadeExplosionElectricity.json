@@ -1,0 +1,95 @@
+{
+    "parent": "/EE/Types/Effects/ParticleSys",
+    "data": {
+        "MaterialParams": [
+            {
+                "name": "UnlitAtten",
+                "type": "Float",
+                "slot": -1,
+                "value": 5
+            },
+            {
+                "name": "HighColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    1,
+                    0.12,
+                    0,
+                    1
+                ]
+            },
+            {
+                "name": "LowColor",
+                "type": "Color",
+                "slot": -1,
+                "value": [
+                    0.36000001,
+                    0.041999999,
+                    0,
+                    1
+                ]
+            }
+        ],
+        "UseParentDissolve": 0,
+        "DeadParentInheritanceRule": "NONE",
+        "DetailLevel": "PQ_MEDIUM",
+        "HasLifeSpan": 0,
+        "Life": [
+            0.1,
+            0.2
+        ],
+        "Size": [
+            5,
+            5
+        ],
+        "SizeByLife": {
+            "Values": [
+                {
+                    "Time": 0,
+                    "Value": 0.296992
+                },
+                {
+                    "Time": 0.306716,
+                    "Value": 0.81578898
+                },
+                {
+                    "Time": 1,
+                    "Value": 1
+                }
+            ],
+            "SplineType": "CUBIC_SPLINE"
+        },
+        "InitialCount": [
+            10,
+            12
+        ],
+        "Material": "/Lotus/Fx/Enemies/Duviri/Dragon/DragonChaseTransferenceIndividualWrongLightningMat",
+        "ColorMin": [
+            255,
+            96,
+            0,
+            255
+        ],
+        "ColorMax": [
+            255,
+            137,
+            66,
+            255
+        ],
+        "RandOrientation": 1,
+        "FadeInOut": [
+            0,
+            0.80000001
+        ],
+        "DrawRelative": 1,
+        "Nozzle": "SPHERE",
+        "NozzleDev": 1,
+        "NozzleBox": [
+            0.2,
+            8,
+            10
+        ],
+        "NozzleSize": 3
+    }
+}
