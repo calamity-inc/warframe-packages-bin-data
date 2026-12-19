@@ -9,9 +9,9 @@
         "ExcludeFromCodex": 0,
         "Upgrades": [
             {
-                "UpgradeType": "AVATAR_ARMOUR",
+                "UpgradeType": "NONE",
                 "OperationType": "ADD",
-                "Value": 75,
+                "Value": 0,
                 "DamageType": "DT_ANY",
                 "AutoType": 0,
                 "ValidType": "",
@@ -25,51 +25,26 @@
                 "OverrideLocalization": 1,
                 "LocTag": "/Lotus/Language/Upgrades/WarframeParkourArmorRegenModDesc",
                 "LocKeyWordScript": {
-                    "Script": "/Lotus/Scripts/Mods/ModDescriptionStats.lua",
-                    "Function": "GetDescriptionInfo",
-                    "_displayAsPercent": [
-                        0
+                    "Script": "/Lotus/Scripts/Mods/ParkourArmourRegenMod.lua",
+                    "Function": "GetLocValues",
+                    "_armourBonus": [
+                        75,
+                        150,
+                        225,
+                        300,
+                        375,
+                        450
                     ],
-                    "_absoluteValue": [
-                        0
+                    "_healRateBonus": [
+                        5,
+                        10,
+                        15,
+                        20,
+                        25,
+                        30
                     ],
-                    "_maxDecimals": [
-                        -1
-                    ],
-                    "_addPlusses": [
-                        0
-                    ],
-                    "_multiplyDown": [
-                        0
-                    ]
+                    "_duration": 5
                 },
-                "SmallerIsBetter": 0,
-                "RoundTo": 0.1,
-                "RoundingMode": "RM_ROUND",
-                "AllowConditionalLocMerge": 0
-            },
-            {
-                "UpgradeType": "AVATAR_HEAL_RATE",
-                "OperationType": "ADD",
-                "Value": 5,
-                "DamageType": "DT_ANY",
-                "AutoType": 0,
-                "ValidType": "/Lotus/Types/Player/TennoAvatar",
-                "CheckTypeOnInstall": 0,
-                "SymbolFilter": "",
-                "UpgradeObject": "",
-                "ValidPostures": [],
-                "ValidModifiers": [],
-                "InvalidModifiers": [],
-                "ValidProcTypes": [],
-                "OverrideLocalization": 1,
-                "LocTag": "",
-                "LocKeyWordScript": {
-                    "Script": ""
-                },
-                "DisplayAsMultiplier": 0,
-                "DisplayAsPercent": 0,
-                "ReverseValueSymbol": 0,
                 "SmallerIsBetter": 0,
                 "RoundTo": 0.1,
                 "RoundingMode": "RM_ROUND",
@@ -79,8 +54,28 @@
         "ApplyUpgradesByDefault": 0,
         "ArtifactPolarity": "AP_DEFENSE",
         "ItemCompatibility": "/Lotus/Types/Game/PowerSuits/PlayerPowerSuit",
+        "Script": {
+            "Script": "/Lotus/Scripts/Mods/ParkourArmourRegenMod.lua",
+            "Function": "OnUpgradeApplied",
+            "_armourBonus": [
+                75,
+                150,
+                225,
+                300,
+                375,
+                450
+            ],
+            "_healRateBonus": [
+                5,
+                10,
+                15,
+                20,
+                25,
+                30
+            ],
+            "_duration": 5
+        },
         "UpgradeChance": 1,
-        "UpgradeDuration": 5,
         "DurationScalesWithRank": 0,
         "ConditionalUpgrades": [
             "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OnBulletJumpCondition",
